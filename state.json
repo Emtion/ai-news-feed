@@ -1,9 +1,23 @@
 {
+ "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": {
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "source": "TechCrunch AI",
+  "ts": 1795898700.0,
+  "desc": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "ord": 0
+ },
  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": {
   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
   "source": "The Verge AI",
   "ts": 1795892098.0,
   "desc": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+  "ord": 0
+ },
+ "https://pippin.chat": {
+  "title": "Show HN: Pippin – Message your agents from any device",
+  "source": "Hacker News 头版",
+  "ts": 1795889878.0,
+  "desc": "Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.L",
   "ord": 0
  },
  "https://cs.stanford.edu/~knuth/moratorium.html": {
@@ -24,7 +38,7 @@
   "title": "Physics Breakthrough Simulator",
   "source": "Hacker News 头版",
   "ts": 1795877565.0,
-  "desc": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough\nComments URL: https://news.ycombinator.com/item?id=50678273\nPoints: 106\n# Comments: 32",
+  "desc": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough\nComments URL: https://news.ycombinator.com/item?id=50678273\nPoints: 150\n# Comments: 59",
   "ord": 1
  },
  "https://www.qbitai.com/2026/11/513577.html": {
@@ -48,6 +62,13 @@
   "desc": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
   "ord": 2
  },
+ "https://github.com/RiccardoSottini/AffrescoUI": {
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "source": "Hacker News 头版",
+  "ts": 1795874979.0,
+  "desc": "Article URL: https://github.com/RiccardoSottini/AffrescoUI\nComments URL: https://news.ycombinator.com/item?id=50677861\nPoints: 97\n# Comments: 76",
+  "ord": 2
+ },
  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": {
   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
   "source": "TechCrunch AI",
@@ -67,7 +88,7 @@
   "source": "Hacker News 头版",
   "ts": 1795870215.0,
   "desc": "TLDR : Atkinson Hyperlegible Mono alternativeLuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)Please tell me what you think ",
-  "ord": 2
+  "ord": 3
  },
  "https://www.qbitai.com/2026/11/513484.html": {
   "title": "最新：黎曼猜想证明通过独立验证！",
@@ -130,7 +151,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -522,7 +543,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795737139.889278,
   "desc": "",
-  "ord": 25
+  "ord": 28
  },
  "https://janlukas.blog/posts/ai-self-hosting": {
   "title": "AI made self-hosting fun again",
@@ -1425,7 +1446,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795542185.6705205,
   "desc": "",
-  "ord": 29
+  "ord": 27
  },
  "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban": {
   "title": "Tidal will start banning AI-generated music next month",
@@ -2608,7 +2629,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795468950.1454487,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://openai.com/index/introducing-shirudo": {
   "title": "OpenAI and Cisco introduce Shirudo",
@@ -3721,7 +3742,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795234035.606287,
   "desc": "",
-  "ord": 28
+  "ord": 26
  },
  "https://www.leiphone.com/category/industrynews/cjpukqhxIgaEYhyQ.html": {
   "title": "享界V8上市即开启全国大规模交付，以为家而生的100个设计锁定爆款",
@@ -4176,27 +4197,6 @@
   "source": "TechCrunch AI",
   "ts": 1795135430.0,
   "desc": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
-  "ord": 1
- },
- "https://openai.com/index/introducing-medchembench": {
-  "title": "Can AI help scientists identify promising drug candidates?",
-  "source": "OpenAI News",
-  "ts": 1795132800.0,
-  "desc": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-  "ord": 1
- },
- "https://huggingface.co/blog/inkling2mini": {
-  "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-  "source": "Hugging Face 博客",
-  "ts": 1795132800.0,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/blog/harness-adapters-at-scale": {
-  "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-  "source": "Hugging Face 博客",
-  "ts": 1795132800.0,
-  "desc": "",
   "ord": 1
  }
 }
