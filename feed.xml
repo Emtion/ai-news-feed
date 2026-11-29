@@ -5,7 +5,14 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 29 Nov 2026 03:52:38 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 08:45:48 +0000</lastBuildDate>
+  <item>
+    <title>腾讯AI赛马：WorkBuddy已立</title>
+    <link>https://www.qbitai.com/2026/11/513721.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513721.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:48:54 +0000</pubDate>
+    <source>量子位</source>
+  </item>
   <item>
     <title>艾媒一周热评381期 | 当Token走进大众消费：买算力像充话费一样简单；商业秘密｜当399元羽绒</title>
     <link>https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</link>
@@ -46,14 +53,6 @@
     <description>Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.L</description>
   </item>
   <item>
-    <title>200亿美元…史上最贵AI自媒体</title>
-    <link>https://www.qbitai.com/2026/11/513577.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513577.html</guid>
-    <pubDate>Sat, 28 Nov 2026 14:38:56 +0000</pubDate>
-    <source>量子位</source>
-    <description>这可能是有史以来，ROI（投资回报率）最高的个人博客。</description>
-  </item>
-  <item>
     <title>双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程</title>
     <link>https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html</guid>
@@ -67,6 +66,13 @@
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Munito AI</title>
+    <link>https://www.producthunt.com/products/munito-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/munito-ai</guid>
+    <pubDate>Fri, 27 Nov 2026 22:38:15 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Artificial Analysis</title>
@@ -89,13 +95,6 @@
     <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
     <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Depost AI</title>
-    <link>https://www.producthunt.com/products/depost-ai</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/depost-ai</guid>
-    <pubDate>Fri, 27 Nov 2026 03:17:55 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>Taking Trainium3 to the Track: Generating Videos with LTX-2.5</title>
@@ -173,6 +172,13 @@
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>“AI股神”167页内部信曝光：A社之外，皆为输家</title>
+    <link>https://www.qbitai.com/2026/11/513695.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513695.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:37:47 +0000</pubDate>
+    <source>量子位</source>
+  </item>
+  <item>
     <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
     <link>https://www.iimedia.cn/c400/120512.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
@@ -215,14 +221,6 @@ Points: 143
 # Comments: 16</description>
   </item>
   <item>
-    <title>谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则</title>
-    <link>https://www.qbitai.com/2026/11/513555.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513555.html</guid>
-    <pubDate>Sat, 28 Nov 2026 14:29:15 +0000</pubDate>
-    <source>量子位</source>
-    <description>这两天转投Gemini的有福了！</description>
-  </item>
-  <item>
     <title>独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资</title>
     <link>https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html</guid>
@@ -236,6 +234,13 @@ Points: 143
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Depost AI</title>
+    <link>https://www.producthunt.com/products/depost-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/depost-ai</guid>
+    <pubDate>Fri, 27 Nov 2026 03:17:55 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
@@ -258,13 +263,6 @@ Points: 143
     <guid isPermaLink="true">https://www.anthropic.com/news/public-benefit-fund</guid>
     <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Claude-Mem Cloud Sync</title>
-    <link>https://www.producthunt.com/products/claude-mem</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/claude-mem</guid>
-    <pubDate>Thu, 26 Nov 2026 07:58:18 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
@@ -334,10 +332,17 @@ Points: 143
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
-    <link>https://www.iimedia.cn/c1061/111224.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
-    <pubDate>Fri, 20 Nov 2026 02:19:05 +0000</pubDate>
+    <title>机器人也有“三折叠”了！明年量产进家庭</title>
+    <link>https://www.qbitai.com/2026/11/513654.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513654.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:53:48 +0000</pubDate>
+    <source>量子位</source>
+  </item>
+  <item>
+    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
+    <link>https://www.iimedia.cn/c400/120840.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
+    <pubDate>Sun, 29 Nov 2026 03:51:58 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -365,23 +370,15 @@ Points: 143
     <description>A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off "the private chat histories of more </description>
   </item>
   <item>
-    <title>Physics Breakthrough Simulator</title>
-    <link>https://pages.ethanmdavidson.com/ai-physics-breakthrough</link>
-    <guid isPermaLink="true">https://pages.ethanmdavidson.com/ai-physics-breakthrough</guid>
-    <pubDate>Sat, 28 Nov 2026 14:52:45 +0000</pubDate>
+    <title>Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</title>
+    <link>https://github.com/RiccardoSottini/AffrescoUI</link>
+    <guid isPermaLink="true">https://github.com/RiccardoSottini/AffrescoUI</guid>
+    <pubDate>Sat, 28 Nov 2026 14:09:39 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough
-Comments URL: https://news.ycombinator.com/item?id=50678273
-Points: 167
-# Comments: 62</description>
-  </item>
-  <item>
-    <title>刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</title>
-    <link>https://www.qbitai.com/2026/11/513535.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513535.html</guid>
-    <pubDate>Sat, 28 Nov 2026 14:12:50 +0000</pubDate>
-    <source>量子位</source>
-    <description>国产芯片训千亿大模型，终于有人把施工图纸摊开了</description>
+    <description>Article URL: https://github.com/RiccardoSottini/AffrescoUI
+Comments URL: https://news.ycombinator.com/item?id=50677861
+Points: 97
+# Comments: 76</description>
   </item>
   <item>
     <title>独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资</title>
@@ -397,6 +394,13 @@ Points: 167
     <guid isPermaLink="true">https://huggingface.co/support</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Claude-Mem Cloud Sync</title>
+    <link>https://www.producthunt.com/products/claude-mem</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/claude-mem</guid>
+    <pubDate>Thu, 26 Nov 2026 07:58:18 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
@@ -419,13 +423,6 @@ Points: 167
     <guid isPermaLink="true">https://www.anthropic.com/news/s1-sec</guid>
     <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>AgentDE</title>
-    <link>https://www.producthunt.com/products/agentde</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/agentde</guid>
-    <pubDate>Thu, 26 Nov 2026 03:15:08 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
@@ -471,6 +468,14 @@ Points: 167
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26</title>
+    <link>https://www.qbitai.com/2026/11/513642.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513642.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:23:23 +0000</pubDate>
+    <source>量子位</source>
+    <description>让安全训练持续获得新的挑战与反馈</description>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
     <link>https://www.iimedia.cn/c400/111150.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
@@ -502,23 +507,15 @@ Points: 167
     <description>Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an</description>
   </item>
   <item>
-    <title>Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</title>
-    <link>https://github.com/RiccardoSottini/AffrescoUI</link>
-    <guid isPermaLink="true">https://github.com/RiccardoSottini/AffrescoUI</guid>
-    <pubDate>Sat, 28 Nov 2026 14:09:39 +0000</pubDate>
+    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
+    <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
+    <guid isPermaLink="true">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
+    <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/RiccardoSottini/AffrescoUI
-Comments URL: https://news.ycombinator.com/item?id=50677861
-Points: 97
-# Comments: 76</description>
-  </item>
-  <item>
-    <title>xAI联创张国栋戴自航创业，90天搓出互联网时光机</title>
-    <link>https://www.qbitai.com/2026/11/513507.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513507.html</guid>
-    <pubDate>Sat, 28 Nov 2026 12:53:02 +0000</pubDate>
-    <source>量子位</source>
-    <description>这还只是热身</description>
+    <description>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/
+Comments URL: https://news.ycombinator.com/item?id=50676752
+Points: 165
+# Comments: 58</description>
   </item>
   <item>
     <title>美团财报电话会：Keeta沙特实现全季度盈利</title>
@@ -534,6 +531,13 @@ Points: 97
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>AgentDE</title>
+    <link>https://www.producthunt.com/products/agentde</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/agentde</guid>
+    <pubDate>Thu, 26 Nov 2026 03:15:08 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Google continues to accelerate its release cadence with Gemini 4 NeonNovember 18, 2026</title>
@@ -556,13 +560,6 @@ Points: 97
     <guid isPermaLink="true">https://www.anthropic.com/research/early-progress-drug-development</guid>
     <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Transept AI</title>
-    <link>https://www.producthunt.com/products/transept-ai</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/transept-ai</guid>
-    <pubDate>Wed, 25 Nov 2026 16:34:15 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems</title>
@@ -607,6 +604,14 @@ Points: 97
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>审稿人匿名的时代结束了！Claude一句话就能找出谁是谁</title>
+    <link>https://www.qbitai.com/2026/11/513627.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513627.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:20:03 +0000</pubDate>
+    <source>量子位</source>
+    <description>怕是要被Claude给搅黄了</description>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
     <link>https://www.iimedia.cn/c400/110974.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
@@ -638,23 +643,15 @@ Points: 97
     <description>In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's "Starmind" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, t</description>
   </item>
   <item>
-    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-    <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-    <guid isPermaLink="true">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
+    <title>Claude Code sabotage: preliminary benchmarking</title>
+    <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
+    <guid isPermaLink="true">https://xinyadu.github.io/blog/claude-code-sabotage.html</guid>
+    <pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/
-Comments URL: https://news.ycombinator.com/item?id=50676752
-Points: 165
-# Comments: 58</description>
-  </item>
-  <item>
-    <title>最新：黎曼猜想证明通过独立验证！</title>
-    <link>https://www.qbitai.com/2026/11/513484.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513484.html</guid>
-    <pubDate>Sat, 28 Nov 2026 12:42:37 +0000</pubDate>
-    <source>量子位</source>
-    <description>六种检查全通过</description>
+    <description>Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html
+Comments URL: https://news.ycombinator.com/item?id=50676390
+Points: 652
+# Comments: 221</description>
   </item>
   <item>
     <title>美团电话会：预期四季度餐饮外卖UE较二季度明显提升</title>
@@ -670,6 +667,13 @@ Points: 165
     <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Transept AI</title>
+    <link>https://www.producthunt.com/products/transept-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/transept-ai</guid>
+    <pubDate>Wed, 25 Nov 2026 16:34:15 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 SolNovember 17, 2026</title>
@@ -692,13 +696,6 @@ Points: 165
     <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
     <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Spark AI</title>
-    <link>https://www.producthunt.com/products/spark-ai-7</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/spark-ai-7</guid>
-    <pubDate>Wed, 25 Nov 2026 07:30:40 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>Where scientists draw the line on AI agents</title>
@@ -744,6 +741,14 @@ Points: 165
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错</title>
+    <link>https://www.qbitai.com/2026/11/513611.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513611.html</guid>
+    <pubDate>Sun, 29 Nov 2026 03:30:12 +0000</pubDate>
+    <source>量子位</source>
+    <description>马斯克：亟需反内鬼机制</description>
+  </item>
+  <item>
     <title>跳出“卖萌摆件”误区：从Cami看后装车载实体AI机器人的破局路径 ——基于艾媒鼎榜《2026中国车载实体AI机器人品牌10强》产业观察</title>
     <link>https://www.iimedia.cn/c1091/120724.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1091/120724.html</guid>
@@ -757,14 +762,6 @@ Points: 165
     <pubDate>Tue, 24 Nov 2026 00:53:30 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日AI领域迎来重大人事与商业转折：英伟达董事会全票恢复黄仁勋的CEO与董事职务，历时不到两周的高层风波告一段落，股价盘前涨超30%；亚马逊斥资约75亿美元收购AI初创公司Decart的技术与团队，强化自研芯片竞争力。产品层面，Anthropic推出测试版Claude Ship代码代理，智谱发布GLM-5.4技术公告，OpenAI联手思科开源运行时防护工具Shirudo。同时，xAI被曝向竞争对手出租算力，SpaceX因Grok深伪内容遭两州起诉，公安部公布10起AI造谣案件。</description>
-  </item>
-  <item>
-    <title>S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks</title>
-    <link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</guid>
-    <pubDate>Wed, 25 Nov 2026 22:44:32 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.</description>
   </item>
 </channel>
 </rss>

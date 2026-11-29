@@ -1,4 +1,39 @@
 {
+ "https://www.qbitai.com/2026/11/513721.html": {
+  "title": "腾讯AI赛马：WorkBuddy已立",
+  "source": "量子位",
+  "ts": 1795934934.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/11/513695.html": {
+  "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+  "source": "量子位",
+  "ts": 1795934267.0,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/11/513654.html": {
+  "title": "机器人也有“三折叠”了！明年量产进家庭",
+  "source": "量子位",
+  "ts": 1795928028.0,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/11/513642.html": {
+  "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+  "source": "量子位",
+  "ts": 1795926203.0,
+  "desc": "让安全训练持续获得新的挑战与反馈",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/11/513627.html": {
+  "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+  "source": "量子位",
+  "ts": 1795926003.0,
+  "desc": "怕是要被Claude给搅黄了",
+  "ord": 4
+ },
  "https://www.iimedia.cn/c1061/120850.html": {
   "title": "2026年中国消费者对AI眼镜佩戴重量范围的偏好分析：30至50克区间成主流，轻量化设计迎来大考",
   "source": "艾媒网",
@@ -11,7 +46,14 @@
   "source": "艾媒网",
   "ts": 1795924318.8088596,
   "desc": "",
-  "ord": 3
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/11/513611.html": {
+  "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+  "source": "量子位",
+  "ts": 1795923012.0,
+  "desc": "马斯克：亟需反内鬼机制",
+  "ord": 5
  },
  "https://daily.ai225.com/daily/2026-11-29": {
   "title": "2026-11-29 AI 日报 · 国产算力迎来千亿模型全套开源验证，前沿AI安全与算法边界争议加剧",
@@ -54,13 +96,6 @@
   "ts": 1795888007.0,
   "desc": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
   "ord": 0
- },
- "https://pages.ethanmdavidson.com/ai-physics-breakthrough": {
-  "title": "Physics Breakthrough Simulator",
-  "source": "Hacker News 头版",
-  "ts": 1795877565.0,
-  "desc": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough\nComments URL: https://news.ycombinator.com/item?id=50678273\nPoints: 167\n# Comments: 62",
-  "ord": 1
  },
  "https://www.qbitai.com/2026/11/513577.html": {
   "title": "200亿美元…史上最贵AI自媒体",
@@ -180,6 +215,13 @@
   "ts": 1795827250.0,
   "desc": "今日 AI 聚焦巨头博弈与算力基建。OpenAI 在加州反诉苹果窃取商业机密；谷歌云发布 TPU 8tx 与 8i Max 并开源 TPU Sync。行业侧，SAP 计划裁员至少 1 万人推进 AI 转型，OpenAI 正构建 Athena 平台，微软 Copilot 可擅自修改企业云端文件。国内方面，DeepSeek 领跑 OpenRouter 用量榜，美团预计明年 AI 资本支出低于今年，蚂蚁灵波与微信发布具身导航及电商开源模型。",
   "ord": 0
+ },
+ "https://www.producthunt.com/products/munito-ai": {
+  "title": "Munito AI",
+  "source": "Product Hunt",
+  "ts": 1795819095.0,
+  "desc": "",
+  "ord": 1
  },
  "https://sessiongraph.ai/": {
   "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
@@ -557,7 +599,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795737139.889278,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://janlukas.blog/posts/ai-self-hosting": {
   "title": "AI made self-hosting fun again",
@@ -753,7 +795,7 @@
   "source": "艾媒网",
   "ts": 1795669336.482212,
   "desc": "",
-  "ord": 4
+  "ord": 2
  },
  "https://www.iimedia.cn/c1088/120774.html": {
   "title": "11月25日AI新产品讯息：腾讯混元发布第三代翻译模型、华为云发布智能体伙伴开放计划、文心5.5 Flash Preview正式开源",
@@ -1460,7 +1502,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795542185.6705205,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban": {
   "title": "Tidal will start banning AI-generated music next month",
@@ -4156,47 +4198,5 @@
   "ts": 1795144920.0,
   "desc": "创始人肖裕炜曾在荣耀工作五年，经历横跨 GPU 底层技术与 AI 终端设备。作者丨黄艳冰编辑丨姚单雷峰网·鲸犀独家获悉，荣耀前高级算法工程师肖裕炜已离职创业，于今年年中创立 AI 交互硬件公司 KnowVoice。其目前正在李泽湘教授的下深圳科创学院孵化，已获得早期投资支持。创始人兼 CEO 肖裕炜生于 1998 年，本科毕业于广东工业大学，为广工大 Robomaster 战队 DynamicX 联创。毕业后就职于荣耀，职业经历横跨底层技术与战略业务。肖裕炜早期担任 GPU-Turbo-X SE 系统工程师，负责渲染技术与端侧高性能优化，他主导的 AI 渲显分离项目“荣耀幻影引擎”，主要解决游",
   "ord": 11
- },
- "https://www.leiphone.com/category/industrynews/r1chb5ofkWYaKjMn.html": {
-  "title": "独家｜前京东健康市场营销部总经理王丁虓加入面壁智能，担任品牌公关负责人",
-  "source": "雷峰网",
-  "ts": 1795143480.0,
-  "desc": "雷峰网独家获悉，原京东健康市场营销部总经理王丁虓（九虎）已于近期加入面壁智能，担任品牌公关负责人。公开资料显示，2010 年，王丁虓从天津师范大学广告学专业本科毕业，先后在电通数码、奥美广告任策略经理和策略总监，是根正苗红的广告人。2017年9月，王丁虓加入字节，开始了从广告人到营销人的转变。加入字节后，王丁虓先后担任商业化华北营销中心总经理、巨量引擎营销中心策略负责人、大力教育清北网校市场负责人。教育业务遇政策调整后转入抖音生活服务，负责市场与招商传播，后续统筹华北、华东、华南三大区域市场团队，直接向浦燕子汇报。2024 年 9 月 10 日，王丁虓从字节离职。同日，其在个人微信发布了“Go",
-  "ord": 12
- },
- "https://www.iimedia.cn/c1061/111224.html": {
-  "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
-  "source": "艾媒网",
-  "ts": 1795141145.0463393,
-  "desc": "",
-  "ord": 0
- },
- "https://www.leiphone.com/category/weiwu/o4pLV3X7mPE6sfxq.html": {
-  "title": "独家丨影石研究院首度公开：字节旧将亓鲁任负责人",
-  "source": "雷峰网",
-  "ts": 1795140060.0,
-  "desc": "雷峰网·鲸犀独家获悉，影石创新董事亓鲁已出任影石研究院中心负责人，并兼任公司首席 AI 官。知情人士称，他将主要负责相关算法及人工智能领域的研发工作。亓鲁是一位 90 后，本硕博先后毕业于山东大学、中国科学院、香港中文大学，并在加州大学默塞德分校做过博士后，当前为武汉大学计算机学院教授，研究方向涉及计算机视觉与无人机。同时，亓鲁有丰富的学术履历，除高校任职外，还担任 IEEE TPAMI 编委以及多家国际学术会议领域主席。在加入影石前，他曾在字节跳动担任高级研究科学家，并任职于 Seed 大模型部门。2024 年，亓鲁加入影石，任研发总监，自今年 1 月起担任影石创新董事。早在 2022 年 ",
-  "ord": 0
- },
- "https://www.leiphone.com/category/ai/0u1BjHIMazUFuNZc.html": {
-  "title": "商汤20%资源投入背后的逻辑：林达华谈拼手速与长期竞争力",
-  "source": "雷峰网",
-  "ts": 1795139220.0,
-  "desc": " Scaling Law在空间智能这里失效了？    作者丨周蕾    编辑丨岑峰                                                                                                       今年初字节的Seedance 2.0发布时，“电影级别”的出片质量让不少从业者倍感兴奋和震撼，新的创作蓝图正在他们面前徐徐展开——但对商汤的Seko团队来说，那是一段“迷茫”的日子。商汤联合创始人、首席科学家林达华在最近一次访谈中回忆，那段时间他去见投资人、参加行业会议，被问到的几乎总是同一个问题：你们的Sek",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/511426.html": {
-  "title": "具身机器人进入真机时代，华为云CloudRobo开始组队发力了",
-  "source": "量子位",
-  "ts": 1795136858.0,
-  "desc": "一批卡可以轮流服务多家公司，一次适配也能让更多团队受益。算力不必家家从头买，工程上的坑也不用家家重新踩。",
-  "ord": 0
- },
- "https://daily.ai225.com/daily/2026-11-20": {
-  "title": "2026-11-20 AI 日报 · Anthropic创纪录挂牌纳斯达克，谷歌与Perplexity掀起决策模型架构竞赛",
-  "source": "AI 日报 · AI225",
-  "ts": 1795136457.0,
-  "desc": "2026年11月20日，全球AI行业迎来标志性事件：Anthropic正式在纳斯达克挂牌交易，开盘暴涨超30%，创下全球史上最大规模IPO纪录。大模型产品与工程架构加速向智能体（Agent）深层演进，谷歌为macOS版Gemini上线直接控制电脑的“Computer Use”能力，并推出跳过文本生成、直接输出概率的决策模型Gemini Decision 1；Perplexity亦发布专为决策定制的Decider v1.3，重构注意力机制实现批量无干扰判断。此外，阿里巴巴最新财报披露AI云业务同比大涨53%，并确认千问正基于平头哥国产芯片训练下一代模型；DeepSeek则调整计费策略，模型调用内",
-  "ord": 0
  }
 }
