@@ -1,4 +1,25 @@
 {
+ "https://www.iimedia.cn/c1061/120850.html": {
+  "title": "2026年中国消费者对AI眼镜佩戴重量范围的偏好分析：30至50克区间成主流，轻量化设计迎来大考",
+  "source": "艾媒网",
+  "ts": 1795924318.8088596,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.iimedia.cn/c400/120840.html": {
+  "title": "艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告",
+  "source": "艾媒网",
+  "ts": 1795924318.8088596,
+  "desc": "",
+  "ord": 3
+ },
+ "https://daily.ai225.com/daily/2026-11-29": {
+  "title": "2026-11-29 AI 日报 · 国产算力迎来千亿模型全套开源验证，前沿AI安全与算法边界争议加剧",
+  "source": "AI 日报 · AI225",
+  "ts": 1795914113.0,
+  "desc": "今日AI聚焦算力与安全边界。国内方面，中国电信用昇腾910C训练的285B模型开源权重与32页技术报告，中国信通院首批“Token工厂”评级落地，中科类脑把昇腾超节点长上下文吞吐提升六成；支付宝车载助手3.0把支付与生活服务接入座舱。国际方面，英国议会要求Anthropic交出未涂黑的METR报告、Anthropic否认Claude“蓄意破坏”，Hugging Face检出5个带木马的GGUF模型；陶哲轩批大厂AI数学证明为“有毒废料”，Hugging Face用20美元复现多智能体协作训练。",
+  "ord": 0
+ },
  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": {
   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
   "source": "TechCrunch AI",
@@ -38,7 +59,7 @@
   "title": "Physics Breakthrough Simulator",
   "source": "Hacker News 头版",
   "ts": 1795877565.0,
-  "desc": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough\nComments URL: https://news.ycombinator.com/item?id=50678273\nPoints: 150\n# Comments: 59",
+  "desc": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough\nComments URL: https://news.ycombinator.com/item?id=50678273\nPoints: 167\n# Comments: 62",
   "ord": 1
  },
  "https://www.qbitai.com/2026/11/513577.html": {
@@ -81,13 +102,6 @@
   "source": "量子位",
   "ts": 1795870382.0,
   "desc": "这还只是热身",
-  "ord": 3
- },
- "https://scriptor-pro.github.io/luciole-mono/": {
-  "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-  "source": "Hacker News 头版",
-  "ts": 1795870215.0,
-  "desc": "TLDR : Atkinson Hyperlegible Mono alternativeLuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)Please tell me what you think ",
   "ord": 3
  },
  "https://www.qbitai.com/2026/11/513484.html": {
@@ -739,7 +753,7 @@
   "source": "艾媒网",
   "ts": 1795669336.482212,
   "desc": "",
-  "ord": 2
+  "ord": 4
  },
  "https://www.iimedia.cn/c1088/120774.html": {
   "title": "11月25日AI新产品讯息：腾讯混元发布第三代翻译模型、华为云发布智能体伙伴开放计划、文心5.5 Flash Preview正式开源",
@@ -4184,19 +4198,5 @@
   "ts": 1795136457.0,
   "desc": "2026年11月20日，全球AI行业迎来标志性事件：Anthropic正式在纳斯达克挂牌交易，开盘暴涨超30%，创下全球史上最大规模IPO纪录。大模型产品与工程架构加速向智能体（Agent）深层演进，谷歌为macOS版Gemini上线直接控制电脑的“Computer Use”能力，并推出跳过文本生成、直接输出概率的决策模型Gemini Decision 1；Perplexity亦发布专为决策定制的Decider v1.3，重构注意力机制实现批量无干扰判断。此外，阿里巴巴最新财报披露AI云业务同比大涨53%，并确认千问正基于平头哥国产芯片训练下一代模型；DeepSeek则调整计费策略，模型调用内",
   "ord": 0
- },
- "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/": {
-  "title": "Apple may be developing its own AI agent that runs your Mac",
-  "source": "TechCrunch AI",
-  "ts": 1795136161.0,
-  "desc": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/": {
-  "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-  "source": "TechCrunch AI",
-  "ts": 1795135430.0,
-  "desc": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
-  "ord": 1
  }
 }

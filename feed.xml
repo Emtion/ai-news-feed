@@ -5,7 +5,22 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 29 Nov 2026 00:38:33 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 03:52:38 +0000</lastBuildDate>
+  <item>
+    <title>艾媒一周热评381期 | 当Token走进大众消费：买算力像充话费一样简单；商业秘密｜当399元羽绒</title>
+    <link>https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</guid>
+    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>2026-11-29 AI 日报 · 国产算力迎来千亿模型全套开源验证，前沿AI安全与算法边界争议加剧</title>
+    <link>https://daily.ai225.com/daily/2026-11-29</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 01:01:53 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI聚焦算力与安全边界。国内方面，中国电信用昇腾910C训练的285B模型开源权重与32页技术报告，中国信通院首批“Token工厂”评级落地，中科类脑把昇腾超节点长上下文吞吐提升六成；支付宝车载助手3.0把支付与生活服务接入座舱。国际方面，英国议会要求Anthropic交出未涂黑的METR报告、Anthropic否认Claude“蓄意破坏”，Hugging Face检出5个带木马的GGUF模型；陶哲轩批大厂AI数学证明为“有毒废料”，Hugging Face用20美元复现多智能体协作训练。</description>
+  </item>
   <item>
     <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
     <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
@@ -54,26 +69,11 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>2026-11-28 AI 日报 · OpenAI反诉苹果窃密，谷歌开源TPU Sync并推新TPU</title>
-    <link>https://daily.ai225.com/daily/2026-11-28</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-28</guid>
-    <pubDate>Sat, 28 Nov 2026 00:54:10 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 聚焦巨头博弈与算力基建。OpenAI 在加州反诉苹果窃取商业机密；谷歌云发布 TPU 8tx 与 8i Max 并开源 TPU Sync。行业侧，SAP 计划裁员至少 1 万人推进 AI 转型，OpenAI 正构建 Athena 平台，微软 Copilot 可擅自修改企业云端文件。国内方面，DeepSeek 领跑 OpenRouter 用量榜，美团预计明年 AI 资本支出低于今年，蚂蚁灵波与微信发布具身导航及电商开源模型。</description>
-  </item>
-  <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
     <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>艾媒一周热评381期 | 当Token走进大众消费：买算力像充话费一样简单；商业秘密｜当399元羽绒</title>
-    <link>https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>A New Breed of Chip Runs AI Models Using Waves of Light</title>
@@ -173,6 +173,21 @@
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
+    <link>https://www.iimedia.cn/c400/120512.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
+    <pubDate>Sun, 22 Nov 2026 03:13:22 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>2026-11-28 AI 日报 · OpenAI反诉苹果窃密，谷歌开源TPU Sync并推新TPU</title>
+    <link>https://daily.ai225.com/daily/2026-11-28</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-28</guid>
+    <pubDate>Sat, 28 Nov 2026 00:54:10 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 聚焦巨头博弈与算力基建。OpenAI 在加州反诉苹果窃取商业机密；谷歌云发布 TPU 8tx 与 8i Max 并开源 TPU Sync。行业侧，SAP 计划裁员至少 1 万人推进 AI 转型，OpenAI 正构建 Athena 平台，微软 Copilot 可擅自修改企业云端文件。国内方面，DeepSeek 领跑 OpenRouter 用量榜，美团预计明年 AI 资本支出低于今年，蚂蚁灵波与微信发布具身导航及电商开源模型。</description>
+  </item>
+  <item>
     <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
     <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
@@ -223,26 +238,11 @@ Points: 143
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>2026-11-27 AI 日报 · 英伟达暂停向东南亚发运服务器，当地数据中心贷款与合作协议承压</title>
-    <link>https://daily.ai225.com/daily/2026-11-27</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-27</guid>
-    <pubDate>Fri, 27 Nov 2026 00:59:31 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日AI算力管制影响持续外溢：英伟达暂停向东南亚四国发运服务器，当地数据中心的贷款与大型合作协议面临风险。产品端，OpenAI修复GPT-6.2计费漏洞致额度消耗加快并测试Chat与Work合并，苹果发布Siri AI开发者预览版，VS Code 1.148强化智能体容器与唤醒管理，DeepSeek灰测成本展示。行业方面，ElevenLabs拟按330亿美元估值融资，微软披露AI攻击框架ARTEX，研究界发布智能体科研基准与预训练投毒警示。</description>
-  </item>
-  <item>
     <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
     <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-robotics-sim</guid>
     <pubDate>Wed, 25 Nov 2026 22:31:38 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
-    <link>https://www.iimedia.cn/c400/120512.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
-    <pubDate>Sun, 22 Nov 2026 03:13:22 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains</title>
@@ -334,6 +334,21 @@ Points: 143
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
+    <link>https://www.iimedia.cn/c1061/111224.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
+    <pubDate>Fri, 20 Nov 2026 02:19:05 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>2026-11-27 AI 日报 · 英伟达暂停向东南亚发运服务器，当地数据中心贷款与合作协议承压</title>
+    <link>https://daily.ai225.com/daily/2026-11-27</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-27</guid>
+    <pubDate>Fri, 27 Nov 2026 00:59:31 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI算力管制影响持续外溢：英伟达暂停向东南亚四国发运服务器，当地数据中心的贷款与大型合作协议面临风险。产品端，OpenAI修复GPT-6.2计费漏洞致额度消耗加快并测试Chat与Work合并，苹果发布Siri AI开发者预览版，VS Code 1.148强化智能体容器与唤醒管理，DeepSeek灰测成本展示。行业方面，ElevenLabs拟按330亿美元估值融资，微软披露AI攻击框架ARTEX，研究界发布智能体科研基准与预训练投毒警示。</description>
+  </item>
+  <item>
     <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
     <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
@@ -357,8 +372,8 @@ Points: 143
     <source>Hacker News 头版</source>
     <description>Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough
 Comments URL: https://news.ycombinator.com/item?id=50678273
-Points: 150
-# Comments: 59</description>
+Points: 167
+# Comments: 62</description>
   </item>
   <item>
     <title>刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</title>
@@ -384,26 +399,11 @@ Points: 150
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>2026-11-26 AI 日报 · 标普示警英伟达治理风险，FCC授权SpaceX部署百万颗AI卫星</title>
-    <link>https://daily.ai225.com/daily/2026-11-26</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-26</guid>
-    <pubDate>Thu, 26 Nov 2026 00:53:26 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日AI行业在治理合规、算力基建与模型应用多点推进。标普将英伟达信用评级列入负面观察，称其存在公司治理与“关键人物”风险；FCC授权SpaceX部署至多100万颗AI数据中心卫星。产品与模型侧，OpenAI面向企业试点“Private Inference”隐私推理，Sand.ai发布视频模型MAGI-2并计划未来开源，国内三部委印发支持AI应用的新一代通信网方案。政策方面，42州总检察长介入以期阻止Character.AI拍卖用户聊天记录，arXiv研究则在代理蒸馏与量化推理上给出实验新进展。</description>
-  </item>
-  <item>
     <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
     <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/inkling-2-mini</guid>
     <pubDate>Sat, 21 Nov 2026 01:34:34 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
-    <link>https://www.iimedia.cn/c1061/111224.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
-    <pubDate>Fri, 20 Nov 2026 02:19:05 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long</title>
@@ -471,6 +471,21 @@ Points: 150
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>2026-11-26 AI 日报 · 标普示警英伟达治理风险，FCC授权SpaceX部署百万颗AI卫星</title>
+    <link>https://daily.ai225.com/daily/2026-11-26</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-26</guid>
+    <pubDate>Thu, 26 Nov 2026 00:53:26 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI行业在治理合规、算力基建与模型应用多点推进。标普将英伟达信用评级列入负面观察，称其存在公司治理与“关键人物”风险；FCC授权SpaceX部署至多100万颗AI数据中心卫星。产品与模型侧，OpenAI面向企业试点“Private Inference”隐私推理，Sand.ai发布视频模型MAGI-2并计划未来开源，国内三部委印发支持AI应用的新一代通信网方案。政策方面，42州总检察长介入以期阻止Character.AI拍卖用户聊天记录，arXiv研究则在代理蒸馏与量化推理上给出实验新进展。</description>
+  </item>
+  <item>
     <title>Nvidia hits pause on chip shipments to Southeast Asia</title>
     <link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</guid>
@@ -521,26 +536,11 @@ Points: 97
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>2026-11-25 AI 日报 · GPT-6 展露蛋白质设计能力，文心 5.5 Flash Preview 开源</title>
-    <link>https://daily.ai225.com/daily/2026-11-25</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-25</guid>
-    <pubDate>Wed, 25 Nov 2026 00:57:03 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 在模型、智能体与安全治理上同时推进：OpenAI 称 GPT-6 系列可仅凭推理设计蛋白质并在五个靶点现结合证据；百度以 Apache 2.0 开源文心 5.5 Flash Preview，vLLM 首日支持。Anthropic 公测 MCP 技能与桌面应用安装，股价却跌破 83 美元发行价；黄仁勋复职后首次全员会致歉。国内华为云开放 AgentArts 智能体平台。安全方面，Amazon 披露 AI 智能体自主利用零日漏洞。</description>
-  </item>
-  <item>
     <title>Google continues to accelerate its release cadence with Gemini 4 NeonNovember 18, 2026</title>
     <link>https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</guid>
     <pubDate>Fri, 27 Nov 2026 08:29:25 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>Jensen Huang’s Return Shows Nvidia Is Too Big to Police</title>
@@ -607,6 +607,21 @@ Points: 97
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
+    <link>https://www.iimedia.cn/c400/110974.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
+    <pubDate>Wed, 25 Nov 2026 02:27:02 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>2026-11-25 AI 日报 · GPT-6 展露蛋白质设计能力，文心 5.5 Flash Preview 开源</title>
+    <link>https://daily.ai225.com/daily/2026-11-25</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-25</guid>
+    <pubDate>Wed, 25 Nov 2026 00:57:03 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 在模型、智能体与安全治理上同时推进：OpenAI 称 GPT-6 系列可仅凭推理设计蛋白质并在五个靶点现结合证据；百度以 Apache 2.0 开源文心 5.5 Flash Preview，vLLM 首日支持。Anthropic 公测 MCP 技能与桌面应用安装，股价却跌破 83 美元发行价；黄仁勋复职后首次全员会致歉。国内华为云开放 AgentArts 智能体平台。安全方面，Amazon 披露 AI 智能体自主利用零日漏洞。</description>
+  </item>
+  <item>
     <title>Grand Theft Auto VI proves why efficiency isn’t a virtue</title>
     <link>https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/</guid>
@@ -623,12 +638,15 @@ Points: 97
     <description>In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's "Starmind" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, t</description>
   </item>
   <item>
-    <title>Show HN: Luciole Mono – terminal font designed for legibility</title>
-    <link>https://scriptor-pro.github.io/luciole-mono/</link>
-    <guid isPermaLink="true">https://scriptor-pro.github.io/luciole-mono/</guid>
-    <pubDate>Sat, 28 Nov 2026 12:50:15 +0000</pubDate>
+    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
+    <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
+    <guid isPermaLink="true">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
+    <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>TLDR : Atkinson Hyperlegible Mono alternativeLuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)Please tell me what you think </description>
+    <description>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/
+Comments URL: https://news.ycombinator.com/item?id=50676752
+Points: 165
+# Comments: 58</description>
   </item>
   <item>
     <title>最新：黎曼猜想证明通过独立验证！</title>
@@ -654,26 +672,11 @@ Points: 97
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>2026-11-24 AI 日报 · 黄仁勋复职英伟达CEO董事会全票通过，亚马逊75亿美元收购Decart优化技术</title>
-    <link>https://daily.ai225.com/daily/2026-11-24</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 00:53:30 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日AI领域迎来重大人事与商业转折：英伟达董事会全票恢复黄仁勋的CEO与董事职务，历时不到两周的高层风波告一段落，股价盘前涨超30%；亚马逊斥资约75亿美元收购AI初创公司Decart的技术与团队，强化自研芯片竞争力。产品层面，Anthropic推出测试版Claude Ship代码代理，智谱发布GLM-5.4技术公告，OpenAI联手思科开源运行时防护工具Shirudo。同时，xAI被曝向竞争对手出租算力，SpaceX因Grok深伪内容遭两州起诉，公安部公布10起AI造谣案件。</description>
-  </item>
-  <item>
     <title>OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 SolNovember 17, 2026</title>
     <link>https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</guid>
     <pubDate>Wed, 25 Nov 2026 05:33:50 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
-    <link>https://www.iimedia.cn/c400/110974.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
-    <pubDate>Wed, 25 Nov 2026 02:27:02 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return</title>
@@ -741,31 +744,27 @@ Points: 97
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>跳出“卖萌摆件”误区：从Cami看后装车载实体AI机器人的破局路径 ——基于艾媒鼎榜《2026中国车载实体AI机器人品牌10强》产业观察</title>
+    <link>https://www.iimedia.cn/c1091/120724.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1091/120724.html</guid>
+    <pubDate>Tue, 24 Nov 2026 17:43:05 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>2026-11-24 AI 日报 · 黄仁勋复职英伟达CEO董事会全票通过，亚马逊75亿美元收购Decart优化技术</title>
+    <link>https://daily.ai225.com/daily/2026-11-24</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-24</guid>
+    <pubDate>Tue, 24 Nov 2026 00:53:30 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI领域迎来重大人事与商业转折：英伟达董事会全票恢复黄仁勋的CEO与董事职务，历时不到两周的高层风波告一段落，股价盘前涨超30%；亚马逊斥资约75亿美元收购AI初创公司Decart的技术与团队，强化自研芯片竞争力。产品层面，Anthropic推出测试版Claude Ship代码代理，智谱发布GLM-5.4技术公告，OpenAI联手思科开源运行时防护工具Shirudo。同时，xAI被曝向竞争对手出租算力，SpaceX因Grok深伪内容遭两州起诉，公安部公布10起AI造谣案件。</description>
+  </item>
+  <item>
     <title>S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks</title>
     <link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</guid>
     <pubDate>Wed, 25 Nov 2026 22:44:32 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.</description>
-  </item>
-  <item>
-    <title>Nothing offers a full look at its AI earbuds and charging case</title>
-    <link>https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal</link>
-    <guid isPermaLink="true">https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal</guid>
-    <pubDate>Wed, 25 Nov 2026 16:00:59 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes </description>
-  </item>
-  <item>
-    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-    <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-    <guid isPermaLink="true">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/
-Comments URL: https://news.ycombinator.com/item?id=50676752
-Points: 165
-# Comments: 58</description>
   </item>
 </channel>
 </rss>
