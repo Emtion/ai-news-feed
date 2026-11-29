@@ -1,4 +1,39 @@
 {
+ "https://huggingface.co/ai-sage/GigaChat4-708B-A41B": {
+  "title": "ai-sage/GigaChat4-708B-A41B Text Generation • 710B • Updated 2 days ago • 889 • 152",
+  "source": "Hugging Face Trending",
+  "ts": 1795974593.6889656,
+  "desc": "",
+  "ord": 29
+ },
+ "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/": {
+  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "source": "TechCrunch AI",
+  "ts": 1795966560.0,
+  "desc": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/11/513767.html": {
+  "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+  "source": "量子位",
+  "ts": 1795962447.0,
+  "desc": "辍学并加入AI实验室",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/11/513753.html": {
+  "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+  "source": "量子位",
+  "ts": 1795962434.0,
+  "desc": "",
+  "ord": 1
+ },
+ "https://github.com/google-antigravity/antigravity-cli/issues/1890": {
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "source": "Hacker News 头版",
+  "ts": 1795949191.0,
+  "desc": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\nComments URL: https://news.ycombinator.com/item?id=50686688\nPoints: 465\n# Comments: 225",
+  "ord": 0
+ },
  "https://www.qbitai.com/2026/11/513721.html": {
   "title": "腾讯AI赛马：WorkBuddy已立",
   "source": "量子位",
@@ -193,7 +228,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": {
   "title": "kandinskylab/Kandinsky-ImageSR-2.0 Image-to-Image • 5B • Updated 2 days ago • 582 • 195",
@@ -263,7 +298,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795805864.3298163,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://huggingface.co/sand-ai/MAGI-2-preview": {
   "title": "sand-ai/MAGI-2-preview Image-Text-to-Video • Updated Aug 5 • 334",
@@ -599,7 +634,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795737139.889278,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://janlukas.blog/posts/ai-self-hosting": {
   "title": "AI made self-hosting fun again",
@@ -1306,7 +1341,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795584830.6081126,
   "desc": "",
-  "ord": 17
+  "ord": 16
  },
  "https://www.leiphone.com/category/industrynews/9aHVg0PkWKreUOax.html": {
   "title": "搭载线控数字底盘，第三代唐售价18.79万-21.99万元",
@@ -1369,7 +1404,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795573622.3993807,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://www.leiphone.com/category/chips/yHCLu9wEjr4z9AgA.html": {
   "title": "CCF HPC 2026访谈：HPC与AI需求推动算力走向系统协同",
@@ -1502,7 +1537,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795542185.6705205,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban": {
   "title": "Tidal will start banning AI-generated music next month",
@@ -3070,7 +3105,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795424579.789836,
   "desc": "",
-  "ord": 21
+  "ord": 19
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -3651,7 +3686,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795302873.1682804,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/": {
   "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
@@ -3833,7 +3868,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795224874.7986927,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://daily.ai225.com/daily/2026-11-21": {
   "title": "2026-11-21 AI 日报 · 英伟达暴跌拖累 AI 板块；Anthropic 数学家宣称携手 Claude 证出黎曼猜想",
@@ -4163,40 +4198,5 @@
   "ts": 1795155366.0,
   "desc": "11月19日，由微博与新浪新闻联合主办的“新浪新闻·2026探索大会”在北京举办。",
   "ord": 2
- },
- "https://www.leiphone.com/category/private/fTZ8RbFMcD34HieP.html": {
-  "title": "大二「天才少女」刚拿下 ACM 最佳论文，立陷造假疑云，通讯作者独家回应",
-  "source": "雷峰网",
-  "ts": 1795154580.0,
-  "desc": "事件全貌梳理 + 当事人独家回应    作者丨邓哲敏    编辑丨齐铖湧                                                                                                       近日，一场疑似“学术造假”事件，在国内学术圈掀起了轩然大波。事件的暴风眼，来自刚刚结束的顶级学术会议 ACM MM 2026，这场国际多媒体领域顶会上的一篇 Best Paper，被指出诸多疑点，质疑它可能存在的造假行为和国际顶会最佳论文这个 title 的含金量。AI科技评论（雷峰网）梳理了事情的来龙去脉，并独家联系到",
-  "ord": 9
- },
- "https://www.leiphone.com/category/industrynews/Xe1FWkNUk4IQr4kx.html": {
-  "title": "支付宝小荷包联合蚂蚁庄园上线爱心插件，近50万用户共同守护流浪动物",
-  "source": "雷峰网",
-  "ts": 1795153200.0,
-  "desc": "冬天的寒风一点点钻进街巷，街边的毛孩子该如何度过一年里最难捱的季节？近日，支付宝小荷包宣布联合蚂蚁庄园发起“守护流浪动物”计划。该计划以小荷包的共同管账能力为基础，联动蚂蚁庄园的公益互动玩法，让普通用户也能顺手做公益，陪小流浪们温暖过冬，目前已吸引近50万用户参与。用小荷包管理救助花销账目公开透明记者从支付宝小荷包的荷包圈发现，大量救助群体在用小荷包管理流浪动物的公益救助花销。作为支持多人共同管账的工具，小荷包具备账单公开透明、收支实时共享的特性：多个人可以同时参与一本账，每一笔收入与支出都实时同步、有据可查。更进一步，用户还能将账单公开到小荷包荷包圈，支持公众访问、查看，相当于零成本搭建起一",
-  "ord": 10
- },
- "https://www.qbitai.com/2026/11/511582.html": {
-  "title": "双系统决策+双层自进化，Agnes让Agent效率最高提速14倍，成本骤降至1/27！",
-  "source": "量子位",
-  "ts": 1795152251.0,
-  "desc": "已开源Agnes Harness",
-  "ord": 3
- },
- "https://huggingface.co/RadixArk/DaisyRose-27B": {
-  "title": "RadixArk/DaisyRose-27B Image-Text-to-Text • 28B • Updated about 7 hours ago • 166 • 192",
-  "source": "Hugging Face Trending",
-  "ts": 1795147683.0502803,
-  "desc": "",
-  "ord": 27
- },
- "https://www.leiphone.com/category/weiwu/cmj50XKwCB4drkus.html": {
-  "title": "独家丨荣耀、腾讯背景团队创业做 AI 交互吊坠，已获李泽湘早期投资",
-  "source": "雷峰网",
-  "ts": 1795144920.0,
-  "desc": "创始人肖裕炜曾在荣耀工作五年，经历横跨 GPU 底层技术与 AI 终端设备。作者丨黄艳冰编辑丨姚单雷峰网·鲸犀独家获悉，荣耀前高级算法工程师肖裕炜已离职创业，于今年年中创立 AI 交互硬件公司 KnowVoice。其目前正在李泽湘教授的下深圳科创学院孵化，已获得早期投资支持。创始人兼 CEO 肖裕炜生于 1998 年，本科毕业于广东工业大学，为广工大 Robomaster 战队 DynamicX 联创。毕业后就职于荣耀，职业经历横跨底层技术与战略业务。肖裕炜早期担任 GPU-Turbo-X SE 系统工程师，负责渲染技术与端侧高性能优化，他主导的 AI 渲显分离项目“荣耀幻影引擎”，主要解决游",
-  "ord": 11
  }
 }
