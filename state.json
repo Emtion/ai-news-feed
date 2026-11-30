@@ -1,4 +1,53 @@
 {
+ "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": {
+  "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+  "source": "WIRED AI",
+  "ts": 1796025600.0,
+  "desc": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/": {
+  "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+  "source": "WIRED AI",
+  "ts": 1796022000.0,
+  "desc": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/11/513865.html": {
+  "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+  "source": "量子位",
+  "ts": 1796020456.0,
+  "desc": "无须传统仿真器或真机，练好后直接部署",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/11/513838.html": {
+  "title": "马斯克围观“Claude攻破RSA”，反转了",
+  "source": "量子位",
+  "ts": 1796018787.0,
+  "desc": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/6SJppaQAB460X5Fn.html": {
+  "title": "问界新M7亮相2026广州车展 ，搭载800V+整车一体L3级架构",
+  "source": "雷峰网",
+  "ts": 1796016600.0,
+  "desc": "11月27日，问界全系产品及最新技术成果亮相广州车展。问界新M7实力首秀，整车一体化L3架构创新分享，全方位诠释“智慧重塑豪华”的品牌理念。全系同台展出 问界新M7首秀亮相本届车展，问界M9、新M8、新M7、M6、M5同台展出。其中，问界新M7首次亮相车展，预售价30.98万元起，新车在颜值、舒适、交互、驾控、续航、辅助驾驶、安全等维度全面进阶，搭载了800V架构、整车一体L3级架构、华为乾崑智驾ADS 5和全维防碰撞5.0系统等高端配置。作为“幸福旗舰”，问界M7已累计交付超47万辆，稳居中国品牌30万级SUV车型累计销量第一。11月13日上市的问界新M8，汇聚1000多条用户建议，投入15",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/Ghv5XUTO4VENZ0i0.html": {
+  "title": "广汽传祺开辟智混新品类  明年将推三款HEV+车型",
+  "source": "雷峰网",
+  "ts": 1796014800.0,
+  "desc": "2026年11月27日，第二十四届广州国际汽车展览会正式启幕。汽车行业正处在战略机遇与转型攻坚叠加的关键阶段，智能电动化持续重塑竞争格局。广汽传祺在车展现场正式发布“价值金三角”战略，宣告品牌向“用户驱动型品牌”全面焕新。战略围绕厂、店、客三方价值共赢，以新形象、新技术、新产品、新服务四大抓手，交出智电时代的传祺答卷。车展现场还发布星源超级双擎技术，为用户带来不插电的高阶智电体验。价值金三角战略，实现厂、店、客三方价值共赢传祺“价值金三角”的核心，是以用户为中心，以数字化为底座，以新零售为纽带，以价值跃升为目标，实现客、店、厂三方共赢：通过迭代技术、升级产品和优化服务，为用户体验持续增值；通过",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html": {
+  "title": "800V碳化硅平台+5秒级破百，荣威家越07纯电版限时权益价13.28万元起",
+  "source": "雷峰网",
+  "ts": 1796013120.0,
+  "desc": "  11月27日，第二十四届广州国际汽车展览会启幕，上汽荣威家越序列纯电新作——荣威家越07纯电版正式上市。新车共推出3款车型，限时权益价13.28-14.98万元。作为全球首款AI原生汽车，自上市以来，荣威家越07增程版便凭借越级产品实力，迅速赢得家庭用户青睐，市场热度持续攀升。11月1日至今，累计交付已突破10,000台。依托荣威家越07增程版积累的市场口碑与用户基础，上汽荣威顺势推出纯电版本，精准切入主流家用纯电SUV细分市场，全面覆盖家庭用户多元能源出行需求。新车不仅搭载800V碳化硅高压平台、80.6kWh大容量磷酸铁锂电池，可实现651km CLTC纯电续航以及5.9秒的百公里加速",
+  "ord": 2
+ },
  "https://www.iimedia.cn/c1061/109241.html": {
   "title": "2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析",
   "source": "艾媒网",
@@ -13,12 +62,82 @@
   "desc": "",
   "ord": 2
  },
+ "https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html": {
+  "title": "解读丨鸿蒙终端破亿，华为下一步如何落子？",
+  "source": "雷峰网",
+  "ts": 1796011500.0,
+  "desc": "2026年11月，华为正式宣布搭载HarmonyOS 5/6/7的手机、平板、电脑等终端设备数突破一亿，可获取的应用和服务超46万，注册开发者超1200万。鸿蒙用了约一年多时间，将终端规模扩大了近十倍。从2025年7月鸿蒙终端设备数突破1000万，跨过了“生死线”，到现在突破1亿，则迎来一个规模临界点。设备规模数的破亿，也将带动用户规模的破亿。华为轮值董事长徐直军曾在今年8月的鸿蒙生态大会上公开表示：100万用户可用于验证操作系统底层能力；1000万用户能及时发现用户体验问题并快速优化；而1亿用户，则意味着开发者可以在生态中实现商业闭环，生态由此进入自我驱动的正循环。如今鸿蒙迎来了新的机会。0",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/11/513824.html": {
+  "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+  "source": "量子位",
+  "ts": 1796010554.0,
+  "desc": "AI在数学领域开无双了……",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html": {
+  "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
+  "source": "雷峰网",
+  "ts": 1796010420.0,
+  "desc": " 2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。汽车产品方面，小鹏集团携小鹏GX、G9L、X9、P7及MONA家族等多款车型亮相。其中，小鹏P7正式推出暮金灰、晨曦粉两款全新外观色，选装价格均为6,000元，并同步推出云境灰全新内饰色；MONA L05、MONA L03的新月银ROAM套装版也正式亮相。 小鹏IRON广州车展正式“上岗”，加速物理AI应用落地继小鹏科",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/industrynews/jdLz3h7vSPtIh0Y4.html": {
+  "title": "华为乾崑生态大会2026举行 联合众多伙伴共建繁荣生态",
+  "source": "雷峰网",
+  "ts": 1796010240.0,
+  "desc": "【2026年11月26日，广州】以“乾崑生态　共赴热爱”为主题的华为乾崑生态大会2026在广州举行，一汽红旗、奕境汽车、启境汽车、猛士汽车、阿维塔科技等车企代表，宁德时代、小红书、支付宝等生态伙伴及车主用户代表和媒体，共上千位嘉宾参会。覆盖26个品牌、超60款车型、智能化部件发货量破亿大会宣布，华为智能汽车解决方案累计搭载的车型品牌数量达到26个，搭载车型超过60款，智能化部件发货量超过1亿件。车型包括轿车、SUV、MPV，动力形式覆盖纯电、增程、混动、燃油等多种形式。2026年8月底，华为乾崑智驾搭载量、鸿蒙座舱搭载量双双突破200万。华为乾崑智驾首个100万搭载量的达成用了44个月，第二个",
+  "ord": 5
+ },
  "https://www.qbitai.com/2026/11/513820.html": {
   "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
   "source": "量子位",
   "ts": 1796010069.0,
   "desc": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
   "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/KBjynYygG9kQ0qSt.html": {
+  "title": "华系首款千伏旗舰正式上市！奕境X9纯电版树立30万级价值标杆",
+  "source": "雷峰网",
+  "ts": 1796009940.0,
+  "desc": "11月27日，奕境X9纯电版于2026广州国际车展正式上市，推出纯电后驱Max+、纯电四驱Ultra+两款车型，限时优惠价27.98万元、31.98万元，2026年12月27日24点前下定，至高可享4.4万元配置选装优惠。作为东风与华为乾崑全栈原生融合打造的第二代家庭旗舰，奕境X9纯电版首创“天擎智电”全域千伏平台，成为华系首个千伏纯电车型，汇聚东风核心三电技术与华为乾崑智能化成果，引领华系纯电迈入千伏时代。此次上市，奕境X9纯电版亮出“四大王牌”，涵盖全球首个量产千伏同轴电驱、全系标配四激光、全系搭载宁德时代千伏超充电池，以及最强双终身保障，是当之无愧的30万级华系纯电旗舰标杆。华系首款千伏",
+  "ord": 6
+ },
+ "https://www.leiphone.com/category/transportation/RRDsnsqsxEM3hmi0.html": {
+  "title": "2027款极氪7X广州车展上市，限时21.68万起",
+  "source": "雷峰网",
+  "ts": 1796009880.0,
+  "desc": "11月27日，在2026广州车展上，2027款极氪7X正式上市。新车共推出后驱Max版、后驱Max+版和四驱Ultra版三款配置版型，官方零售价分别为22.98万元、23.98万元和26.98万元。上市限时售价21.68万元起。七大豪华全面升级 产品实力持续进阶2027款极氪7X围绕豪华、智能、舒适等七大豪华配置进行产品升级，在延续原有安全与操控优势的基础上，全面提升豪华质感与智能体验，产品实力更加均衡，被不少媒体评价为“七边形战士”。安全性能进一步强化。2027款极氪7X全系标配爆胎安全稳行系统，车辆在高速行驶中发生爆胎时，系统可快速联动底盘与制动系统，主动调整车身姿态，保障车辆平稳制动。车",
+  "ord": 7
+ },
+ "https://www.leiphone.com/category/industrynews/Wxal8i83HJrf2eZz.html": {
+  "title": "启境汽车亮相广州车展，发布全新品牌标识，以超越豪华标准构建卓越服务",
+  "source": "雷峰网",
+  "ts": 1796009340.0,
+  "desc": "11月27日，2026广州国际汽车展览会正式启幕，启境汽车携新一代智能猎装启境GT7及阔五座智能百变SUV启境GX7亮相，同步发布启境卓越服务体系、高端用户生态以及亮相全新品牌LOGO，集中呈现广汽集团与华为乾崑深度产业融合成果。一年来，启境依托双大厂协同优势，产品稳步上市、交付规模落地、全国服务网络持续完善，品牌发展步入体系化落地的新阶段。为回馈广大用户的关注与支持，车展现场启境同步推出专属购车礼遇：消费者购车可享8000元购置税补贴，尾款直减；金融方案支持选择5年分期前3年0息；首任非营运车主可享整车及核心零部件终身质保。锚定L3分水岭，打造下一代智能汽车启境汽车是广汽集团携手华为乾崑打造",
+  "ord": 8
+ },
+ "https://www.leiphone.com/category/industrynews/CPoKrDhhwDq9e69s.html": {
+  "title": "树根科技亮相bauma CHINA 2026！在这里看见工业智能新未来",
+  "source": "雷峰网",
+  "ts": 1796008140.0,
+  "desc": "近日，bauma CHINA 2026在上海启幕。作为亚太地区极具影响力的工程机械行业盛会，本届展会围绕“新质无界，共生未来”主题，汇聚全球超30个国家和地区的预计4000余家参展商。树根科技基于“企业大脑”与“机器人大脑”两大战略，围绕工程机械行业，带来五大智能体、ROOTPILOT 3D智能施工辅助系统以及平衡重无人叉车等智能化软硬件产品。这些产品贯穿研发、生产、供应链、销售、服务等全业务环节，完整向海内外客户展示了企业的全栈式服务能力。展会期间，相关产品吸引了大量行业观众驻足参观，多位海外客户主动交流咨询。其中，“企业大脑”的最新成果——五大智能体备受关注。它们分别是设备维修、配件识别、",
+  "ord": 9
+ },
+ "https://www.producthunt.com/products/parallel-4": {
+  "title": "Parallel AI for Google Ads",
+  "source": "Product Hunt",
+  "ts": 1796007307.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html": {
+  "title": "阶跃认领匿名模型 HungerG，印奇透露 Step 5 即将正式发布",
+  "source": "雷峰网",
+  "ts": 1796005500.0,
+  "desc": "11 月 30 日，阶跃星辰官方发布一则预热视频，配文“HungerG, step into the light. Step 5 is coming.”，正式认领近期在海外开发者社区引发广泛关注的匿名模型 HungerG。随后，阶跃星辰董事长印奇也在社交平台发布该视频，进一步透露了模型相关信息：“HungerG，灵感来自《饥饿游戏》。它是 Step 5 的早期测试版本，和 Step 5 Preview 使用相同架构，但更聪明、也更高效。这几天看到很多开发者在测 HungerG，反馈很硬核，感谢社区的力量。Step 5 马上来，敬请期待！”此前，HungerG 在未公开研发团队、模型架构及参数等",
+  "ord": 10
  },
  "https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html": {
   "title": "别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息",
@@ -193,7 +312,7 @@
   "source": "艾媒网",
   "ts": 1795924318.8088596,
   "desc": "",
-  "ord": 3
+  "ord": 1
  },
  "https://www.qbitai.com/2026/11/513611.html": {
   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -347,7 +466,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -620,7 +739,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795756407.6175044,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/": {
   "title": "\"What's Claude's Fursona?\" and Other Questions",
@@ -942,7 +1061,7 @@
   "source": "艾媒网",
   "ts": 1795669336.482212,
   "desc": "",
-  "ord": 4
+  "ord": 2
  },
  "https://www.iimedia.cn/c1088/120774.html": {
   "title": "11月25日AI新产品讯息：腾讯混元发布第三代翻译模型、华为云发布智能体伙伴开放计划、文心5.5 Flash Preview正式开源",
@@ -1055,6 +1174,13 @@
   "ts": 1795651200.0,
   "desc": "",
   "ord": 2
+ },
+ "https://www.producthunt.com/products/fere-ai": {
+  "title": "Fere AI 2.0",
+  "source": "Product Hunt",
+  "ts": 1795649363.0,
+  "desc": "",
+  "ord": 1
  },
  "https://modaic.dev/blog/latency-doesnt-lie": {
   "title": "Jev is probably Qwen3.5-35B-A3B",
@@ -1992,7 +2118,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795503606.1137688,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.qbitai.com/2026/11/512370.html": {
   "title": "Google Cloud 出海峰会报名开启",
@@ -3217,7 +3343,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795424579.789836,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -3945,7 +4071,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795234035.606287,
   "desc": "",
-  "ord": 27
+  "ord": 29
  },
  "https://www.leiphone.com/category/industrynews/cjpukqhxIgaEYhyQ.html": {
   "title": "享界V8上市即开启全国大规模交付，以为家而生的100个设计锁定爆款",
@@ -4071,132 +4197,6 @@
   "source": "TechCrunch AI",
   "ts": 1795196401.0,
   "desc": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-  "ord": 2
- },
- "https://www.producthunt.com/products/gauth-ai-course": {
-  "title": "Gauth Personal Study Agent",
-  "source": "Product Hunt",
-  "ts": 1795194754.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/": {
-  "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
-  "source": "Hacker News 头版",
-  "ts": 1795193967.0,
-  "desc": "Article URL: https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/\nComments URL: https://news.ycombinator.com/item?id=50577901\nPoints: 131\n# Comments: 75",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": {
-  "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-  "source": "The Verge AI",
-  "ts": 1795192453.0,
-  "desc": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades. If verified, it would mark yet another seismic ",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/511740.html": {
-  "title": "米哈游发了个VLA论文",
-  "source": "量子位",
-  "ts": 1795191926.0,
-  "desc": "8B参数，50小时自主运行",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/11/511727.html": {
-  "title": "黎曼猜想被证明？！Claude加持，34岁数学家放出Lean证明",
-  "source": "量子位",
-  "ts": 1795190859.0,
-  "desc": "",
-  "ord": 4
- },
- "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/": {
-  "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-  "source": "TechCrunch AI",
-  "ts": 1795186544.0,
-  "desc": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue. At the same time, the chipmaker said it will stop selling its H200 chips in China, and it dismissed",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/SiETkjl6gqYBSCz4.html": {
-  "title": "上汽通用发布真龙插混MAX，首搭别克至境世家",
-  "source": "雷峰网",
-  "ts": 1795183620.0,
-  "desc": "2026年11月20日，上汽通用汽车发布全新一代插混技术——真龙插混MAX，将首搭别克MPV全新至境世家，并于11月27日广州车展对公众亮相。这套系统由2.0T混动专用发动机、800V高压平台与支持6C充电的插混专用电池组成。据介绍，真龙插混MAX，基于插电混动独有的物理架构优势，相对于真龙插混与真龙插混Pro，在性能、静谧、安全到智能等方面进一步升级。 动力：满电与亏电加速相差0.1秒真龙插混MAX搭载通用汽车首款2.0T混动专用发动机、WLTC工况效率93.07%的插混电驱，以及800V高压架构，系统综合最大功率550kW，峰值扭矩815N·m。上汽通用称，电池在20% SOC时仍可释放4",
-  "ord": 0
- },
- "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast": {
-  "title": "The week everything fell apart",
-  "source": "The Verge AI",
-  "ts": 1795183619.0,
-  "desc": "There was a dayslong Outlook outage. A nationwide ground stop for only the second time in 25 years. Banks seemed to suddenly stop working. Even iCloud couldn't stay up and running. This week, it felt like the technological world simply collapsed. And it felt like this might be the beginning of somet",
-  "ord": 2
- },
- "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/": {
-  "title": "Six AI-powered gadgets that could make your home office smarter",
-  "source": "TechCrunch AI",
-  "ts": 1795183200.0,
-  "desc": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace.",
-  "ord": 4
- },
- "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app": {
-  "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-  "source": "The Verge AI",
-  "ts": 1795177847.0,
-  "desc": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Si",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/11/511722.html": {
-  "title": "美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax",
-  "source": "量子位",
-  "ts": 1795177081.0,
-  "desc": "美国AI音乐平台Suno宣布推出视觉创作工具Visuals",
-  "ord": 5
- },
- "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/": {
-  "title": "Muse Is Unleashing a World of Pettiness on Instagram",
-  "source": "WIRED AI",
-  "ts": 1795176000.0,
-  "desc": "Meta’s AI assistant can track and unfollow Instagram users who don’t follow you back—and some people are taking full advantage.",
-  "ord": 1
- },
- "https://www.iimedia.cn/c1061/120486.html": {
-  "title": "2026年中国消费者认为AI教育产品与传统教育方式的关系分析：多数消费者认为AI产品可作为传统教育的补充",
-  "source": "艾媒网",
-  "ts": 1795174686.1234317,
-  "desc": "",
-  "ord": 1
- },
- "https://huggingface.co/HuggingFaceTB/SmolVLM2-256M-Video-Instruct": {
-  "title": "HuggingFaceTB/SmolVLM2-256M-Video-Instruct Image-Text-to-Text • 0.3B • Updated 7 days ago • 45.3k • 288",
-  "source": "Hugging Face Trending",
-  "ts": 1795174686.1234317,
-  "desc": "",
-  "ord": 27
- },
- "https://huggingface.co/Reson8/Rumble-2-Flash": {
-  "title": "Reson8/Rumble-2-Flash Automatic Speech Recognition • 0.5B • Updated about 15 hours ago • 1.77k • 177",
-  "source": "Hugging Face Trending",
-  "ts": 1795174686.1234317,
-  "desc": "",
-  "ord": 29
- },
- "https://www.leiphone.com/category/weiwu/zv5a8TgwqnZmROX5.html": {
-  "title": "拓竹 MakerWorld，为什么难复制？",
-  "source": "雷峰网",
-  "ts": 1795173000.0,
-  "desc": "模型社区成了 3D 打印厂商争夺的下一块阵地。作者丨姚单编辑丨董子博2026 年 9 月底，一个 3D 打印模型社区收益榜上排第一的创作者，纯靠赚积分，已经攒下价值约 55 万元人民币的收益。年末是购机和打印高峰，照这个势头，全年冲到 80~90 万元也不成问题。这不是个例。头部创作者一年收入高达 40 万美金，足以支撑一份全职；中腰部把创作当副业、一年赚 5 万~10 万美金，被形容\"不算很难\"。这些收益，真实发生在拓竹旗下的模型社区 MakerWorld。拓竹成立于 2020 年，寥寥数年就冲进行业的第一梯队。早在创业初期，拓竹就判断，硬件壁垒最多只有 18 个月的红利期，社区生态才是真正",
-  "ord": 1
- },
- "https://www.wired.com/story/regular-tech-bros-are-worried-about-honeypots/": {
-  "title": "Regular Tech Bros Are Worried About Honeypots",
-  "source": "WIRED AI",
-  "ts": 1795172400.0,
-  "desc": "The Jensen Huang scandal is the latest fuel for dating anxieties among newly rich and powerful tech workers.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/leaIWtsEkg58zaCy.html": {
-  "title": "灵掌机器人太空灵巧手亮相世界智能制造博览会",
-  "source": "雷峰网",
-  "ts": 1795170420.0,
-  "desc": "11月19日至21日，第十一届世界智能制造博览会（以下简称“智博会”）在南京国际博览中心举办。无锡灵掌机器人科技有限公司（以下简称“灵掌机器人”）携全系列共9款灵巧手产品参展，重点展示了灵巧手在工业制造、太空任务、特种作业、科研与人形机器人等行业领域的落地场景及解决方案。灵掌机器人创始人兼首席执行官张超介绍，灵巧手是具身智能走向真实操作的重要一环，也是连接智能决策与物理执行的关键末端。当前灵巧手行业正进入快速发展期，逐步进入真实应用场景中，市场需求也在持续释放。从工业产线上的重物抓取搬运，到危险环境中的远程防爆作业，再到太空航天器维修，灵巧手的市场应用空间广阔。在张超看来，机器人发展的重要价值",
   "ord": 2
  }
 }

@@ -5,7 +5,31 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 30 Nov 2026 04:24:50 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:22:53 +0000</lastBuildDate>
+  <item>
+    <title>An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of</title>
+    <link>https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.</description>
+  </item>
+  <item>
+    <title>物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场</title>
+    <link>https://www.qbitai.com/2026/11/513865.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513865.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:34:16 +0000</pubDate>
+    <source>量子位</source>
+    <description>无须传统仿真器或真机，练好后直接部署</description>
+  </item>
+  <item>
+    <title>问界新M7亮相2026广州车展 ，搭载800V+整车一体L3级架构</title>
+    <link>https://www.leiphone.com/category/industrynews/6SJppaQAB460X5Fn.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/6SJppaQAB460X5Fn.html</guid>
+    <pubDate>Mon, 30 Nov 2026 05:30:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>11月27日，问界全系产品及最新技术成果亮相广州车展。问界新M7实力首秀，整车一体化L3架构创新分享，全方位诠释“智慧重塑豪华”的品牌理念。全系同台展出 问界新M7首秀亮相本届车展，问界M9、新M8、新M7、M6、M5同台展出。其中，问界新M7首次亮相车展，预售价30.98万元起，新车在颜值、舒适、交互、驾控、续航、辅助驾驶、安全等维度全面进阶，搭载了800V架构、整车一体L3级架构、华为乾崑智驾ADS 5和全维防碰撞5.0系统等高端配置。作为“幸福旗舰”，问界M7已累计交付超47万辆，稳居中国品牌30万级SUV车型累计销量第一。11月13日上市的问界新M8，汇聚1000多条用户建议，投入15</description>
+  </item>
   <item>
     <title>艾媒一周热评381期 | 当Token走进大众消费：买算力像充话费一样简单；商业秘密｜当399元羽绒</title>
     <link>https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</link>
@@ -14,20 +38,11 @@
     <source>艾媒网</source>
   </item>
   <item>
-    <title>范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope</title>
-    <link>https://www.qbitai.com/2026/11/513820.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513820.html</guid>
-    <pubDate>Mon, 30 Nov 2026 03:41:09 +0000</pubDate>
-    <source>量子位</source>
-    <description>11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源</description>
-  </item>
-  <item>
-    <title>别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息</title>
-    <link>https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html</guid>
-    <pubDate>Mon, 30 Nov 2026 01:36:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>要闻提示1.SK海力士员工，人均全年奖金或近400万元2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报6.董明珠直播中爆粗口训斥员工！曾坦言骂员工并无恶意，是因为觉得他笨7.韩国主播直播展开iPhone Duo时屏幕直接碎裂，瞬间大量漏液8.马斯克畅想：SpaceX未来市值将达128000000000000000000美元今日头条SK海力士员工，人均全年奖金或近400万元11 月 29 日消息</description>
+    <title>Parallel AI for Google Ads</title>
+    <link>https://www.producthunt.com/products/parallel-4</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/parallel-4</guid>
+    <pubDate>Mon, 30 Nov 2026 02:55:07 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>2026-11-30 AI 日报 · Claude 可识别匿名审稿人，黄仁勋将赴国会作证，腾讯混元发布 3D 大模型</title>
@@ -72,26 +87,11 @@ Points: 46
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Munito AI</title>
-    <link>https://www.producthunt.com/products/munito-ai</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/munito-ai</guid>
-    <pubDate>Fri, 27 Nov 2026 22:38:15 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
     <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>A New Breed of Chip Runs AI Models Using Waves of Light</title>
-    <link>https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/</guid>
-    <pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.</description>
   </item>
   <item>
     <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
@@ -176,6 +176,30 @@ Points: 46
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI</title>
+    <link>https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?</description>
+  </item>
+  <item>
+    <title>马斯克围观“Claude攻破RSA”，反转了</title>
+    <link>https://www.qbitai.com/2026/11/513838.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513838.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:06:27 +0000</pubDate>
+    <source>量子位</source>
+    <description>500万围观Claude“破RSA-2048”，结果A社又耍了把猴</description>
+  </item>
+  <item>
+    <title>广汽传祺开辟智混新品类  明年将推三款HEV+车型</title>
+    <link>https://www.leiphone.com/category/industrynews/Ghv5XUTO4VENZ0i0.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Ghv5XUTO4VENZ0i0.html</guid>
+    <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>2026年11月27日，第二十四届广州国际汽车展览会正式启幕。汽车行业正处在战略机遇与转型攻坚叠加的关键阶段，智能电动化持续重塑竞争格局。广汽传祺在车展现场正式发布“价值金三角”战略，宣告品牌向“用户驱动型品牌”全面焕新。战略围绕厂、店、客三方价值共赢，以新形象、新技术、新产品、新服务四大抓手，交出智电时代的传祺答卷。车展现场还发布星源超级双擎技术，为用户带来不插电的高阶智电体验。价值金三角战略，实现厂、店、客三方价值共赢传祺“价值金三角”的核心，是以用户为中心，以数字化为底座，以新零售为纽带，以价值跃升为目标，实现客、店、厂三方共赢：通过迭代技术、升级产品和优化服务，为用户体验持续增值；通过</description>
+  </item>
+  <item>
     <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
     <link>https://www.iimedia.cn/c400/120512.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
@@ -183,20 +207,11 @@ Points: 46
     <source>艾媒网</source>
   </item>
   <item>
-    <title>3年20倍，自动驾驶卡车开始收「复利」</title>
-    <link>https://www.qbitai.com/2026/11/513789.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513789.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:41:41 +0000</pubDate>
-    <source>量子位</source>
-    <description>原生货运物理AI</description>
-  </item>
-  <item>
-    <title>海尔大暖通整合效应显现：1+1大于2</title>
-    <link>https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:02:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>2025年，海尔大暖通正式完成整合，战略核心直指“协同做大，系统提效”。时至今日，这场整合的成果已经显现：整体体现出来的不是简单的1+1资源累加，而是产生了大于2的乘数效应。家用空调、商用空调、热泵、热水器、净水等各个产业均实现了逆势增长。这个大于2的效应，究竟是怎么出来的？从单打独斗到协同共享，重构内部效率模型效应的第一层，来源于内部机制的彻底重塑。过去，各产业线如同单打独斗的独立兵团，如今则是底层能力全面拉通的协同共享。在研发端，从“各自为战”转向“技术共享”。过去空调、热泵、热水器分属不同体系，重复攻关多；整合后，底层研发平台得以打通。例如，家空与商空的电控平台拉通整合，内外机通讯协议实</description>
+    <title>Munito AI</title>
+    <link>https://www.producthunt.com/products/munito-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/munito-ai</guid>
+    <pubDate>Fri, 27 Nov 2026 22:38:15 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>2026-11-29 AI 日报 · 国产算力迎来千亿模型全套开源验证，前沿AI安全与算法边界争议加剧</title>
@@ -241,26 +256,11 @@ Points: 84
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Depost AI</title>
-    <link>https://www.producthunt.com/products/depost-ai</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/depost-ai</guid>
-    <pubDate>Fri, 27 Nov 2026 03:17:55 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
     <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-robotics-sim</guid>
     <pubDate>Wed, 25 Nov 2026 22:31:38 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains</title>
-    <link>https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/</guid>
-    <pubDate>Thu, 26 Nov 2026 10:51:27 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.</description>
   </item>
   <item>
     <title>Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.</title>
@@ -337,6 +337,30 @@ Points: 84
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>A New Breed of Chip Runs AI Models Using Waves of Light</title>
+    <link>https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/</guid>
+    <pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.</description>
+  </item>
+  <item>
+    <title>刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果</title>
+    <link>https://www.qbitai.com/2026/11/513824.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513824.html</guid>
+    <pubDate>Mon, 30 Nov 2026 03:49:14 +0000</pubDate>
+    <source>量子位</source>
+    <description>AI在数学领域开无双了……</description>
+  </item>
+  <item>
+    <title>800V碳化硅平台+5秒级破百，荣威家越07纯电版限时权益价13.28万元起</title>
+    <link>https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html</guid>
+    <pubDate>Mon, 30 Nov 2026 04:32:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>  11月27日，第二十四届广州国际汽车展览会启幕，上汽荣威家越序列纯电新作——荣威家越07纯电版正式上市。新车共推出3款车型，限时权益价13.28-14.98万元。作为全球首款AI原生汽车，自上市以来，荣威家越07增程版便凭借越级产品实力，迅速赢得家庭用户青睐，市场热度持续攀升。11月1日至今，累计交付已突破10,000台。依托荣威家越07增程版积累的市场口碑与用户基础，上汽荣威顺势推出纯电版本，精准切入主流家用纯电SUV细分市场，全面覆盖家庭用户多元能源出行需求。新车不仅搭载800V碳化硅高压平台、80.6kWh大容量磷酸铁锂电池，可实现651km CLTC纯电续航以及5.9秒的百公里加速</description>
+  </item>
+  <item>
     <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
     <link>https://www.iimedia.cn/c1061/109241.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
@@ -344,20 +368,11 @@ Points: 84
     <source>艾媒网</source>
   </item>
   <item>
-    <title>o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</title>
-    <link>https://www.qbitai.com/2026/11/513767.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513767.html</guid>
-    <pubDate>Sun, 29 Nov 2026 14:27:27 +0000</pubDate>
-    <source>量子位</source>
-    <description>辍学并加入AI实验室</description>
-  </item>
-  <item>
-    <title>双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程</title>
-    <link>https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html</guid>
-    <pubDate>Sat, 28 Nov 2026 02:40:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>一个AI应用从想法到落地，往往要跨过不少门槛：从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。但对很多企业和开发者来说，这些环节往往分散在不同的平台和系统中：开发环境需要反复配置，数据需要在集群之间迁移，训练任务需要协调资源，模型上线后还要重新部署和管理。研发与运维的时间，常常消耗在环境对齐、资源协调和系统切换上。能不能让AI开发的每一步，都在同一个平台完成？能！共绩科技持续升级平台产品能力，将底层算力调度与上层 AI 训推服务深度结合。11月27日，在深圳第28届中国国际高新技术成果交易会和北京202</description>
+    <title>Depost AI</title>
+    <link>https://www.producthunt.com/products/depost-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/depost-ai</guid>
+    <pubDate>Fri, 27 Nov 2026 03:17:55 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>2026-11-28 AI 日报 · OpenAI反诉苹果窃密，谷歌开源TPU Sync并推新TPU</title>
@@ -402,26 +417,11 @@ Points: 12
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Claude-Mem Cloud Sync</title>
-    <link>https://www.producthunt.com/products/claude-mem</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/claude-mem</guid>
-    <pubDate>Thu, 26 Nov 2026 07:58:18 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
     <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/inkling-2-mini</guid>
     <pubDate>Sat, 21 Nov 2026 01:34:34 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long</title>
-    <link>https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/</guid>
-    <pubDate>Wed, 25 Nov 2026 11:30:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.</description>
   </item>
   <item>
     <title>Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.</title>
@@ -474,26 +474,42 @@ Points: 12
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
+    <title>Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains</title>
+    <link>https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/</guid>
+    <pubDate>Thu, 26 Nov 2026 10:51:27 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.</description>
+  </item>
+  <item>
+    <title>范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope</title>
+    <link>https://www.qbitai.com/2026/11/513820.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513820.html</guid>
+    <pubDate>Mon, 30 Nov 2026 03:41:09 +0000</pubDate>
+    <source>量子位</source>
+    <description>11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源</description>
+  </item>
+  <item>
+    <title>解读丨鸿蒙终端破亿，华为下一步如何落子？</title>
+    <link>https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html</guid>
+    <pubDate>Mon, 30 Nov 2026 04:05:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>2026年11月，华为正式宣布搭载HarmonyOS 5/6/7的手机、平板、电脑等终端设备数突破一亿，可获取的应用和服务超46万，注册开发者超1200万。鸿蒙用了约一年多时间，将终端规模扩大了近十倍。从2025年7月鸿蒙终端设备数突破1000万，跨过了“生死线”，到现在突破1亿，则迎来一个规模临界点。设备规模数的破亿，也将带动用户规模的破亿。华为轮值董事长徐直军曾在今年8月的鸿蒙生态大会上公开表示：100万用户可用于验证操作系统底层能力；1000万用户能及时发现用户体验问题并快速优化；而1亿用户，则意味着开发者可以在生态中实现商业闭环，生态由此进入自我驱动的正循环。如今鸿蒙迎来了新的机会。0</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
+    <link>https://www.iimedia.cn/c400/120840.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
+    <pubDate>Sun, 29 Nov 2026 03:51:58 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
-    <title>无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</title>
-    <link>https://www.qbitai.com/2026/11/513753.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513753.html</guid>
-    <pubDate>Sun, 29 Nov 2026 14:27:14 +0000</pubDate>
-    <source>量子位</source>
-  </item>
-  <item>
-    <title>独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资</title>
-    <link>https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html</guid>
-    <pubDate>Fri, 27 Nov 2026 19:14:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>“AI算力的成本中心正在从‘计算’转向‘连接’。”雷峰网·鲸犀独家获悉，MicroLED 高速光互连芯片与光引擎研发商「闪科光联」近日完成数千万元人民币天使轮融资。种子轮由励石创投独家投资，天使轮由商汤国香、长石资本、厚雪资本联合领投，险峰长青（K2）、磐霖资本、小苗朗程、柯熙创投等多家产业基金共同跟投。鲸犀进一步获悉，闪科光联成立于 2026 年 9 月，创始人周秋桂博士毕业于美国弗吉尼亚大学，师从“全球 APD 之父” Joe C. Campbell 院士，回国后任职于华工科技，并从零组建了硅光团队。此后，周秋桂共同参与创立了熹联光芯，主导光电融合这一新架构的落地与量产。从经历来看，周秋桂</description>
+    <title>Claude-Mem Cloud Sync</title>
+    <link>https://www.producthunt.com/products/claude-mem</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/claude-mem</guid>
+    <pubDate>Thu, 26 Nov 2026 07:58:18 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>2026-11-27 AI 日报 · 英伟达暂停向东南亚发运服务器，当地数据中心贷款与合作协议承压</title>
@@ -538,26 +554,11 @@ Points: 240
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>AgentDE</title>
-    <link>https://www.producthunt.com/products/agentde</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/agentde</guid>
-    <pubDate>Thu, 26 Nov 2026 03:15:08 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>Google continues to accelerate its release cadence with Gemini 4 NeonNovember 18, 2026</title>
     <link>https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</guid>
     <pubDate>Fri, 27 Nov 2026 08:29:25 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Jensen Huang’s Return Shows Nvidia Is Too Big to Police</title>
-    <link>https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/</guid>
-    <pubDate>Tue, 24 Nov 2026 23:39:04 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.</description>
   </item>
   <item>
     <title>Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</title>
@@ -609,26 +610,42 @@ Points: 240
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
-    <link>https://www.iimedia.cn/c400/110974.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
-    <pubDate>Wed, 25 Nov 2026 02:27:02 +0000</pubDate>
+    <title>Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long</title>
+    <link>https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/</guid>
+    <pubDate>Wed, 25 Nov 2026 11:30:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.</description>
+  </item>
+  <item>
+    <title>3年20倍，自动驾驶卡车开始收「复利」</title>
+    <link>https://www.qbitai.com/2026/11/513789.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513789.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:41:41 +0000</pubDate>
+    <source>量子位</source>
+    <description>原生货运物理AI</description>
+  </item>
+  <item>
+    <title>小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市</title>
+    <link>https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html</guid>
+    <pubDate>Mon, 30 Nov 2026 03:47:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description> 2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。汽车产品方面，小鹏集团携小鹏GX、G9L、X9、P7及MONA家族等多款车型亮相。其中，小鹏P7正式推出暮金灰、晨曦粉两款全新外观色，选装价格均为6,000元，并同步推出云境灰全新内饰色；MONA L05、MONA L03的新月银ROAM套装版也正式亮相。 小鹏IRON广州车展正式“上岗”，加速物理AI应用落地继小鹏科</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
-    <title>腾讯AI赛马：WorkBuddy已立</title>
-    <link>https://www.qbitai.com/2026/11/513721.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513721.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:48:54 +0000</pubDate>
-    <source>量子位</source>
-  </item>
-  <item>
-    <title>独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资</title>
-    <link>https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html</guid>
-    <pubDate>Fri, 27 Nov 2026 19:06:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>雷峰网·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。也就是说，洗澡过程中的清洁、污水回收、晾干等步骤都可以用一台机器完成，取代了传统的固定浴室和大量水流冲洗。在团队上，创始人常若飞是一位连续创业者，有 15 年连续创业经验与 3 次成功创业经历，曾任深圳华科精密仪器研发负责人，首个创业项目</description>
+    <title>AgentDE</title>
+    <link>https://www.producthunt.com/products/agentde</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/agentde</guid>
+    <pubDate>Thu, 26 Nov 2026 03:15:08 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>2026-11-26 AI 日报 · 标普示警英伟达治理风险，FCC授权SpaceX部署百万颗AI卫星</title>
@@ -673,26 +690,11 @@ Points: 305
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Transept AI</title>
-    <link>https://www.producthunt.com/products/transept-ai</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/transept-ai</guid>
-    <pubDate>Wed, 25 Nov 2026 16:34:15 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 SolNovember 17, 2026</title>
     <link>https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</guid>
     <pubDate>Wed, 25 Nov 2026 05:33:50 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return</title>
-    <link>https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/</guid>
-    <pubDate>Tue, 24 Nov 2026 17:44:53 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The Nvidia CEO opened up about his personal life, defended his reinstatement, and acknowledged that his intense management style had hurt his staff.</description>
   </item>
   <item>
     <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
@@ -745,26 +747,28 @@ Points: 305
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>跳出“卖萌摆件”误区：从Cami看后装车载实体AI机器人的破局路径 ——基于艾媒鼎榜《2026中国车载实体AI机器人品牌10强》产业观察</title>
-    <link>https://www.iimedia.cn/c1091/120724.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1091/120724.html</guid>
-    <pubDate>Tue, 24 Nov 2026 17:43:05 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>Jensen Huang’s Return Shows Nvidia Is Too Big to Police</title>
+    <link>https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/</guid>
+    <pubDate>Tue, 24 Nov 2026 23:39:04 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.</description>
   </item>
   <item>
-    <title>“AI股神”167页内部信曝光：A社之外，皆为输家</title>
-    <link>https://www.qbitai.com/2026/11/513695.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513695.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:37:47 +0000</pubDate>
+    <title>o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</title>
+    <link>https://www.qbitai.com/2026/11/513767.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513767.html</guid>
+    <pubDate>Sun, 29 Nov 2026 14:27:27 +0000</pubDate>
     <source>量子位</source>
+    <description>辍学并加入AI实验室</description>
   </item>
   <item>
-    <title>美团财报电话会：Keeta沙特实现全季度盈利</title>
-    <link>https://www.leiphone.com/category/industrynews/bNneZTVQVkQBiKrH.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/bNneZTVQVkQBiKrH.html</guid>
-    <pubDate>Fri, 27 Nov 2026 12:24:00 +0000</pubDate>
+    <title>华为乾崑生态大会2026举行 联合众多伙伴共建繁荣生态</title>
+    <link>https://www.leiphone.com/category/industrynews/jdLz3h7vSPtIh0Y4.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/jdLz3h7vSPtIh0Y4.html</guid>
+    <pubDate>Mon, 30 Nov 2026 03:44:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>“Keeta延续了强劲的增长势头，且效率持续提升。”11月27日晚，美团三季度财报电话会上，CFO陈少晖分享了美团国际化进展。“香港稳定盈利，中东效率继续改善，特别是沙特在Q3全季度已经盈利。”今年7月，Keeta在沙特市场首次实现单月盈利，用时22个月，比香港市场更快。“Keeta在香港、中东市场效率的快速改善，印证了我们运营路径的有效性。”陈少晖表示，“巴西是我们重视的市场，我们依旧看好其市场潜力。事实上，在过去几个季度，Keeta在巴西的效率持续提升，我们看到了更明确的UE改善路径。”陈少晖认为，即时零售出海对美团是一个重要的增长机会。“目前在全球很多地区，外卖仍然只是少数消费者寻求偶然</description>
+    <description>【2026年11月26日，广州】以“乾崑生态　共赴热爱”为主题的华为乾崑生态大会2026在广州举行，一汽红旗、奕境汽车、启境汽车、猛士汽车、阿维塔科技等车企代表，宁德时代、小红书、支付宝等生态伙伴及车主用户代表和媒体，共上千位嘉宾参会。覆盖26个品牌、超60款车型、智能化部件发货量破亿大会宣布，华为智能汽车解决方案累计搭载的车型品牌数量达到26个，搭载车型超过60款，智能化部件发货量超过1亿件。车型包括轿车、SUV、MPV，动力形式覆盖纯电、增程、混动、燃油等多种形式。2026年8月底，华为乾崑智驾搭载量、鸿蒙座舱搭载量双双突破200万。华为乾崑智驾首个100万搭载量的达成用了44个月，第二个</description>
   </item>
 </channel>
 </rss>
