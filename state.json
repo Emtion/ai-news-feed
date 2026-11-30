@@ -1,4 +1,46 @@
 {
+ "https://www.iimedia.cn/c1061/120822.html": {
+  "title": "2026年中国AI智能眼镜翻译优势洞察：36.36%认可多模态一体化，超三成看重实时字幕",
+  "source": "艾媒网",
+  "ts": 1795997574.4477568,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
+  "title": "Claude and I Found a Dwarf Planet Candidate",
+  "source": "Hacker News 头版",
+  "ts": 1795995577.0,
+  "desc": "Article URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 12\n# Comments: 2",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/": {
+  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "source": "TechCrunch AI",
+  "ts": 1795989297.0,
+  "desc": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+  "ord": 0
+ },
+ "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3": {
+  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+  "source": "Hacker News 头版",
+  "ts": 1795988762.0,
+  "desc": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 240\n# Comments: 136",
+  "ord": 1
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": {
+  "title": "Jensen Huang scheduled to testify before Congress this week",
+  "source": "The Verge AI",
+  "ts": 1795988628.0,
+  "desc": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/": {
+  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+  "source": "TechCrunch AI",
+  "ts": 1795987771.0,
+  "desc": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+  "ord": 1
+ },
  "https://huggingface.co/ai-sage/GigaChat4-708B-A41B": {
   "title": "ai-sage/GigaChat4-708B-A41B Text Generation • 710B • Updated 2 days ago • 889 • 152",
   "source": "Hugging Face Trending",
@@ -81,7 +123,7 @@
   "source": "艾媒网",
   "ts": 1795924318.8088596,
   "desc": "",
-  "ord": 1
+  "ord": 3
  },
  "https://www.qbitai.com/2026/11/513611.html": {
   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -228,14 +270,14 @@
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 21
+  "ord": 24
  },
  "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": {
   "title": "kandinskylab/Kandinsky-ImageSR-2.0 Image-to-Image • 5B • Updated 2 days ago • 582 • 195",
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 25
+  "ord": 23
  },
  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -298,7 +340,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795805864.3298163,
   "desc": "",
-  "ord": 22
+  "ord": 20
  },
  "https://huggingface.co/sand-ai/MAGI-2-preview": {
   "title": "sand-ai/MAGI-2-preview Image-Text-to-Video • Updated Aug 5 • 334",
@@ -508,7 +550,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795756407.6175044,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/": {
   "title": "\"What's Claude's Fursona?\" and Other Questions",
@@ -634,7 +676,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795737139.889278,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://janlukas.blog/posts/ai-self-hosting": {
   "title": "AI made self-hosting fun again",
@@ -830,7 +872,7 @@
   "source": "艾媒网",
   "ts": 1795669336.482212,
   "desc": "",
-  "ord": 2
+  "ord": 4
  },
  "https://www.iimedia.cn/c1088/120774.html": {
   "title": "11月25日AI新产品讯息：腾讯混元发布第三代翻译模型、华为云发布智能体伙伴开放计划、文心5.5 Flash Preview正式开源",
@@ -851,7 +893,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795669336.482212,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://twitter.com/thsottiaux/status/2125784147889393806": {
   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
@@ -1404,7 +1446,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795573622.3993807,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://www.leiphone.com/category/chips/yHCLu9wEjr4z9AgA.html": {
   "title": "CCF HPC 2026访谈：HPC与AI需求推动算力走向系统协同",
@@ -3686,7 +3728,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795302873.1682804,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/": {
   "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
@@ -4156,47 +4198,5 @@
   "ts": 1795161898.0,
   "desc": "国产算力的成熟，把具身竞争维度从「芯片有多强」，拉入了一个比拼训练效率、数据规模、部署成本和场景落地速度的多维战场。",
   "ord": 1
- },
- "https://www.leiphone.com/category/transportation/Okzc1pyWcptuTh5J.html": {
-  "title": "方程豹钛9上市：27.99万元起，折叠方向盘首次上车",
-  "source": "雷峰网",
-  "ts": 1795160940.0,
-  "desc": "11月19日，方程豹钛9正式上市，售价27.99万元起，置换价27.39万元起。作为比亚迪2026年收官车型，钛9首搭折叠智舱及DMS超级混动全能平台，进一步进入大型六座SUV市场。雷峰网了解到，折叠智舱搭载于钛9顶配版本，将折叠方向盘、躺平座椅、线控数字底盘与智慧生态结合。与常见的座椅放倒休息不同，这套方案将方向盘一并收纳，为驾驶位释放更多空间。方程豹将钛9的产品主张概括为“定义全维硬派新境”。从此次发布的配置来看，它既保留了方盒子造型和全地形能力，也将空间、座舱和六座舒适性作为重点，希望覆盖家庭出行、长途自驾与户外活动等需求。折叠方向盘上车，驾驶位可以怎样变？钛9此次最受关注的配置，是顶配",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/TVtcS88CGW5q5JDk.html": {
-  "title": "第六代 AMD EPYC 处理器技术峰会在京举行",
-  "source": "雷峰网",
-  "ts": 1795160820.0,
-  "desc": "重塑计算，领航 AI 时代：AMD 携手生态伙伴推动 Agentic AI 基础设施创新2026年11月19日，中国北京——今日，以“重塑计算，领航 AI 时代”为主题的第六代 AMD EPYC 处理器技术峰会在北京中国大饭店举行，吸引1237位嘉宾参会。AMD 携手服务器系统厂商、软件与硬件生态合作伙伴及行业用户，围绕第六代 AMD EPYC 处理器（代号“Venice”）的产品布局、应用性能及平台技术展开深入交流，并共同举行基于第六代 AMD EPYC 处理器的服务器新品上市仪式，展示面向 Agentic AI 时代的计算创新与生态成果。随着 AI 应用从内容生成走向自主执行任务，企业对计",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/walzAUin5QxPaCOQ.html": {
-  "title": "灵光开放生态再扩容：新增企业微信、腾讯文档等7项连接能力，累计支持54项外部服务",
-  "source": "雷峰网",
-  "ts": 1795160580.0,
-  "desc": "近日，蚂蚁集团旗下AI助手灵光宣布开放生态再度扩容，新增企业微信、腾讯文档、腾讯会议、飞常准等7项外部连接能力。至此，灵光支持的外部服务及连接能力已从47项增加至54项，进一步拓展AI助手在个人生活、办公协作、差旅出行等场景中的服务边界。此次新增能力进一步覆盖用户日常高频需求。在个人生活场景中，灵光新增相册连接能力，并通过快捷指令支持修改壁纸、备忘录等系统操作，推动AI与手机原生功能深度融合；在办公场景中，企业微信、腾讯文档和腾讯会议的加入，进一步丰富了灵光在企业沟通、文档协作、会议管理等方面的服务能力；在出行场景中，飞常准的接入则为用户获取航班动态等出行信息提供了更多便利。AI助手的竞争正从",
-  "ord": 7
- },
- "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/": {
-  "title": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-  "source": "WIRED AI",
-  "ts": 1795158000.0,
-  "desc": "Henrijs Dandzbergs dropped out of high school to join startup accelerator Y Combinator. With a new breed of missile, he wants to make killing as efficient as possible for the US and its military allies.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/sFbtCLZ06plyUxPF.html": {
-  "title": "当AI影视遇上文化出海：优秀作品亮相第47届美国电影市场",
-  "source": "雷峰网",
-  "ts": 1795156800.0,
-  "desc": "当地时间11月10日至15日，第47届美国电影市场（AFM）在洛杉矶举行。AI影视平台携中国传统文化题材作品亮相展会并达成多项海外合作，为中华文化国际传播探索技术赋能的新实践。本届展会以“全球影视经济新图景”为主题，聚焦全球影视产业融资、制作、发行领域的新机遇，吸引来自全球超85个国家的数千名制片人、发行商、投资者及业界代表参会。中国电影联合展台、法国电影联盟、美国银行等机构平台，美国狮门影业、法国高蒙电影公司等全球领军影视企业亮相展会。11月12日，美国电影市场（AFM）创新交流空间（Innovation Hub）现场。人工智能与影视产业融合是本届展会的核心议题之一，主办方通过创新交流空间（",
-  "ord": 8
- },
- "https://www.qbitai.com/2026/11/511603.html": {
-  "title": "新浪新闻·2026探索大会在京举行 虚实交融共探智能时代共生新图景",
-  "source": "量子位",
-  "ts": 1795155366.0,
-  "desc": "11月19日，由微博与新浪新闻联合主办的“新浪新闻·2026探索大会”在北京举办。",
-  "ord": 2
  }
 }

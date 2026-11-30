@@ -5,21 +5,47 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 29 Nov 2026 17:50:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:13:27 +0000</lastBuildDate>
+  <item>
+    <title>艾媒一周热评381期 | 当Token走进大众消费：买算力像充话费一样简单；商业秘密｜当399元羽绒</title>
+    <link>https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</guid>
+    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Claude and I Found a Dwarf Planet Candidate</title>
+    <link>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</link>
+    <guid isPermaLink="true">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</guid>
+    <pubDate>Sun, 29 Nov 2026 23:39:37 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+Comments URL: https://news.ycombinator.com/item?id=50693649
+Points: 12
+# Comments: 2</description>
+  </item>
+  <item>
+    <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
+    <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</guid>
+    <pubDate>Sun, 29 Nov 2026 21:54:57 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.</description>
+  </item>
+  <item>
+    <title>Jensen Huang scheduled to testify before Congress this week</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</guid>
+    <pubDate>Sun, 29 Nov 2026 21:43:48 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu</description>
+  </item>
   <item>
     <title>Team &amp; Enterprise</title>
     <link>https://huggingface.co/enterprise</link>
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
-    <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</guid>
-    <pubDate>Sun, 29 Nov 2026 15:36:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.</description>
   </item>
   <item>
     <title>o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</title>
@@ -30,38 +56,12 @@
     <description>辍学并加入AI实验室</description>
   </item>
   <item>
-    <title>Google Antigravity ACP using "custom-agent" consumes 4x quota per token</title>
-    <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-    <guid isPermaLink="true">https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
-    <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890
-Comments URL: https://news.ycombinator.com/item?id=50686688
-Points: 465
-# Comments: 225</description>
-  </item>
-  <item>
-    <title>艾媒一周热评381期 | 当Token走进大众消费：买算力像充话费一样简单；商业秘密｜当399元羽绒</title>
-    <link>https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>2026-11-29 AI 日报 · 国产算力迎来千亿模型全套开源验证，前沿AI安全与算法边界争议加剧</title>
     <link>https://daily.ai225.com/daily/2026-11-29</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-29</guid>
     <pubDate>Sun, 29 Nov 2026 01:01:53 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日AI聚焦算力与安全边界。国内方面，中国电信用昇腾910C训练的285B模型开源权重与32页技术报告，中国信通院首批“Token工厂”评级落地，中科类脑把昇腾超节点长上下文吞吐提升六成；支付宝车载助手3.0把支付与生活服务接入座舱。国际方面，英国议会要求Anthropic交出未涂黑的METR报告、Anthropic否认Claude“蓄意破坏”，Hugging Face检出5个带木马的GGUF模型；陶哲轩批大厂AI数学证明为“有毒废料”，Hugging Face用20美元复现多智能体协作训练。</description>
-  </item>
-  <item>
-    <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
-    <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</guid>
-    <pubDate>Sat, 28 Nov 2026 18:54:58 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]</description>
   </item>
   <item>
     <title>双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程</title>
@@ -176,19 +176,45 @@ Points: 465
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
+    <link>https://www.iimedia.cn/c400/120512.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
+    <pubDate>Sun, 22 Nov 2026 03:13:22 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>MIT cryptography workshop had a panel on "Understanding the Anthropic results"</title>
+    <link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
+    <guid isPermaLink="true">https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</guid>
+    <pubDate>Sun, 29 Nov 2026 21:46:02 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3
+Comments URL: https://news.ycombinator.com/item?id=50692564
+Points: 240
+# Comments: 136</description>
+  </item>
+  <item>
+    <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
+    <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</guid>
+    <pubDate>Sun, 29 Nov 2026 21:29:31 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.</description>
+  </item>
+  <item>
+    <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
+    <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</guid>
+    <pubDate>Sat, 28 Nov 2026 18:54:58 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]</description>
+  </item>
+  <item>
     <title>Hugging Face PRO</title>
     <link>https://huggingface.co/pro</link>
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-    <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
-    <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
   </item>
   <item>
     <title>无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</title>
@@ -198,35 +224,12 @@ Points: 465
     <source>量子位</source>
   </item>
   <item>
-    <title>Show HN: Pippin – Message your agents from any device</title>
-    <link>https://pippin.chat</link>
-    <guid isPermaLink="true">https://pippin.chat</guid>
-    <pubDate>Sat, 28 Nov 2026 18:17:58 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.L</description>
-  </item>
-  <item>
-    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
-    <link>https://www.iimedia.cn/c400/120512.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
-    <pubDate>Sun, 22 Nov 2026 03:13:22 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>2026-11-28 AI 日报 · OpenAI反诉苹果窃密，谷歌开源TPU Sync并推新TPU</title>
     <link>https://daily.ai225.com/daily/2026-11-28</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-28</guid>
     <pubDate>Sat, 28 Nov 2026 00:54:10 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日 AI 聚焦巨头博弈与算力基建。OpenAI 在加州反诉苹果窃取商业机密；谷歌云发布 TPU 8tx 与 8i Max 并开源 TPU Sync。行业侧，SAP 计划裁员至少 1 万人推进 AI 转型，OpenAI 正构建 Athena 平台，微软 Copilot 可擅自修改企业云端文件。国内方面，DeepSeek 领跑 OpenRouter 用量榜，美团预计明年 AI 资本支出低于今年，蚂蚁灵波与微信发布具身导航及电商开源模型。</description>
-  </item>
-  <item>
-    <title>Android’s DIY widgets are a bit of vibe-coding fun</title>
-    <link>https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</guid>
-    <pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]</description>
   </item>
   <item>
     <title>独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资</title>
@@ -333,19 +336,45 @@ Points: 465
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Google Antigravity ACP using "custom-agent" consumes 4x quota per token</title>
+    <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
+    <guid isPermaLink="true">https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
+    <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890
+Comments URL: https://news.ycombinator.com/item?id=50686688
+Points: 465
+# Comments: 225</description>
+  </item>
+  <item>
+    <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
+    <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</guid>
+    <pubDate>Sun, 29 Nov 2026 15:36:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.</description>
+  </item>
+  <item>
+    <title>Android’s DIY widgets are a bit of vibe-coding fun</title>
+    <link>https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</guid>
+    <pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]</description>
+  </item>
+  <item>
     <title>Enterprise Support</title>
     <link>https://huggingface.co/support</link>
     <guid isPermaLink="true">https://huggingface.co/support</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
-    <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
-    <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</description>
   </item>
   <item>
     <title>腾讯AI赛马：WorkBuddy已立</title>
@@ -355,38 +384,12 @@ Points: 465
     <source>量子位</source>
   </item>
   <item>
-    <title>Donald Knuth suspends error bounties due to an influx of AI-generated reports</title>
-    <link>https://cs.stanford.edu/~knuth/moratorium.html</link>
-    <guid isPermaLink="true">https://cs.stanford.edu/~knuth/moratorium.html</guid>
-    <pubDate>Sat, 28 Nov 2026 17:53:02 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://cs.stanford.edu/~knuth/moratorium.html
-Comments URL: https://news.ycombinator.com/item?id=50680168
-Points: 143
-# Comments: 16</description>
-  </item>
-  <item>
-    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
-    <link>https://www.iimedia.cn/c400/120840.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
-    <pubDate>Sun, 29 Nov 2026 03:51:58 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>2026-11-27 AI 日报 · 英伟达暂停向东南亚发运服务器，当地数据中心贷款与合作协议承压</title>
     <link>https://daily.ai225.com/daily/2026-11-27</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-27</guid>
     <pubDate>Fri, 27 Nov 2026 00:59:31 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日AI算力管制影响持续外溢：英伟达暂停向东南亚四国发运服务器，当地数据中心的贷款与大型合作协议面临风险。产品端，OpenAI修复GPT-6.2计费漏洞致额度消耗加快并测试Chat与Work合并，苹果发布Siri AI开发者预览版，VS Code 1.148强化智能体容器与唤醒管理，DeepSeek灰测成本展示。行业方面，ElevenLabs拟按330亿美元估值融资，微软披露AI攻击框架ARTEX，研究界发布智能体科研基准与预训练投毒警示。</description>
-  </item>
-  <item>
-    <title>42 state AGs are trying to stop Character.AI from selling users’ chats</title>
-    <link>https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</guid>
-    <pubDate>Thu, 26 Nov 2026 09:54:40 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off "the private chat histories of more </description>
   </item>
   <item>
     <title>独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资</title>
@@ -469,19 +472,42 @@ Points: 143
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
+    <link>https://www.iimedia.cn/c400/110974.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
+    <pubDate>Wed, 25 Nov 2026 02:27:02 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Show HN: Pippin – Message your agents from any device</title>
+    <link>https://pippin.chat</link>
+    <guid isPermaLink="true">https://pippin.chat</guid>
+    <pubDate>Sat, 28 Nov 2026 18:17:58 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.L</description>
+  </item>
+  <item>
+    <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+    <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
+    <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
+  </item>
+  <item>
+    <title>42 state AGs are trying to stop Character.AI from selling users’ chats</title>
+    <link>https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</link>
+    <guid isPermaLink="true">https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</guid>
+    <pubDate>Thu, 26 Nov 2026 09:54:40 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off "the private chat histories of more </description>
+  </item>
+  <item>
     <title>Inference Providers</title>
     <link>https://huggingface.co/inference/models</link>
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
-    <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
-    <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</description>
   </item>
   <item>
     <title>“AI股神”167页内部信曝光：A社之外，皆为输家</title>
@@ -491,38 +517,12 @@ Points: 143
     <source>量子位</source>
   </item>
   <item>
-    <title>Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</title>
-    <link>https://github.com/RiccardoSottini/AffrescoUI</link>
-    <guid isPermaLink="true">https://github.com/RiccardoSottini/AffrescoUI</guid>
-    <pubDate>Sat, 28 Nov 2026 14:09:39 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/RiccardoSottini/AffrescoUI
-Comments URL: https://news.ycombinator.com/item?id=50677861
-Points: 97
-# Comments: 76</description>
-  </item>
-  <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>2026-11-26 AI 日报 · 标普示警英伟达治理风险，FCC授权SpaceX部署百万颗AI卫星</title>
     <link>https://daily.ai225.com/daily/2026-11-26</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-26</guid>
     <pubDate>Thu, 26 Nov 2026 00:53:26 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日AI行业在治理合规、算力基建与模型应用多点推进。标普将英伟达信用评级列入负面观察，称其存在公司治理与“关键人物”风险；FCC授权SpaceX部署至多100万颗AI数据中心卫星。产品与模型侧，OpenAI面向企业试点“Private Inference”隐私推理，Sand.ai发布视频模型MAGI-2并计划未来开源，国内三部委印发支持AI应用的新一代通信网方案。政策方面，42州总检察长介入以期阻止Character.AI拍卖用户聊天记录，arXiv研究则在代理蒸馏与量化推理上给出实验新进展。</description>
-  </item>
-  <item>
-    <title>Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future</title>
-    <link>https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent</link>
-    <guid isPermaLink="true">https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent</guid>
-    <pubDate>Wed, 25 Nov 2026 21:51:26 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an</description>
   </item>
   <item>
     <title>美团财报电话会：Keeta沙特实现全季度盈利</title>
@@ -604,19 +604,45 @@ Points: 97
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>跳出“卖萌摆件”误区：从Cami看后装车载实体AI机器人的破局路径 ——基于艾媒鼎榜《2026中国车载实体AI机器人品牌10强》产业观察</title>
+    <link>https://www.iimedia.cn/c1091/120724.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1091/120724.html</guid>
+    <pubDate>Tue, 24 Nov 2026 17:43:05 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Donald Knuth suspends error bounties due to an influx of AI-generated reports</title>
+    <link>https://cs.stanford.edu/~knuth/moratorium.html</link>
+    <guid isPermaLink="true">https://cs.stanford.edu/~knuth/moratorium.html</guid>
+    <pubDate>Sat, 28 Nov 2026 17:53:02 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://cs.stanford.edu/~knuth/moratorium.html
+Comments URL: https://news.ycombinator.com/item?id=50680168
+Points: 143
+# Comments: 16</description>
+  </item>
+  <item>
+    <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
+    <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
+    <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</description>
+  </item>
+  <item>
+    <title>Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future</title>
+    <link>https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent</link>
+    <guid isPermaLink="true">https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent</guid>
+    <pubDate>Wed, 25 Nov 2026 21:51:26 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an</description>
+  </item>
+  <item>
     <title>Inference Endpoints</title>
     <link>https://huggingface.co/inference-endpoints</link>
     <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
     <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Nvidia hits pause on chip shipments to Southeast Asia</title>
-    <link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</guid>
-    <pubDate>Thu, 26 Nov 2026 20:03:54 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.</description>
   </item>
   <item>
     <title>机器人也有“三折叠”了！明年量产进家庭</title>
@@ -626,38 +652,12 @@ Points: 97
     <source>量子位</source>
   </item>
   <item>
-    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-    <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-    <guid isPermaLink="true">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/
-Comments URL: https://news.ycombinator.com/item?id=50676752
-Points: 165
-# Comments: 58</description>
-  </item>
-  <item>
-    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
-    <link>https://www.iimedia.cn/c400/110974.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
-    <pubDate>Wed, 25 Nov 2026 02:27:02 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>2026-11-25 AI 日报 · GPT-6 展露蛋白质设计能力，文心 5.5 Flash Preview 开源</title>
     <link>https://daily.ai225.com/daily/2026-11-25</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-25</guid>
     <pubDate>Wed, 25 Nov 2026 00:57:03 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日 AI 在模型、智能体与安全治理上同时推进：OpenAI 称 GPT-6 系列可仅凭推理设计蛋白质并在五个靶点现结合证据；百度以 Apache 2.0 开源文心 5.5 Flash Preview，vLLM 首日支持。Anthropic 公测 MCP 技能与桌面应用安装，股价却跌破 83 美元发行价；黄仁勋复职后首次全员会致歉。国内华为云开放 AgentArts 智能体平台。安全方面，Amazon 披露 AI 智能体自主利用零日漏洞。</description>
-  </item>
-  <item>
-    <title>FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space</title>
-    <link>https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers</link>
-    <guid isPermaLink="true">https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers</guid>
-    <pubDate>Wed, 25 Nov 2026 17:44:51 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's "Starmind" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, t</description>
   </item>
   <item>
     <title>美团电话会：预期四季度餐饮外卖UE较二季度明显提升</title>
@@ -740,27 +740,30 @@ Points: 165
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Storage Buckets</title>
-    <link>https://huggingface.co/storage</link>
-    <guid isPermaLink="true">https://huggingface.co/storage</guid>
-    <pubDate>Mon, 23 Nov 2026 21:22:30 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>2026年扫地机器人升级需求洞察：耗材与噪音痛点凸显，基础体验亟待优化</title>
+    <link>https://www.iimedia.cn/c1061/120432.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/120432.html</guid>
+    <pubDate>Mon, 23 Nov 2026 03:52:04 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
-    <title>Grand Theft Auto VI proves why efficiency isn’t a virtue</title>
-    <link>https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/</guid>
-    <pubDate>Thu, 26 Nov 2026 16:00:00 +0000</pubDate>
+    <title>Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</title>
+    <link>https://github.com/RiccardoSottini/AffrescoUI</link>
+    <guid isPermaLink="true">https://github.com/RiccardoSottini/AffrescoUI</guid>
+    <pubDate>Sat, 28 Nov 2026 14:09:39 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/RiccardoSottini/AffrescoUI
+Comments URL: https://news.ycombinator.com/item?id=50677861
+Points: 97
+# Comments: 76</description>
+  </item>
+  <item>
+    <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
+    <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
+    <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
     <source>TechCrunch AI</source>
-    <description>On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.</description>
-  </item>
-  <item>
-    <title>98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26</title>
-    <link>https://www.qbitai.com/2026/11/513642.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/11/513642.html</guid>
-    <pubDate>Sun, 29 Nov 2026 04:23:23 +0000</pubDate>
-    <source>量子位</source>
-    <description>让安全训练持续获得新的挑战与反馈</description>
+    <description>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</description>
   </item>
 </channel>
 </rss>
