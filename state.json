@@ -1,10 +1,73 @@
 {
+ "https://www.iimedia.cn/c1061/109241.html": {
+  "title": "2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析",
+  "source": "艾媒网",
+  "ts": 1796012640.632708,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.iimedia.cn/c1061/120852.html": {
+  "title": "2026年中国消费者购买AI眼镜价位分析：2000至3999元成主流，中端价格带占据主导",
+  "source": "艾媒网",
+  "ts": 1796012640.632708,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/11/513820.html": {
+  "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+  "source": "量子位",
+  "ts": 1796010069.0,
+  "desc": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html": {
+  "title": "别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息",
+  "source": "雷峰网",
+  "ts": 1796002560.0,
+  "desc": "要闻提示1.SK海力士员工，人均全年奖金或近400万元2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报6.董明珠直播中爆粗口训斥员工！曾坦言骂员工并无恶意，是因为觉得他笨7.韩国主播直播展开iPhone Duo时屏幕直接碎裂，瞬间大量漏液8.马斯克畅想：SpaceX未来市值将达128000000000000000000美元今日头条SK海力士员工，人均全年奖金或近400万元11 月 29 日消息",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-11-30": {
+  "title": "2026-11-30 AI 日报 · Claude 可识别匿名审稿人，黄仁勋将赴国会作证，腾讯混元发布 3D 大模型",
+  "source": "AI 日报 · AI225",
+  "ts": 1796001061.0,
+  "desc": "今日 AI 安全与治理议题突出：研究称 Claude 仅凭审稿文本可识别超半数匿名审稿人；360 与北大论文揭示红队评测“刷分”现象；近 20 亿条登录凭证泄露，涉及 OpenAI 与 ChatGPT 账户。国际方面，黄仁勋本周赴美国国会作证；密码学审查组筹备发布声明，计算机科学家称 AI 实验室或已突破理论密码分析。产品侧，腾讯混元发布 Hy3D 3.6，Datadog 新增智能体在线实验能力；腾讯披露 WorkBuddy 年化毛收入超 5 亿美元，B 站 AI 知识内容消费时长增 108%。",
+  "ord": 0
+ },
+ "https://arxiv.org/abs/2611.33896": {
+  "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+  "source": "Hacker News 头版",
+  "ts": 1796000927.0,
+  "desc": "Article URL: https://arxiv.org/abs/2611.33896\nComments URL: https://news.ycombinator.com/item?id=50694426\nPoints: 46\n# Comments: 5",
+  "ord": 0
+ },
+ "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4": {
+  "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+  "source": "Hacker News 头版",
+  "ts": 1796000007.0,
+  "desc": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\nComments URL: https://news.ycombinator.com/item?id=50694304\nPoints: 84\n# Comments: 37",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/11/513789.html": {
+  "title": "3年20倍，自动驾驶卡车开始收「复利」",
+  "source": "量子位",
+  "ts": 1795999301.0,
+  "desc": "原生货运物理AI",
+  "ord": 1
+ },
  "https://www.iimedia.cn/c1061/120822.html": {
   "title": "2026年中国AI智能眼镜翻译优势洞察：36.36%认可多模态一体化，超三成看重实时字幕",
   "source": "艾媒网",
   "ts": 1795997574.4477568,
   "desc": "",
   "ord": 2
+ },
+ "https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html": {
+  "title": "海尔大暖通整合效应显现：1+1大于2",
+  "source": "雷峰网",
+  "ts": 1795996920.0,
+  "desc": "2025年，海尔大暖通正式完成整合，战略核心直指“协同做大，系统提效”。时至今日，这场整合的成果已经显现：整体体现出来的不是简单的1+1资源累加，而是产生了大于2的乘数效应。家用空调、商用空调、热泵、热水器、净水等各个产业均实现了逆势增长。这个大于2的效应，究竟是怎么出来的？从单打独斗到协同共享，重构内部效率模型效应的第一层，来源于内部机制的彻底重塑。过去，各产业线如同单打独斗的独立兵团，如今则是底层能力全面拉通的协同共享。在研发端，从“各自为战”转向“技术共享”。过去空调、热泵、热水器分属不同体系，重复攻关多；整合后，底层研发平台得以打通。例如，家空与商空的电控平台拉通整合，内外机通讯协议实",
+  "ord": 1
  },
  "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
   "title": "Claude and I Found a Dwarf Planet Candidate",
@@ -40,6 +103,13 @@
   "ts": 1795987771.0,
   "desc": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
   "ord": 1
+ },
+ "https://twitter.com/AndrewCurran_/status/2127127873802911864": {
+  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "source": "Hacker News 头版",
+  "ts": 1795982042.0,
+  "desc": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864\nComments URL: https://news.ycombinator.com/item?id=50691466\nPoints: 305\n# Comments: 262",
+  "ord": 3
  },
  "https://huggingface.co/ai-sage/GigaChat4-708B-A41B": {
   "title": "ai-sage/GigaChat4-708B-A41B Text Generation • 710B • Updated 2 days ago • 889 • 152",
@@ -270,14 +340,14 @@
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": {
   "title": "kandinskylab/Kandinsky-ImageSR-2.0 Image-to-Image • 5B • Updated 2 days ago • 582 • 195",
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 23
+  "ord": 20
  },
  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -340,7 +410,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795805864.3298163,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/sand-ai/MAGI-2-preview": {
   "title": "sand-ai/MAGI-2-preview Image-Text-to-Video • Updated Aug 5 • 334",
@@ -893,7 +963,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795669336.482212,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://twitter.com/thsottiaux/status/2125784147889393806": {
   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
@@ -1579,7 +1649,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795542185.6705205,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban": {
   "title": "Tidal will start banning AI-generated music next month",
@@ -1922,7 +1992,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795503606.1137688,
   "desc": "",
-  "ord": 25
+  "ord": 29
  },
  "https://www.qbitai.com/2026/11/512370.html": {
   "title": "Google Cloud 出海峰会报名开启",
@@ -3728,7 +3798,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795302873.1682804,
   "desc": "",
-  "ord": 21
+  "ord": 23
  },
  "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/": {
   "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
@@ -3875,7 +3945,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795234035.606287,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://www.leiphone.com/category/industrynews/cjpukqhxIgaEYhyQ.html": {
   "title": "享界V8上市即开启全国大规模交付，以为家而生的100个设计锁定爆款",
@@ -4128,75 +4198,5 @@
   "ts": 1795170420.0,
   "desc": "11月19日至21日，第十一届世界智能制造博览会（以下简称“智博会”）在南京国际博览中心举办。无锡灵掌机器人科技有限公司（以下简称“灵掌机器人”）携全系列共9款灵巧手产品参展，重点展示了灵巧手在工业制造、太空任务、特种作业、科研与人形机器人等行业领域的落地场景及解决方案。灵掌机器人创始人兼首席执行官张超介绍，灵巧手是具身智能走向真实操作的重要一环，也是连接智能决策与物理执行的关键末端。当前灵巧手行业正进入快速发展期，逐步进入真实应用场景中，市场需求也在持续释放。从工业产线上的重物抓取搬运，到危险环境中的远程防爆作业，再到太空航天器维修，灵巧手的市场应用空间广阔。在张超看来，机器人发展的重要价值",
   "ord": 2
- },
- "https://www.leiphone.com/category/weiwu/ptAnAiMGqEOX65EI.html": {
-  "title": "解读丨智能戒指红海之外，Elah Ring 正在深入美国腹地",
-  "source": "雷峰网",
-  "ts": 1795169340.0,
-  "desc": "斯坦福毕业生做的 Elah Ring，要当美国百姓的“Personal Faith Agent”。作者丨陈玘凡编辑丨吴优斯坦福周边没有密集的商圈与高楼，和车程半小时的旧金山城区氛围差别明显。校园占地 8180 英亩，大片山丘林地，建筑低矮，很容易让人产生孤独感。2014 年，Everblessed 创始人温立来到这里，攻读流体力学与水文硕士。初来乍到，每周最轻松愉快的时候，就是周六晚的信仰家庭聚会。每个人做几个菜，大家一起读经，唱诗，祷告，聊最近生活中的喜怒哀乐，和背后神的指引。这是当时温立每周能吃到最丰盛的晚餐。那时候，他没有想到，求学之外的这样一段独特经历，会在十年后深刻地影响他的人生选择",
-  "ord": 3
- },
- "https://architectlabs.com/blog/frostbite": {
-  "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-  "source": "Hacker News 头版",
-  "ts": 1795168901.0,
-  "desc": "Article URL: https://architectlabs.com/blog/frostbite\nComments URL: https://news.ycombinator.com/item?id=50572503\nPoints: 102\n# Comments: 74",
-  "ord": 0
- },
- "https://openai.com/index/combatting-adversarial-distillation": {
-  "title": "Combatting adversarial distillation",
-  "source": "OpenAI News",
-  "ts": 1795168800.0,
-  "desc": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/11/511679.html": {
-  "title": "给万卡国产芯装个“超级外挂”！清华团队要造最强国产Token工厂",
-  "source": "量子位",
-  "ts": 1795165155.0,
-  "desc": "联合华为昇腾，五年冲刺十万卡",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/Tjsd07j74heQpJKc.html": {
-  "title": "享界V8正式上市售价31.98万元起，鸿蒙智行首款纯电MPV瞄准高端家用",
-  "source": "雷峰网",
-  "ts": 1795164060.0,
-  "desc": "11月20日，在“鸿蒙智行享界V8及星芒品牌发布会”现场，鸿蒙智行首款“家庭智慧旗舰MPV”享界V8正式上市，售价31.98-42.98万元，下定享界V8，享至高93000元购车权益，首批交付已于上市当日开启。作为鸿蒙智行切入家用MPV市场的首款产品，享界V8围绕家庭出行真实场景带来为家而生的100个设计，并以“8系价格、9系配置”重新定义家用标准，成为今年下半年家用车市场的强势黑马。目前，享界V8新车已在全国147城399店同步到店，消费者可就近体验实车或预约试驾。对一台家用MPV而言，内部空间是需求的第一入口。享界V8车身尺寸为5335mm×2005mm×1805mm，轴距长达3250mm",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/PyCDSvzY37FZLkZA.html": {
-  "title": "速卖通双11中国商家狂揽全球订单：品牌成交大涨近50%，美巴创历史新高",
-  "source": "雷峰网",
-  "ts": 1795163940.0,
-  "desc": "为了一场从中国走向世界的购物节，美国达人专门请了一天假。 “双11已经成为我们最重要的日子之一。”美国YouTube达人PETER ARVIDSON表示，速卖通是其主要合作平台，“几乎所有同行都在报道双11，我专门请了一天假来盯着。” 达人忙着盯大促，中国商家忙着补库存，能源商家在美国站挂出“SOLD OUT”的大字报、跑步机品牌Ramypoket、手工模具品牌GBhouse纷纷后悔没有多备点货……11月19日，速卖通海外双11收官，从欧盟到美洲，再到正处极夜的北极圈，都有中国商家的好消息：美国单日成交创去年关税风波以来新高，巴西单日访客数、买家数创建站以来新高；品牌生意持续爆发，双11全周期",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/RBVQITzBAqkoQGzE.html": {
-  "title": "速卖通双11收官：品牌成交大涨近50%，美国、巴西、小众潜力市场均创新高",
-  "source": "雷峰网",
-  "ts": 1795163820.0,
-  "desc": "11月19日，海外双11收官。速卖通美国市场单日成交刷新去年关税风波以来纪录，巴西市场单日访客数创建站以来新高；品牌生意持续爆发，双11全周期大涨近50%，欧盟市场逆势大涨超三成。在关税与跨境履约成本变化之下，速卖通以品牌化建立消费者认知、以本地化提升交付确定性，率先跑出低价小包裹之外的新增长路径。平台还借助AI运营托管拓展增长边界，帮商家在北极圈、佛得角、挪威等冷门市场自动出单，刷新历年增速。品牌化、本地化叠加AI能力，速卖通正加速从“卖货渠道”向“品牌出海全新主场”跃迁。",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/eimD3gxofdJcSrVY.html": {
-  "title": "Lazada双11：品牌商城贡献近八成成交，天猫一键轻出海增长超200%",
-  "source": "雷峰网",
-  "ts": 1795163760.0,
-  "desc": "东南亚年终购物旺季由双十一率先点燃。今年双十一，LazMall品牌商城贡献了区域总成交额的近八成，其成交额达到日常水平的7倍。Lazada“一键轻出海”业务成交额同比增长超200%，订单量达到平日近4倍。品牌消费持续升温，跨境生意节节攀升，中国商家正借势Lazada，抢先收获年终消费旺季的首波红利。 大促期间，东南亚六大市场平均每单消费金额均实现同比增长，区域整体增幅超过30%。市场研究机构Cube Asia发布的《2026年东南亚电商精明消费者报告》显示，超过半数的精明消费者更倾向于在品牌商城购物。价格之外，商品品质、正品保障和购物体验，正成为影响消费者购买决策的重要因素。 消费需求的变化，",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/eqi19Azefys58IT4.html": {
-  "title": "CoCreate伦敦峰会揭开跨境B2B电商新机遇：阿里国际站欧洲订单三年增长70%",
-  "source": "雷峰网",
-  "ts": 1795163700.0,
-  "desc": "11月19日，阿里国际站CoCreate峰会在英国伦敦举行，超过5000名欧洲中小企业主风雨无阻地奔赴这场AI跨境采购盛会。如此热情的背后，是跨境B2B电商正在迎来新的增长机遇。 阿里国际站欧美买家业务副总裁郭威廷在现场透露了几个关键数字：三年来，阿里国际站欧洲订单、买家双双累计增长70%。 （图：阿里国际站欧美买家业务副总裁郭威廷） 细分到品类，欧洲市场的增长更是“欧气满满”：创意玩具与礼品年同比GMV增长高达231%、摩托车与踏板车增长高达141%，此外汽车零配件、电子零配件等品类都呈现高速的双位数增长。 为了进一步激发欧洲买家的采购热情，阿里国际站此次专门推出了“欧洲中小企业创业包”，旗",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/11/511610.html": {
-  "title": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
-  "source": "量子位",
-  "ts": 1795161898.0,
-  "desc": "国产算力的成熟，把具身竞争维度从「芯片有多强」，拉入了一个比拼训练效率、数据规模、部署成本和场景落地速度的多维战场。",
-  "ord": 1
  }
 }

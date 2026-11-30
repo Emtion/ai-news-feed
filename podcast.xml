@@ -8,6 +8,43 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>11月30日速递：范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与M</title>
+    <description>今日要点：范式智能开源Phai-A1/Phai-M1：权重上线Hugg；别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝；2026-11-30 AI 日报 · Claude 可识别匿；Researchers make AI text gener；From smart contact lenses to s
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 11 月 30 日，我是老张，咱们先聊最劲爆的一条。
+女：等等，今天最劲爆的不是黄仁勋要去国会吗？我刷到好几条了。
+男：那个也重要，但今天真正让学术圈炸锅的，是 Claude 被曝能识别匿名审稿人。
+女：这个我得追问一下，匿名审稿不是双盲的吗，它凭什么认出来？
+男：研究说只靠审稿文本的写作风格和引用习惯，就能认出超过一半的匿名审稿人。
+女：也就是说，学术匿名这层窗户纸，可能已经被大模型捅破了。
+男：对，而且同一天还有更吓人的，近二十亿条登录凭证泄露，牵扯到 OpenAI 和 ChatGPT 账户。
+女：这条我一句话总结，AI 越强，身份和隐私的漏洞就越值钱。
+男：接着聊黄仁勋，他本周要去美国国会作证，两院都要去，英伟达的总法律顾问也一起挨问。
+女：芯片巨头被叫去国会，这背后肯定不只是听汇报，是在给 AI 算力定规矩。
+男：没错，同一天还有密码学圈的大新闻，有计算机科学家说 AI 实验室可能已经突破理论密码分析。
+女：这个如果坐实，影响的可就不只是 AI 行业，是整个互联网的安全底座。
+男：说完安全，说产品。范式智能，也就是以前的第四范式，把首批自研基础模型 Phai-A1 和 Phai-M1 开源了。
+女：权重直接上 Hugging Face 和 ModelScope，这个动作挺实在的。
+男：对，国内基础模型开源又多一个玩家，开发者能直接拿来用。
+女：腾讯那边也没闲着，混元发布了 Hy3D 3.6，做 3D 大模型的。
+男：还有一条技术向的，有研究把 AI 文本生成速度提升到最多七点五倍，而且输出结果不变。
+女：不改输出只提速，这种优化对推理成本是实打实的利好。
+男：再讲个有意思的，o1 之父劝优秀学生抓紧辍学，说等毕业再来搞 AI 就晚了。
+女：这话听着刺耳，但反映的是 AI 人才争夺已经卷到校园里了。
+男：行业冷暖也有对比，SK 海力士员工人均全年奖金可能接近四百万人民币。
+女：另一边张朝阳说有点庆幸搜狐没做大模型，这钱是烧不完的。
+男：还有几条一句话带过：百度十二月十日审议首次现金股息，品胜召回近一点二万个充电宝。
+女：英伟达据称又砍了四季度游戏 GPU 供应两三成，印度那个 Rocket 也要关门了。
+男：最后一条挺浪漫，有人和 Claude 一起找到了一个矮行星候选体。
+女：所以今天的主线很清楚，AI 一边在突破能力边界，一边在逼着所有人重写安全规则。
+女：能力越猛，治理越急，这就是今天 AI 行业最真实的节奏，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261130</guid>
+    <pubDate>Mon, 30 Nov 2026 12:25:29 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261130.mp3" length="1253151" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>11月29日速递：2026-11-29 AI 日报 · 国产算力迎来千亿模型全套开源验证，前沿AI</title>
     <description>今日要点：2026-11-29 AI 日报 · 国产算力迎来千亿模型全；Anthropic denies that Claude i；Samsung is testing a feature t；Show HN: Pippin – Message your；200亿美元…史上最贵AI自媒体
 
