@@ -8,6 +8,45 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月1日速递：Build with Copilot</title>
+    <description>今日要点：Build with Copilot；Valve cancels indie game showc；November 2026 releases, in dep；智能适配 风随人异——2026年AI空调行业消费者认知研究报；Show HN: A GUI for polishing t
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 1 日，咱们来聊聊今天最值得关注的几件事。
+女：今天信息量不小，我扫了一眼，感觉有几条背后其实串着同一根线。
+男：先说最戏剧性的一条，Anthropic 突然宣布推迟下一代模型预训练，至少六周。
+女：六周不算长，但对这种级别的公司来说，临时踩刹车肯定不是小事。
+男：巧的是同一天 OpenAI 也出来喊话，说该给超级智能设能力上限了。
+女：两家竞争对手同一天往同一个方向表态，这就不像巧合，更像行业集体在找刹车片。
+男：还有个插曲，Anthropic 一位工程师周末发了个神秘链接，搞得大家以为格密码被攻破了。
+女：结果公司出来澄清，说没影响 RSA 和主流加密货币，虚惊一场但挺有传播性。
+男：接着看硬件和算力这边，亚马逊推出 AI 办公套件，还计划 2027 年底直销自研芯片 Trainium。
+女：这是明摆着要在办公软件和芯片两条线上同时跟人掰手腕。
+男：对，而且它这次主打的是 AI 智能体，能直接改文档、表格、演示稿，还能留评论。
+女：从聊天框走到真干活，这一步跨过去，办公软件的竞争逻辑就变了。
+男：国内这边小米开源了 Xiaomi-Lens-0，腾讯发了 Chatterfly，阶跃则推出旗舰 Step 5。
+女：阶跃那个宣传挺抓眼球，说五块钱就能直出饥饿游戏风格的宣传片。
+男：重点其实是它强调用更少的 token 换更强的智能，成本账算得很细。
+女：说到成本，Hetzner 上线了推理 API，在开发者圈子里热度很高。
+男：这说明推理算力的供给正在变便宜、变分散，不再只是几家巨头的游戏。
+女：再看应用层，Valve 把 2027 年 2 月的 Steam Next Fest 直接取消了。
+男：官方理由是游戏和相关内容数量暴涨，说白了就是 AI 生成的内容太多，审核和排期扛不住。
+女：这条挺有象征意义，AI 内容洪水第一次逼得一个大平台改规则。
+男：还有一条容易被忽略，前地平线和爱芯智元的高管龚惠民创业做物理 AI，公司叫观界启策。
+女：他没去挤家庭陪伴和工厂搬运，而是盯上了检验检测里的样品前处理。
+男：过滤、消解、稀释、定容，这些活重复琐碎还容易出错，确实是自动化的刚需场景。
+女：这种不显眼但刚需的切口，往往比追风口更扎实。
+男：最后快速带过几条，印度领投 Soket 两千七百万美元融资，目标是2027年做万亿参数模型。
+女：谷歌在搜索历史里加了退出 AI 训练的开关，Hugging Face 发了开源生态秋季报告。
+男：还有 Blade Runner 2099 的幕后故事挺有意思，剧组特意强调没用 AI。
+女：好，今天就到这儿，一句话总结，AI 行业一边在模型和算力上猛踩油门，一边在安全、内容和成本上开始认真找刹车。
+男：下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261201</guid>
+    <pubDate>Tue, 01 Dec 2026 20:00:32 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261201.mp3" length="1359321" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>11月30日速递：范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与M</title>
     <description>今日要点：范式智能开源Phai-A1/Phai-M1：权重上线Hugg；别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝；2026-11-30 AI 日报 · Claude 可识别匿；Researchers make AI text gener；From smart contact lenses to s
 

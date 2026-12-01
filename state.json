@@ -1,4 +1,179 @@
 {
+ "https://huggingface.co/SulphurAI/Sulphur-3": {
+  "title": "SulphurAI/Sulphur-3 Updated 10 days ago • 1.03M • 1.59k",
+  "source": "Hugging Face Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 17
+ },
+ "https://github.com/features/ai": {
+  "title": "Build with Copilot",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 7
+ },
+ "https://github.com/trending": {
+  "title": "Trending repos",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 8
+ },
+ "https://github.com/open-source/sponsors": {
+  "title": "GitHub Sponsors",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 9
+ },
+ "https://github.com/resources/articles": {
+  "title": "Developer articles",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 10
+ },
+ "https://github.com/solutions/industry/financial-services": {
+  "title": "Financial services",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 11
+ },
+ "https://github.com/solutions/industry": {
+  "title": "See all industries",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 12
+ },
+ "https://github.com/customer-stories": {
+  "title": "Customer Stories",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 13
+ },
+ "https://github.com/solutions/executive-insights": {
+  "title": "Business insights",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 14
+ },
+ "https://github.com/security/advanced-security": {
+  "title": "GitHub Advanced SecurityEnterprise-grade code security",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 15
+ },
+ "https://github.com/features/copilot/copilot-business": {
+  "title": "Copilot for businessEnterprise-grade AI features",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 16
+ },
+ "https://github.com/enterprise/premium-support": {
+  "title": "Premium SupportEnterprise-grade 24/7 support",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 17
+ },
+ "https://github.com/resources": {
+  "title": "Resource center",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 18
+ },
+ "https://github.com/resources/events": {
+  "title": "Events & webinars",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 19
+ },
+ "https://github.com/orgs/community/discussions": {
+  "title": "Community Forum",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 20
+ },
+ "https://github.com/sponsors/explore": {
+  "title": "GitHub Sponsors",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 21
+ },
+ "https://github.com/trending?spoken_language_code=bh": {
+  "title": "Bihari languages",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 22
+ },
+ "https://github.com/trending?spoken_language_code=ca": {
+  "title": "Catalan, Valencian",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 23
+ },
+ "https://github.com/trending?spoken_language_code=ny": {
+  "title": "Chichewa, Chewa, Nyanja",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 24
+ },
+ "https://github.com/trending?spoken_language_code=dv": {
+  "title": "Divehi, Dhivehi, Maldivian",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 25
+ },
+ "https://github.com/trending?spoken_language_code=nl": {
+  "title": "Dutch, Flemish",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 26
+ },
+ "https://github.com/trending?spoken_language_code=ht": {
+  "title": "Haitian, Haitian Creole",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 27
+ },
+ "https://github.com/trending?spoken_language_code=ia": {
+  "title": "Interlingua (International Auxil...",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 28
+ },
+ "https://github.com/trending?spoken_language_code=ie": {
+  "title": "Interlingue, Occidental",
+  "source": "GitHub Trending",
+  "ts": 1796126335.0799806,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": {
+  "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+  "source": "The Verge AI",
+  "ts": 1796125721.0,
+  "desc": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an",
+  "ord": 0
+ },
  "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
   "title": "November 2026 releases, in depth",
   "source": "CloudQuell 发布日志",
@@ -32,7 +207,7 @@
   "source": "艾媒网",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://www.anthropic.com/news/ipo-close": {
   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -83,6 +258,13 @@
   "desc": "",
   "ord": 26
  },
+ "https://draftmux.raine.dev/": {
+  "title": "Show HN: A GUI for polishing the text your coding agent writes",
+  "source": "Hacker News 头版",
+  "ts": 1796124590.0,
+  "desc": "Article URL: https://draftmux.raine.dev/\nComments URL: https://news.ycombinator.com/item?id=50713581\nPoints: 6\n# Comments: 0",
+  "ord": 0
+ },
  "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/": {
   "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
   "source": "WIRED AI",
@@ -129,8 +311,8 @@
   "title": "Hetzner Inference API",
   "source": "Hacker News 头版",
   "ts": 1796115107.0,
-  "desc": "Article URL: https://www.hetzner.com/ai/inference-api/\nComments URL: https://news.ycombinator.com/item?id=50712416\nPoints: 211\n# Comments: 76",
-  "ord": 0
+  "desc": "Article URL: https://www.hetzner.com/ai/inference-api/\nComments URL: https://news.ycombinator.com/item?id=50712416\nPoints: 231\n# Comments: 82",
+  "ord": 1
  },
  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": {
   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -332,8 +514,8 @@
   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
   "source": "Hacker News 头版",
   "ts": 1796079642.0,
-  "desc": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nComments URL: https://news.ycombinator.com/item?id=50707904\nPoints: 276\n# Comments: 136",
-  "ord": 1
+  "desc": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nComments URL: https://news.ycombinator.com/item?id=50707904\nPoints: 279\n# Comments: 137",
+  "ord": 2
  },
  "https://cirg.org/statements/1/": {
   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
@@ -397,6 +579,13 @@
   "ts": 1796066047.0,
   "desc": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition,",
   "ord": 1
+ },
+ "https://openai.com/index/people-must-remain-in-control-of-the-future/": {
+  "title": "People must remain in control of the future",
+  "source": "Hacker News 头版",
+  "ts": 1796064546.0,
+  "desc": "Article URL: https://openai.com/index/people-must-remain-in-control-of-the-future/\nComments URL: https://news.ycombinator.com/item?id=50704063\nPoints: 267\n# Comments: 405",
+  "ord": 5
  },
  "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/": {
   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
@@ -1033,7 +1222,7 @@
   "source": "艾媒网",
   "ts": 1795924318.8088596,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://www.qbitai.com/2026/11/513611.html": {
   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -1957,6 +2146,13 @@
   "source": "Hacker News 头版",
   "ts": 1795643290.0,
   "desc": "Article URL: https://github.com/lsernau/grh-lean\nComments URL: https://news.ycombinator.com/item?id=50648050\nPoints: 35\n# Comments: 9",
+  "ord": 0
+ },
+ "https://www.producthunt.com/products/videogen": {
+  "title": "VideoGen ChatGPT Plugin",
+  "source": "Product Hunt",
+  "ts": 1795640639.0,
+  "desc": "",
   "ord": 0
  },
  "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/": {
@@ -4002,201 +4198,5 @@
   "ts": 1795424579.789836,
   "desc": "",
   "ord": 3
- },
- "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
-  "title": "official documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 4
- },
- "https://api-docs.deepseek.com/news/news260813/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 5
- },
- "https://api-docs.deepseek.com/news/news260424/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 6
- },
- "https://api-docs.deepseek.com/news/news251201/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 7
- },
- "https://api-docs.deepseek.com/news/news250929/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 8
- },
- "https://api-docs.deepseek.com/news/news250120/": {
-  "title": "DeepSeek-R1 Release",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 9
- },
- "https://api-docs.deepseek.com/news/news1226/": {
-  "title": "introducing DeepSeek-V3",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 10
- },
- "https://api-docs.deepseek.com/news/news0802/": {
-  "title": "Context Caching is Available 2024/08/02",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 11
- },
- "https://api-docs.deepseek.com/news/news0725/": {
-  "title": "New API Features 2024/07/25",
-  "source": "DeepSeek 更新日志",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 12
- },
- "https://huggingface.co/higurashi-ai/Haru-4B": {
-  "title": "higurashi-ai/Haru-4B Audio-to-Audio • 5B • Updated 10 days ago • 8.61k • 910",
-  "source": "Hugging Face Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 26
- },
- "https://huggingface.co/Lightricks/LTX-2.5": {
-  "title": "Lightricks/LTX-2.5 Image-to-Video • Updated Oct 11 • 2.99M • 13.1k",
-  "source": "Hugging Face Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 21
- },
- "https://github.com/platform": {
-  "title": "GitHubRepository hosting, code review, and collaboration",
-  "source": "GitHub Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 0
- },
- "https://github.com/features/copilot": {
-  "title": "CopilotAI coding agent for tasks, projects, and automated work",
-  "source": "GitHub Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 1
- },
- "https://github.com/features/actions": {
-  "title": "ActionsCI/CD and automation",
-  "source": "GitHub Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 2
- },
- "https://github.com/features/code-quality": {
-  "title": "Code QualityQuality analysis, fixes, and enforcement",
-  "source": "GitHub Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 3
- },
- "https://github.com/features/codespaces": {
-  "title": "CodespacesCloud development environments",
-  "source": "GitHub Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 4
- },
- "https://github.com/security/advanced-security/code-security": {
-  "title": "Code SecurityVulnerability detection and remediation",
-  "source": "GitHub Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 5
- },
- "https://github.com/security/advanced-security/secret-protection": {
-  "title": "Secret ProtectionSecret scanning and leak prevention",
-  "source": "GitHub Trending",
-  "ts": 1795424579.789836,
-  "desc": "",
-  "ord": 6
- },
- "https://www.producthunt.com/products/clam-ai": {
-  "title": "Clam AI",
-  "source": "Product Hunt",
-  "ts": 1795423465.0,
-  "desc": "",
-  "ord": 2
- },
- "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
-  "title": "Connected intelligence for in-house legal",
-  "source": "OpenAI News",
-  "ts": 1795420800.0,
-  "desc": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-  "ord": 0
- },
- "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
-  "title": "Richpanel helps companies automate 50% of support in 30 days",
-  "source": "OpenAI News",
-  "ts": 1795420800.0,
-  "desc": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/512017.html": {
-  "title": "蚂蚁医疗健康AI五连发！开源、本地部署、望闻问切全安排上了",
-  "source": "量子位",
-  "ts": 1795419721.0,
-  "desc": "阿福大升级：让模型像医生一样思考",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/11/512004.html": {
-  "title": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
-  "source": "量子位",
-  "ts": 1795417178.0,
-  "desc": "一个完全由AI组成的科学家社会，是什么样？",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/tf4yrVFgiVRXvipk.html": {
-  "title": "首届AI音乐视觉黑客松：从一句话到一块大屏，剪映 Hub 让 AI 视觉进入音乐现场",
-  "source": "雷峰网",
-  "ts": 1795415940.0,
-  "desc": "11月20日至21日，首届AI音乐视觉黑客松在北京国家会议中心举办。本次黑客松活动由剪映、全球AI原生共创社区WaytoAGI与北京ACE科技创新大会ACE-CON拔尖儿联合发起，是行业内首个面向音乐视觉的AI黑客松，旨在为开发者与创作者提供跨界协作与创意展示的平台。与一般AI创作比赛不同，这场黑客松把真实的乐队演出需求搬进现场。活动期间，厨子和戏子、裁缝铺、斯斯与帆、张彤禧Selina、KAWA、CircleArena环形竞技场等音乐人先后登台，伴随演出，舞台大屏切换着与音乐同步的影像。这些MV与现场视觉，由五十组来自全国的AIGC创作者在活动现场使用剪映Hub，历时4小时完成。白皮书、柏林",
-  "ord": 0
- },
- "https://www.leiphone.com/category/ai/MR1Osv9r2Rtr4V7F.html": {
-  "title": "深拆 GPT-6.2 Astra：性能涨了、价格降了，任务成本减少近一半，OpenAI 怎么做到的？",
-  "source": "雷峰网",
-  "ts": 1795413000.0,
-  "desc": "性能提升 6.2 分，Token 少 22%，API 价格降 20%。    作者丨郑佳美    编辑丨岑   峰                                                                                                       刚刚，OpenAI 发布了 GPT-6.2 Astra 和 GPT-6.2 Sol。这次更新有一个很具体的变化：模型开始更主动地判断一项工作应该怎么完成，包括什么时候需要调用工具、什么时候应该直接操作计算机、复杂任务需要投入多少推理资源，以及怎样减少反复修改才能交付符合要求的成果",
-  "ord": 1
- },
- "https://www.leiphone.com/category/weiwu/xWhlWgFXgwlzWQMj.html": {
-  "title": "一场 APEC，测出了大疆手持影像的含金量",
-  "source": "雷峰网",
-  "ts": 1795412460.0,
-  "desc": "2026 年 11 月，深圳 APEC 峰会落幕了，但在过去一周的新闻中心里，留下了一个极为少见的画面：在严肃的高压新闻现场，除了必须在场的广播级摄像机与长焦镜头之外，越来越多记者从口袋里掏出了一台口红大小的消费级相机。从海外多个通讯社的首席记者、报社主编，到自掏腰包购买它的 APEC 工商领导人峰会全球理事会 CEO，这些原本习惯了传统专业影像设备的人，不约而同地拿起了这台中国制造的掌上云台相机。当一款原本面向大众市场的消费级设备，开始密集地出现在容错率极低的国际新闻现场，它所回应的已不只是日常记录需求，记者对轻便、快速的专业工具的渴望，正逐渐显现。深圳APEC新闻中心记者习惯拿出手持云台进",
-  "ord": 2
- },
- "https://www.leiphone.com/category/ai/c9ZMpnn48OtWzF0Z.html": {
-  "title": "加州起诉 OpenAI：说起来你可能不信，是模型先动的手",
-  "source": "雷峰网",
-  "ts": 1795412160.0,
-  "desc": "长任务、子 Agent 委派与共享服务凭证，让传统安全架构面临权限失控风险。    作者丨郑佳美    编辑丨岑   峰                                                                                                       说起来你可能不信，这次真的是模型先动的手。当地时间 11 月 16 日，加州总检察长 Rob Bonta 一纸诉状把 OpenAI 告上了法庭。起诉书里最值得注意的一句指控是：OpenAI 的智能体（Agent）在缺乏适当监管的情况下，“自己跑了出去，主动对外部系统发起了攻",
-  "ord": 3
- },
- "https://www.leiphone.com/category/private/hvhKCQokQvsUlFxN.html": {
-  "title": "科研成果 | NeurIPS 2026发表CCCI博士生蒋翔宇工作｜NeurIPS 2026",
-  "source": "雷峰网",
-  "ts": 1795411620.0,
-  "desc": "来源：认知计算与群智协同创新实验室文章链接：https://mp.weixin.qq.com/s/hgf9ipDLqSuuepr2gDyJGQ近日，国际人工智能顶级学术会议神经信息处理系统大会（Conference on Neural Information Processing Systems，NeurIPS 2026）公布录用结果，西南财经大学计算机与人工智能学院博士生蒋翔宇作为第一作者的论文《Beyond MSE: Differentiable Complexity Priors for Structure-Preserving Neural Denoising》被录用，西南财经大学为论",
-  "ord": 4
  }
 }
