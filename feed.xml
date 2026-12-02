@@ -5,27 +5,83 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 02 Dec 2026 10:51:33 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 18:23:23 +0000</lastBuildDate>
+  <item>
+    <title>November 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
+  </item>
+  <item>
+    <title>Click here to view the guide</title>
+    <link>https://api-docs.deepseek.com/guides/build_a_chatbot/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/guides/build_a_chatbot/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
+  </item>
+  <item>
+    <title>Introducing Muse Spark 1.1</title>
+    <link>https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Gemini 4 Live and Gemini 4 Live Translate</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
+    <pubDate>Wed, 02 Dec 2026 17:13:01 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+Comments URL: https://news.ycombinator.com/item?id=50732125
+Points: 34
+# Comments: 1</description>
+  </item>
+  <item>
+    <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+    <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</guid>
+    <pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."</description>
+  </item>
+  <item>
+    <title>Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban</title>
+    <link>https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/</guid>
+    <pubDate>Wed, 02 Dec 2026 16:53:30 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.</description>
+  </item>
+  <item>
+    <title>Instagram bans ‘unlabeled realistic AI content’ from recommendations</title>
+    <link>https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</guid>
+    <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making "unlabeled realistic AI conten</description>
+  </item>
+  <item>
+    <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
+    <link>https://huggingface.co/blog/allenai/molmoweb2</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmoweb2</guid>
+    <pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
   <item>
     <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
     <link>https://www.iimedia.cn/c400/120512.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
     <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>DeepSeek API Docs</title>
-    <link>https://api-docs.deepseek.com/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
-  </item>
-  <item>
-    <title>Amazon-FMR/Ergo Text Generation • 1.1T • Updated about 3 hours ago • 3.04k • • 1.1k</title>
-    <link>https://huggingface.co/Amazon-FMR/Ergo</link>
-    <guid isPermaLink="true">https://huggingface.co/Amazon-FMR/Ergo</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>GitHubRepository hosting, code review, and collaboration</title>
@@ -35,12 +91,12 @@
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会？</title>
-    <link>https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:53:00 +0000</pubDate>
+    <title>75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩</title>
+    <link>https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:23:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>早高峰的地铁上，有人用手机导航，有人回消息，还有人举起手机记录街景。手机早已不只是通讯工具，而是工作、购物、娱乐和社交的随身入口。手机壳也不再只是防刮防摔的“保护套”：它既要合手、耐用，也要能表达审美，甚至满足支架、磁吸等具体使用需求。对在Shopee经营东南亚市场的卖家来说，这个小配件背后连接着多种消费期待：手机使用场景越来越丰富，消费者对配件的要求更加细分；线上购物让商品更容易被发现，也让不同款式之间的比较更加直接。机会仍在，关键是能不能把适配做好，再把产品的价值讲清楚。手机壳从保护手机，变成搭配日常挑手机壳时，消费者考虑的往往不止耐不耐摔。通勤时拿着是否方便，拍照时会不会挡住镜头，追剧时</description>
+    <description> robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。    作者丨齐铖湧    编辑丨岑   峰                                                                                                       半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门</description>
   </item>
   <item>
     <title>刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了</title>
@@ -51,17 +107,6 @@
     <description>万亿参数，2200 Token/s</description>
   </item>
   <item>
-    <title>Code-driven AI illustrations are more useful than images from image models</title>
-    <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</guid>
-    <pubDate>Wed, 02 Dec 2026 01:56:11 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
-Comments URL: https://news.ycombinator.com/item?id=50724017
-Points: 231
-# Comments: 125</description>
-  </item>
-  <item>
     <title>2026-12-02 AI 日报 · 亚马逊开源权重模型Ergo对标中国头部模型，英伟达GTC官宣Nemotron 4并携SpaceX推太空算力</title>
     <link>https://daily.ai225.com/daily/2026-12-02</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-02</guid>
@@ -70,28 +115,12 @@ Points: 231
     <description>2026年12月2日，亚马逊发布开源权重模型Ergo，以编码与智能体能力对标中国头部开源模型，同时要求营收超2000万美元的服务商另签商业协议；英伟达在GTC华盛顿大会官宣Nemotron 4系列，与SpaceX公布计划2027年入轨的Kyber Galaxy太空计算系统，并与AWS、Cerebras推进算力合作。国内方面，阶跃星辰发布旗舰基座模型Step 5，百度开源0.5B激活参数的文心Unlimited SVG。此外，Anthropic公开四篇格密码论文，称未威胁现行加密系统。</description>
   </item>
   <item>
-    <title>The unfolding Jensen Huang scandal: a timeline</title>
-    <link>https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</guid>
-    <pubDate>Tue, 01 Dec 2026 23:45:58 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.</description>
-  </item>
-  <item>
-    <title>Google will allow you to opt out of AI training without losing your search history</title>
-    <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
-    <pubDate>Tue, 01 Dec 2026 22:15:33 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the "Search Services History" o</description>
-  </item>
-  <item>
-    <title>Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race</title>
-    <link>https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/</guid>
-    <pubDate>Tue, 01 Dec 2026 20:42:45 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.</description>
+    <title>Bringing dots to more people in ChatGPT</title>
+    <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+    <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
   </item>
   <item>
     <title>Forget the hyperbole. Here's what Anthropic's encryption paper really means.</title>
@@ -109,28 +138,6 @@ Points: 231
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>OpenAI and AWS expand partnership at re:Invent</title>
-    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-    <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
-    <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
-  </item>
-  <item>
-    <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-    <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
-    <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>November 2026 releases, in depth</title>
-    <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
@@ -138,10 +145,10 @@ Points: 231
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
-    <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
+    <title>Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
+    <link>https://www.anthropic.com/news/ipo-close</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/ipo-close</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>Anthropic Newsroom</source>
   </item>
   <item>
@@ -160,33 +167,81 @@ Points: 231
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>Tencent releases Hy-MT3 — third-generation open-source translation models at 1.8B, 7B, and 30B-A3B</title>
-    <link>https://themodelgap.com/new-ai-models</link>
-    <guid isPermaLink="true">https://themodelgap.com/new-ai-models</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <source>The Model Gap</source>
-    <description>Tencent Hunyuan posted at 2026-11-24T10:12:14Z: "Hy MT3 is here — third-generation open-source translation models." The post says the models are "more accurate, more complete, and better at following user instructions", that "language coverage expanded from 38 to 102", and that they are "optimized f</description>
+    <title>October 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
+    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒一周热评381期 | 当Token走进大众消费：买算力像充话费一样简单；商业秘密｜当399元羽绒</title>
-    <link>https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1088/120606.html?previewKey=C0B7EA3F3712B488016AE77EB576DE42</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
-    <title>official documentation</title>
-    <link>https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
+    <title>Models &amp; Pricing</title>
+    <link>https://api-docs.deepseek.com/quick_start/pricing/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/pricing/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>thinkingmachines/Inkling-2-Mini Image-Text-to-Text • 26B • Updated about 13 hours ago • 265k • • 7.02k</title>
-    <link>https://huggingface.co/thinkingmachines/Inkling-2-Mini</link>
-    <guid isPermaLink="true">https://huggingface.co/thinkingmachines/Inkling-2-Mini</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <title>Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics</title>
+    <link>https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</title>
+    <link>https://www.msn.com/en-us/news/other/ar-AA2ixkub</link>
+    <guid isPermaLink="true">https://www.msn.com/en-us/news/other/ar-AA2ixkub</guid>
+    <pubDate>Wed, 02 Dec 2026 16:23:29 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.msn.com/en-us/news/other/ar-AA2ixkub
+Comments URL: https://news.ycombinator.com/item?id=50731275
+Points: 40
+# Comments: 2</description>
+  </item>
+  <item>
+    <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+    <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</guid>
+    <pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.</description>
+  </item>
+  <item>
+    <title>AI Has So Many Problems. Local AI Might Solve Them All</title>
+    <link>https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/</guid>
+    <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.</description>
+  </item>
+  <item>
+    <title>OpenAI just dropped the cost of Dots by $80 a month</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</guid>
+    <pubDate>Wed, 02 Dec 2026 14:30:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots </description>
+  </item>
+  <item>
+    <title>EVA-Bench Goes Multilingual: What English Scores Don't Tell You</title>
+    <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
+    <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
+    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109241.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
+    <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>CopilotAI coding agent for tasks, projects, and automated work</title>
@@ -196,12 +251,12 @@ Points: 231
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>零跑连续5个月交付破10万辆，为什么还要认真做一台小车？</title>
-    <link>https://www.leiphone.com/category/transportation/yzlMjBtan9KPFoaC.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/yzlMjBtan9KPFoaC.html</guid>
-    <pubDate>Wed, 02 Dec 2026 04:51:00 +0000</pubDate>
+    <title>阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂</title>
+    <link>https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:46:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>孙羽翔原本没打算买一辆两厢车。他每天通勤几十公里，周末还要带孩子出门，家里长辈也劝他，既然换新能源车，不如买一辆大点的。进了零跑门店，他先被一辆Lafa5的宽体造型和无框车门吸引，试驾后又拿它和其他车型反复比较。真正改变家人看法的是一次送机：一家老小四个大人、一个孩子，连同几个大行李箱，一起装进了这台看上去并不大的车。11月27日，广州车展，零跑把Lafa5上市一周年和新款发布办成了一场生日派对。孙羽翔和另一位车主恩恩参加了会后的沟通会。两人都开过MINI，孙羽翔还在买车前刷到过恩恩拍的用车视频。零跑COO徐军也在现场说起MINI，他希望有一天，大家聊到MINI Cooper、smart和甲壳</description>
+    <description>2026 年的 AI 视频赛道，热得发烫。而在这场混战的牌桌上，排名靠前的几家：快手可灵、字节 Seedance、阿里 HappyHorse，如果把操盘手的履历扒开，会发现一个颇有意思的巧合：他们都出自同一个地方 —— 阿里。盖坤，可灵 AI 公司董事兼 CEO，原快手高级副总裁，阿里妈妈 P10 出身；周畅，字节 Seed 多模态方向核心负责人，原阿里达摩院通义千问技术负责人；张迪，阿里集团VP，HappyHorse 视频生成项目负责人，原阿里妈妈技术专家。有人说，从杭州走出的多模态“一门三杰”，如今分赴三家大厂，各自手握重兵，把一场关于多模态未来的技术竞速，打成了阿里旧将之间的同门对决。也</description>
   </item>
   <item>
     <title>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</title>
@@ -212,17 +267,6 @@ Points: 231
     <description>OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地</description>
   </item>
   <item>
-    <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</guid>
-    <pubDate>Tue, 01 Dec 2026 17:06:27 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
-Comments URL: https://news.ycombinator.com/item?id=50717614
-Points: 253
-# Comments: 71</description>
-  </item>
-  <item>
     <title>2026-12-01 AI 日报 · Anthropic 主动推迟下一代模型训练，OpenAI 同日呼吁为超级智能设限</title>
     <link>https://daily.ai225.com/daily/2026-12-01</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-01</guid>
@@ -231,28 +275,12 @@ Points: 253
     <description>Anthropic 推迟下一代模型预训练至少六周，OpenAI 同日呼吁为超级智能设能力上限；Claude 据称得出的格密码结果，研究者称不影响 RSA 与主流加密货币。苹果与 OpenAI 互诉升级，中国扩大机器人出口管制，亚马逊推出 AI 办公套件并计划 2027 年底直销 Trainium。国内小米开源 Xiaomi-Lens-0，腾讯发布 Chatterfly。研究端有 Microsoft Research 的遗忘压力测试及 TRACE、TRIDENT 两篇智能体论文。</description>
   </item>
   <item>
-    <title>You can now use Claude by talking to your Apple Watch</title>
-    <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</guid>
-    <pubDate>Tue, 01 Dec 2026 23:25:16 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.</description>
-  </item>
-  <item>
-    <title>Anthropic seemed poised to end privacy — then its research dropped</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</guid>
-    <pubDate>Tue, 01 Dec 2026 21:07:43 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platfor</description>
-  </item>
-  <item>
-    <title>Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date</title>
-    <link>https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/</guid>
-    <pubDate>Tue, 01 Dec 2026 17:35:16 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.</description>
+    <title>OpenAI and AWS expand partnership at re:Invent</title>
+    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+    <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+    <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
   </item>
   <item>
     <title>Amazon takes another shot at productivity software, this time with AI agents</title>
@@ -271,28 +299,6 @@ Points: 253
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
   </item>
   <item>
-    <title>Netomi unlocks the agentic web for the enterprise</title>
-    <link>https://openai.com/business/customer-stories/netomi-2026</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/netomi-2026</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</description>
-  </item>
-  <item>
-    <title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
-    <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
-    <pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>October 2026 releases, in depth</title>
-    <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
-    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
     <title>Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026</title>
     <link>https://artificialanalysis.ai/articles/artificial-analysis-safety-index</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-safety-index</guid>
@@ -300,10 +306,10 @@ Points: 253
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.</title>
-    <link>https://www.anthropic.com/news/public-benefit-fund</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/public-benefit-fund</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
+    <title>Anthropic prices initial public offering</title>
+    <link>https://www.anthropic.com/news/anthropic-prices-initial-public-offering</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-prices-initial-public-offering</guid>
+    <pubDate>Fri, 27 Nov 2026 05:13:27 +0000</pubDate>
     <source>Anthropic Newsroom</source>
   </item>
   <item>
@@ -322,25 +328,81 @@ Points: 253
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
-    <link>https://www.iimedia.cn/c1061/109241.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
-    <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>September 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
+    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news260813/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260813/</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
+    <link>https://api-docs.deepseek.com/news/news260910/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260910/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>baidu/Unlimited-SVG Image-Text-to-Text • 3B • Updated about 2 hours ago • 206 • 401</title>
-    <link>https://huggingface.co/baidu/Unlimited-SVG</link>
-    <guid isPermaLink="true">https://huggingface.co/baidu/Unlimited-SVG</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <title>How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects</title>
+    <link>https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Finding faster quantum algorithms with agents and formal verification</title>
+    <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
+    <pubDate>Wed, 02 Dec 2026 16:20:23 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+Comments URL: https://news.ycombinator.com/item?id=50731215
+Points: 36
+# Comments: 4</description>
+  </item>
+  <item>
+    <title>Instagram cracks down on undisclosed realistic AI-generated content</title>
+    <link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</guid>
+    <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.</description>
+  </item>
+  <item>
+    <title>Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race</title>
+    <link>https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/</guid>
+    <pubDate>Tue, 01 Dec 2026 20:42:45 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.</description>
+  </item>
+  <item>
+    <title>Google makes it easier to find your favorite websites in Search, Discover, and AI Mode</title>
+    <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</guid>
+    <pubDate>Wed, 02 Dec 2026 12:27:57 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified "Favorites" feature, which allows you to see more content from your go-to websites across Top Stories, D</description>
+  </item>
+  <item>
+    <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+    <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
+    <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
+    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
+    <link>https://www.iimedia.cn/c400/120840.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
+    <pubDate>Sun, 29 Nov 2026 03:51:58 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>ActionsCI/CD and automation</title>
@@ -350,12 +412,12 @@ Points: 253
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
-    <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</guid>
-    <pubDate>Wed, 02 Dec 2026 04:23:00 +0000</pubDate>
+    <title>Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈</title>
+    <link>https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:44:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>11月27日，蔚来、乐道和萤火虫首次同台亮相广州车展。发布会后的沟通会上，李斌给出了一个比同台展出更具体的计划：蔚来希望在2027年部署接近200家三品牌共店，重点覆盖三四线城市。目前已经试点几十家，部分由原保时捷、宝马、奔驰、奥迪门店与蔚来合作改造。这项计划提出之际，蔚来的产品结构已经发生变化。按李斌在沟通会上的说法，全新ES8自2025年9月21日开启交付以来，一年多交付了17万辆。乐道在两年多时间里累计交付超过20万辆，萤火虫也把月交付从上市初期的两千多辆拉到了七八千辆。2026年前10个月，蔚来公司交付334,547辆，同比增长38.5%。其中广东交付47,618辆，同比增长62%。对</description>
+    <description>2025 年 2 月，沈俊潇飞抵旧金山。下了飞机就开始见投资人，短短两周，他拿到多家一线美元基金的意向，最终却出人意料地婉拒了大基金，选了专注种子轮的机构，迅速敲定 800 万美元融资，正式成立了 Memories.ai。这种反常与果断，几乎贯穿了他近几年的每一次关键抉择。2022 年初，经剑桥导师——欧洲 HCI+AR 交互领军者 Per Ola Kristensson 引荐，尚未毕业但已提前修完课程和论文的沈俊潇，一边挂着 PhD、一边全职加入 Meta Reality Labs Research 做 AR/VR 视觉算法。平台、待遇、项目都不缺，但他进 Meta 第一天便打定了“离职创业</description>
   </item>
   <item>
     <title>倒计时7天！一年一度的AI年度大戏，不要错过！</title>
@@ -366,17 +428,6 @@ Points: 253
     <description>12月9日，锁定MEET2027智能未来大会</description>
   </item>
   <item>
-    <title>Show HN: A GUI for polishing the text your coding agent writes</title>
-    <link>https://draftmux.raine.dev/</link>
-    <guid isPermaLink="true">https://draftmux.raine.dev/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:29:50 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://draftmux.raine.dev/
-Comments URL: https://news.ycombinator.com/item?id=50713581
-Points: 6
-# Comments: 0</description>
-  </item>
-  <item>
     <title>2026-11-30 AI 日报 · Claude 可识别匿名审稿人，黄仁勋将赴国会作证，腾讯混元发布 3D 大模型</title>
     <link>https://daily.ai225.com/daily/2026-11-30</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-30</guid>
@@ -385,28 +436,12 @@ Points: 6
     <description>今日 AI 安全与治理议题突出：研究称 Claude 仅凭审稿文本可识别超半数匿名审稿人；360 与北大论文揭示红队评测“刷分”现象；近 20 亿条登录凭证泄露，涉及 OpenAI 与 ChatGPT 账户。国际方面，黄仁勋本周赴美国国会作证；密码学审查组筹备发布声明，计算机科学家称 AI 实验室或已突破理论密码分析。产品侧，腾讯混元发布 Hy3D 3.6，Datadog 新增智能体在线实验能力；腾讯披露 WorkBuddy 年化毛收入超 5 亿美元，B 站 AI 知识内容消费时长增 108%。</description>
   </item>
   <item>
-    <title>SpaceX is planning to launch $19 billion of chips into space every year</title>
-    <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</guid>
-    <pubDate>Tue, 01 Dec 2026 21:31:12 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.</description>
-  </item>
-  <item>
-    <title>Google reportedly plans to ‘fundamentally shift’ Search with AI</title>
-    <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</guid>
-    <pubDate>Tue, 01 Dec 2026 20:45:10 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Google plans to turn Search into a "personal knowledge agent" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to "fundamentally</description>
-  </item>
-  <item>
-    <title>‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI</title>
-    <link>https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/</guid>
-    <pubDate>Tue, 01 Dec 2026 16:08:37 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.</description>
+    <title>Netomi unlocks the agentic web for the enterprise</title>
+    <link>https://openai.com/business/customer-stories/netomi-2026</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/netomi-2026</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</description>
   </item>
   <item>
     <title>Amazon says hackers' AI agents found and exploited 0-day with little human input</title>
@@ -425,40 +460,11 @@ Points: 6
     <description>Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.</description>
   </item>
   <item>
-    <title>People must remain in control of the future</title>
-    <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
-    <guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</description>
-  </item>
-  <item>
-    <title>State of Open Source on Hugging Face: Fall 2026</title>
-    <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
-    <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>September 2026 releases, in depth</title>
-    <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
-    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
     <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
     <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-robotics-sim</guid>
     <pubDate>Wed, 25 Nov 2026 22:31:38 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.</title>
-    <link>https://www.anthropic.com/news/s1-sec</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/s1-sec</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>How Gemini is changing the game for Golden State's organization and fans.</title>
@@ -476,25 +482,81 @@ Points: 6
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
-    <link>https://www.iimedia.cn/c400/120840.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
-    <pubDate>Sun, 29 Nov 2026 03:51:58 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>LLM API pricing comparison (all providers)</title>
+    <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
+    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news260424/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260424/</guid>
+    <title>official documentation</title>
+    <link>https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</guid>
     <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>prism-ml/Ternary-Bonsai-2.5-27B-GGUF Text Generation • 27B • Updated about 8 hours ago • 145</title>
-    <link>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</link>
-    <guid isPermaLink="true">https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</guid>
-    <pubDate>Wed, 25 Nov 2026 05:33:50 +0000</pubDate>
+    <title>Introducing Muse Image and Muse Video</title>
+    <link>https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>AI 'Prepping' for the Medium Term</title>
+    <link>https://anil.recoil.org/notes/ai-prepping</link>
+    <guid isPermaLink="true">https://anil.recoil.org/notes/ai-prepping</guid>
+    <pubDate>Wed, 02 Dec 2026 16:04:33 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://anil.recoil.org/notes/ai-prepping
+Comments URL: https://news.ycombinator.com/item?id=50730923
+Points: 99
+# Comments: 94</description>
+  </item>
+  <item>
+    <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+    <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</guid>
+    <pubDate>Wed, 02 Dec 2026 14:35:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>OpenAI is also updating ChatGPT mobile app's design with a tab for dots</description>
+  </item>
+  <item>
+    <title>Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date</title>
+    <link>https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/</guid>
+    <pubDate>Tue, 01 Dec 2026 17:35:16 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.</description>
+  </item>
+  <item>
+    <title>Will Congress hunt Jensen Huang for sport?</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the "Great Man" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cot</description>
+  </item>
+  <item>
+    <title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
+    <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
+    <pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>Code QualityQuality analysis, fixes, and enforcement</title>
@@ -504,12 +566,12 @@ Points: 6
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>刚刚，安谋科技与清华AIR战略合作启航，聚焦视觉感知前沿技术</title>
-    <link>https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html</guid>
-    <pubDate>Wed, 02 Dec 2026 03:53:00 +0000</pubDate>
+    <title>ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153</title>
+    <link>https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:37:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>12月1日，安谋科技（中国）有限公司（以下简称“安谋科技”）正式宣布与清华大学智能产业研究院（AIR）达成战略合作。双方将围绕视觉感知模型、AI计算、AI Agent等关键技术方向展开合作，深化产学研协同创新，推动前沿技术突破与产业应用融合，加速AI技术向具身智能等物理世界应用场景延伸。安谋科技与清华大学智能产业研究院（AIR）签署战略合作协议作为国内领先的芯片IP设计与服务提供商，安谋科技在“AI Arm China”战略方向指引下，全面构建从芯片IP、计算子系统到设计服务的完整产品矩阵，为AI全场景落地提供核心算力支撑。同时，公司积极协同产业上下游构建开放共赢的AI产业生态，牵头发起开源A</description>
+    <description>模型先将一句设计需求拆解为版式、文字和素材规划，再将设计实现为可编辑的 HTML/CSS 代码，并根据实际渲染效果不断修正。    作者丨张岂萍    编辑丨张   驰                                                                                                       AI生成一张海报，看起来已经不算难。真正麻烦的是，生成之后还要修改。问题在于，现有的生成方法各有短板。文生图模型生成的通常是一张完整的图片，文字、背景和装饰元素融合在一起，缺少可以单独修改的结构。而传统布局生成方法虽然保留了文</description>
   </item>
   <item>
     <title>蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿</title>
@@ -520,17 +582,6 @@ Points: 6
     <description>李斌：蔚来在国内还有翻倍空间</description>
   </item>
   <item>
-    <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
-    <link>https://cirg.org/statements/1/</link>
-    <guid isPermaLink="true">https://cirg.org/statements/1/</guid>
-    <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://cirg.org/statements/1/
-Comments URL: https://news.ycombinator.com/item?id=50707834
-Points: 685
-# Comments: 342</description>
-  </item>
-  <item>
     <title>2026-11-29 AI 日报 · 国产算力迎来千亿模型全套开源验证，前沿AI安全与算法边界争议加剧</title>
     <link>https://daily.ai225.com/daily/2026-11-29</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-29</guid>
@@ -539,50 +590,12 @@ Points: 685
     <description>今日AI聚焦算力与安全边界。国内方面，中国电信用昇腾910C训练的285B模型开源权重与32页技术报告，中国信通院首批“Token工厂”评级落地，中科类脑把昇腾超节点长上下文吞吐提升六成；支付宝车载助手3.0把支付与生活服务接入座舱。国际方面，英国议会要求Anthropic交出未涂黑的METR报告、Anthropic否认Claude“蓄意破坏”，Hugging Face检出5个带木马的GGUF模型；陶哲轩批大厂AI数学证明为“有毒废料”，Hugging Face用20美元复现多智能体协作训练。</description>
   </item>
   <item>
-    <title>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
-    <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
-    <pubDate>Tue, 01 Dec 2026 21:21:29 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.</description>
-  </item>
-  <item>
-    <title>Muse Charm launches this week, and it’s going on sale today</title>
-    <link>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</guid>
-    <pubDate>Tue, 01 Dec 2026 17:34:13 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The</description>
-  </item>
-  <item>
-    <title>YouTube Used AI to Make Your Year-End Recap Extremely Personal</title>
-    <link>https://www.wired.com/story/youtube-year-end-recaps-generative-ai/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/youtube-year-end-recaps-generative-ai/</guid>
-    <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.</description>
-  </item>
-  <item>
-    <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
-    <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
+    <title>People must remain in control of the future</title>
+    <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+    <guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <source>OpenAI News</source>
-    <description>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.</description>
-  </item>
-  <item>
-    <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-    <link>https://huggingface.co/blog/allenai/olmicro</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
-    <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>LLM API pricing comparison (all providers)</title>
-    <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
-    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
+    <description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</description>
   </item>
   <item>
     <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
@@ -592,13 +605,6 @@ Points: 685
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</title>
-    <link>https://www.anthropic.com/research/early-progress-drug-development</link>
-    <guid isPermaLink="true">https://www.anthropic.com/research/early-progress-drug-development</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
     <title>Claude-Mem Cloud Sync</title>
     <link>https://www.producthunt.com/products/claude-mem</link>
     <guid isPermaLink="true">https://www.producthunt.com/products/claude-mem</guid>
@@ -606,25 +612,81 @@ Points: 685
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Wed, 25 Nov 2026 12:53:20 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>The cheapest LLM API per million tokens</title>
+    <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
+    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news251201/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news251201/</guid>
+    <link>https://api-docs.deepseek.com/news/news260813/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260813/</guid>
     <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>kandinskylab/Kandinsky-ImageSR-2.0 Image-to-Image • 5B • Updated 2 days ago • 582 • 195</title>
-    <link>https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</link>
-    <guid isPermaLink="true">https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</guid>
-    <pubDate>Sat, 28 Nov 2026 01:59:02 +0000</pubDate>
+    <title>From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery</title>
+    <link>https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Inference Endpoints</title>
+    <link>https://huggingface.co/inference-endpoints</link>
+    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC</title>
+    <link>https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/</link>
+    <guid isPermaLink="true">https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/</guid>
+    <pubDate>Wed, 02 Dec 2026 15:51:19 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/
+Comments URL: https://news.ycombinator.com/item?id=50730725
+Points: 33
+# Comments: 2</description>
+  </item>
+  <item>
+    <title>AWS is making Anthropic Claude available on-premises for the first time</title>
+    <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
+    <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.</description>
+  </item>
+  <item>
+    <title>‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI</title>
+    <link>https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/</guid>
+    <pubDate>Tue, 01 Dec 2026 16:08:37 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.</description>
+  </item>
+  <item>
+    <title>Google will allow you to opt out of AI training without losing your search history</title>
+    <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
+    <pubDate>Tue, 01 Dec 2026 22:15:33 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the "Search Services History" o</description>
+  </item>
+  <item>
+    <title>State of Open Source on Hugging Face: Fall 2026</title>
+    <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+    <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
+    <link>https://www.iimedia.cn/c400/110974.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
+    <pubDate>Wed, 25 Nov 2026 02:27:02 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>CodespacesCloud development environments</title>
@@ -634,12 +696,12 @@ Points: 685
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</title>
-    <link>https://www.leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html</guid>
-    <pubDate>Wed, 02 Dec 2026 03:50:00 +0000</pubDate>
+    <title>NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人</title>
+    <link>https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:32:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>从数字智能走向物理智能，从底层模型创新走向产业基础设施建设，OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商业化能力及长期产业价值。当数字AI进入到物理AI，人工智能产业正迎来新一轮范式革命。如果说大语言模型重塑了数字世界的生产力，那么物理 AI 将进一步重塑实体世界的生产与运营方式。当机器从被动执行指令走向自主感知、理解、决策与行动</description>
+    <description>刘铁岩是首位以国内高校或科研院所的在职学者身份，在 NeurIPS 主会场进行特邀演讲的学者。    作者丨张岂萍    编辑丨张   驰                                                                                                       2026 年 12 月 6 日至 12 日，第 40 届 NeurIPS 将首次在澳大利亚举办，主会场设于悉尼国际会议中心（ICC Sydney），巴黎与亚特兰大卫星会场则于 12 月 9 日至 13 日举行。这是 NeurIPS 数十年来首次采用三地办会</description>
   </item>
   <item>
     <title>黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent</title>
@@ -650,17 +712,6 @@ Points: 685
     <description>明年要把72颗Rubin送进太空</description>
   </item>
   <item>
-    <title>CrowdGPT – A Collaboratively Trained AI</title>
-    <link>https://www.crowdgpt.net/</link>
-    <guid isPermaLink="true">https://www.crowdgpt.net/</guid>
-    <pubDate>Mon, 30 Nov 2026 19:48:01 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.crowdgpt.net/
-Comments URL: https://news.ycombinator.com/item?id=50705136
-Points: 133
-# Comments: 52</description>
-  </item>
-  <item>
     <title>2026-11-28 AI 日报 · OpenAI反诉苹果窃密，谷歌开源TPU Sync并推新TPU</title>
     <link>https://daily.ai225.com/daily/2026-11-28</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-11-28</guid>
@@ -669,50 +720,12 @@ Points: 133
     <description>今日 AI 聚焦巨头博弈与算力基建。OpenAI 在加州反诉苹果窃取商业机密；谷歌云发布 TPU 8tx 与 8i Max 并开源 TPU Sync。行业侧，SAP 计划裁员至少 1 万人推进 AI 转型，OpenAI 正构建 Athena 平台，微软 Copilot 可擅自修改企业云端文件。国内方面，DeepSeek 领跑 OpenRouter 用量榜，美团预计明年 AI 资本支出低于今年，蚂蚁灵波与微信发布具身导航及电商开源模型。</description>
   </item>
   <item>
-    <title>There’s a lot of open-source robotics data all of a sudden</title>
-    <link>https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</guid>
-    <pubDate>Tue, 01 Dec 2026 20:50:04 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.</description>
-  </item>
-  <item>
-    <title>Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’</title>
-    <link>https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</guid>
-    <pubDate>Tue, 01 Dec 2026 15:21:28 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Nvidia CEO Jensen Huang says he "did not believe" Alice Huang was a spy or a Chinese asset during his "interactions" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relations</description>
-  </item>
-  <item>
-    <title>Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo</title>
-    <link>https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.</description>
-  </item>
-  <item>
-    <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-    <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
-    <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
-    <pubDate>Tue, 24 Nov 2026 13:00:00 +0000</pubDate>
+    <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
+    <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <source>OpenAI News</source>
-    <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</description>
-  </item>
-  <item>
-    <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-    <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-    <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>The cheapest LLM API per million tokens</title>
-    <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
-    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
+    <description>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.</description>
   </item>
   <item>
     <title>Google continues to accelerate its release cadence with Gemini 4 NeonNovember 18, 2026</title>
@@ -722,13 +735,6 @@ Points: 133
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
-    <link>https://www.anthropic.com/claude-haiku-5-5</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:42 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
     <title>AgentDE</title>
     <link>https://www.producthunt.com/products/agentde</link>
     <guid isPermaLink="true">https://www.producthunt.com/products/agentde</guid>
@@ -736,40 +742,32 @@ Points: 133
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
-    <link>https://www.iimedia.cn/c400/110974.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
-    <pubDate>Wed, 25 Nov 2026 02:27:02 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>OpenAI vs Anthropic API pricing</title>
+    <link>https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/</guid>
+    <pubDate>Tue, 24 Nov 2026 07:00:06 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news250929/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news250929/</guid>
+    <link>https://api-docs.deepseek.com/news/news260424/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260424/</guid>
     <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>SulphurAI/Sulphur-3 Updated 10 days ago • 1.03M • 1.59k</title>
-    <link>https://huggingface.co/SulphurAI/Sulphur-3</link>
-    <guid isPermaLink="true">https://huggingface.co/SulphurAI/Sulphur-3</guid>
-    <pubDate>Tue, 01 Dec 2026 11:58:55 +0000</pubDate>
+    <title>Media Generation</title>
+    <link>https://ai.meta.com/meta-ai/media-generation/</link>
+    <guid isPermaLink="true">https://ai.meta.com/meta-ai/media-generation/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Storage Buckets</title>
+    <link>https://huggingface.co/storage</link>
+    <guid isPermaLink="true">https://huggingface.co/storage</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Code SecurityVulnerability detection and remediation</title>
-    <link>https://github.com/security/advanced-security/code-security</link>
-    <guid isPermaLink="true">https://github.com/security/advanced-security/code-security</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>GitHub Trending</source>
-  </item>
-  <item>
-    <title>Astra 冲击下具身需要什么数据？自变量：只堆数量做不出好模型</title>
-    <link>https://www.leiphone.com/category/ai/CibWe2P4OqaoAw6A.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/ai/CibWe2P4OqaoAw6A.html</guid>
-    <pubDate>Wed, 02 Dec 2026 02:48:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>从黑客松到高校共建，自变量撕开具身智能落地真相。    作者丨邓哲敏    编辑丨齐铖湧                                                                                                       11 月 29 日下午，深圳。自变量开发者生态大会，第二届“具亮计划”全球具身智能黑客松收官。和过去机器人比赛不一样的是，这次没有人采数据、调硬件。参赛队伍可以根据需要，直接使用自变量 11 月 23 日刚发布的具身基础模型 WALL-OSS-1.0 的 API 或者调用 Agent，控制机械臂完成自己设</description>
   </item>
 </channel>
 </rss>

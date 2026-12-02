@@ -8,6 +8,37 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月3日速递：Click here to view the guide</title>
+    <description>今日要点：Click here to view the guide；Introducing Muse Spark 1.1；Team &amp; Enterprise；Gemini 4 Live and Gemini 4 Liv；AI software factories still ne
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 2 日，咱们来聊聊今天最值得关注的几条 AI 新闻。
+女：今天信息量确实大，你先说说哪条最炸。
+男：先说谷歌，Gemini 4 Live 和 Live Translate 同时亮相，实时翻译直接塞进了模型里。
+女：这个方向有意思，实时翻译不再是单独功能，而是模型的原生能力了。
+男：对，这意味着语音交互的门槛又降了一截，跨语言对话会越来越像呼吸一样自然。
+女：那国内这边呢，我记得有家公司拿了榜单第一。
+男：清华系具身大脑公司千诀，用 PoliAct 在 LADDER-Lite 长程任务榜上拿下 75.7% 的最高公开成绩。
+女：具身智能这块一直卡在长程任务上，这个成绩说明智能体在真实环境里能撑更久了。
+男：接着是亚马逊，发布了开源权重模型 Ergo，编码和智能体能力直接对标中国头部开源模型。
+女：而且还有个细节，营收超两千万美元的服务商得另签商业协议，开源不等于免费午餐。
+男：英伟达那边也不消停，GTC 上官宣 Nemotron 4，还跟 SpaceX 计划 2027 年把算力送进轨道。
+女：太空算力听着远，但黄仁勋那场十二小时闭门听证会才是真热闹，他承认了芯片流向中国。
+男：这事影响不小，芯片管制的口子到底怎么堵，接下来会有更多连锁反应。
+女：再说 OpenAI，Dots 直接降价八十美元，Plus 用户每月二十美元就能用上主动式助手。
+女：等于把 agent 从高端套餐拉到了大众价位，日常任务托管的竞争要加速了。
+男：安全这边也有两条，Meta 规定未标注的逼真 AI 内容不得进推荐流，欧洲那边禁令下了但脱衣应用还在。
+女：平台规则和实际执行之间那道缝，恐怕还得靠监管和检测技术一起补。
+男：剩下几条一句话带过，Anthropic 发了篇很理论但暂时不实用的加密论文，DeepMind 的 CellGemma 帮癌症研究预测细胞反应。
+女：还有 Sonar 的 CEO 提醒大家，AI 软件工厂再强也离不开人给上下文，本地 AI 也被越来越多人当成解药。
+男：对，摩尔莫 Web 2 在推开放视觉网页智能体，阿里系多模态人才也成了视频赛道的话题。
+女：今天就聊到这，一句话总结，模型在变便宜、智能体在变能干，但人、规则和算力管制仍是绕不开的变量，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261203</guid>
+    <pubDate>Thu, 03 Dec 2026 02:24:11 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261203.mp3" length="1092753" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月1日速递：Build with Copilot</title>
     <description>今日要点：Build with Copilot；Valve cancels indie game showc；November 2026 releases, in dep；智能适配 风随人异——2026年AI空调行业消费者认知研究报；Show HN: A GUI for polishing t
 
