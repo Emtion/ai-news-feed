@@ -1,4 +1,95 @@
 {
+ "https://artificialanalysis.ai/articles/aa-robotics-sim": {
+  "title": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1796407000.693593,
+  "desc": "",
+  "ord": 3
+ },
+ "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": {
+  "title": "Qwen/Qwen4-35B-A3B-FP8 Image-Text-to-Text • 57B • Updated about 14 hours ago • 10 • 292",
+  "source": "Hugging Face Trending",
+  "ts": 1796407000.693593,
+  "desc": "",
+  "ord": 28
+ },
+ "https://cottageindustry.ai/p/victory-conditions": {
+  "title": "AI Victory Conditions",
+  "source": "Hacker News 头版",
+  "ts": 1796402552.0,
+  "desc": "Article URL: https://cottageindustry.ai/p/victory-conditions\nComments URL: https://news.ycombinator.com/item?id=50763235\nPoints: 4\n# Comments: 0",
+  "ord": 0
+ },
+ "https://dmitryfrank.com/articles/ai_for_coding_in_2026": {
+  "title": "The spectrum between coding and vibe coding",
+  "source": "Hacker News 头版",
+  "ts": 1796402033.0,
+  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 17\n# Comments: 11",
+  "ord": 1
+ },
+ "https://an.dywa.ng/ecc.html": {
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "source": "Hacker News 头版",
+  "ts": 1796400011.0,
+  "desc": "Article URL: https://an.dywa.ng/ecc.html\nComments URL: https://news.ycombinator.com/item?id=50762585\nPoints: 254\n# Comments: 163",
+  "ord": 2
+ },
+ "https://openai.com/index/expanding-ai-access-california-government": {
+  "title": "Expanding AI access for California’s public servants",
+  "source": "OpenAI News",
+  "ts": 1796400000.0,
+  "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "Hugging Face 博客",
+  "ts": 1796398206.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html": {
+  "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+  "source": "雷峰网",
+  "ts": 1796396880.0,
+  "desc": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。2026年12月4日，深圳全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向",
+  "ord": 0
+ },
+ "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": {
+  "title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "source": "The Verge AI",
+  "ts": 1796392654.0,
+  "desc": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have",
+  "ord": 0
+ },
+ "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
+  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+  "source": "Hacker News 头版",
+  "ts": 1796392324.0,
+  "desc": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off\nComments URL: https://news.ycombinator.com/item?id=50760716\nPoints: 146\n# Comments: 99",
+  "ord": 3
+ },
+ "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/": {
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "source": "Hacker News 头版",
+  "ts": 1796391338.0,
+  "desc": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\nComments URL: https://news.ycombinator.com/item?id=50760520\nPoints: 396\n# Comments: 198",
+  "ord": 4
+ },
+ "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": {
+  "title": "The biggest obstacle to runaway AI is paying for compute",
+  "source": "TechCrunch AI",
+  "ts": 1796389200.0,
+  "desc": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+  "ord": 0
+ },
+ "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
+  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "source": "The Verge AI",
+  "ts": 1796385600.0,
+  "desc": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid",
+  "ord": 1
+ },
  "https://www.iimedia.cn/c1087/121022.html": {
   "title": "机房越建越多，卖算力的人却没赚到钱？一文分析中国AI算力产业链",
   "source": "艾媒网",
@@ -20,12 +111,26 @@
   "desc": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
   "ord": 0
  },
+ "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html": {
+  "title": "AI Coding狂飙，离企业生产力还有多远？",
+  "source": "雷峰网",
+  "ts": 1796380980.0,
+  "desc": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。”在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7×24小时工作上限、快速生成高复杂度代码、打破全栈工程师能力限制。但AI Coding是否已经像过去的软件行业一样，100%渗透到企业生产、制造和管理的各类场景中？“其实还没有。”在刘伟光看来，原因并不在于模",
+  "ord": 1
+ },
  "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": {
   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
   "source": "WIRED AI",
   "ts": 1796380200.0,
   "desc": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
   "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/515055.html": {
+  "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+  "source": "量子位",
+  "ts": 1796380184.0,
+  "desc": "全日制博士生可获18万/年助学金",
+  "ord": 0
  },
  "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html": {
   "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
@@ -39,6 +144,13 @@
   "source": "雷峰网",
   "ts": 1796375220.0,
   "desc": "12月4日，小米汽车宣布，在近期由中国汽车工程学会组织的专题科技成果评价中，2200MPa/2400MPa 小米超强钢与高韧性超强钢项目通过专家评审，项目技术成果被一致认定 “具有原创性，达到国际领先水平”，并获得《科技成果评价证书》。评价专家组由中国工程院院士干勇领衔，孙逢春、苑世剑院士等 11 位院士及行业专家组成。“我们的汽车、新能源汽车水平已经很高，现在材料研发也跟上了，2200MPa/2400MPa 都实现突破引领，这是令人鼓舞的事。” 干勇院士表示。2400MPa意味着在一平方厘米的面积上可承受约24吨的重量。在现代车身安全设计中，乘员舱是核心保护区，应用更高强度的材料可降低碰撞时",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/515034.html": {
+  "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+  "source": "量子位",
+  "ts": 1796374611.0,
+  "desc": "终于放大招了",
   "ord": 1
  },
  "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html": {
@@ -67,7 +179,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
   "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF Text Generation • 27B • Updated 9 days ago • 963k • 1.18k",
@@ -82,6 +194,13 @@
   "ts": 1796371020.0,
   "desc": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。据MiniMax官方介绍，M4是一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型。其在包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的智能前沿。",
   "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/515022.html": {
+  "title": "坏了，现在连OpenAI也融不到钱了。。。",
+  "source": "量子位",
+  "ts": 1796370685.0,
+  "desc": "",
+  "ord": 2
  },
  "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html": {
   "title": "华为Mate X8开售即火爆，以全面进化诠释“华为史上最强大折叠”",
@@ -601,13 +720,6 @@
   "desc": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
   "ord": 1
  },
- "https://bfl.ai/blog/flux-3-1": {
-  "title": "Flux 3.1 Image",
-  "source": "Hacker News 头版",
-  "ts": 1796322620.0,
-  "desc": "Article URL: https://bfl.ai/blog/flux-3-1\nComments URL: https://news.ycombinator.com/item?id=50750293\nPoints: 161\n# Comments: 49",
-  "ord": 6
- },
  "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming": {
   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
   "source": "The Verge AI",
@@ -635,13 +747,6 @@
   "ts": 1796319394.0,
   "desc": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
   "ord": 2
- },
- "https://openeurollm.eu/blog/prelude-announcement": {
-  "title": "Prelude 9B open European model",
-  "source": "Hacker News 头版",
-  "ts": 1796319171.0,
-  "desc": "Article URL: https://openeurollm.eu/blog/prelude-announcement\nComments URL: https://news.ycombinator.com/item?id=50749376\nPoints: 910\n# Comments: 234",
-  "ord": 7
  },
  "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": {
   "title": "LinkedIn still has a ton of AI posts",
@@ -1733,14 +1838,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 28
+  "ord": 26
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 6 days ago • 3.06M • 14.3k",
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://huggingface.co/google/cellgemma-e4b": {
   "title": "google/cellgemma-e4b Text Generation • 8B • Updated about 22 hours ago • 1.54k • 225",
@@ -2468,7 +2573,7 @@
   "source": "艾媒网",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 6
+  "ord": 3
  },
  "https://www.anthropic.com/news/ipo-close": {
   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -2482,7 +2587,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "title": "unsloth/Inkling-2-Mini-GGUF Image-Text-to-Text • 26B • Updated 8 days ago • 4.56M • 1.84k",
@@ -2510,7 +2615,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B": {
   "title": "mistralai/Mistral-Multimodal-Embed-1B Feature Extraction • 1B • Updated about 2 hours ago • 932 • 160",
@@ -4093,110 +4198,5 @@
   "ts": 1795697400.0,
   "desc": " 聊聊榜单之外的 Motubrain 2.0，和它背后那支不太一样的团队。    作者丨齐铖湧    编辑丨岑   峰                                                                                                       近日，行业独角兽企业生数科技正式发布 Motubrain 2.0，并宣布将于近期开源。这次发布包括一个 20B 参数的世界动作模型（WAM），以及一套名为 Motubrain-Harness 的智能体系统。过去一个月里，生数科技把 Motubrain 2.0 的预训练搬上了公",
   "ord": 0
- },
- "https://www.qbitai.com/2026/11/512981.html": {
-  "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
-  "source": "量子位",
-  "ts": 1795696748.0,
-  "desc": "还得是科班尖子生",
-  "ord": 1
- },
- "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
-  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-  "source": "Hugging Face 博客",
-  "ts": 1795693037.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/sbqPRelP6WnxXGKx.html": {
-  "title": "美团闪购联合行业头部品牌成立水果即时零售品质联盟，发起好商品计划“即鲜时刻”",
-  "source": "雷峰网",
-  "ts": 1795692240.0,
-  "desc": "11月25日，美团闪购在上海举办即时零售鲜果行业沙龙。沙龙上，美团闪购联合行业头部水果品牌与供应链伙伴，正式成立水果即时零售品质联盟（以下简称“品质联盟”），并发起好商品计划“即鲜时刻”。品质联盟首批成员包括核心产区品牌商与头部供应链伙伴鑫荣懋、本来果坊、光明白茅岭农场、齐峰果业，以及百果园、切果NOW、鲜果派对等十余家优质零售商家。美团闪购将在商品开发、交付标准提升、经营方法优化三方面向联盟成员开放全套助力举措，推动行业商品品质与食安标准升级，助力鲜果行业共同把握即时零售新渠道、新商品力带来的增长新机遇。水果行业正处在向新渠道和商品力要增长动力的转型期。在沙龙的圆桌讨论环节，中国食品土畜进出",
-  "ord": 1
- },
- "https://www.leiphone.com/category/transportation/BqLLEaO4CLvE4tnG.html": {
-  "title": "蔚来到底应该值多少钱？",
-  "source": "雷峰网",
-  "ts": 1795692180.0,
-  "desc": "蔚来到底应该值多少钱？要回答这个问题，不妨先看蔚来内部一个看似反直觉的决定。2025年的某一天，蔚来内部正在进行一场头脑风暴，聊到了一件放在过去很难发生的事：放弃高通旗舰芯片的首发。当时，研发已经投入，各项准备也已就绪。但团队最后算了一笔账，决定先不上了。“万事俱备，只等首发，但我们算了一下，当时CBU已经深入人心了，算那笔账算不过来，所以我们真的不搞了。”Ted（蔚来产品体验高级副总裁李天舒）回忆道。这件事放在以前，蔚来势必要争取到首发。蔚来是一家以技术创新为底色的公司，早在2023年就已有覆盖12个领域的全栈技术布局。对这样的公司来说，首发很有吸引力。何况研发的钱已经花了，临门一脚停下来，",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/V8W9L3t0BkCtFZPu.html": {
-  "title": "美团：预计到今年年底，妙手酒店版·既白将覆盖近40万商家",
-  "source": "雷峰网",
-  "ts": 1795692000.0,
-  "desc": "11月25日，在中国饭店业高质量大会上，美团披露酒店AI经营工具的最新进展。美团预计，到2026年底，妙手酒店版·既白将覆盖近40万家酒店商家。商家可通过美团经营后台进入既白AI查看周边市场变化、分析门店经营情况，也可以使用日常语言提问，获取价格建议和经营参考，降低商家使用门槛。据美团酒店数据，11月以来，既白AI活跃商家的线上交易额较未使用商家高7%；深度使用既白商家的订单量同比增长22%。随着AI工具融入酒店商家的日常经营，商家使用既白的场景正从数据查询延伸至经营决策。 商家用既白AI做经营诊断周环比增40%进入淡季，商家进行酒店价格调整的频率有所下降，但经营者用既白AI问询价格建议和经营",
-  "ord": 3
- },
- "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/": {
-  "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-  "source": "WIRED AI",
-  "ts": 1795690287.0,
-  "desc": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/E8w1PtM3ODZyeSyF.html": {
-  "title": "纯电大型SUV最高评级，乐道L90中保研五项指数全优",
-  "source": "雷峰网",
-  "ts": 1795689780.0,
-  "desc": "2026年11月26日，中国保险汽车安全指数（C-IASI）公布最新一批碰撞测试结果。作为被抽检车型，乐道L90实现五大指数全优，获中保研纯电大型SUV最高评级。作为国内汽车安全领域最具公信力的权威评价体系之一，中保研由保险行业主导发起，标准严苛且与消费者利益深度绑定。本次测试中，乐道L90在车内乘员安全、车外行人安全、车辆辅助安全三项指数中均斩获G+最高评级；在新能源汽车专项、耐撞性与维修经济性两项指数中均获G级优秀评价，成为30万级大型SUV中唯一全优车型。依托蔚来十二年纯电技术的积累，乐道L90整车开发同步满足中欧双五星标准，通过了62项超越行业标准的碰撞验证工况。此前，乐道L90已斩获",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/11/512972.html": {
-  "title": "90 秒自动换装补能，具微科技“潘多拉”支撑机器人无人化值守",
-  "source": "量子位",
-  "ts": 1795687675.0,
-  "desc": "全栈方案破解工业机器人连续作业难题",
-  "ord": 2
- },
- "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats": {
-  "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-  "source": "The Verge AI",
-  "ts": 1795686880.0,
-  "desc": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more ",
-  "ord": 0
- },
- "https://techstackups.com/articles/google-workspace-ai-agents-mcp/": {
-  "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-  "source": "Hacker News 头版",
-  "ts": 1795686263.0,
-  "desc": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/\nComments URL: https://news.ycombinator.com/item?id=50653477\nPoints: 205\n# Comments: 185",
-  "ord": 2
- },
- "https://www.leiphone.com/category/chips/1tx0UpMMROQn9vCW.html": {
-  "title": "手表和眼镜，如何成为AI智能体的「随身感官」？",
-  "source": "雷峰网",
-  "ts": 1795684920.0,
-  "desc": "去年，Humane关闭了AI Pin的消费者云服务。这款别在衣服上的AI设备一度被寄予厚望，用户只需开口，就能完成许多原本需要掏出手机才能做的事。AI Pin最终没能进入主流市场，却给后来者留下了一道产品定义题，手机已经有了成熟的计算、通信和应用生态，用户为什么还需要一件戴在身上的AI设备？11月25日，在深圳举行的第七届紫光展锐智能穿戴沙龙上，紫光展锐智能穿戴产品线总经理李彬重新提起了AI Pin。在他看来，交互延迟、发热和应用生态都影响了体验，更根本的问题出在定位上。一件体积和电池都更小的设备，试图接过一部手机的任务，最容易丢掉的恰好是它贴身佩戴的优势。李彬给出了另一种分工。手机继续承担复",
-  "ord": 5
- },
- "https://www.qbitai.com/2026/11/512952.html": {
-  "title": "极客公园创新大会 2027 全议程公布！",
-  "source": "量子位",
-  "ts": 1795681160.0,
-  "desc": "今天，IF 2027 全议程揭晓。",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/I9n3Ot7WBKtyNiwS.html": {
-  "title": "一届世界杯，看清小红书的选择",
-  "source": "雷峰网",
-  "ts": 1795680000.0,
-  "desc": "6 月 16 日凌晨，亚特兰大球场爆出本届世界杯开赛以来最大冷门。赛前几乎所有人都认定，身价 13 亿的夺冠热门选手西班牙会轻松碾压对手。可命运，永远眷顾默默坚守、执着追梦之人。40 岁佛得角门将沃齐尼亚一战封神。面对费兰・托雷斯、拉波尔特等西班牙名将潮水般的攻势，他不断高接低挡，数次极限扑救，最终零封强敌，为国家拿下队史世界杯首分。这位传奇门将的赛场表现令全世界泪目，其社交账号一夜暴涨数百万粉丝。一夜之间，人口不足 60 万的西非小国佛得角，被全世界所知。拿下美加墨世界杯转播权的小红书，平台数据更加直观体现了这波现象级热度。截至 6 月 16 日 12 点，小红书 #佛得角 相关搜索量比赛前",
-  "ord": 6
- },
- "https://www.producthunt.com/products/claude-mem": {
-  "title": "Claude-Mem Cloud Sync",
-  "source": "Product Hunt",
-  "ts": 1795679898.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/11/512942.html": {
-  "title": "报名最后2天｜AI浪潮之中，来认识创造未来的人",
-  "source": "量子位",
-  "ts": 1795678564.0,
-  "desc": "12月6日，WAIC将携手第六届“海聚英才”全球创新创业峰会，把这场关于“人”的讨论带回现场。",
-  "ord": 4
  }
 }
