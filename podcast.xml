@@ -8,6 +8,54 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月4日速递：AI Kids Toys Are Close to Extinction Thi（第2版）</title>
+    <description>今日要点：AI Kids Toys Are Close to Exti；让大模型真正参与科研，阶跃推出 StepThesis 科研助；Artificial Analysis；Intellectual Debt After Genera；奥特曼马斯克握手言和！Grok Build重获全系GPT-6
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 4 日，我是老张，先说说今天最炸的一条。
+女：是不是黄仁勋去国会那事？我听好几个群都在传，说场面相当难看。
+男：对，英伟达 CEO 黄仁勋出席参议院听证会，两党议员轮番质疑他的可信度。
+女：具体问什么？芯片转运中国、跟特朗普的关系，还有那位前 Megaspeed 高管的事？
+男：你消息挺灵。议员追着芯片走私中国这条线不放，还翻出他的私人风波。
+女：这就不只是个人声誉问题了，英伟达整个 AI 叙事都绑在他身上。
+男：更有意思的是，参议院银行委员会民主党领袖沃伦直接放话，说要跟同事商量把黄仁勋移交司法部。
+女：从听证会到可能的刑事转介，这个升级速度有点吓人，硅谷那边什么反应？
+男：The Verge 发了篇评论，标题就很扎心，说硅谷，这就是你们的王吗？
+女：等于在问，整个行业把身家性命押在一个人身上，到底稳不稳。
+男：接着看第二条，OpenAI 那边也不太平，有报道说它融资遇到困难。
+女：Hacker News 上这条讨论量很高，标题说气泡里的空气正在漏出来。
+男：对，一百多条评论，大家吵的是同一种焦虑，钱还烧得下去吗。
+女：一边是英伟达掌门人被质疑，一边是 OpenAI 融资承压，头部两家同时晃。
+男：第三条咱们说说模型圈，Anthropic 发了 Claude Fable 5.2 和 Mythos 5.2。
+女：名字挺玄，定位是什么？官方说这是他们最能打的技术工作模型。
+男：对，主打编程、金融和科学领域，号称在这些方向立了新标杆。
+女：同一天阿里那边是不是也有动作？我看到 Qwen 4 上了 Hugging Face。
+男：没错，Qwen 4 主打端侧智能，把前沿能力塞进设备本地跑。
+女：一个冲高难度任务，一个往下沉到端侧，路线分得挺清楚。
+男：第四条讲科研，阶跃星辰推出 StepThesis 科研助力计划，面向高校和院所。
+女：这个我感兴趣，大模型进实验室，跟进办公室可不是一回事。
+男：他们想让模型真正参与科研流程，而不只是帮人写写摘要改改语法。
+女：同一天还有条相关的，有研究团队做了 HumanLean，专门核查 AI 生成的数学证明。
+男：对，AI 写的数学内容问题不少，现在又用 AI 去给 AI 挑错。
+女：听着有点套娃，但至少说明大家开始认真对待可信度这件事了。
+男：第五条说安全合规，八大科技巨头联合支持加速后量子密码迁移。
+女：这个信号很硬，说明加密体系要换代的紧迫感已经传导到巨头层面了。
+男：同一天白宫工作组要求前沿实验室年底前聘请外部安全审计，节奏很紧。
+女：等于监管的手同时伸向密码学和模型安全，合规成了硬门槛。
+男：还有几条一句话带过，Google 发了开源医疗模型 MedGemma 2，还更新了 Gemini API。
+女：Gemini API 那个中途改指令的功能挺实用，对话到一半能换系统设定。
+男：Intuit 和 OpenAI 合作做了 NightFalcon，用 AI 自动化安全调查和修复。
+女：豆包那边推出 AI 同事，能进通讯录走审批，团队共用一个 AI 员工。
+男：小米超强钢获评国际领先水平，这条跟 AI 关系不大，算个花絮。
+女：还有 AI 儿童玩具的新闻，亚马逊下架，纽约加州准备禁，厂商转去做老年人市场。
+男：最后提一句，MiniCPM5 在 40 亿激活参数以下的开源模型里拿了最高分。
+女：好，今天信息量确实大，我总结一句：巨头信誉和融资同时承压，模型在往科研和端侧两头跑，合规正从建议变成硬约束，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261204-2</guid>
+    <pubDate>Fri, 04 Dec 2026 19:38:56 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261204-2.mp3" length="1712382" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月4日速递：Artificial Analysis</title>
     <description>今日要点：Artificial Analysis；Redmond WA Police secretly imp；OpenAI slapped with a human ri；The most important indicator i；Introducing mid-conversation i
 
