@@ -1,4 +1,11 @@
 {
+ "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
+  "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Image-Text-to-Text • 56B • Updated about 5 hours ago • 63.6k • 391",
+  "source": "Hugging Face Trending",
+  "ts": 1796461307.8593364,
+  "desc": "",
+  "ord": 28
+ },
  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
   "source": "Hacker News 头版",
@@ -32,7 +39,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -83,13 +90,6 @@
   "desc": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens",
   "ord": 1
  },
- "https://artificialanalysis.ai/models/minimax-m4": {
-  "title": "Minimax M4 Benchmarks on Artificial Analysis",
-  "source": "Hacker News 头版",
-  "ts": 1796416527.0,
-  "desc": "Article URL: https://artificialanalysis.ai/models/minimax-m4\nComments URL: https://news.ycombinator.com/item?id=50766453\nPoints: 50\n# Comments: 21",
-  "ord": 3
- },
  "https://github.com/needlestack/lest-c64": {
   "title": "C64 3D first person game written in assembly by an LLM",
   "source": "Hacker News 头版",
@@ -101,8 +101,8 @@
   "title": "Measuring model capabilities for pacing the frontier",
   "source": "Hacker News 头版",
   "ts": 1796412755.0,
-  "desc": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 156\n# Comments: 72",
-  "ord": 5
+  "desc": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 166\n# Comments: 85",
+  "ord": 3
  },
  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": {
   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -150,8 +150,8 @@
   "title": "The spectrum between coding and vibe coding",
   "source": "Hacker News 头版",
   "ts": 1796402033.0,
-  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 167\n# Comments: 102",
-  "ord": 7
+  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 191\n# Comments: 112",
+  "ord": 5
  },
  "https://an.dywa.ng/ecc.html": {
   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
