@@ -1,4 +1,109 @@
 {
+ "https://huggingface.co/google/medgemma-2-26B-A4B-it": {
+  "title": "google/medgemma-2-26B-A4B-it Image-Text-to-Text • 26B • Updated 1 day ago • 2.28k • 273",
+  "source": "Hugging Face Trending",
+  "ts": 1796432175.2704668,
+  "desc": "",
+  "ord": 25
+ },
+ "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next": {
+  "title": "alesha-pro/Looped-Qwen3.8-Flash-Next Updated 3 days ago • 305",
+  "source": "Hugging Face Trending",
+  "ts": 1796432175.2704668,
+  "desc": "",
+  "ord": 26
+ },
+ "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B": {
+  "title": "openbmb/MiniCPM5-15B-A2.5B Text Generation • 15B • Updated 1 day ago • 3.77k • 665",
+  "source": "Hugging Face Trending",
+  "ts": 1796432175.2704668,
+  "desc": "",
+  "ord": 28
+ },
+ "https://daily.ai225.com/daily/2026-12-05": {
+  "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
+  "source": "AI 日报 · AI225",
+  "ts": 1796432077.0,
+  "desc": "今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": {
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "source": "TechCrunch AI",
+  "ts": 1796429687.0,
+  "desc": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": {
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "source": "TechCrunch AI",
+  "ts": 1796422055.0,
+  "desc": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+  "ord": 1
+ },
+ "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": {
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "source": "Hacker News 头版",
+  "ts": 1796421684.0,
+  "desc": "https://archive.ph/vNsW4\n\nComments URL: https://news.ycombinator.com/item?id=50767519\nPoints: 14\n# Comments: 4",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": {
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "source": "TechCrunch AI",
+  "ts": 1796418162.0,
+  "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+  "ord": 2
+ },
+ "https://offlaneai.com/": {
+  "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+  "source": "Hacker News 头版",
+  "ts": 1796417892.0,
+  "desc": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens",
+  "ord": 1
+ },
+ "https://artificialanalysis.ai/models/minimax-m4": {
+  "title": "Minimax M4 Benchmarks on Artificial Analysis",
+  "source": "Hacker News 头版",
+  "ts": 1796416527.0,
+  "desc": "Article URL: https://artificialanalysis.ai/models/minimax-m4\nComments URL: https://news.ycombinator.com/item?id=50766453\nPoints: 36\n# Comments: 12",
+  "ord": 2
+ },
+ "https://github.com/needlestack/lest-c64": {
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "source": "Hacker News 头版",
+  "ts": 1796412805.0,
+  "desc": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 98\n# Comments: 32",
+  "ord": 3
+ },
+ "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "title": "Measuring model capabilities for pacing the frontier",
+  "source": "Hacker News 头版",
+  "ts": 1796412755.0,
+  "desc": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 127\n# Comments: 61",
+  "ord": 4
+ },
+ "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": {
+  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+  "source": "TechCrunch AI",
+  "ts": 1796410335.0,
+  "desc": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+  "ord": 3
+ },
+ "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
+  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+  "source": "The Verge AI",
+  "ts": 1796409903.0,
+  "desc": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,",
+  "ord": 0
+ },
+ "https://spectrum.ieee.org/anthropic-ipo-security": {
+  "title": "Claude still falls for old jailbreak exploits",
+  "source": "Hacker News 头版",
+  "ts": 1796407399.0,
+  "desc": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 286\n# Comments: 164",
+  "ord": 5
+ },
  "https://artificialanalysis.ai/articles/aa-robotics-sim": {
   "title": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -24,8 +129,8 @@
   "title": "The spectrum between coding and vibe coding",
   "source": "Hacker News 头版",
   "ts": 1796402033.0,
-  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 17\n# Comments: 11",
-  "ord": 1
+  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 134\n# Comments: 86",
+  "ord": 6
  },
  "https://an.dywa.ng/ecc.html": {
   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -411,6 +516,13 @@
   "ts": 1796342400.0,
   "desc": "",
   "ord": 0
+ },
+ "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "source": "OpenAI News",
+  "ts": 1796342400.0,
+  "desc": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "ord": 1
  },
  "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": {
   "title": "Silicon Valley, is this your king?",
@@ -1838,21 +1950,21 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 26
+  "ord": 24
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 6 days ago • 3.06M • 14.3k",
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 23
+  "ord": 27
  },
  "https://huggingface.co/google/cellgemma-e4b": {
   "title": "google/cellgemma-e4b Text Generation • 8B • Updated about 22 hours ago • 1.54k • 225",
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B": {
   "title": "sliderforthewin/Looped-Qwen3.8-27B Updated 3 days ago • 179",
@@ -2573,7 +2685,7 @@
   "source": "艾媒网",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://www.anthropic.com/news/ipo-close": {
   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -2622,7 +2734,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 25
+  "ord": 29
  },
  "https://draftmux.raine.dev/": {
   "title": "Show HN: A GUI for polishing the text your coding agent writes",
@@ -3581,7 +3693,7 @@
   "source": "艾媒网",
   "ts": 1795924318.8088596,
   "desc": "",
-  "ord": 4
+  "ord": 3
  },
  "https://www.qbitai.com/2026/11/513611.html": {
   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -4085,118 +4197,6 @@
   "source": "雷峰网",
   "ts": 1795748820.0,
   "desc": "工业现场不需要“最聪明”的模型，够用、可靠、可验证才是硬道理。    作者丨董雨頔    编辑丨徐晓飞                                                                                                       在工业现场，模型识别出异常，只是第一步。它还要把每一次传感器或相机观测对应到正确的设备、位置和任务状态，规划下一步行动，控制机器人完成操作，并验证动作是否真正满足了客户要求、规程和监管规则。这正是工业物理AI与单纯感知系统之间的一道分界线：它不仅要感知环境、识别目标，还需要控制现实设备，并根",
-  "ord": 0
- },
- "https://www.leiphone.com/category/yanxishe/e60A2os7y71EKeLI.html": {
-  "title": "xAI 三杰造了台「互联网时光机」：AI 能预测未来，才是真正的智能？",
-  "source": "雷峰网",
-  "ts": 1795748280.0,
-  "desc": "90 天搭出万亿级历史索引，他们先做出 AI 预测“训练场”    作者丨高允毅    编辑丨岑   峰                                                                                                       达里奥又被人骂“虚伪”了。先是前 Meta 首席 AI 科学家杨立昆指责 Anthropic CEO 达里奥炒作 AI 危险论，并直言他当年离开 OpenAI，不过是因为无法掌握控制权。昨天，达里奥在 X 发万字长文回应，称“向 AI 交出人类自由意志”的指控纯属荒谬，并再次表明态度：写代",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513091.html": {
-  "title": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
-  "source": "量子位",
-  "ts": 1795748163.0,
-  "desc": "倒计时两周，报名从速！",
-  "ord": 4
- },
- "https://www.leiphone.com/category/ai/yVUjZ1Pgo80vJ5T0.html": {
-  "title": "RoboScience 机器科学发布 GenSight：如何在一个模型，搞定生成和感知？",
-  "source": "雷峰网",
-  "ts": 1795747680.0,
-  "desc": "热潮褪去之后，世界模型的研究该转向何处？    作者丨邓哲敏    编辑丨齐铖湧                                                                                                       今年上半年，世界模型是具身智能领域最风光的叙事。资本蜂拥而入，仿佛只要模型能把未来视频生成得足够逼真，机器人就自然能学会理解世界、规划行动。热潮来得快，走得也快。问题首先出在概念本身，李飞飞团队今年 6 月专门撰文，说世界模型已经成为 AI 领域最重要、也最被滥用的术语之一。更根本的质疑来自实际效果，智源研究院院",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/11/513087.html": {
-  "title": "乾崑共创者计划发布：加入乾崑生态，共创出行未来！",
-  "source": "量子位",
-  "ts": 1795745952.0,
-  "desc": "11月26日，“乾崑生态 共赴热爱”华为乾崑生态大会在广州南沙体育馆举行。",
-  "ord": 5
- },
- "https://www.qbitai.com/2026/11/513075.html": {
-  "title": "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”",
-  "source": "量子位",
-  "ts": 1795744990.0,
-  "desc": "担心课题被AI抢先，该怎么办？",
-  "ord": 6
- },
- "https://daily.ai225.com/daily/2026-11-27": {
-  "title": "2026-11-27 AI 日报 · 英伟达暂停向东南亚发运服务器，当地数据中心贷款与合作协议承压",
-  "source": "AI 日报 · AI225",
-  "ts": 1795741171.0,
-  "desc": "今日AI算力管制影响持续外溢：英伟达暂停向东南亚四国发运服务器，当地数据中心的贷款与大型合作协议面临风险。产品端，OpenAI修复GPT-6.2计费漏洞致额度消耗加快并测试Chat与Work合并，苹果发布Siri AI开发者预览版，VS Code 1.148强化智能体容器与唤醒管理，DeepSeek灰测成本展示。行业方面，ElevenLabs拟按330亿美元估值融资，微软披露AI攻击框架ARTEX，研究界发布智能体科研基准与预训练投毒警示。",
-  "ord": 0
- },
- "https://huggingface.co/blog/video-trainium3": {
-  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-  "source": "Hugging Face 博客",
-  "ts": 1795737600.0,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata": {
-  "title": "strata-engine/Inkling-2-Mini-Strata Image-Text-to-Text • Updated about 4 hours ago • 2.97k • 230",
-  "source": "Hugging Face Trending",
-  "ts": 1795737139.889278,
-  "desc": "",
-  "ord": 29
- },
- "https://janlukas.blog/posts/ai-self-hosting": {
-  "title": "AI made self-hosting fun again",
-  "source": "Hacker News 头版",
-  "ts": 1795729665.0,
-  "desc": "Article URL: https://janlukas.blog/posts/ai-self-hosting\nComments URL: https://news.ycombinator.com/item?id=50660180\nPoints: 163\n# Comments: 94",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/": {
-  "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-  "source": "TechCrunch AI",
-  "ts": 1795723434.0,
-  "desc": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-  "ord": 0
- },
- "https://topcitedscientists.com/figures/ai-at-four-us-companies/": {
-  "title": "Top-cited AI scientists at four US companies compared",
-  "source": "Hacker News 头版",
-  "ts": 1795722271.0,
-  "desc": "Article URL: https://topcitedscientists.com/figures/ai-at-four-us-companies/\nComments URL: https://news.ycombinator.com/item?id=50658910\nPoints: 23\n# Comments: 11",
-  "ord": 1
- },
- "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/": {
-  "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-  "source": "TechCrunch AI",
-  "ts": 1795708800.0,
-  "desc": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513021.html": {
-  "title": "381个AI直播冲刺证明P=NP！把GitHub干崩了",
-  "source": "量子位",
-  "ts": 1795701361.0,
-  "desc": "已跑了超过一万次会话，在Lean4里验证通过了2400多条引理",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/hYv4Caentt6byJhj.html": {
-  "title": "深耕核心零部件，钛虎机器人轻量化关节模组Lite-1系列助力整机降本增效",
-  "source": "雷峰网",
-  "ts": 1795700700.0,
-  "desc": "近日，钛虎机器人科技（上海）有限公司（以下简称“钛虎机器人”）正式发布面向机器人批量落地场景的轻量化关节模组Lite-1系列。该产品通过结构精简，驱控板与编码器一体化设计，在压缩体积、提升集成度的同时保持控制精度与运行稳定性，为人形机器人整机设计与规模化生产提供了新的核心零部件选择。当前，人形机器人产业正从“能走能动”的样机验证阶段，加速迈向“可批量、可交付、可落地”的产业化阶段。关节模组是机器人的核心运动部件，其体积、集成度、走线方式与装配一致性，直接影响整机结构、成本与量产节奏。头部、手臂、腰部等部位空间有限，对关节的轴向尺寸提出了更高要求；多关节带来的复杂线束，也增加了走线与装配难度。关",
-  "ord": 0
- },
- "https://www.producthunt.com/products/lambdatest": {
-  "title": "Rook for Agent Assurance",
-  "source": "Product Hunt",
-  "ts": 1795697784.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.leiphone.com/category/ai/0DEts3fxmZTZ7ojp.html": {
-  "title": "直播 25 天训出一个模型，五项登顶，一群 00 后的 Physical AI 实验",
-  "source": "雷峰网",
-  "ts": 1795697400.0,
-  "desc": " 聊聊榜单之外的 Motubrain 2.0，和它背后那支不太一样的团队。    作者丨齐铖湧    编辑丨岑   峰                                                                                                       近日，行业独角兽企业生数科技正式发布 Motubrain 2.0，并宣布将于近期开源。这次发布包括一个 20B 参数的世界动作模型（WAM），以及一套名为 Motubrain-Harness 的智能体系统。过去一个月里，生数科技把 Motubrain 2.0 的预训练搬上了公",
   "ord": 0
  }
 }
