@@ -1,17 +1,31 @@
 {
+ "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+  "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+  "source": "Hacker News 头版",
+  "ts": 1796435773.0,
+  "desc": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...\n\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 117\n# Comments: 69",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": {
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "source": "TechCrunch AI",
+  "ts": 1796434148.0,
+  "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+  "ord": 0
+ },
  "https://huggingface.co/google/medgemma-2-26B-A4B-it": {
   "title": "google/medgemma-2-26B-A4B-it Image-Text-to-Text • 26B • Updated 1 day ago • 2.28k • 273",
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next": {
   "title": "alesha-pro/Looped-Qwen3.8-Flash-Next Updated 3 days ago • 305",
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B": {
   "title": "openbmb/MiniCPM5-15B-A2.5B Text Generation • 15B • Updated 1 day ago • 3.77k • 665",
@@ -26,6 +40,13 @@
   "ts": 1796432077.0,
   "desc": "今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。",
   "ord": 0
+ },
+ "https://echo.ls/dots-cwc/": {
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "source": "Hacker News 头版",
+  "ts": 1796430762.0,
+  "desc": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 323\n# Comments: 137",
+  "ord": 1
  },
  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": {
   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -66,8 +87,8 @@
   "title": "Minimax M4 Benchmarks on Artificial Analysis",
   "source": "Hacker News 头版",
   "ts": 1796416527.0,
-  "desc": "Article URL: https://artificialanalysis.ai/models/minimax-m4\nComments URL: https://news.ycombinator.com/item?id=50766453\nPoints: 36\n# Comments: 12",
-  "ord": 2
+  "desc": "Article URL: https://artificialanalysis.ai/models/minimax-m4\nComments URL: https://news.ycombinator.com/item?id=50766453\nPoints: 50\n# Comments: 21",
+  "ord": 3
  },
  "https://github.com/needlestack/lest-c64": {
   "title": "C64 3D first person game written in assembly by an LLM",
@@ -80,8 +101,8 @@
   "title": "Measuring model capabilities for pacing the frontier",
   "source": "Hacker News 头版",
   "ts": 1796412755.0,
-  "desc": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 127\n# Comments: 61",
-  "ord": 4
+  "desc": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 156\n# Comments: 72",
+  "ord": 5
  },
  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": {
   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -116,7 +137,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 28
+  "ord": 24
  },
  "https://cottageindustry.ai/p/victory-conditions": {
   "title": "AI Victory Conditions",
@@ -129,8 +150,8 @@
   "title": "The spectrum between coding and vibe coding",
   "source": "Hacker News 头版",
   "ts": 1796402033.0,
-  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 134\n# Comments: 86",
-  "ord": 6
+  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 167\n# Comments: 102",
+  "ord": 7
  },
  "https://an.dywa.ng/ecc.html": {
   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -1950,14 +1971,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 6 days ago • 3.06M • 14.3k",
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 27
+  "ord": 29
  },
  "https://huggingface.co/google/cellgemma-e4b": {
   "title": "google/cellgemma-e4b Text Generation • 8B • Updated about 22 hours ago • 1.54k • 225",
@@ -4177,26 +4198,5 @@
   "ts": 1795750391.0,
   "desc": "",
   "ord": 2
- },
- "https://www.qbitai.com/2026/11/513101.html": {
-  "title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌",
-  "source": "量子位",
-  "ts": 1795749805.0,
-  "desc": "",
-  "ord": 3
- },
- "https://www.producthunt.com/products/depost-ai": {
-  "title": "Depost AI",
-  "source": "Product Hunt",
-  "ts": 1795749475.0,
-  "desc": "",
-  "ord": 2
- },
- "https://www.leiphone.com/category/private/O7QLSVU8zvpfzY6B.html": {
-  "title": "江行智能基模 CTO 陈龙：当「物理 AI 大脑」进厂，如何实现可靠落地？| ACM MM 2026",
-  "source": "雷峰网",
-  "ts": 1795748820.0,
-  "desc": "工业现场不需要“最聪明”的模型，够用、可靠、可验证才是硬道理。    作者丨董雨頔    编辑丨徐晓飞                                                                                                       在工业现场，模型识别出异常，只是第一步。它还要把每一次传感器或相机观测对应到正确的设备、位置和任务状态，规划下一步行动，控制机器人完成操作，并验证动作是否真正满足了客户要求、规程和监管规则。这正是工业物理AI与单纯感知系统之间的一道分界线：它不仅要感知环境、识别目标，还需要控制现实设备，并根",
-  "ord": 0
  }
 }

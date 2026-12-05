@@ -5,7 +5,27 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 05 Dec 2026 00:56:40 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 04:36:37 +0000</lastBuildDate>
+  <item>
+    <title>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
+    <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
+    <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</guid>
+    <pubDate>Sat, 05 Dec 2026 01:56:13 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>https://github.com/openai/math/tree/main/preprints/Exotic-fo...
+
+Comments URL: https://news.ycombinator.com/item?id=50769342
+Points: 117
+# Comments: 69</description>
+  </item>
+  <item>
+    <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+    <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+  </item>
   <item>
     <title>Team &amp; Enterprise</title>
     <link>https://huggingface.co/enterprise</link>
@@ -20,26 +40,6 @@
     <pubDate>Sat, 05 Dec 2026 00:54:37 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。</description>
-  </item>
-  <item>
-    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
-    <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
-  </item>
-  <item>
-    <title>OpenAI's matrix multiplication paper solved a harder problem in computer science</title>
-    <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
-    <guid isPermaLink="true">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
-    <pubDate>Fri, 04 Dec 2026 22:01:24 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>https://archive.ph/vNsW4
-
-Comments URL: https://news.ycombinator.com/item?id=50767519
-Points: 14
-# Comments: 4</description>
   </item>
   <item>
     <title>Trump is flip-flopping on Jensen Huang — or is he?</title>
@@ -176,6 +176,25 @@ Points: 14
     <source>Google DeepMind</source>
   </item>
   <item>
+    <title>My OpenAI Dot made a discovery without me asking</title>
+    <link>https://echo.ls/dots-cwc/</link>
+    <guid isPermaLink="true">https://echo.ls/dots-cwc/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:32:42 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://echo.ls/dots-cwc/
+Comments URL: https://news.ycombinator.com/item?id=50768834
+Points: 323
+# Comments: 137</description>
+  </item>
+  <item>
+    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
+    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
+  </item>
+  <item>
     <title>Hugging Face PRO</title>
     <link>https://huggingface.co/pro</link>
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
@@ -189,22 +208,6 @@ Points: 14
     <pubDate>Fri, 04 Dec 2026 01:08:41 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日 AI 领域聚焦安全合规与模型工程进展。八大科技巨头联合支持加速向后量子密码迁移，比特币一度跌至约 5.2 万美元；白宫工作组要求前沿实验室年底前聘请外部安全审计，黄仁勋出席参议院听证会回应芯片转运与个人风波。模型端，Allen AI 开源 Molmo 3，Google 发布开源医疗模型 MedGemma 2 并更新 Gemini API，Anthropic 公测 Bedrock 托管智能体、Claude 攻克数学悬案，MiniMax 发布 M4 并拟数周后开源。</description>
-  </item>
-  <item>
-    <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
-    <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.</description>
-  </item>
-  <item>
-    <title>Show HN: AI tools that run in browser via WebGPU with no uploads</title>
-    <link>https://offlaneai.com/</link>
-    <guid isPermaLink="true">https://offlaneai.com/</guid>
-    <pubDate>Fri, 04 Dec 2026 20:58:12 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens</description>
   </item>
   <item>
     <title>DoorDash systems were hacked using ‘automated AI tools’</title>
@@ -334,6 +337,26 @@ Points: 14
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
   </item>
   <item>
+    <title>OpenAI's matrix multiplication paper solved a harder problem in computer science</title>
+    <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
+    <guid isPermaLink="true">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
+    <pubDate>Fri, 04 Dec 2026 22:01:24 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>https://archive.ph/vNsW4
+
+Comments URL: https://news.ycombinator.com/item?id=50767519
+Points: 14
+# Comments: 4</description>
+  </item>
+  <item>
+    <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
+    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
+    <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.</description>
+  </item>
+  <item>
     <title>Enterprise Support</title>
     <link>https://huggingface.co/support</link>
     <guid isPermaLink="true">https://huggingface.co/support</guid>
@@ -347,25 +370,6 @@ Points: 14
     <pubDate>Thu, 03 Dec 2026 01:05:32 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日焦点在前沿模型能力与安全边界：GPT-6.2 Astra 在 AISI 测试中 5 小时攻克人类耗时 5 个月的挑战，NCSC 呼吁企业重估网络韧性。OpenAI 与 SpaceX 恢复模型接入，Claude 首次支持 AWS 本地部署，Dots 下放至 ChatGPT Plus。Google 发布 Gemini 4 Live 实时语音模型，PICO 推出接入豆包的 Space Pro 头显。政策上，Sanders 称 AI 为“国家紧急状态”，欧盟 Deepfake 禁令生效。</description>
-  </item>
-  <item>
-    <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-    <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
-    <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
-  </item>
-  <item>
-    <title>Minimax M4 Benchmarks on Artificial Analysis</title>
-    <link>https://artificialanalysis.ai/models/minimax-m4</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/models/minimax-m4</guid>
-    <pubDate>Fri, 04 Dec 2026 20:35:27 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://artificialanalysis.ai/models/minimax-m4
-Comments URL: https://news.ycombinator.com/item?id=50766453
-Points: 36
-# Comments: 12</description>
   </item>
   <item>
     <title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
@@ -478,6 +482,22 @@ Points: 36
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Show HN: AI tools that run in browser via WebGPU with no uploads</title>
+    <link>https://offlaneai.com/</link>
+    <guid isPermaLink="true">https://offlaneai.com/</guid>
+    <pubDate>Fri, 04 Dec 2026 20:58:12 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens</description>
+  </item>
+  <item>
+    <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
+    <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
+    <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
+  </item>
+  <item>
     <title>Inference Providers</title>
     <link>https://huggingface.co/inference/models</link>
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
@@ -491,25 +511,6 @@ Points: 36
     <pubDate>Wed, 02 Dec 2026 00:56:08 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>2026年12月2日，亚马逊发布开源权重模型Ergo，以编码与智能体能力对标中国头部开源模型，同时要求营收超2000万美元的服务商另签商业协议；英伟达在GTC华盛顿大会官宣Nemotron 4系列，与SpaceX公布计划2027年入轨的Kyber Galaxy太空计算系统，并与AWS、Cerebras推进算力合作。国内方面，阶跃星辰发布旗舰基座模型Step 5，百度开源0.5B激活参数的文心Unlimited SVG。此外，Anthropic公开四篇格密码论文，称未威胁现行加密系统。</description>
-  </item>
-  <item>
-    <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
-    <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</guid>
-    <pubDate>Fri, 04 Dec 2026 18:52:15 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</description>
-  </item>
-  <item>
-    <title>C64 3D first person game written in assembly by an LLM</title>
-    <link>https://github.com/needlestack/lest-c64</link>
-    <guid isPermaLink="true">https://github.com/needlestack/lest-c64</guid>
-    <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/needlestack/lest-c64
-Comments URL: https://news.ycombinator.com/item?id=50765708
-Points: 98
-# Comments: 32</description>
   </item>
   <item>
     <title>Silicon Valley, is this your king?</title>
@@ -622,6 +623,25 @@ Points: 98
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Minimax M4 Benchmarks on Artificial Analysis</title>
+    <link>https://artificialanalysis.ai/models/minimax-m4</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/models/minimax-m4</guid>
+    <pubDate>Fri, 04 Dec 2026 20:35:27 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://artificialanalysis.ai/models/minimax-m4
+Comments URL: https://news.ycombinator.com/item?id=50766453
+Points: 50
+# Comments: 21</description>
+  </item>
+  <item>
+    <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
+    <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</guid>
+    <pubDate>Fri, 04 Dec 2026 18:52:15 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</description>
+  </item>
+  <item>
     <title>Inference Endpoints</title>
     <link>https://huggingface.co/inference-endpoints</link>
     <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
@@ -635,25 +655,6 @@ Points: 98
     <pubDate>Tue, 01 Dec 2026 01:05:05 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>Anthropic 推迟下一代模型预训练至少六周，OpenAI 同日呼吁为超级智能设能力上限；Claude 据称得出的格密码结果，研究者称不影响 RSA 与主流加密货币。苹果与 OpenAI 互诉升级，中国扩大机器人出口管制，亚马逊推出 AI 办公套件并计划 2027 年底直销 Trainium。国内小米开源 Xiaomi-Lens-0，腾讯发布 Chatterfly。研究端有 Microsoft Research 的遗忘压力测试及 TRACE、TRIDENT 两篇智能体论文。</description>
-  </item>
-  <item>
-    <title>The biggest obstacle to runaway AI is paying for compute</title>
-    <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</guid>
-    <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</description>
-  </item>
-  <item>
-    <title>Measuring model capabilities for pacing the frontier</title>
-    <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-    <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-    <pubDate>Fri, 04 Dec 2026 19:32:35 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
-Comments URL: https://news.ycombinator.com/item?id=50765700
-Points: 127
-# Comments: 61</description>
   </item>
   <item>
     <title>Rumors of the encryption AI apocalypse keep coming</title>
