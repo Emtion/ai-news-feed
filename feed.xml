@@ -5,7 +5,50 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 05 Dec 2026 09:02:06 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 17:59:12 +0000</lastBuildDate>
+  <item>
+    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+    <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
+    <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
+    <pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://openai.com/index/joint-statement-recent-advances-cryptography/
+Comments URL: https://news.ycombinator.com/item?id=50775658
+Points: 72
+# Comments: 42</description>
+  </item>
+  <item>
+    <title>Jensen Huang does not recall</title>
+    <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
+    <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</description>
+  </item>
+  <item>
+    <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
+    <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+    <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
+    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self</description>
+  </item>
+  <item>
+    <title>Vagueposting Is Fueling AI-Related Encryption Panic</title>
+    <link>https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/</guid>
+    <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).</description>
+  </item>
+  <item>
+    <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
+    <link>https://www.qbitai.com/2026/12/515552.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
+    <source>量子位</source>
+    <description>循环放进编码器，真的更有用吗？</description>
+  </item>
   <item>
     <title>Team &amp; Enterprise</title>
     <link>https://huggingface.co/enterprise</link>
@@ -14,24 +57,12 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
-    <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
-    <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</guid>
-    <pubDate>Sat, 05 Dec 2026 01:56:13 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>https://github.com/openai/math/tree/main/preprints/Exotic-fo...
-
-Comments URL: https://news.ycombinator.com/item?id=50769342
-Points: 117
-# Comments: 69</description>
-  </item>
-  <item>
-    <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-    <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+    <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+    <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
   </item>
   <item>
     <title>2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温</title>
@@ -42,27 +73,11 @@ Points: 117
     <description>今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。</description>
   </item>
   <item>
-    <title>Trump is flip-flopping on Jensen Huang — or is he?</title>
-    <link>https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</guid>
-    <pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier,</description>
-  </item>
-  <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
     <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Expanding AI access for California’s public servants</title>
-    <link>https://openai.com/index/expanding-ai-access-california-government</link>
-    <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
-    <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</description>
   </item>
   <item>
     <title>Ash: a leading Physical AI model built for the edge</title>
@@ -85,22 +100,6 @@ Points: 117
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
     <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>AI Kids Toys Are Close to Extinction This Christmas</title>
-    <link>https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/</guid>
-    <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.</description>
-  </item>
-  <item>
-    <title>25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向</title>
-    <link>https://www.qbitai.com/2026/12/515055.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515055.html</guid>
-    <pubDate>Fri, 04 Dec 2026 10:29:44 +0000</pubDate>
-    <source>量子位</source>
-    <description>全日制博士生可获18万/年助学金</description>
   </item>
   <item>
     <title>November 2026 releases, in depth</title>
@@ -176,6 +175,49 @@ Points: 117
     <source>Google DeepMind</source>
   </item>
   <item>
+    <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+    <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.anthropic.com/news/joint-statement-cryptography
+Comments URL: https://news.ycombinator.com/item?id=50775641
+Points: 58
+# Comments: 10</description>
+  </item>
+  <item>
+    <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+    <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+  </item>
+  <item>
+    <title>Trump is flip-flopping on Jensen Huang — or is he?</title>
+    <link>https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</link>
+    <guid isPermaLink="true">https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</guid>
+    <pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier,</description>
+  </item>
+  <item>
+    <title>AI Kids Toys Are Close to Extinction This Christmas</title>
+    <link>https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.</description>
+  </item>
+  <item>
+    <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
+    <link>https://www.qbitai.com/2026/12/515539.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
+    <source>量子位</source>
+    <description>Anthropic公开历代Claude训练底牌</description>
+  </item>
+  <item>
     <title>Hugging Face PRO</title>
     <link>https://huggingface.co/pro</link>
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
@@ -183,23 +225,12 @@ Points: 117
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>My OpenAI Dot made a discovery without me asking</title>
-    <link>https://echo.ls/dots-cwc/</link>
-    <guid isPermaLink="true">https://echo.ls/dots-cwc/</guid>
-    <pubDate>Sat, 05 Dec 2026 00:32:42 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://echo.ls/dots-cwc/
-Comments URL: https://news.ycombinator.com/item?id=50768834
-Points: 323
-# Comments: 137</description>
-  </item>
-  <item>
-    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
-    <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
+    <title>Expanding AI access for California’s public servants</title>
+    <link>https://openai.com/index/expanding-ai-access-california-government</link>
+    <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
+    <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</description>
   </item>
   <item>
     <title>2026-12-04 AI 日报 · 美德机构与科技巨头促后量子密码迁移，黄仁勋国会听证遭严厉质询</title>
@@ -210,27 +241,11 @@ Points: 323
     <description>今日 AI 领域聚焦安全合规与模型工程进展。八大科技巨头联合支持加速向后量子密码迁移，比特币一度跌至约 5.2 万美元；白宫工作组要求前沿实验室年底前聘请外部安全审计，黄仁勋出席参议院听证会回应芯片转运与个人风波。模型端，Allen AI 开源 Molmo 3，Google 发布开源医疗模型 MedGemma 2 并更新 Gemini API，Anthropic 公测 Bedrock 托管智能体、Claude 攻克数学悬案，MiniMax 发布 M4 并拟数周后开源。</description>
   </item>
   <item>
-    <title>DoorDash systems were hacked using ‘automated AI tools’</title>
-    <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</guid>
-    <pubDate>Fri, 04 Dec 2026 13:57:34 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using "automated AI tools," and users who have had their information exposed have</description>
-  </item>
-  <item>
     <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
     <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
     <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Sierra completes 3 months of work in 2 days with Codex</title>
-    <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</description>
   </item>
   <item>
     <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
@@ -253,22 +268,6 @@ Points: 323
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
     <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI</title>
-    <link>https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/</guid>
-    <pubDate>Fri, 04 Dec 2026 10:30:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.</description>
-  </item>
-  <item>
-    <title>撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷</title>
-    <link>https://www.qbitai.com/2026/12/515034.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515034.html</guid>
-    <pubDate>Fri, 04 Dec 2026 08:56:51 +0000</pubDate>
-    <source>量子位</source>
-    <description>终于放大招了</description>
   </item>
   <item>
     <title>October 2026 releases, in depth</title>
@@ -337,6 +336,49 @@ Points: 323
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
   </item>
   <item>
+    <title>Mistral Vibe: The coding agent for chonky codebases</title>
+    <link>https://mistral.ai/products/vibe/</link>
+    <guid isPermaLink="true">https://mistral.ai/products/vibe/</guid>
+    <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://mistral.ai/products/vibe/
+Comments URL: https://news.ycombinator.com/item?id=50774578
+Points: 79
+# Comments: 26</description>
+  </item>
+  <item>
+    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
+    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
+  </item>
+  <item>
+    <title>DoorDash systems were hacked using ‘automated AI tools’</title>
+    <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</guid>
+    <pubDate>Fri, 04 Dec 2026 13:57:34 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using "automated AI tools," and users who have had their information exposed have</description>
+  </item>
+  <item>
+    <title>AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI</title>
+    <link>https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:30:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.</description>
+  </item>
+  <item>
+    <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
+    <link>https://www.qbitai.com/2026/12/515519.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515519.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
+    <source>量子位</source>
+    <description>1999年，Agent就得有记忆了</description>
+  </item>
+  <item>
     <title>Enterprise Support</title>
     <link>https://huggingface.co/support</link>
     <guid isPermaLink="true">https://huggingface.co/support</guid>
@@ -344,24 +386,12 @@ Points: 323
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>OpenAI's matrix multiplication paper solved a harder problem in computer science</title>
-    <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
-    <guid isPermaLink="true">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
-    <pubDate>Fri, 04 Dec 2026 22:01:24 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>https://archive.ph/vNsW4
-
-Comments URL: https://news.ycombinator.com/item?id=50767519
-Points: 14
-# Comments: 4</description>
-  </item>
-  <item>
-    <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
-    <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.</description>
+    <title>Sierra completes 3 months of work in 2 days with Codex</title>
+    <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</description>
   </item>
   <item>
     <title>2026-12-03 AI 日报 · GPT-6.2 攻破 AISI 挑战，Google 发布实时语音模型</title>
@@ -372,27 +402,11 @@ Points: 14
     <description>今日焦点在前沿模型能力与安全边界：GPT-6.2 Astra 在 AISI 测试中 5 小时攻克人类耗时 5 个月的挑战，NCSC 呼吁企业重估网络韧性。OpenAI 与 SpaceX 恢复模型接入，Claude 首次支持 AWS 本地部署，Dots 下放至 ChatGPT Plus。Google 发布 Gemini 4 Live 实时语音模型，PICO 推出接入豆包的 Space Pro 头显。政策上，Sanders 称 AI 为“国家紧急状态”，欧盟 Deepfake 禁令生效。</description>
   </item>
   <item>
-    <title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
-    <link>https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</guid>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid</description>
-  </item>
-  <item>
     <title>Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026</title>
     <link>https://artificialanalysis.ai/articles/artificial-analysis-safety-index</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-safety-index</guid>
     <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-    <link>https://openai.com/business/customer-stories/intuit</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
-    <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
   </item>
   <item>
     <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
@@ -415,21 +429,6 @@ Points: 14
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
     <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Jensen Huang’s Story Keeps Changing</title>
-    <link>https://www.wired.com/story/jensen-huangs-story-keeps-changing/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/jensen-huangs-story-keeps-changing/</guid>
-    <pubDate>Thu, 03 Dec 2026 22:13:08 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.</description>
-  </item>
-  <item>
-    <title>坏了，现在连OpenAI也融不到钱了。。。</title>
-    <link>https://www.qbitai.com/2026/12/515022.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515022.html</guid>
-    <pubDate>Fri, 04 Dec 2026 07:51:25 +0000</pubDate>
-    <source>量子位</source>
   </item>
   <item>
     <title>September 2026 releases, in depth</title>
@@ -482,6 +481,49 @@ Points: 14
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>AI Cyberattack on the Government of Canada has left defence vulnerable</title>
+    <link>https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</link>
+    <guid isPermaLink="true">https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</guid>
+    <pubDate>Sat, 05 Dec 2026 15:34:07 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/
+Comments URL: https://news.ycombinator.com/item?id=50774533
+Points: 45
+# Comments: 8</description>
+  </item>
+  <item>
+    <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
+    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
+    <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.</description>
+  </item>
+  <item>
+    <title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
+    <link>https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid</description>
+  </item>
+  <item>
+    <title>Jensen Huang’s Story Keeps Changing</title>
+    <link>https://www.wired.com/story/jensen-huangs-story-keeps-changing/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/jensen-huangs-story-keeps-changing/</guid>
+    <pubDate>Thu, 03 Dec 2026 22:13:08 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.</description>
+  </item>
+  <item>
+    <title>刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</title>
+    <link>https://www.qbitai.com/2026/12/515507.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515507.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
+    <source>量子位</source>
+    <description>两条技术路线，寻找四维空间的反例</description>
+  </item>
+  <item>
     <title>Inference Providers</title>
     <link>https://huggingface.co/inference/models</link>
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
@@ -489,20 +531,12 @@ Points: 14
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Show HN: AI tools that run in browser via WebGPU with no uploads</title>
-    <link>https://offlaneai.com/</link>
-    <guid isPermaLink="true">https://offlaneai.com/</guid>
-    <pubDate>Fri, 04 Dec 2026 20:58:12 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens</description>
-  </item>
-  <item>
-    <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-    <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
-    <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
+    <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+    <link>https://openai.com/business/customer-stories/intuit</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
+    <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
   </item>
   <item>
     <title>2026-12-02 AI 日报 · 亚马逊开源权重模型Ergo对标中国头部模型，英伟达GTC官宣Nemotron 4并携SpaceX推太空算力</title>
@@ -513,27 +547,11 @@ Points: 14
     <description>2026年12月2日，亚马逊发布开源权重模型Ergo，以编码与智能体能力对标中国头部开源模型，同时要求营收超2000万美元的服务商另签商业协议；英伟达在GTC华盛顿大会官宣Nemotron 4系列，与SpaceX公布计划2027年入轨的Kyber Galaxy太空计算系统，并与AWS、Cerebras推进算力合作。国内方面，阶跃星辰发布旗舰基座模型Step 5，百度开源0.5B激活参数的文心Unlimited SVG。此外，Anthropic公开四篇格密码论文，称未威胁现行加密系统。</description>
   </item>
   <item>
-    <title>Silicon Valley, is this your king?</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</guid>
-    <pubDate>Thu, 03 Dec 2026 23:15:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba</description>
-  </item>
-  <item>
     <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
     <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-robotics-sim</guid>
     <pubDate>Fri, 04 Dec 2026 17:56:40 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>How we measure alignment</title>
-    <link>https://openai.com/index/how-we-measure-alignment</link>
-    <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
-    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</description>
   </item>
   <item>
     <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
@@ -556,21 +574,6 @@ Points: 14
     <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
     <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>That Dystopian AI Breakup Service Is Actually a Marketing Stunt</title>
-    <link>https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/</guid>
-    <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.</description>
-  </item>
-  <item>
-    <title>奥特曼马斯克握手言和！Grok Build重获全系GPT-6</title>
-    <link>https://www.qbitai.com/2026/12/515018.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515018.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:37:47 +0000</pubDate>
-    <source>量子位</source>
   </item>
   <item>
     <title>LLM API pricing comparison (all providers)</title>
@@ -623,6 +626,49 @@ Points: 14
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
+    <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
+    <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/10949968261487442</guid>
+    <pubDate>Sat, 05 Dec 2026 14:23:49 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442
+Comments URL: https://news.ycombinator.com/item?id=50773867
+Points: 33
+# Comments: 5</description>
+  </item>
+  <item>
+    <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
+    <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
+    <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
+  </item>
+  <item>
+    <title>Silicon Valley, is this your king?</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</guid>
+    <pubDate>Thu, 03 Dec 2026 23:15:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba</description>
+  </item>
+  <item>
+    <title>That Dystopian AI Breakup Service Is Actually a Marketing Stunt</title>
+    <link>https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/</guid>
+    <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.</description>
+  </item>
+  <item>
+    <title>刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</title>
+    <link>https://www.qbitai.com/2026/12/515458.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515458.html</guid>
+    <pubDate>Sat, 05 Dec 2026 07:43:14 +0000</pubDate>
+    <source>量子位</source>
+    <description>MiniCPM5-15B-A2.5B，了解一下~</description>
+  </item>
+  <item>
     <title>Inference Endpoints</title>
     <link>https://huggingface.co/inference-endpoints</link>
     <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
@@ -630,23 +676,12 @@ Points: 14
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>C64 3D first person game written in assembly by an LLM</title>
-    <link>https://github.com/needlestack/lest-c64</link>
-    <guid isPermaLink="true">https://github.com/needlestack/lest-c64</guid>
-    <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/needlestack/lest-c64
-Comments URL: https://news.ycombinator.com/item?id=50765708
-Points: 98
-# Comments: 32</description>
-  </item>
-  <item>
-    <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
-    <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</guid>
-    <pubDate>Fri, 04 Dec 2026 18:52:15 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</description>
+    <title>How we measure alignment</title>
+    <link>https://openai.com/index/how-we-measure-alignment</link>
+    <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</description>
   </item>
   <item>
     <title>2026-12-01 AI 日报 · Anthropic 主动推迟下一代模型训练，OpenAI 同日呼吁为超级智能设限</title>
@@ -657,27 +692,11 @@ Points: 98
     <description>Anthropic 推迟下一代模型预训练至少六周，OpenAI 同日呼吁为超级智能设能力上限；Claude 据称得出的格密码结果，研究者称不影响 RSA 与主流加密货币。苹果与 OpenAI 互诉升级，中国扩大机器人出口管制，亚马逊推出 AI 办公套件并计划 2027 年底直销 Trainium。国内小米开源 Xiaomi-Lens-0，腾讯发布 Chatterfly。研究端有 Microsoft Research 的遗忘压力测试及 TRACE、TRIDENT 两篇智能体论文。</description>
   </item>
   <item>
-    <title>Rumors of the encryption AI apocalypse keep coming</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</guid>
-    <pubDate>Thu, 03 Dec 2026 22:59:14 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanced encryption standards are needed "as soon as possible," declared a group of some of the world's mo</description>
-  </item>
-  <item>
     <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
     <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/inkling-2-mini</guid>
     <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Pillsbury is rethinking access to its collective legal knowledge</title>
-    <link>https://openai.com/business/customer-stories/pillsbury</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/pillsbury</guid>
-    <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</description>
   </item>
   <item>
     <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
@@ -700,22 +719,6 @@ Points: 98
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/120852.html</guid>
     <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>The Jensen Huang Scandal Has Only Gotten Worse</title>
-    <link>https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/</guid>
-    <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.</description>
-  </item>
-  <item>
-    <title>豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样</title>
-    <link>https://www.qbitai.com/2026/12/514978.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/514978.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:30:35 +0000</pubDate>
-    <source>量子位</source>
-    <description>全组共用一个AI同事，超丝滑！</description>
   </item>
   <item>
     <title>The cheapest LLM API per million tokens</title>

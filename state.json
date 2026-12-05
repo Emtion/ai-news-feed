@@ -1,10 +1,150 @@
 {
+ "https://openai.com/index/joint-statement-recent-advances-cryptography/": {
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "Hacker News 头版",
+  "ts": 1796491490.0,
+  "desc": "Article URL: https://openai.com/index/joint-statement-recent-advances-cryptography/\nComments URL: https://news.ycombinator.com/item?id=50775658\nPoints: 72\n# Comments: 42",
+  "ord": 0
+ },
+ "https://www.anthropic.com/news/joint-statement-cryptography": {
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "source": "Hacker News 头版",
+  "ts": 1796491351.0,
+  "desc": "Article URL: https://www.anthropic.com/news/joint-statement-cryptography\nComments URL: https://news.ycombinator.com/item?id=50775641\nPoints: 58\n# Comments: 10",
+  "ord": 11
+ },
+ "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": {
+  "title": "Jensen Huang does not recall",
+  "source": "TechCrunch AI",
+  "ts": 1796489111.0,
+  "desc": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+  "ord": 0
+ },
+ "https://mistral.ai/products/vibe/": {
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "source": "Hacker News 头版",
+  "ts": 1796485116.0,
+  "desc": "Article URL: https://mistral.ai/products/vibe/\nComments URL: https://news.ycombinator.com/item?id=50774578\nPoints: 79\n# Comments: 26",
+  "ord": 2
+ },
+ "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/": {
+  "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+  "source": "Hacker News 头版",
+  "ts": 1796484847.0,
+  "desc": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/\nComments URL: https://news.ycombinator.com/item?id=50774533\nPoints: 45\n# Comments: 8",
+  "ord": 3
+ },
+ "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": {
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "source": "The Verge AI",
+  "ts": 1796482800.0,
+  "desc": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self",
+  "ord": 0
+ },
+ "https://journals.sagepub.com/doi/10.1177/10949968261487442": {
+  "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+  "source": "Hacker News 头版",
+  "ts": 1796480629.0,
+  "desc": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442\nComments URL: https://news.ycombinator.com/item?id=50773867\nPoints: 33\n# Comments: 5",
+  "ord": 4
+ },
+ "https://github.com/openai/mcpfs": {
+  "title": "OpenAI mcpfs: MCP Filesystem Tools",
+  "source": "Hacker News 头版",
+  "ts": 1796475968.0,
+  "desc": "Article URL: https://github.com/openai/mcpfs\nComments URL: https://news.ycombinator.com/item?id=50773105\nPoints: 64\n# Comments: 34",
+  "ord": 5
+ },
+ "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/": {
+  "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+  "source": "WIRED AI",
+  "ts": 1796475600.0,
+  "desc": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/515552.html": {
+  "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+  "source": "量子位",
+  "ts": 1796462579.0,
+  "desc": "循环放进编码器，真的更有用吗？",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/515539.html": {
+  "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+  "source": "量子位",
+  "ts": 1796462374.0,
+  "desc": "Anthropic公开历代Claude训练底牌",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/515519.html": {
+  "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+  "source": "量子位",
+  "ts": 1796461999.0,
+  "desc": "1999年，Agent就得有记忆了",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/515507.html": {
+  "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+  "source": "量子位",
+  "ts": 1796461518.0,
+  "desc": "两条技术路线，寻找四维空间的反例",
+  "ord": 3
+ },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Image-Text-to-Text • 56B • Updated about 5 hours ago • 63.6k • 391",
   "source": "Hugging Face Trending",
   "ts": 1796461307.8593364,
   "desc": "",
-  "ord": 28
+  "ord": 25
+ },
+ "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "OpenAI News",
+  "ts": 1796461200.0,
+  "desc": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/515458.html": {
+  "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+  "source": "量子位",
+  "ts": 1796456594.0,
+  "desc": "MiniCPM5-15B-A2.5B，了解一下~",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/515422.html": {
+  "title": "最新研究：失眠怕不是缺维D了",
+  "source": "量子位",
+  "ts": 1796447935.0,
+  "desc": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2026/12/515393.html": {
+  "title": "Claude之父：黄仁勋是个贪婪的人",
+  "source": "量子位",
+  "ts": 1796447803.0,
+  "desc": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+  "ord": 6
+ },
+ "https://www.qbitai.com/2026/12/515122.html": {
+  "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+  "source": "量子位",
+  "ts": 1796447633.0,
+  "desc": "机器的身体可以被丢进火炉，但本事得留下来。",
+  "ord": 7
+ },
+ "https://www.qbitai.com/2026/12/515109.html": {
+  "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+  "source": "量子位",
+  "ts": 1796439322.0,
+  "desc": "AI解题就像直接抄答案",
+  "ord": 8
+ },
+ "https://www.qbitai.com/2026/12/515097.html": {
+  "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+  "source": "量子位",
+  "ts": 1796437366.0,
+  "desc": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+  "ord": 9
  },
  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -25,14 +165,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next": {
   "title": "alesha-pro/Looped-Qwen3.8-Flash-Next Updated 3 days ago • 305",
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B": {
   "title": "openbmb/MiniCPM5-15B-A2.5B Text Generation • 15B • Updated 1 day ago • 3.77k • 665",
@@ -97,13 +237,6 @@
   "desc": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 98\n# Comments: 32",
   "ord": 3
  },
- "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
-  "title": "Measuring model capabilities for pacing the frontier",
-  "source": "Hacker News 头版",
-  "ts": 1796412755.0,
-  "desc": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 166\n# Comments: 85",
-  "ord": 3
- },
  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": {
   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
   "source": "TechCrunch AI",
@@ -145,13 +278,6 @@
   "ts": 1796402552.0,
   "desc": "Article URL: https://cottageindustry.ai/p/victory-conditions\nComments URL: https://news.ycombinator.com/item?id=50763235\nPoints: 4\n# Comments: 0",
   "ord": 0
- },
- "https://dmitryfrank.com/articles/ai_for_coding_in_2026": {
-  "title": "The spectrum between coding and vibe coding",
-  "source": "Hacker News 头版",
-  "ts": 1796402033.0,
-  "desc": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 191\n# Comments: 112",
-  "ord": 5
  },
  "https://an.dywa.ng/ecc.html": {
   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -1110,112 +1236,112 @@
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://www.anthropic.com/news/roadshow-launch": {
   "title": "Anthropic launches roadshow for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 14
+  "ord": 15
  },
  "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
   "title": "AI for Science expands to foundations and research institutions",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 15
+  "ord": 16
  },
  "https://www.anthropic.com/news/expanding-partnership-gsa": {
   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
   "title": "Donating Agent Skills to the Agentic AI Foundation",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
   "title": "Open call for guest investigators in the life sciences",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
   "title": "An update on independent evaluators",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://www.anthropic.com/news/2026-us-midterms": {
   "title": "Preparing for the 2026 US midterms",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://www.anthropic.com/news/singapore-office-opening": {
   "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://www.anthropic.com/news/distillation-defenses": {
   "title": "Strengthening our defenses against distillation attacks",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://www.anthropic.com/news/anthropic-cyber-mission": {
   "title": "Introducing the Anthropic Cyber Mission",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.anthropic.com/news/2026-usage-policy-update": {
   "title": "2026 Usage Policy update",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://www.anthropic.com/news/genesis-mission-commitment": {
   "title": "Building on our commitment to American scientific discovery",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://www.anthropic.com/news/cyber-verification-program": {
   "title": "Expanding the Cyber Verification Program",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://www.anthropic.com/news/claude-frontier-academy": {
   "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
   "source": "Anthropic Newsroom",
   "ts": 1796304202.504627,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.anthropic.com/news/barclays-scales-claude": {
   "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -1971,7 +2097,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 6 days ago • 3.06M • 14.3k",
@@ -2713,7 +2839,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 12
+  "ord": 13
  },
  "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
   "title": "thinkingmachines/Inkling-2-Mini Image-Text-to-Text • 26B • Updated about 13 hours ago • 265k • • 7.02k",
@@ -3714,7 +3840,7 @@
   "source": "艾媒网",
   "ts": 1795924318.8088596,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://www.qbitai.com/2026/11/513611.html": {
   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -4072,131 +4198,5 @@
   "ts": 1795764550.0,
   "desc": "网页App双端亮出聊天账单",
   "ord": 1
- },
- "https://www.leiphone.com/category/zaobao/VrpGC0c4wtt3NcEi.html": {
-  "title": "魏建军称车企竞争激烈，董明珠：有些产业害虫该灭就灭；英伟达暂停向东南亚四国出货服务器；腾讯、小红书都在招人加码个人智能体",
-  "source": "雷峰网",
-  "ts": 1795763400.0,
-  "desc": "要闻提示1.突发断供！英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家2.魏建军称车企竞争激烈，董明珠：有些产业害虫该灭就灭3.腾讯、小红书都在招人加码个人智能体4.阿里加码北美招聘，Qwen团队今年已吸纳数百名AI人才5.平头哥冲刺IPO之际，马云闪现办公区与员工亲切合影6.腾讯被曝全公司推混元 HY4 模型，12 月起非技术岗外部模型额度降至 10%7.离职秒变百万富翁！宝马拟推新一轮自愿离职补偿方案，此前补偿金超65万欧元今日头条突发断供！英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家11月26日消息，英伟达通知合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运搭",
-  "ord": 8
- },
- "https://www.qbitai.com/2026/11/513227.html": {
-  "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-  "source": "量子位",
-  "ts": 1795762880.0,
-  "desc": "地图能随时修，记忆能跨任务用",
-  "ord": 2
- },
- "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/": {
-  "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-  "source": "WIRED AI",
-  "ts": 1795762800.0,
-  "desc": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/BMsSJPgf18A1GxuH.html": {
-  "title": "广州车展最美概念车 纵横R700开启新派越野新时代",
-  "source": "雷峰网",
-  "ts": 1795761960.0,
-  "desc": "2026广州车展首日，广州车展最美旗舰奢旅SUV纵横R700迎来全球首秀。作为纵横品牌立足全球用户长途奢旅、世界探索新需求打造的新派越野新时代，纵横R700在电气化、智能化浪潮下，以“旗舰奢旅SUV”的产品定位、广州车展最美概念车的美誉，汇聚纵横美学、华为乾崑智驾ADS、鸿蒙座舱、纵横GAIA全领域智控系统和宁德时代全球领先的动力电池，让户外探索更游刃有余、都市通勤更从容体面、全家远途更可靠舒适。作为纵横“R序列”首款车型，纵横R700的“R”取自Refined（精致的）、Radiant（璀璨的）、Rare（珍稀的），三层内核共同诠释了R系列的产品基调与价值主张，与开拓探索边界的G系列、拓展户",
-  "ord": 9
- },
- "https://construct22.com/": {
-  "title": "The group chat where your AI talks behind your back",
-  "source": "Hacker News 头版",
-  "ts": 1795761874.0,
-  "desc": "Article URL: https://construct22.com/\nComments URL: https://news.ycombinator.com/item?id=50663595\nPoints: 99\n# Comments: 26",
-  "ord": 0
- },
- "https://www.leiphone.com/category/ai/c8sG7O6YKz3vKB6a.html": {
-  "title": "第二十八届高交会科学智能分论坛：从理解科学到自主实验，AI4S如何跨越产业化拐点？",
-  "source": "雷峰网",
-  "ts": 1795760760.0,
-  "desc": "当大模型开始调用科研软件，机器人能够执行实验，算法直接进入电池与中药研发流程，AI for Science所改变的，已不只是科研中的某一个环节，也在改变科学发现走向产业应用的方式。2026年11月26日，深圳宝安。第二十八届中国国际高新技术成果交易会（以下简称“高交会”）在深圳国际会展中心开幕。作为高新技术成果展示、交流与合作的重要平台，本届高交会汇集人工智能、机器人、新能源、新材料等领域的创新成果，也让基础研究与产业需求在同一空间内展开更直接的对话。开幕当日下午，“科学智能：发现新范式与未来产业创新”分论坛在深圳国际会展中心14号会议室B厅举行。论坛由中国科学院深圳先进技术研究院集成所所长、",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/CFGZPziprklwXuQw.html": {
-  "title": "千问辟谣：周昊离职不实，将起诉自媒体\"Top华人科创社\"",
-  "source": "雷峰网",
-  "ts": 1795758720.0,
-  "desc": "11月27日，针对自媒体\"Top华人科创社\"当日发布的《Qwen 后训练负责人周浩离职》一文，千问大模型官方回应称：内容纯属造谣，并将起诉追究其法律责任。千问指出，该文章不仅杜撰事实，连当事人姓名都写错——被涉及人员实为\"周昊\"，而非文中所称\"周浩\"。千问称，近期针对Qwen大模型团队的不实信息持续出现，公司将依法追究相关主体的法律责任。",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/IcCp66sNRwAbvDSF.html": {
-  "title": "2027款极氪7X正式上市，限时权益价21.68万元起",
-  "source": "雷峰网",
-  "ts": 1795757100.0,
-  "desc": "11月27日，2027款极氪7X在2026广州车展正式上市，共推出后驱Max版、后驱Max+版和四驱Ultra版三款版型，官方零售价分别为22.98万元、23.98万元和26.98万元，限时权益价21.68万元起。即日起，用户可通过极氪App、官网、小程序及全国极氪门店预订新车。上市期间，支付5,000元定金，可享受至高1.3万元现金直减的「限时臻享礼」、总价值3.1万元的「豪华进阶礼」、以及老车主免费充电、两年0息金融及三电终身质保等。据悉，2027款极氪7X主要针对设计、性能、空间及智能化等进行升级，在延续原有安全与操控优势的基础上，提升豪华质感与智能体验，被不少媒体评价为“七边形战士”。",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/WFWuafAg4rdHjEEi.html": {
-  "title": "通用大脑再升级：蚂蚁灵波发布LingBot-Map 2.0和LingBot-Navi",
-  "source": "雷峰网",
-  "ts": 1795756920.0,
-  "desc": "11月27日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0，并开源带空间记忆的导航模型 LingBot-Navi，进一步补强了蚂蚁灵波具身原生通用大脑的空间记忆与自主导航能力。其中LingBot-Map 2.0负责从单目 RGB 连续画面中实时重建三维空间，并在模型内部随时修正积累的漂移误差。LingBot-Navi 则依托 LingBot-Map 2.0，构建可跨任务复用的三维空间记忆，按自然语言指令快速查找目标、规划路线，并导航至目标附近的停靠点。两款模型分别针对机器人长距离建图易漂移、跨任务导航记不住路这两大行业痛点，让机器人能在陌生大场景中边走边建图、随时校准空间记",
-  "ord": 3
- },
- "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
-  "title": "Anthropic prices initial public offering",
-  "source": "Anthropic Newsroom",
-  "ts": 1795756407.6175044,
-  "desc": "",
-  "ord": 13
- },
- "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF": {
-  "title": "orcarouter/Inkling-2-Mini-abliterated-GGUF Text Generation • 26B • Updated 4 days ago • 12.2k • 299",
-  "source": "Hugging Face Trending",
-  "ts": 1795756407.6175044,
-  "desc": "",
-  "ord": 27
- },
- "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/": {
-  "title": "\"What's Claude's Fursona?\" and Other Questions",
-  "source": "Hacker News 头版",
-  "ts": 1795755378.0,
-  "desc": "Article URL: https://herecomesthemoon.net/2026/11/whats-claudes-fursona/\nComments URL: https://news.ycombinator.com/item?id=50662933\nPoints: 76\n# Comments: 48",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513194.html": {
-  "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-  "source": "量子位",
-  "ts": 1795752356.0,
-  "desc": "企业需要有用的 AI",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/11/513211.html": {
-  "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-  "source": "量子位",
-  "ts": 1795752318.0,
-  "desc": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/11/513163.html": {
-  "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-  "source": "量子位",
-  "ts": 1795751629.0,
-  "desc": "Quickwit查询总耗时降31%，最高降87%",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/VZZDjKdc8UxwaG2U.html": {
-  "title": "吉翼智能首登高交会，新模型、新本体、双场景三箭齐发",
-  "source": "雷峰网",
-  "ts": 1795751220.0,
-  "desc": "2026年11月26日，吉翼智能首次亮相在深圳举办的第二十八届中国国际高新技术成果交易会（高交会）。作为具身智能领域的产业派代表品牌，吉翼智能带来第三款具身智能机器人“多能家”全球首秀，一亮相便与质检家搭档“首展即开工”，完成汽车线束全流程无人质检。与新本体一同登台的，还有吉翼智能面向工业与商业服务发布的全新具身大模型序列图谱。吉翼智能品牌展台上，在工业效率展区，多能家与质检家协同完成汽车线束从取料到检后挂料的全流程作业。在商业服务展区，小睦实机演示24小时无人药房的语音接待、选购引导与取货流程。展台同步展出自研灵巧手、图像系统、大小脑一体控制器等核心零部件，另有吉翼自研全链路数采硬件矩阵，集",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/11/513155.html": {
-  "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-  "source": "量子位",
-  "ts": 1795751119.0,
-  "desc": "3D生成的竞争重点正在从“能看”转向“能用”",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513125.html": {
-  "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-  "source": "量子位",
-  "ts": 1795750391.0,
-  "desc": "",
-  "ord": 2
  }
 }
