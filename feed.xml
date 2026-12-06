@@ -5,7 +5,15 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 06 Dec 2026 04:08:09 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 07:30:23 +0000</lastBuildDate>
+  <item>
+    <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
+    <link>https://www.qbitai.com/2026/12/515599.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515599.html</guid>
+    <pubDate>Sun, 06 Dec 2026 04:13:24 +0000</pubDate>
+    <source>量子位</source>
+    <description>Agent框架也有苦涩的教训</description>
+  </item>
   <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
@@ -21,15 +29,15 @@
     <source>艾媒网</source>
   </item>
   <item>
-    <title>Plato's Key-a rotation and a global scale let an LLM use other's representations</title>
-    <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
-    <guid isPermaLink="true">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</guid>
-    <pubDate>Sun, 06 Dec 2026 02:30:00 +0000</pubDate>
+    <title>MAI Transcribe 2.5: The new frontier of speech recognition</title>
+    <link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
+    <guid isPermaLink="true">https://microsoft.ai/news/mai-transcribe-2-5/</guid>
+    <pubDate>Sun, 06 Dec 2026 04:03:56 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
-Comments URL: https://news.ycombinator.com/item?id=50780294
-Points: 12
-# Comments: 0</description>
+    <description>Article URL: https://microsoft.ai/news/mai-transcribe-2-5/
+Comments URL: https://news.ycombinator.com/item?id=50780836
+Points: 153
+# Comments: 35</description>
   </item>
   <item>
     <title>2026-12-06 AI 日报 · OpenAI与Anthropic联合披露加密弱点，智能体与算力动态频出</title>
@@ -76,14 +84,6 @@ Points: 12
     <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).</description>
-  </item>
-  <item>
-    <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
-    <link>https://www.qbitai.com/2026/12/515552.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
-    <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
-    <source>量子位</source>
-    <description>循环放进编码器，真的更有用吗？</description>
   </item>
   <item>
     <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
@@ -175,6 +175,14 @@ Points: 12
     <source>Google DeepMind</source>
   </item>
   <item>
+    <title>黄仁勋，硅谷最后的古典CEO，站在二次出局路口</title>
+    <link>https://www.qbitai.com/2026/12/515585.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515585.html</guid>
+    <pubDate>Sun, 06 Dec 2026 04:01:42 +0000</pubDate>
+    <source>量子位</source>
+    <description>皮衣换成了夹克，没变的是面临的危机。</description>
+  </item>
+  <item>
     <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
     <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
@@ -189,15 +197,15 @@ Points: 12
     <source>艾媒网</source>
   </item>
   <item>
-    <title>The bitter lesson for agent memory</title>
-    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
-    <guid isPermaLink="true">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
-    <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+    <title>Time to Replace the Managers with AI?</title>
+    <link>https://openexecutive.ai</link>
+    <guid isPermaLink="true">https://openexecutive.ai</guid>
+    <pubDate>Sun, 06 Dec 2026 03:58:28 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
-Comments URL: https://news.ycombinator.com/item?id=50779419
-Points: 160
-# Comments: 50</description>
+    <description>Article URL: https://openexecutive.ai
+Comments URL: https://news.ycombinator.com/item?id=50780803
+Points: 14
+# Comments: 17</description>
   </item>
   <item>
     <title>2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温</title>
@@ -244,14 +252,6 @@ Points: 160
     <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.</description>
-  </item>
-  <item>
-    <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
-    <link>https://www.qbitai.com/2026/12/515539.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
-    <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
-    <source>量子位</source>
-    <description>Anthropic公开历代Claude训练底牌</description>
   </item>
   <item>
     <title>Expanding AI access for California’s public servants</title>
@@ -336,6 +336,14 @@ Points: 160
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
   </item>
   <item>
+    <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
+    <link>https://www.qbitai.com/2026/12/515552.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
+    <source>量子位</source>
+    <description>循环放进编码器，真的更有用吗？</description>
+  </item>
+  <item>
     <title>Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026</title>
     <link>https://artificialanalysis.ai/articles/artificial-analysis-safety-index</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-safety-index</guid>
@@ -350,15 +358,15 @@ Points: 160
     <source>艾媒网</source>
   </item>
   <item>
-    <title>Claude Coke: Would Al agents buy cocaine from the dark web?</title>
-    <link>https://ghollbeck.github.io/claude-coke-blog/</link>
-    <guid isPermaLink="true">https://ghollbeck.github.io/claude-coke-blog/</guid>
-    <pubDate>Sun, 06 Dec 2026 00:06:27 +0000</pubDate>
+    <title>Plato's Key-a rotation and a global scale let an LLM use other's representations</title>
+    <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
+    <guid isPermaLink="true">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</guid>
+    <pubDate>Sun, 06 Dec 2026 02:30:00 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://ghollbeck.github.io/claude-coke-blog/
-Comments URL: https://news.ycombinator.com/item?id=50779417
-Points: 23
-# Comments: 14</description>
+    <description>Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+Comments URL: https://news.ycombinator.com/item?id=50780294
+Points: 12
+# Comments: 0</description>
   </item>
   <item>
     <title>2026-12-04 AI 日报 · 美德机构与科技巨头促后量子密码迁移，黄仁勋国会听证遭严厉质询</title>
@@ -405,14 +413,6 @@ Points: 23
     <pubDate>Fri, 04 Dec 2026 10:30:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.</description>
-  </item>
-  <item>
-    <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
-    <link>https://www.qbitai.com/2026/12/515519.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515519.html</guid>
-    <pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
-    <source>量子位</source>
-    <description>1999年，Agent就得有记忆了</description>
   </item>
   <item>
     <title>Sierra completes 3 months of work in 2 days with Codex</title>
@@ -481,6 +481,14 @@ Points: 23
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
+    <link>https://www.qbitai.com/2026/12/515539.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
+    <source>量子位</source>
+    <description>Anthropic公开历代Claude训练底牌</description>
+  </item>
+  <item>
     <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
     <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-robotics-sim</guid>
@@ -495,15 +503,15 @@ Points: 23
     <source>艾媒网</source>
   </item>
   <item>
-    <title>I gave Claude a $100 drone and some instructions</title>
-    <link>https://oleksgorpynich.com/blog/claude-drone</link>
-    <guid isPermaLink="true">https://oleksgorpynich.com/blog/claude-drone</guid>
-    <pubDate>Sat, 05 Dec 2026 23:13:03 +0000</pubDate>
+    <title>The bitter lesson for agent memory</title>
+    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+    <guid isPermaLink="true">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
+    <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://oleksgorpynich.com/blog/claude-drone
-Comments URL: https://news.ycombinator.com/item?id=50778976
-Points: 73
-# Comments: 18</description>
+    <description>Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+Comments URL: https://news.ycombinator.com/item?id=50779419
+Points: 160
+# Comments: 50</description>
   </item>
   <item>
     <title>2026-12-03 AI 日报 · GPT-6.2 攻破 AISI 挑战，Google 发布实时语音模型</title>
@@ -550,14 +558,6 @@ Points: 73
     <pubDate>Thu, 03 Dec 2026 22:13:08 +0000</pubDate>
     <source>WIRED AI</source>
     <description>The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.</description>
-  </item>
-  <item>
-    <title>刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</title>
-    <link>https://www.qbitai.com/2026/12/515507.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515507.html</guid>
-    <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
-    <source>量子位</source>
-    <description>两条技术路线，寻找四维空间的反例</description>
   </item>
   <item>
     <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -626,6 +626,14 @@ Points: 73
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
+    <link>https://www.qbitai.com/2026/12/515519.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515519.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
+    <source>量子位</source>
+    <description>1999年，Agent就得有记忆了</description>
+  </item>
+  <item>
     <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
     <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/inkling-2-mini</guid>
@@ -640,15 +648,15 @@ Points: 73
     <source>艾媒网</source>
   </item>
   <item>
-    <title>“I know better than you”: Evaluating silent instruction overrides</title>
-    <link>https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</link>
-    <guid isPermaLink="true">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</guid>
-    <pubDate>Sat, 05 Dec 2026 22:28:18 +0000</pubDate>
+    <title>Claude Coke: Would Al agents buy cocaine from the dark web?</title>
+    <link>https://ghollbeck.github.io/claude-coke-blog/</link>
+    <guid isPermaLink="true">https://ghollbeck.github.io/claude-coke-blog/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:06:27 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
-Comments URL: https://news.ycombinator.com/item?id=50778581
-Points: 43
-# Comments: 27</description>
+    <description>Article URL: https://ghollbeck.github.io/claude-coke-blog/
+Comments URL: https://news.ycombinator.com/item?id=50779417
+Points: 23
+# Comments: 14</description>
   </item>
   <item>
     <title>2026-12-02 AI 日报 · 亚马逊开源权重模型Ergo对标中国头部模型，英伟达GTC官宣Nemotron 4并携SpaceX推太空算力</title>
@@ -695,14 +703,6 @@ Points: 43
     <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.</description>
-  </item>
-  <item>
-    <title>刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</title>
-    <link>https://www.qbitai.com/2026/12/515458.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515458.html</guid>
-    <pubDate>Sat, 05 Dec 2026 07:43:14 +0000</pubDate>
-    <source>量子位</source>
-    <description>MiniCPM5-15B-A2.5B，了解一下~</description>
   </item>
   <item>
     <title>How we measure alignment</title>

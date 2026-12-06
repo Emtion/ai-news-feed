@@ -1,4 +1,11 @@
 {
+ "https://www.qbitai.com/2026/12/515599.html": {
+  "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+  "source": "量子位",
+  "ts": 1796530404.0,
+  "desc": "Agent框架也有苦涩的教训",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain": {
   "title": "Google continues to accelerate its release cadence with Gemini 4 NeonNovember 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -12,6 +19,27 @@
   "ts": 1796530072.0551283,
   "desc": "",
   "ord": 3
+ },
+ "https://microsoft.ai/news/mai-transcribe-2-5/": {
+  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "source": "Hacker News 头版",
+  "ts": 1796529836.0,
+  "desc": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\nComments URL: https://news.ycombinator.com/item?id=50780836\nPoints: 153\n# Comments: 35",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/515585.html": {
+  "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+  "source": "量子位",
+  "ts": 1796529702.0,
+  "desc": "皮衣换成了夹克，没变的是面临的危机。",
+  "ord": 1
+ },
+ "https://openexecutive.ai": {
+  "title": "Time to Replace the Managers with AI?",
+  "source": "Hacker News 头版",
+  "ts": 1796529508.0,
+  "desc": "Article URL: https://openexecutive.ai\nComments URL: https://news.ycombinator.com/item?id=50780803\nPoints: 14\n# Comments: 17",
+  "ord": 1
  },
  "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key": {
   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
@@ -60,7 +88,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796515306.9830418,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://oleksgorpynich.com/blog/claude-drone": {
   "title": "I gave Claude a $100 drone and some instructions",
@@ -75,13 +103,6 @@
   "ts": 1796510807.0,
   "desc": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
   "ord": 0
- },
- "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": {
-  "title": "“I know better than you”: Evaluating silent instruction overrides",
-  "source": "Hacker News 头版",
-  "ts": 1796509698.0,
-  "desc": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612\nComments URL: https://news.ycombinator.com/item?id=50778581\nPoints: 43\n# Comments: 27",
-  "ord": 4
  },
  "https://d20bench.com": {
   "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
@@ -221,7 +242,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796461307.8593364,
   "desc": "",
-  "ord": 24
+  "ord": 21
  },
  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -305,7 +326,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -564,7 +585,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html": {
   "title": "MiniMax M4模型上架百度词元所",
@@ -2972,7 +2993,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 19
+  "ord": 24
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "title": "unsloth/Inkling-2-Mini-GGUF Image-Text-to-Text • 26B • Updated 8 days ago • 4.56M • 1.84k",
@@ -3000,7 +3021,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B": {
   "title": "mistralai/Mistral-Multimodal-Embed-1B Feature Extraction • 1B • Updated about 2 hours ago • 932 • 160",
@@ -4177,26 +4198,5 @@
   "ts": 1795806360.0,
   "desc": "雷峰网·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。也就是说，洗澡过程中的清洁、污水回收、晾干等步骤都可以用一台机器完成，取代了传统的固定浴室和大量水流冲洗。在团队上，创始人常若飞是一位连续创业者，有 15 年连续创业经验与 3 次成功创业经历，曾任深圳华科精密仪器研发负责人，首个创业项目",
   "ord": 1
- },
- "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/": {
-  "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-  "source": "Hacker News 头版",
-  "ts": 1795805995.0,
-  "desc": "Article URL: https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/\nComments URL: https://news.ycombinator.com/item?id=50670443\nPoints: 41\n# Comments: 10",
-  "ord": 4
- },
- "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": {
-  "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF Text Generation • 26B • Updated about 21 hours ago • 24.9k • 223",
-  "source": "Hugging Face Trending",
-  "ts": 1795805864.3298163,
-  "desc": "",
-  "ord": 26
- },
- "https://huggingface.co/sand-ai/MAGI-2-preview": {
-  "title": "sand-ai/MAGI-2-preview Image-Text-to-Video • Updated Aug 5 • 334",
-  "source": "Hugging Face Trending",
-  "ts": 1795805864.3298163,
-  "desc": "",
-  "ord": 28
  }
 }
