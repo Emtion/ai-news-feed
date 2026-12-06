@@ -5,7 +5,41 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 06 Dec 2026 17:07:36 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 23:21:39 +0000</lastBuildDate>
+  <item>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
+    <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</guid>
+    <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Anything is recommending that its app-building customers migrate to rival Replit.</description>
+  </item>
+  <item>
+    <title>Learnings from running an LLM honeypot network</title>
+    <link>https://vectoral.com/blog/llm-honeypot-network</link>
+    <guid isPermaLink="true">https://vectoral.com/blog/llm-honeypot-network</guid>
+    <pubDate>Sun, 06 Dec 2026 20:02:17 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://vectoral.com/blog/llm-honeypot-network
+Comments URL: https://news.ycombinator.com/item?id=50787125
+Points: 46
+# Comments: 11</description>
+  </item>
+  <item>
+    <title>Apple could build an App Store for AI agents</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
+    <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m</description>
+  </item>
   <item>
     <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
     <link>https://www.iimedia.cn/c400/120512.html</link>
@@ -19,40 +53,6 @@
     <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
     <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
-    <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</guid>
-    <pubDate>Sun, 06 Dec 2026 16:32:36 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”</description>
-  </item>
-  <item>
-    <title>YouTube is demonetizing AI music</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</guid>
-    <pubDate>Sun, 06 Dec 2026 16:21:15 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th</description>
-  </item>
-  <item>
-    <title>Tencent solves 65 unsolved math problems with open-weight models and traces</title>
-    <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
-    <guid isPermaLink="true">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
-    <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://hy.tencent.ai/research/hymath?langVersion=en
-Comments URL: https://news.ycombinator.com/item?id=50784883
-Points: 222
-# Comments: 32</description>
   </item>
   <item>
     <title>Tidal Is Building a Safe Haven From AI Music Slop</title>
@@ -175,6 +175,40 @@ Points: 222
     <source>Google DeepMind</source>
   </item>
   <item>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
+    <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</guid>
+    <pubDate>Sun, 06 Dec 2026 21:03:40 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>This was probably inevitable.</description>
+  </item>
+  <item>
+    <title>Making open-source models reliable research assistants for mathematicians</title>
+    <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
+    <guid isPermaLink="true">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
+    <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://hy.tencent.ai/research/hymath?langVersion=en
+Comments URL: https://news.ycombinator.com/item?id=50784883
+Points: 705
+# Comments: 270</description>
+  </item>
+  <item>
+    <title>YouTube is demonetizing AI music</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</guid>
+    <pubDate>Sun, 06 Dec 2026 16:21:15 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th</description>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
     <link>https://www.iimedia.cn/c400/121180.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
@@ -187,40 +221,6 @@ Points: 222
     <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
     <pubDate>Sun, 06 Dec 2026 17:07:13 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
-    <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
-    <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
-  </item>
-  <item>
-    <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
-    <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li</description>
-  </item>
-  <item>
-    <title>OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY</title>
-    <link>https://twitter.com/ns123abc/status/2128911006709457268</link>
-    <guid isPermaLink="true">https://twitter.com/ns123abc/status/2128911006709457268</guid>
-    <pubDate>Sun, 06 Dec 2026 14:46:23 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://twitter.com/ns123abc/status/2128911006709457268
-Comments URL: https://news.ycombinator.com/item?id=50784182
-Points: 127
-# Comments: 53</description>
   </item>
   <item>
     <title>Vagueposting Is Fueling AI-Related Encryption Panic</title>
@@ -336,6 +336,40 @@ Points: 127
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
   </item>
   <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
+    <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</guid>
+    <pubDate>Sun, 06 Dec 2026 20:29:22 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</description>
+  </item>
+  <item>
+    <title>OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY</title>
+    <link>https://twitter.com/ns123abc/status/2128911006709457268</link>
+    <guid isPermaLink="true">https://twitter.com/ns123abc/status/2128911006709457268</guid>
+    <pubDate>Sun, 06 Dec 2026 14:46:23 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/ns123abc/status/2128911006709457268
+Comments URL: https://news.ycombinator.com/item?id=50784182
+Points: 127
+# Comments: 53</description>
+  </item>
+  <item>
+    <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
+    <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li</description>
+  </item>
+  <item>
     <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
     <link>https://www.iimedia.cn/c1061/109241.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
@@ -348,40 +382,6 @@ Points: 127
     <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
     <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
-    <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
-    <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
-  </item>
-  <item>
-    <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
-    <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the</description>
-  </item>
-  <item>
-    <title>LLM UI Smells and How to Avoid Them</title>
-    <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-    <guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-    <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
-Comments URL: https://news.ycombinator.com/item?id=50783703
-Points: 248
-# Comments: 115</description>
   </item>
   <item>
     <title>AI Kids Toys Are Close to Extinction This Christmas</title>
@@ -481,6 +481,40 @@ Points: 248
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
+    <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</guid>
+    <pubDate>Sun, 06 Dec 2026 16:32:36 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”</description>
+  </item>
+  <item>
+    <title>LLM UI Smells and How to Avoid Them</title>
+    <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+    <guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+    <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+Comments URL: https://news.ycombinator.com/item?id=50783703
+Points: 248
+# Comments: 115</description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
+    <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the</description>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
     <link>https://www.iimedia.cn/c400/119676.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
@@ -493,40 +527,6 @@ Points: 248
     <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-5</guid>
     <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Jensen Huang does not recall</title>
-    <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
-    <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</description>
-  </item>
-  <item>
-    <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
-    <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
-    <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
-    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self</description>
-  </item>
-  <item>
-    <title>MAI Transcribe 2.5: The new frontier of speech recognition</title>
-    <link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
-    <guid isPermaLink="true">https://microsoft.ai/news/mai-transcribe-2-5/</guid>
-    <pubDate>Sun, 06 Dec 2026 04:03:56 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://microsoft.ai/news/mai-transcribe-2-5/
-Comments URL: https://news.ycombinator.com/item?id=50780836
-Points: 350
-# Comments: 112</description>
   </item>
   <item>
     <title>AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI</title>
@@ -626,6 +626,40 @@ Points: 350
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Inference Endpoints</title>
+    <link>https://huggingface.co/inference-endpoints</link>
+    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+    <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+    <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
+  </item>
+  <item>
+    <title>Time to Replace the Managers with AI?</title>
+    <link>https://openexecutive.ai</link>
+    <guid isPermaLink="true">https://openexecutive.ai</guid>
+    <pubDate>Sun, 06 Dec 2026 03:58:28 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://openexecutive.ai
+Comments URL: https://news.ycombinator.com/item?id=50780803
+Points: 14
+# Comments: 17</description>
+  </item>
+  <item>
+    <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
+    <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+    <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
+    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self</description>
+  </item>
+  <item>
     <title>2026年中国消费者购买AI眼镜价位分析：2000至3999元成主流，中端价格带占据主导</title>
     <link>https://www.iimedia.cn/c1061/120852.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/120852.html</guid>
@@ -638,40 +672,6 @@ Points: 350
     <guid isPermaLink="true">https://www.anthropic.com/research/early-progress-drug-development</guid>
     <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Inference Endpoints</title>
-    <link>https://huggingface.co/inference-endpoints</link>
-    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-    <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
-  </item>
-  <item>
-    <title>Trump is flip-flopping on Jensen Huang — or is he?</title>
-    <link>https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</guid>
-    <pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier,</description>
-  </item>
-  <item>
-    <title>Time to Replace the Managers with AI?</title>
-    <link>https://openexecutive.ai</link>
-    <guid isPermaLink="true">https://openexecutive.ai</guid>
-    <pubDate>Sun, 06 Dec 2026 03:58:28 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://openexecutive.ai
-Comments URL: https://news.ycombinator.com/item?id=50780803
-Points: 14
-# Comments: 17</description>
   </item>
   <item>
     <title>Jensen Huang’s Story Keeps Changing</title>

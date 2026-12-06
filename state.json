@@ -1,4 +1,46 @@
 {
+ "https://huggingface.co/google/medgemma-2-E4B-it": {
+  "title": "google/medgemma-2-E4B-it Any-to-Any • 8B • Updated 3 days ago • 4.58k • 312",
+  "source": "Hugging Face Trending",
+  "ts": 1796599257.544987,
+  "desc": "",
+  "ord": 29
+ },
+ "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": {
+  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "source": "TechCrunch AI",
+  "ts": 1796593369.0,
+  "desc": "Anything is recommending that its app-building customers migrate to rival Replit.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/": {
+  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "source": "TechCrunch AI",
+  "ts": 1796591020.0,
+  "desc": "This was probably inevitable.",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": {
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "source": "TechCrunch AI",
+  "ts": 1796588962.0,
+  "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "ord": 2
+ },
+ "https://vectoral.com/blog/llm-honeypot-network": {
+  "title": "Learnings from running an LLM honeypot network",
+  "source": "Hacker News 头版",
+  "ts": 1796587337.0,
+  "desc": "Article URL: https://vectoral.com/blog/llm-honeypot-network\nComments URL: https://news.ycombinator.com/item?id=50787125\nPoints: 46\n# Comments: 11",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
+  "title": "Apple could build an App Store for AI agents",
+  "source": "The Verge AI",
+  "ts": 1796584319.0,
+  "desc": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m",
+  "ord": 0
+ },
  "https://www.iimedia.cn/c400/110795.html": {
   "title": "艾媒咨询 | 2025年中国人形机器人产业市场状况及标杆企业经营数据分析报告",
   "source": "艾媒网",
@@ -18,14 +60,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 25
+  "ord": 23
  },
  "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": {
   "title": "strata-engine/Qwen4-35B-A3B-Strata Text Generation • 20B • Updated 2 days ago • 594k • 272",
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B": {
   "title": "sliderforthewin/Looped-Qwen4-35B-A3B Updated 1 day ago • 228",
@@ -49,11 +91,11 @@
   "ord": 0
  },
  "https://hy.tencent.ai/research/hymath?langVersion=en": {
-  "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+  "title": "Making open-source models reliable research assistants for mathematicians",
   "source": "Hacker News 头版",
   "ts": 1796573081.0,
-  "desc": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 222\n# Comments: 32",
-  "ord": 0
+  "desc": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 705\n# Comments: 270",
+  "ord": 2
  },
  "https://twitter.com/ns123abc/status/2128911006709457268": {
   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
@@ -103,13 +145,6 @@
   "ts": 1796530072.0551283,
   "desc": "",
   "ord": 5
- },
- "https://microsoft.ai/news/mai-transcribe-2-5/": {
-  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-  "source": "Hacker News 头版",
-  "ts": 1796529836.0,
-  "desc": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\nComments URL: https://news.ycombinator.com/item?id=50780836\nPoints: 350\n# Comments: 112",
-  "ord": 3
  },
  "https://www.qbitai.com/2026/12/515585.html": {
   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -410,7 +445,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -501,7 +536,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 29
+  "ord": 24
  },
  "https://cottageindustry.ai/p/victory-conditions": {
   "title": "AI Victory Conditions",
@@ -669,7 +704,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html": {
   "title": "MiniMax M4模型上架百度词元所",
@@ -2349,7 +2384,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B": {
   "title": "sliderforthewin/Looped-Qwen3.8-27B Updated 3 days ago • 179",
@@ -3112,7 +3147,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 21
+  "ord": 27
  },
  "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B": {
   "title": "mistralai/Mistral-Multimodal-Embed-1B Feature Extraction • 1B • Updated about 2 hours ago • 932 • 160",
@@ -4163,40 +4198,5 @@
   "ts": 1795874400.0,
   "desc": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
   "ord": 1
- },
- "https://www.qbitai.com/2026/11/513507.html": {
-  "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-  "source": "量子位",
-  "ts": 1795870382.0,
-  "desc": "这还只是热身",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/11/513484.html": {
-  "title": "最新：黎曼猜想证明通过独立验证！",
-  "source": "量子位",
-  "ts": 1795869757.0,
-  "desc": "六种检查全通过",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/11/513463.html": {
-  "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-  "source": "量子位",
-  "ts": 1795868748.0,
-  "desc": "为了证明黎曼猜想，他已经准备了十几年",
-  "ord": 5
- },
- "https://malspark.com/blog/malicious-gguf-models-hugging-face/": {
-  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-  "source": "Hacker News 头版",
-  "ts": 1795867024.0,
-  "desc": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/\nComments URL: https://news.ycombinator.com/item?id=50676752\nPoints: 165\n# Comments: 58",
-  "ord": 3
- },
- "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
-  "title": "Claude Code sabotage: preliminary benchmarking",
-  "source": "Hacker News 头版",
-  "ts": 1795862260.0,
-  "desc": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html\nComments URL: https://news.ycombinator.com/item?id=50676390\nPoints: 652\n# Comments: 221",
-  "ord": 4
  }
 }
