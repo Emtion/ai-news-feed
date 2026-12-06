@@ -5,33 +5,54 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 05 Dec 2026 17:59:12 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 00:02:07 +0000</lastBuildDate>
   <item>
-    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-    <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
-    <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
-    <pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://openai.com/index/joint-statement-recent-advances-cryptography/
-Comments URL: https://news.ycombinator.com/item?id=50775658
-Points: 72
-# Comments: 42</description>
+    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
+    <link>https://www.iimedia.cn/c400/120512.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
-    <title>Jensen Huang does not recall</title>
-    <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
-    <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</description>
+    <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
+    <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+    <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
+    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
-    <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
-    <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
-    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
+    <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
     <source>The Verge AI</source>
-    <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self</description>
+    <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li</description>
+  </item>
+  <item>
+    <title>"I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models</title>
+    <link>https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</link>
+    <guid isPermaLink="true">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</guid>
+    <pubDate>Sat, 05 Dec 2026 22:28:18 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
+Comments URL: https://news.ycombinator.com/item?id=50778581
+Points: 6
+# Comments: 2</description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+    <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+    <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
   </item>
   <item>
     <title>Vagueposting Is Fueling AI-Related Encryption Panic</title>
@@ -48,13 +69,6 @@ Points: 72
     <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
     <source>量子位</source>
     <description>循环放进编码器，真的更有用吗？</description>
-  </item>
-  <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
@@ -95,13 +109,6 @@ Points: 72
     <description>中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。2026年12月4日，深圳全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向</description>
   </item>
   <item>
-    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
-    <link>https://www.iimedia.cn/c400/120512.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>November 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
@@ -129,13 +136,6 @@ Points: 72
     <guid isPermaLink="true">https://www.producthunt.com/products/dots-by-openai</guid>
     <pubDate>Thu, 03 Dec 2026 16:13:35 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
-    <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
-    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>Click here to view the guide</title>
@@ -175,31 +175,52 @@ Points: 72
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
-    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-    <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.anthropic.com/news/joint-statement-cryptography
-Comments URL: https://news.ycombinator.com/item?id=50775641
-Points: 58
-# Comments: 10</description>
+    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
+    <link>https://www.iimedia.cn/c400/121180.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
-    <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-    <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+    <title>Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.</title>
+    <link>https://www.anthropic.com/news/public-benefit-fund</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/public-benefit-fund</guid>
+    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Trump is flip-flopping on Jensen Huang — or is he?</title>
-    <link>https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</guid>
-    <pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
+    <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
     <source>The Verge AI</source>
-    <description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier,</description>
+    <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the</description>
+  </item>
+  <item>
+    <title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
+    <link>https://d20bench.com</link>
+    <guid isPermaLink="true">https://d20bench.com</guid>
+    <pubDate>Sat, 05 Dec 2026 21:38:56 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://d20bench.com
+Comments URL: https://news.ycombinator.com/item?id=50778122
+Points: 8
+# Comments: 1</description>
+  </item>
+  <item>
+    <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+    <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
   </item>
   <item>
     <title>AI Kids Toys Are Close to Extinction This Christmas</title>
@@ -216,13 +237,6 @@ Points: 58
     <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
     <source>量子位</source>
     <description>Anthropic公开历代Claude训练底牌</description>
-  </item>
-  <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Expanding AI access for California’s public servants</title>
@@ -263,13 +277,6 @@ Points: 58
     <description>“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。”在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7×24小时工作上限、快速生成高复杂度代码、打破全栈工程师能力限制。但AI Coding是否已经像过去的软件行业一样，100%渗透到企业生产、制造和管理的各类场景中？“其实还没有。”在刘伟光看来，原因并不在于模</description>
   </item>
   <item>
-    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
-    <link>https://www.iimedia.cn/c400/121180.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>October 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
@@ -297,13 +304,6 @@ Points: 58
     <guid isPermaLink="true">https://www.producthunt.com/products/waku-one</guid>
     <pubDate>Wed, 02 Dec 2026 20:23:15 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.</title>
-    <link>https://www.anthropic.com/news/public-benefit-fund</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/public-benefit-fund</guid>
-    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>DeepSeek API Docs</title>
@@ -336,31 +336,52 @@ Points: 58
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
   </item>
   <item>
-    <title>Mistral Vibe: The coding agent for chonky codebases</title>
-    <link>https://mistral.ai/products/vibe/</link>
-    <guid isPermaLink="true">https://mistral.ai/products/vibe/</guid>
-    <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://mistral.ai/products/vibe/
-Comments URL: https://news.ycombinator.com/item?id=50774578
-Points: 79
-# Comments: 26</description>
+    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109241.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
+    <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
-    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
-    <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
+    <title>Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.</title>
+    <link>https://www.anthropic.com/news/s1-sec</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/s1-sec</guid>
+    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>DoorDash systems were hacked using ‘automated AI tools’</title>
-    <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</guid>
-    <pubDate>Fri, 04 Dec 2026 13:57:34 +0000</pubDate>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
+    <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+    <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
+    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
     <source>The Verge AI</source>
-    <description>DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using "automated AI tools," and users who have had their information exposed have</description>
+    <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self</description>
+  </item>
+  <item>
+    <title>Brazil Sends Google the Bill for YouTube's Fake AI Doctors</title>
+    <link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</link>
+    <guid isPermaLink="true">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</guid>
+    <pubDate>Sat, 05 Dec 2026 21:20:56 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/
+Comments URL: https://news.ycombinator.com/item?id=50777949
+Points: 122
+# Comments: 36</description>
+  </item>
+  <item>
+    <title>Jensen Huang does not recall</title>
+    <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
+    <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</description>
   </item>
   <item>
     <title>AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI</title>
@@ -377,13 +398,6 @@ Points: 79
     <pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
     <source>量子位</source>
     <description>1999年，Agent就得有记忆了</description>
-  </item>
-  <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Sierra completes 3 months of work in 2 days with Codex</title>
@@ -424,13 +438,6 @@ Points: 79
     <description>模型进入实验室的速度，正在追上它进入办公室的速度。    作者丨周蕾    编辑丨岑峰                                                                                                       12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，该</description>
   </item>
   <item>
-    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
-    <link>https://www.iimedia.cn/c1061/109241.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
-    <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>September 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
@@ -460,13 +467,6 @@ Points: 79
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.</title>
-    <link>https://www.anthropic.com/news/s1-sec</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/s1-sec</guid>
-    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
     <title>Models &amp; Pricing</title>
     <link>https://api-docs.deepseek.com/quick_start/pricing/</link>
     <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/pricing/</guid>
@@ -481,31 +481,52 @@ Points: 79
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>AI Cyberattack on the Government of Canada has left defence vulnerable</title>
-    <link>https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</link>
-    <guid isPermaLink="true">https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</guid>
-    <pubDate>Sat, 05 Dec 2026 15:34:07 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/
-Comments URL: https://news.ycombinator.com/item?id=50774533
-Points: 45
-# Comments: 8</description>
+    <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
+    <link>https://www.iimedia.cn/c400/119676.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
-    <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
-    <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.</description>
+    <title>Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</title>
+    <link>https://www.anthropic.com/research/early-progress-drug-development</link>
+    <guid isPermaLink="true">https://www.anthropic.com/research/early-progress-drug-development</guid>
+    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
-    <link>https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</guid>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Trump is flip-flopping on Jensen Huang — or is he?</title>
+    <link>https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</link>
+    <guid isPermaLink="true">https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</guid>
+    <pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
     <source>The Verge AI</source>
-    <description>AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid</description>
+    <description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier,</description>
+  </item>
+  <item>
+    <title>Anthropic is not living up to its ideals</title>
+    <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
+    <guid isPermaLink="true">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</guid>
+    <pubDate>Sat, 05 Dec 2026 20:43:01 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
+Comments URL: https://news.ycombinator.com/item?id=50777628
+Points: 219
+# Comments: 149</description>
+  </item>
+  <item>
+    <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+    <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
   </item>
   <item>
     <title>Jensen Huang’s Story Keeps Changing</title>
@@ -522,13 +543,6 @@ Points: 45
     <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
     <source>量子位</source>
     <description>两条技术路线，寻找四维空间的反例</description>
-  </item>
-  <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -569,13 +583,6 @@ Points: 45
     <description>12月4日，小米汽车宣布，在近期由中国汽车工程学会组织的专题科技成果评价中，2200MPa/2400MPa 小米超强钢与高韧性超强钢项目通过专家评审，项目技术成果被一致认定 “具有原创性，达到国际领先水平”，并获得《科技成果评价证书》。评价专家组由中国工程院院士干勇领衔，孙逢春、苑世剑院士等 11 位院士及行业专家组成。“我们的汽车、新能源汽车水平已经很高，现在材料研发也跟上了，2200MPa/2400MPa 都实现突破引领，这是令人鼓舞的事。” 干勇院士表示。2400MPa意味着在一平方厘米的面积上可承受约24吨的重量。在现代车身安全设计中，乘员舱是核心保护区，应用更高强度的材料可降低碰撞时</description>
   </item>
   <item>
-    <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
-    <link>https://www.iimedia.cn/c400/119676.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -605,13 +612,6 @@ Points: 45
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</title>
-    <link>https://www.anthropic.com/research/early-progress-drug-development</link>
-    <guid isPermaLink="true">https://www.anthropic.com/research/early-progress-drug-development</guid>
-    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
     <title>this documentation</title>
     <link>https://api-docs.deepseek.com/news/news260910/</link>
     <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260910/</guid>
@@ -626,31 +626,52 @@ Points: 45
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
-    <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
-    <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/10949968261487442</guid>
-    <pubDate>Sat, 05 Dec 2026 14:23:49 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442
-Comments URL: https://news.ycombinator.com/item?id=50773867
-Points: 33
-# Comments: 5</description>
+    <title>2026年中国消费者购买AI眼镜价位分析：2000至3999元成主流，中端价格带占据主导</title>
+    <link>https://www.iimedia.cn/c1061/120852.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/120852.html</guid>
+    <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
-    <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-    <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
-    <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
+    <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
+    <link>https://www.anthropic.com/claude-haiku-5-5</link>
+    <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
+    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Silicon Valley, is this your king?</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</guid>
-    <pubDate>Thu, 03 Dec 2026 23:15:00 +0000</pubDate>
+    <title>Inference Endpoints</title>
+    <link>https://huggingface.co/inference-endpoints</link>
+    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>DoorDash systems were hacked using ‘automated AI tools’</title>
+    <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</guid>
+    <pubDate>Fri, 04 Dec 2026 13:57:34 +0000</pubDate>
     <source>The Verge AI</source>
-    <description>You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba</description>
+    <description>DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using "automated AI tools," and users who have had their information exposed have</description>
+  </item>
+  <item>
+    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+    <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
+    <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
+    <pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://openai.com/index/joint-statement-recent-advances-cryptography/
+Comments URL: https://news.ycombinator.com/item?id=50775658
+Points: 72
+# Comments: 42</description>
+  </item>
+  <item>
+    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
+    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
   </item>
   <item>
     <title>That Dystopian AI Breakup Service Is Actually a Marketing Stunt</title>
@@ -667,13 +688,6 @@ Points: 33
     <pubDate>Sat, 05 Dec 2026 07:43:14 +0000</pubDate>
     <source>量子位</source>
     <description>MiniCPM5-15B-A2.5B，了解一下~</description>
-  </item>
-  <item>
-    <title>Inference Endpoints</title>
-    <link>https://huggingface.co/inference-endpoints</link>
-    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>How we measure alignment</title>
@@ -714,13 +728,6 @@ Points: 33
     <description>12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。全新桌面端可联动飞书、百度网盘、ComfyUI、Blender等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门槛。用户不仅可以一键导入本地素材，秒级呈现图片、视频和音频，也能将画布、生成流和工作室的新产物，以原始格式与质量，自动保存在本地。即使云端改名或删除，本地文件也不受影响。目前，即梦桌面端已可通过官网下载，支持macOS与Windows系统。最近一段时间，即梦产品更新频繁，先后上线短剧工作室、动效工作室、营销工作室等功</description>
   </item>
   <item>
-    <title>2026年中国消费者购买AI眼镜价位分析：2000至3999元成主流，中端价格带占据主导</title>
-    <link>https://www.iimedia.cn/c1061/120852.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/120852.html</guid>
-    <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>The cheapest LLM API per million tokens</title>
     <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
@@ -748,13 +755,6 @@ Points: 33
     <guid isPermaLink="true">https://www.producthunt.com/products/qa-tech</guid>
     <pubDate>Tue, 01 Dec 2026 14:45:19 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
-    <link>https://www.anthropic.com/claude-haiku-5-5</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
-    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>official documentation</title>

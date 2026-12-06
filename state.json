@@ -1,4 +1,81 @@
 {
+ "https://www.iimedia.cn/c1061/109183.html": {
+  "title": "2025年中国白领工作者获取AI工具信息的主要渠道数据分析",
+  "source": "艾媒网",
+  "ts": 1796515306.9830418,
+  "desc": "",
+  "ord": 3
+ },
+ "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
+  "title": "Anthropic prices initial public offering",
+  "source": "Anthropic Newsroom",
+  "ts": 1796515306.9830418,
+  "desc": "",
+  "ord": 14
+ },
+ "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF": {
+  "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF Text Generation • 56B • Updated 1 day ago • 189k • 394",
+  "source": "Hugging Face Trending",
+  "ts": 1796515306.9830418,
+  "desc": "",
+  "ord": 27
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+  "source": "The Verge AI",
+  "ts": 1796510807.0,
+  "desc": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
+  "ord": 0
+ },
+ "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": {
+  "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+  "source": "Hacker News 头版",
+  "ts": 1796509698.0,
+  "desc": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612\nComments URL: https://news.ycombinator.com/item?id=50778581\nPoints: 6\n# Comments: 2",
+  "ord": 0
+ },
+ "https://d20bench.com": {
+  "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+  "source": "Hacker News 头版",
+  "ts": 1796506736.0,
+  "desc": "Article URL: https://d20bench.com\nComments URL: https://news.ycombinator.com/item?id=50778122\nPoints: 8\n# Comments: 1",
+  "ord": 1
+ },
+ "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/": {
+  "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+  "source": "Hacker News 头版",
+  "ts": 1796505656.0,
+  "desc": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/\nComments URL: https://news.ycombinator.com/item?id=50777949\nPoints: 122\n# Comments: 36",
+  "ord": 2
+ },
+ "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": {
+  "title": "Anthropic is not living up to its ideals",
+  "source": "Hacker News 头版",
+  "ts": 1796503381.0,
+  "desc": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals\nComments URL: https://news.ycombinator.com/item?id=50777628\nPoints: 219\n# Comments: 149",
+  "ord": 3
+ },
+ "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": {
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "source": "TechCrunch AI",
+  "ts": 1796502160.0,
+  "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": {
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "source": "The Verge AI",
+  "ts": 1796500172.0,
+  "desc": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": {
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "source": "TechCrunch AI",
+  "ts": 1796496663.0,
+  "desc": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+  "ord": 1
+ },
  "https://openai.com/index/joint-statement-recent-advances-cryptography/": {
   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
   "source": "Hacker News 头版",
@@ -95,7 +172,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796461307.8593364,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -165,7 +242,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 27
+  "ord": 25
  },
  "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next": {
   "title": "alesha-pro/Looped-Qwen3.8-Flash-Next Updated 3 days ago • 305",
@@ -179,7 +256,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 29
+  "ord": 26
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -270,7 +347,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 24
+  "ord": 29
  },
  "https://cottageindustry.ai/p/victory-conditions": {
   "title": "AI Victory Conditions",
@@ -431,7 +508,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
   "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF Text Generation • 27B • Updated 9 days ago • 963k • 1.18k",
@@ -2104,7 +2181,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://huggingface.co/google/cellgemma-e4b": {
   "title": "google/cellgemma-e4b Text Generation • 8B • Updated about 22 hours ago • 1.54k • 225",
@@ -2860,7 +2937,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
   "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF Image-Text-to-Text • 26B • Updated 2 days ago • 1.76M • 1.22k",
@@ -2874,7 +2951,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B": {
   "title": "mistralai/Mistral-Multimodal-Embed-1B Feature Extraction • 1B • Updated about 2 hours ago • 932 • 160",
@@ -3994,7 +4071,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -4120,83 +4197,6 @@
   "source": "量子位",
   "ts": 1795778304.0,
   "desc": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html": {
-  "title": "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家",
-  "source": "雷峰网",
-  "ts": 1795775280.0,
-  "desc": "11月27日，美团（股票代码：3690.HK）发布2026年第三季度业绩报告。三季度，美团实现收入1156亿元，同比增长21.6%，净利润同比由负转正。随着外卖行业趋于理性，叠加三季度暑期旺季效应，公司各项业务经营质量进一步提升，核心本地商业和新业务均保持稳健增长。本季度，美团积极推动骑手职业伤害保障、养老保险补贴落地全国，进一步完善骑手大病关怀计划。此外，公司持续深化食品安全治理，让严守食品安全规范的商家被更多用户看见，为商家营造更健康的经营生态。三季度，美团继续加强AI能力建设，公司季度研发投入77亿元，同比增长11.3%，AI经营工作台“妙手”（CatPaw）已服务超过200万商家。美团",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html": {
-  "title": "支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务",
-  "source": "雷峰网",
-  "ts": 1795773360.0,
-  "desc": "11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付，开口即办、开口即付”，全程无需掏手机，将座舱从功能入口变成智能生活服务入口。支付宝总裁吴敏芝在发布会上表示，过去22年，支付宝持续打造以用户为中心，以信任为基础的可靠可信的生活服务平台，随着智能座舱的发展革新，支付宝将联合更多车",
-  "ord": 3
- },
- "https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html": {
-  "title": "具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题",
-  "source": "雷峰网",
-  "ts": 1795772220.0,
-  "desc": "11月26日，中国国际高新技术成果交易会（简称“高交会”）在深圳国际会展中心开幕。具微科技集中展示了具身智能在高危特种工业场景的全栈创新成果，并线下首展新一代工业特种作业移动底座 MOVENEW P3S ，首发模块化换装补能基站 MICBOT PANDORA，重构工业无人化作业的技术底座与落地路径，重塑高危特种工业领域的生产范式。  轮足复合移动底座，直面高危重载作业场景 开幕首日，具微科技展台迎来众多专业观众。现场四足机器人依次完成 360° 连续旋转、复杂地形跃障与定点跨障跳跃等动态演示，呈现整机运动性能；展台同期展出面向特种具身场景的新一代产品 MOVENEW P3S。 与多数以运动演示",
-  "ord": 4
- },
- "https://www.leiphone.com/category/ai/iWUKWuRp4AmJ6dZE.html": {
-  "title": "Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%",
-  "source": "雷峰网",
-  "ts": 1795768860.0,
-  "desc": "Claude 已写下约 90% 代码，单日代码变更从 2500 增至 3 万，审查覆盖率升至 54%。    作者丨郑佳美    编辑丨岑   峰                                                                                                       刚刚，Anthropic 发布了 Claude Ship，将 AI Agent 的工作范围进一步延伸到 GitHub PR 的完整交付流程。从代码审查、自动修复 CI 失败，到处理合并冲突和审批 PR，Claude 开始参与一项代码从提交到合并的完",
-  "ord": 5
- },
- "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain": {
-  "title": "Google continues to accelerate its release cadence with Gemini 4 NeonNovember 18, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1795768165.3858616,
-  "desc": "",
-  "ord": 5
- },
- "https://www.iimedia.cn/c400/110795.html": {
-  "title": "艾媒咨询 | 2025年中国人形机器人产业市场状况及标杆企业经营数据分析报告",
-  "source": "艾媒网",
-  "ts": 1795768165.3858616,
-  "desc": "",
-  "ord": 4
- },
- "https://twitter.com/RealAstropulse/status/2126119408997466389": {
-  "title": "Claude sabotaging ML research tasks?",
-  "source": "Hacker News 头版",
-  "ts": 1795768088.0,
-  "desc": "Article URL: https://twitter.com/RealAstropulse/status/2126119408997466389\nComments URL: https://news.ycombinator.com/item?id=50664325\nPoints: 377\n# Comments: 190",
-  "ord": 4
- },
- "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html": {
-  "title": "OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？",
-  "source": "雷峰网",
-  "ts": 1795767480.0,
-  "desc": "强化学习让模型学会钻评分规则的空子，甚至能反过来操纵评估结果。    作者丨郑佳美    编辑丨岑   峰                                                                                                       刚刚，Axios 报道称 Anthropic 和 OpenAI 内部已经有人提出，将尚未公开的前沿模型留在公司内部，甚至暂停继续训练。同一周，Anthropic 的未发布模型被数学家用来推进黎曼猜想的证明，OpenAI 的未发布模型也在批量生成数学证明。这犹如硬币的两面：部分模型能力增长",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/10xzmIYoNuG6p12b.html": {
-  "title": "多地启动2027年度城乡居民医保集中缴费，上支付宝可一站式办理",
-  "source": "雷峰网",
-  "ts": 1795765380.0,
-  "desc": "近日，多地陆续启动2027年度城乡居民基本医疗保险集中缴费。参保居民可打开支付宝，在首页搜索“社保缴费”或“医保缴费”，进入参保地缴费页面，按提示完成缴费。城乡居民基本医疗保险主要面向未参加职工基本医疗保险的城乡居民，采取个人缴费与财政补助相结合的筹资方式，其中财政补助承担主要部分，是减轻居民医疗费用负担的重要制度保障。参保的居民在当地集中缴费期内按规定缴费，可自2027年1月1日起享受新年度居民医保待遇。除新生儿等特殊群体外，未在集中参保期内参保或未连续参保的人员，待遇等待期按参保地规定执行。近年来，随着数字化服务不断深入民生领域，城乡居民医保缴费的线上办理渠道也在持续完善。支付宝已对接各地",
-  "ord": 7
- },
- "https://www.qbitai.com/2026/11/513320.html": {
-  "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-  "source": "量子位",
-  "ts": 1795765158.0,
-  "desc": "淡泊名利，实至名归🎉",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/11/513305.html": {
-  "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-  "source": "量子位",
-  "ts": 1795764550.0,
-  "desc": "网页App双端亮出聊天账单",
   "ord": 1
  }
 }
