@@ -1,4 +1,46 @@
 {
+ "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain": {
+  "title": "Google continues to accelerate its release cadence with Gemini 4 NeonNovember 18, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1796530072.0551283,
+  "desc": "",
+  "ord": 5
+ },
+ "https://www.iimedia.cn/c400/120520.html": {
+  "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
+  "source": "艾媒网",
+  "ts": 1796530072.0551283,
+  "desc": "",
+  "ord": 3
+ },
+ "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key": {
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "source": "Hacker News 头版",
+  "ts": 1796524200.0,
+  "desc": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50780294\nPoints: 12\n# Comments: 0",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-06": {
+  "title": "2026-12-06 AI 日报 · OpenAI与Anthropic联合披露加密弱点，智能体与算力动态频出",
+  "source": "AI 日报 · AI225",
+  "ts": 1796518413.0,
+  "desc": "今日聚焦 AI 安全与基础设施：OpenAI 与 Anthropic 联合声明称，测试未发布模型时发现互联网加密底层数学弱点，计划 2027 年中前迁往后量子标准；Anthropic 披露借助 Claude 在 Rust 编译器、Linux eBPF 中发现缺陷。产品与算力侧，AWS 推出 Kiro Crew，Claude Code 增加代码模式；马斯克急租 GB300 用于 Grok 推理，英伟达在黄仁勋调查持续之际推迟提交 10-Q。研究方面，投机解码、DiT 显存压缩与递归自改进有新进展。",
+  "ord": 0
+ },
+ "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
+  "title": "The bitter lesson for agent memory",
+  "source": "Hacker News 头版",
+  "ts": 1796515588.0,
+  "desc": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\nComments URL: https://news.ycombinator.com/item?id=50779419\nPoints: 160\n# Comments: 50",
+  "ord": 1
+ },
+ "https://ghollbeck.github.io/claude-coke-blog/": {
+  "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+  "source": "Hacker News 头版",
+  "ts": 1796515587.0,
+  "desc": "Article URL: https://ghollbeck.github.io/claude-coke-blog/\nComments URL: https://news.ycombinator.com/item?id=50779417\nPoints: 23\n# Comments: 14",
+  "ord": 2
+ },
  "https://www.iimedia.cn/c1061/109183.html": {
   "title": "2025年中国白领工作者获取AI工具信息的主要渠道数据分析",
   "source": "艾媒网",
@@ -20,6 +62,13 @@
   "desc": "",
   "ord": 27
  },
+ "https://oleksgorpynich.com/blog/claude-drone": {
+  "title": "I gave Claude a $100 drone and some instructions",
+  "source": "Hacker News 头版",
+  "ts": 1796512383.0,
+  "desc": "Article URL: https://oleksgorpynich.com/blog/claude-drone\nComments URL: https://news.ycombinator.com/item?id=50778976\nPoints: 73\n# Comments: 18",
+  "ord": 3
+ },
  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
   "source": "The Verge AI",
@@ -28,11 +77,11 @@
   "ord": 0
  },
  "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": {
-  "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+  "title": "“I know better than you”: Evaluating silent instruction overrides",
   "source": "Hacker News 头版",
   "ts": 1796509698.0,
-  "desc": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612\nComments URL: https://news.ycombinator.com/item?id=50778581\nPoints: 6\n# Comments: 2",
-  "ord": 0
+  "desc": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612\nComments URL: https://news.ycombinator.com/item?id=50778581\nPoints: 43\n# Comments: 27",
+  "ord": 4
  },
  "https://d20bench.com": {
   "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
@@ -2188,7 +2237,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B": {
   "title": "sliderforthewin/Looped-Qwen3.8-27B Updated 3 days ago • 179",
@@ -4071,7 +4120,7 @@
   "source": "Hugging Face Trending",
   "ts": 1795831142.339553,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": {
   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -4149,54 +4198,5 @@
   "ts": 1795805864.3298163,
   "desc": "",
   "ord": 28
- },
- "https://thesoapbox.email/archive/3": {
-  "title": "I'm Scared of AI",
-  "source": "Hacker News 头版",
-  "ts": 1795801531.0,
-  "desc": "Article URL: https://thesoapbox.email/archive/3\nComments URL: https://news.ycombinator.com/item?id=50669561\nPoints: 116\n# Comments: 114",
-  "ord": 1
- },
- "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical": {
-  "title": "GPT 6.2 Astra Solves a Historical Mystery",
-  "source": "Hacker News 头版",
-  "ts": 1795791797.0,
-  "desc": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical\nComments URL: https://news.ycombinator.com/item?id=50667744\nPoints: 130\n# Comments: 53",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/11/513352.html": {
-  "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-  "source": "量子位",
-  "ts": 1795788453.0,
-  "desc": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-  "ord": 0
- },
- "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": {
-  "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-  "source": "The Verge AI",
-  "ts": 1795788000.0,
-  "desc": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/bNneZTVQVkQBiKrH.html": {
-  "title": "美团财报电话会：Keeta沙特实现全季度盈利",
-  "source": "雷峰网",
-  "ts": 1795782240.0,
-  "desc": "“Keeta延续了强劲的增长势头，且效率持续提升。”11月27日晚，美团三季度财报电话会上，CFO陈少晖分享了美团国际化进展。“香港稳定盈利，中东效率继续改善，特别是沙特在Q3全季度已经盈利。”今年7月，Keeta在沙特市场首次实现单月盈利，用时22个月，比香港市场更快。“Keeta在香港、中东市场效率的快速改善，印证了我们运营路径的有效性。”陈少晖表示，“巴西是我们重视的市场，我们依旧看好其市场潜力。事实上，在过去几个季度，Keeta在巴西的效率持续提升，我们看到了更明确的UE改善路径。”陈少晖认为，即时零售出海对美团是一个重要的增长机会。“目前在全球很多地区，外卖仍然只是少数消费者寻求偶然",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/vNOSrpDD4d2w5DYL.html": {
-  "title": "美团电话会：预期四季度餐饮外卖UE较二季度明显提升",
-  "source": "雷峰网",
-  "ts": 1795782180.0,
-  "desc": "11月27日，美团发布2026年第三季度业绩报告，实现收入1156亿元。随着外卖行业趋于理性，叠加三季度暑期旺季效应，美团各项业务保持稳健增长。在财报电话会上，美团管理层表示，三季度，美团继续强化在餐饮外卖订单量和GTV上的领先地位，增长质量显著提升。二季度气温适宜、配送成本平稳，通常是外卖UE最好的季度。而三季度包含暑期旺季，为保障订单高峰期及特殊天气条件下的稳定履约，三季度会投入更多骑手补贴，单均配送成本高于二季度。美团管理层披露，三季度餐饮外卖UE较二季度有所回落，但9月UE修复明显，优于二季度平均水平，而10月UE环比9月继续提升。展望四季度，尽管配送成本仍受寒冬和年底季节性因素影响，",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513346.html": {
-  "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-  "source": "量子位",
-  "ts": 1795778304.0,
-  "desc": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-  "ord": 1
  }
 }

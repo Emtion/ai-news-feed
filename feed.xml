@@ -5,13 +5,39 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 06 Dec 2026 00:02:07 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 04:08:09 +0000</lastBuildDate>
+  <item>
+    <title>Artificial Analysis</title>
+    <link>https://artificialanalysis.ai/</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
+    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
   <item>
     <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
     <link>https://www.iimedia.cn/c400/120512.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
     <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Plato's Key-a rotation and a global scale let an LLM use other's representations</title>
+    <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
+    <guid isPermaLink="true">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</guid>
+    <pubDate>Sun, 06 Dec 2026 02:30:00 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+Comments URL: https://news.ycombinator.com/item?id=50780294
+Points: 12
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>2026-12-06 AI 日报 · OpenAI与Anthropic联合披露加密弱点，智能体与算力动态频出</title>
+    <link>https://daily.ai225.com/daily/2026-12-06</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 00:53:33 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日聚焦 AI 安全与基础设施：OpenAI 与 Anthropic 联合声明称，测试未发布模型时发现互联网加密底层数学弱点，计划 2027 年中前迁往后量子标准；Anthropic 披露借助 Claude 在 Rust 编译器、Linux eBPF 中发现缺陷。产品与算力侧，AWS 推出 Kiro Crew，Claude Code 增加代码模式；马斯克急租 GB300 用于 Grok 推理，英伟达在黄仁勋调查持续之际推迟提交 10-Q。研究方面，投机解码、DiT 显存压缩与递归自改进有新进展。</description>
   </item>
   <item>
     <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
@@ -34,17 +60,6 @@
     <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
     <source>The Verge AI</source>
     <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li</description>
-  </item>
-  <item>
-    <title>"I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models</title>
-    <link>https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</link>
-    <guid isPermaLink="true">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</guid>
-    <pubDate>Sat, 05 Dec 2026 22:28:18 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
-Comments URL: https://news.ycombinator.com/item?id=50778581
-Points: 6
-# Comments: 2</description>
   </item>
   <item>
     <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
@@ -77,21 +92,6 @@ Points: 6
     <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
-  </item>
-  <item>
-    <title>2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温</title>
-    <link>https://daily.ai225.com/daily/2026-12-05</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 00:54:37 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。</description>
-  </item>
-  <item>
-    <title>Artificial Analysis</title>
-    <link>https://artificialanalysis.ai/</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
-    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>Ash: a leading Physical AI model built for the edge</title>
@@ -175,11 +175,37 @@ Points: 6
     <source>Google DeepMind</source>
   </item>
   <item>
+    <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
+    <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
+    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
     <link>https://www.iimedia.cn/c400/121180.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
     <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>艾媒网</source>
+  </item>
+  <item>
+    <title>The bitter lesson for agent memory</title>
+    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+    <guid isPermaLink="true">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
+    <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+Comments URL: https://news.ycombinator.com/item?id=50779419
+Points: 160
+# Comments: 50</description>
+  </item>
+  <item>
+    <title>2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温</title>
+    <link>https://daily.ai225.com/daily/2026-12-05</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 00:54:37 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。</description>
   </item>
   <item>
     <title>Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.</title>
@@ -202,17 +228,6 @@ Points: 6
     <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
     <source>The Verge AI</source>
     <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the</description>
-  </item>
-  <item>
-    <title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
-    <link>https://d20bench.com</link>
-    <guid isPermaLink="true">https://d20bench.com</guid>
-    <pubDate>Sat, 05 Dec 2026 21:38:56 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://d20bench.com
-Comments URL: https://news.ycombinator.com/item?id=50778122
-Points: 8
-# Comments: 1</description>
   </item>
   <item>
     <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
@@ -245,21 +260,6 @@ Points: 8
     <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</description>
-  </item>
-  <item>
-    <title>2026-12-04 AI 日报 · 美德机构与科技巨头促后量子密码迁移，黄仁勋国会听证遭严厉质询</title>
-    <link>https://daily.ai225.com/daily/2026-12-04</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 01:08:41 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 领域聚焦安全合规与模型工程进展。八大科技巨头联合支持加速向后量子密码迁移，比特币一度跌至约 5.2 万美元；白宫工作组要求前沿实验室年底前聘请外部安全审计，黄仁勋出席参议院听证会回应芯片转运与个人风波。模型端，Allen AI 开源 Molmo 3，Google 发布开源医疗模型 MedGemma 2 并更新 Gemini API，Anthropic 公测 Bedrock 托管智能体、Claude 攻克数学悬案，MiniMax 发布 M4 并拟数周后开源。</description>
-  </item>
-  <item>
-    <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
-    <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
-    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
@@ -336,11 +336,37 @@ Points: 8
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
   </item>
   <item>
+    <title>Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026</title>
+    <link>https://artificialanalysis.ai/articles/artificial-analysis-safety-index</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-safety-index</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
     <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
     <link>https://www.iimedia.cn/c1061/109241.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
     <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
     <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Claude Coke: Would Al agents buy cocaine from the dark web?</title>
+    <link>https://ghollbeck.github.io/claude-coke-blog/</link>
+    <guid isPermaLink="true">https://ghollbeck.github.io/claude-coke-blog/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:06:27 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://ghollbeck.github.io/claude-coke-blog/
+Comments URL: https://news.ycombinator.com/item?id=50779417
+Points: 23
+# Comments: 14</description>
+  </item>
+  <item>
+    <title>2026-12-04 AI 日报 · 美德机构与科技巨头促后量子密码迁移，黄仁勋国会听证遭严厉质询</title>
+    <link>https://daily.ai225.com/daily/2026-12-04</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 01:08:41 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 领域聚焦安全合规与模型工程进展。八大科技巨头联合支持加速向后量子密码迁移，比特币一度跌至约 5.2 万美元；白宫工作组要求前沿实验室年底前聘请外部安全审计，黄仁勋出席参议院听证会回应芯片转运与个人风波。模型端，Allen AI 开源 Molmo 3，Google 发布开源医疗模型 MedGemma 2 并更新 Gemini API，Anthropic 公测 Bedrock 托管智能体、Claude 攻克数学悬案，MiniMax 发布 M4 并拟数周后开源。</description>
   </item>
   <item>
     <title>Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.</title>
@@ -363,17 +389,6 @@ Points: 8
     <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
     <source>The Verge AI</source>
     <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self</description>
-  </item>
-  <item>
-    <title>Brazil Sends Google the Bill for YouTube's Fake AI Doctors</title>
-    <link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</link>
-    <guid isPermaLink="true">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</guid>
-    <pubDate>Sat, 05 Dec 2026 21:20:56 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/
-Comments URL: https://news.ycombinator.com/item?id=50777949
-Points: 122
-# Comments: 36</description>
   </item>
   <item>
     <title>Jensen Huang does not recall</title>
@@ -406,21 +421,6 @@ Points: 122
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</description>
-  </item>
-  <item>
-    <title>2026-12-03 AI 日报 · GPT-6.2 攻破 AISI 挑战，Google 发布实时语音模型</title>
-    <link>https://daily.ai225.com/daily/2026-12-03</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 01:05:32 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日焦点在前沿模型能力与安全边界：GPT-6.2 Astra 在 AISI 测试中 5 小时攻克人类耗时 5 个月的挑战，NCSC 呼吁企业重估网络韧性。OpenAI 与 SpaceX 恢复模型接入，Claude 首次支持 AWS 本地部署，Dots 下放至 ChatGPT Plus。Google 发布 Gemini 4 Live 实时语音模型，PICO 推出接入豆包的 Space Pro 头显。政策上，Sanders 称 AI 为“国家紧急状态”，欧盟 Deepfake 禁令生效。</description>
-  </item>
-  <item>
-    <title>Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026</title>
-    <link>https://artificialanalysis.ai/articles/artificial-analysis-safety-index</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-safety-index</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
@@ -481,11 +481,37 @@ Points: 122
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
+    <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-robotics-sim</guid>
+    <pubDate>Fri, 04 Dec 2026 17:56:40 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
     <link>https://www.iimedia.cn/c400/119676.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
     <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>艾媒网</source>
+  </item>
+  <item>
+    <title>I gave Claude a $100 drone and some instructions</title>
+    <link>https://oleksgorpynich.com/blog/claude-drone</link>
+    <guid isPermaLink="true">https://oleksgorpynich.com/blog/claude-drone</guid>
+    <pubDate>Sat, 05 Dec 2026 23:13:03 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://oleksgorpynich.com/blog/claude-drone
+Comments URL: https://news.ycombinator.com/item?id=50778976
+Points: 73
+# Comments: 18</description>
+  </item>
+  <item>
+    <title>2026-12-03 AI 日报 · GPT-6.2 攻破 AISI 挑战，Google 发布实时语音模型</title>
+    <link>https://daily.ai225.com/daily/2026-12-03</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 01:05:32 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日焦点在前沿模型能力与安全边界：GPT-6.2 Astra 在 AISI 测试中 5 小时攻克人类耗时 5 个月的挑战，NCSC 呼吁企业重估网络韧性。OpenAI 与 SpaceX 恢复模型接入，Claude 首次支持 AWS 本地部署，Dots 下放至 ChatGPT Plus。Google 发布 Gemini 4 Live 实时语音模型，PICO 推出接入豆包的 Space Pro 头显。政策上，Sanders 称 AI 为“国家紧急状态”，欧盟 Deepfake 禁令生效。</description>
   </item>
   <item>
     <title>Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</title>
@@ -508,17 +534,6 @@ Points: 122
     <pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
     <source>The Verge AI</source>
     <description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier,</description>
-  </item>
-  <item>
-    <title>Anthropic is not living up to its ideals</title>
-    <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
-    <guid isPermaLink="true">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</guid>
-    <pubDate>Sat, 05 Dec 2026 20:43:01 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
-Comments URL: https://news.ycombinator.com/item?id=50777628
-Points: 219
-# Comments: 149</description>
   </item>
   <item>
     <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
@@ -551,21 +566,6 @@ Points: 219
     <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
-  </item>
-  <item>
-    <title>2026-12-02 AI 日报 · 亚马逊开源权重模型Ergo对标中国头部模型，英伟达GTC官宣Nemotron 4并携SpaceX推太空算力</title>
-    <link>https://daily.ai225.com/daily/2026-12-02</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 00:56:08 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>2026年12月2日，亚马逊发布开源权重模型Ergo，以编码与智能体能力对标中国头部开源模型，同时要求营收超2000万美元的服务商另签商业协议；英伟达在GTC华盛顿大会官宣Nemotron 4系列，与SpaceX公布计划2027年入轨的Kyber Galaxy太空计算系统，并与AWS、Cerebras推进算力合作。国内方面，阶跃星辰发布旗舰基座模型Step 5，百度开源0.5B激活参数的文心Unlimited SVG。此外，Anthropic公开四篇格密码论文，称未威胁现行加密系统。</description>
-  </item>
-  <item>
-    <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026</title>
-    <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-robotics-sim</guid>
-    <pubDate>Fri, 04 Dec 2026 17:56:40 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
@@ -626,11 +626,37 @@ Points: 219
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
+    <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/inkling-2-mini</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
     <title>2026年中国消费者购买AI眼镜价位分析：2000至3999元成主流，中端价格带占据主导</title>
     <link>https://www.iimedia.cn/c1061/120852.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/120852.html</guid>
     <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
     <source>艾媒网</source>
+  </item>
+  <item>
+    <title>“I know better than you”: Evaluating silent instruction overrides</title>
+    <link>https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</link>
+    <guid isPermaLink="true">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</guid>
+    <pubDate>Sat, 05 Dec 2026 22:28:18 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
+Comments URL: https://news.ycombinator.com/item?id=50778581
+Points: 43
+# Comments: 27</description>
+  </item>
+  <item>
+    <title>2026-12-02 AI 日报 · 亚马逊开源权重模型Ergo对标中国头部模型，英伟达GTC官宣Nemotron 4并携SpaceX推太空算力</title>
+    <link>https://daily.ai225.com/daily/2026-12-02</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 00:56:08 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>2026年12月2日，亚马逊发布开源权重模型Ergo，以编码与智能体能力对标中国头部开源模型，同时要求营收超2000万美元的服务商另签商业协议；英伟达在GTC华盛顿大会官宣Nemotron 4系列，与SpaceX公布计划2027年入轨的Kyber Galaxy太空计算系统，并与AWS、Cerebras推进算力合作。国内方面，阶跃星辰发布旗舰基座模型Step 5，百度开源0.5B激活参数的文心Unlimited SVG。此外，Anthropic公开四篇格密码论文，称未威胁现行加密系统。</description>
   </item>
   <item>
     <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
@@ -653,17 +679,6 @@ Points: 219
     <pubDate>Fri, 04 Dec 2026 13:57:34 +0000</pubDate>
     <source>The Verge AI</source>
     <description>DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using "automated AI tools," and users who have had their information exposed have</description>
-  </item>
-  <item>
-    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-    <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
-    <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
-    <pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://openai.com/index/joint-statement-recent-advances-cryptography/
-Comments URL: https://news.ycombinator.com/item?id=50775658
-Points: 72
-# Comments: 42</description>
   </item>
   <item>
     <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
@@ -696,21 +711,6 @@ Points: 72
     <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</description>
-  </item>
-  <item>
-    <title>2026-12-01 AI 日报 · Anthropic 主动推迟下一代模型训练，OpenAI 同日呼吁为超级智能设限</title>
-    <link>https://daily.ai225.com/daily/2026-12-01</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 01:05:05 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>Anthropic 推迟下一代模型预训练至少六周，OpenAI 同日呼吁为超级智能设能力上限；Claude 据称得出的格密码结果，研究者称不影响 RSA 与主流加密货币。苹果与 OpenAI 互诉升级，中国扩大机器人出口管制，亚马逊推出 AI 办公套件并计划 2027 年底直销 Trainium。国内小米开源 Xiaomi-Lens-0，腾讯发布 Chatterfly。研究端有 Microsoft Research 的遗忘压力测试及 TRACE、TRIDENT 两篇智能体论文。</description>
-  </item>
-  <item>
-    <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026</title>
-    <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/inkling-2-mini</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>

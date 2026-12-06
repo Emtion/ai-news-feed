@@ -8,6 +8,42 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月6日速递：Plato's Key-a rotation and a global scal</title>
+    <description>今日要点：Plato's Key-a rotation and a g；2026-12-06 AI 日报 · OpenAI与Anth；Brooklyn art space faces backl；OpenAI and Anthropic say newfo；Vagueposting Is Fueling AI-Rel
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 6 日，咱们来聊聊今天最值得关注的几条 AI 新闻。
+女：好，今天感觉安全话题特别重，你先从最炸的那条说起吧。
+男：最炸的是 OpenAI 和 Anthropic 罕见地发了个联合声明，说他们在测试未发布模型时发现了互联网加密底层的数学弱点。
+女：等等，这个说法很容易让人恐慌啊，是不是意味着我们的加密已经不安全了？
+男：关键就在这，他们自己强调这不是迫在眉睫的威胁，而且受影响的不是新标准，他们计划 2027 年中前迁到后量子标准。
+女：所以这是一次提前预警，不是明天密码就全废了，媒体标题确实容易吓人。
+男：对，WIRED 就专门写了，说这周各种含糊表态和猜测把恐慌放大了，其实加密没破。
+女：那 Anthropic 那边还有什么动作？
+男：他们还披露用 Claude 在 Rust 编译器和 Linux 的 eBPF 里找到了缺陷，这等于是 AI 直接参与底层基础设施的安全审计了。
+女：这个意义挺大，AI 不只是写代码，开始帮忙找别人代码里的雷了。
+男：接着看算力侧，马斯克急着租 GB300 来跑 Grok 的推理，说明推理需求已经紧张到要抢卡了。
+女：另一边 Anthropic 公开了历代 Claude 的预训练 loss 曲线，说烧掉的算力远低于预期。
+男：这两条放一起特别有意思，一边是拼命堆算力，一边是有人证明效率还能再挤。
+女：那产品侧有什么更新？
+男：AWS 推出了 Kiro Crew，Claude Code 加了代码模式，都是往智能体协作和开发工作流里扎。
+女：说到智能体，我看到几条挺野的实验，有人给 Claude 一百美元的无人机让它操作，还有人研究智能体会不会去暗网买违禁品。
+男：对，Hacker News 上还有个热门讨论叫智能体记忆的苦涩教训，一百六十多分，大家在争记忆到底该怎么做。
+女：这其实是在问，智能体越自主，边界和记忆管理就越关键。
+男：国内这边，DeepSeek 被改成了循环 Transformer，四张 GPU 就能循环八轮，讨论的是循环放进编码器到底有没有用。
+女：还有条挺振奋的，奥数金牌进入 15B 模型时代，国产开源，手机就能跑。
+男：另外 OpenAI 宣称证伪了四维光滑庞加莱猜想，这个数学圈还得再吵一阵。
+女：剩下几条我一句话带过吧，YouTube 开始切断纯 AI 生成音乐的订阅分成，Brooklyn 一个艺术空间因为办 Palantir 的节日派对被艺术家们骂到道歉。
+男：还有英伟达 CEO 黄仁勋在闭门听证会上说了一百三十八次我不记得，以及有人翻出一篇 1999 年武汉理工的国产 Agent 论文，满篇都是今天的热词。
+女：所以今天的主线很清楚，AI 一边在往基础设施和安全底层走，一边在效率和自主性上试探边界。
+男：没错，真正的看点不是哪条标题最吓人，而是这些动作拼起来的方向。
+女：总结一句，今天的关键词是预警、效率和边界，AI 越强，越需要有人把话说清楚。下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261206</guid>
+    <pubDate>Sun, 06 Dec 2026 12:08:57 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261206.mp3" length="1373730" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月5日速递：OpenAI: Smooth four-dimensional Poincaré</title>
     <description>今日要点：OpenAI: Smooth four-dimensiona；In new SEC filing, Nvidia faul；2026-12-05 AI 日报 · Qwen4 端侧多模态；Trump is flip-flopping on Jens；Expanding AI access for Califo
 
