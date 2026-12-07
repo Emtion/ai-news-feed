@@ -1,10 +1,157 @@
 {
+ "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1": {
+  "title": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1796680318.4613502,
+  "desc": "",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": {
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "source": "TechCrunch AI",
+  "ts": 1796678615.0,
+  "desc": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": {
+  "title": "Suno wants to redefine what counts as AI-generated music with new label",
+  "source": "TechCrunch AI",
+  "ts": 1796673600.0,
+  "desc": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+  "ord": 1
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "source": "The Verge AI",
+  "ts": 1796667972.0,
+  "desc": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills",
+  "ord": 0
+ },
+ "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": {
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "source": "Google AI 博客",
+  "ts": 1796666400.0,
+  "desc": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": {
+  "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+  "source": "TechCrunch AI",
+  "ts": 1796658453.0,
+  "desc": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/": {
+  "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+  "source": "TechCrunch AI",
+  "ts": 1796652555.0,
+  "desc": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+  "ord": 3
+ },
+ "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": {
+  "title": "Cohere updates its open source transcription model, launches a nano version",
+  "source": "TechCrunch AI",
+  "ts": 1796652000.0,
+  "desc": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+  "ord": 4
+ },
+ "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": {
+  "title": "The Flattening of Culture Enters the A.I. Era",
+  "source": "Hacker News 头版",
+  "ts": 1796650635.0,
+  "desc": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era\nComments URL: https://news.ycombinator.com/item?id=50795092\nPoints: 146\n# Comments: 114",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": {
+  "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+  "source": "TechCrunch AI",
+  "ts": 1796648400.0,
+  "desc": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+  "ord": 5
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": {
+  "title": "Welcome to the age of AI paranoia",
+  "source": "The Verge AI",
+  "ts": 1796646600.0,
+  "desc": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html": {
+  "title": "扣子官宣品牌升级为“TRAE轻量版”",
+  "source": "雷峰网",
+  "ts": 1796638920.0,
+  "desc": "据扣子官方公告，12 月 11 日起，扣子将更名为“TRAE 轻量版”，网页、客户端和 App 将同步启用新名称和品牌标识。更名后，扣子将纳入 TRAE 产品体系，用户原有的产品功能、已获得的权益和工作区数据保持不变。新的官网域名将于 12 月 11 日同步启用，原扣子官网将迁至 lite.trae.cn，扣子编程将迁至 code-lite.trae.cn。此次域名调整不影响已部署服务和现有 API 调用地址。此次升级也将打通两端的积分和会员权益。个人版用户可自行选择是否绑定 TRAE 账号；绑定后，订阅积分、增购积分和奖励积分将合并，免费用户也可跨端使用积分。会员套餐将在两端同时生效；如果用",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/515849.html": {
+  "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+  "source": "量子位",
+  "ts": 1796638878.0,
+  "desc": "20万用户验证、覆盖29省招录库",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html": {
+  "title": "AI芯片越做越大，先进封装怎么跟？",
+  "source": "雷峰网",
+  "ts": 1796638680.0,
+  "desc": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进的制程。但算力增加之后，如果内存不能及时把数据送给计算单元，再多的算力也很难用足。内存墙的问题再次凸显。为了缓解内存墙，一个越来越常见的做法，是把采用不同工艺制造的计算芯粒、I/O芯粒和高带宽内存（HBM）放进同一个封装。计算与内存之间的距离缩短了，两者之间也能布置更多并行连接。封装因此直接影响一颗AI芯片能够获得多大的内存带宽。但把更多芯粒和内存放到一起，也给封装出了新题。面积大了，基板更容易翘曲。芯粒多了，一颗有缺陷的裸片就可能让整个封装报废。与此同时，AI加速器正以大约",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/euVpWmXAwfv7sBRO.html": {
+  "title": "碳硅道统｜全维推演（14）‑生物—电子混合系统的六阶审计链条",
+  "source": "雷峰网",
+  "ts": 1796638440.0,
+  "desc": "副标题：八维问题域｜本体论、认识论、证据科学、工程实践、公共传播、社会文明、制度伦理与元方法论联动审计本文完整继承《全维推演（13）》全部证据基线：E1观测事实、E2解释模型、E2-H待检验假说、E3开放思辨猜想，五级跨域迁移闸门、四级实验链条与3D-MIND全部个案审计结论。《全维推演（13）》相关延伸思考材料仅作为内部思考归档资料，不对外公开发布。本文为独立挂载的元方法层，不替换、不修改13的个案判定。13输出个案审计经验，14提炼可复用审计提问框架；13的实验事实不能证明14框架有效，14的框架完整度也不能抬高13实验的证据等级。本文不生成任何全新科学假说，不为EP17材料、碳-硅-铜三",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html": {
+  "title": "独家丨Adobe Zhoutong Zhang将加入腾讯混元",
+  "source": "雷峰网",
+  "ts": 1796638320.0,
+  "desc": "雷峰网从多方获悉，Adobe研究科学家Zhoutong Zhang加入腾讯混元。据知情人士透露，他将从事 VAE 相关研发。Zhoutong Zhang本科毕业于清华大学电子工程系，2022年获麻省理工学院博士学位，师从计算机视觉学者William T. Freeman。读博期间，他曾在Facebook AI Research和Google Research实习，毕业后加入Adobe。在Adobe，他参与开发了iPhone相机应用Project Indigo。雷峰网作者长期追踪大模型人才流动，欢迎添加微信 mindy1857 交流",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/515845.html": {
+  "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+  "source": "量子位",
+  "ts": 1796635365.0,
+  "desc": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html": {
+  "title": "碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺",
+  "source": "雷峰网",
+  "ts": 1796633940.0,
+  "desc": "副标题-活体神经计算原型的实证边界·假说拆解·工程推演·文明风险的完整审计面向科普受众、脑工程与AI从业者、社会文明思辨读者。核心铁律：体外动物神经实验结论不能直接等价于人源系统定论；功能表现相似不等于底层机理同源；逻辑自洽不等于现实成立；遇到证据不足保留未知，不以猜想填补事实缺口；类比仅生成假说，类比不可充当实证证据；外部科研实验只可作为参照素材，不可自动为本谱系理论完成物理证明。提示：文中E1/E2/E2-H/E3为本文采用的内部分析标记，并非科学界通用证据等级标准。标记含义：E1直接观测或可靠记录支持的事实性陈述；E2基于已有事实建立的解释模型；E2-H尚待关键实验检验的假说；E3缺少直",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html": {
+  "title": "商汤大装置携手昆明市呈贡区，打造万P国产智算集群",
+  "source": "雷峰网",
+  "ts": 1796630940.0,
+  "desc": "12月4日-6日，2026腾冲科学家论坛举行，诺贝尔奖、图灵奖得主以及120余位院士、98位国内外大学校长在内的千余位专家学者和企业家、金融家代表齐聚腾冲，以“科学·智创世界绿引未来”为主题，共话人工智能、科技创新与产业发展。在开幕式仪式现场，云南省昆明市呈贡区与商汤大装置正式签约，商汤云南智算集群建设项目落地呈贡区。双方将携手在呈贡区，共建国产智算中心并探索Token工厂运营模式。项目分阶段推进，预计今年年内完成一期4100P国产算力建设；后续将分期扩容至10,000P算力规模，打造商汤西南地区高性能智算集群标杆，并逐步建设成为面向西南、服务南亚及东南亚的区域算力枢纽。此次商汤云南智算集群建",
+  "ord": 5
+ },
  "https://huggingface.co/black-forest-labs/flung-8b": {
   "title": "black-forest-labs/flung-8b Text Generation • 9B • Updated 3 days ago • 1.46k • 305",
   "source": "Hugging Face Trending",
   "ts": 1796630774.7058568,
   "desc": "",
-  "ord": 29
+  "ord": 24
+ },
+ "https://www.qbitai.com/2026/12/515814.html": {
+  "title": "评测，正在成为端侧AI的“最后一公里”",
+  "source": "量子位",
+  "ts": 1796630619.0,
+  "desc": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/515803.html": {
+  "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+  "source": "量子位",
+  "ts": 1796629679.0,
+  "desc": "算力基础设施发展迎来基于RSI的第三次跃迁",
+  "ord": 3
  },
  "https://www.qbitai.com/2026/12/515731.html": {
   "title": "就在周三！MEET2027就要来了！",
@@ -19,6 +166,13 @@
   "ts": 1796628116.0,
   "desc": "还有福利可以领取",
   "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/1XxyZ5Ni9py4mOft.html": {
+  "title": "中国电信举行资本生态合作论坛，蚂蚁灵波等企业参与战略签约",
+  "source": "雷峰网",
+  "ts": 1796628060.0,
+  "desc": "近日，中国电信资本生态合作论坛上，蚂蚁灵波科技作为产业代表之一，与中国电信签署了资本生态战略合作协议。据悉，中国电信将与包括蚂蚁灵波在内的产业合作伙伴，共同探索具身智能等前沿技术在企业数字化进程中的实践，通过产投联动、生态协同，推动技术、产业与应用场景深度融合。（图：蚂蚁灵波等企业与中国电信签署合作协议）今年下半年以来，具身智能开始转向多场景的产业落地验证。作为标杆企业之一，蚂蚁灵波已与多家产业伙伴牵手探索具身智能的商业应用。9月以来，蚂蚁灵波先后与隆盛唯睿、德马科技、德迩象网等企业达成战略合作，探索具身智能在物流、工业制造场景的落地应用；并与阿拉伯数字经济联盟签署框架合作备忘录，在中东地区开",
+  "ord": 6
  },
  "https://www.qbitai.com/2026/12/515687.html": {
   "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
@@ -125,12 +279,19 @@
   "desc": "要闻提示1.德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭2.字节回应不蒸馏原因：最容易，但会带来长期问题3.腾讯向员工致歉！取消对外部模型额度比例限制4.贾跃亭的法拉第未来，被纳斯达克通知退市5.金山软件：雷军、求伯君签订终止协议，解除一致行动投票权6.桶装水告急，宗馥莉家族成员称娃哈哈集团“没人管”7.470元时薪保不住了！大众要求德国员工在薪资福利上让步，工会酝酿罢工8.黄仁勋之后马斯克或被国会质询！美国多家科技公司成立“作战室”，模拟应对质询今日头条德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭12月6日，根据梅赛德斯-奔驰集团股份公司与工会",
   "ord": 1
  },
+ "https://huggingface.co/blog/harness-adapters-for-all": {
+  "title": "Harness Adapters for All, Now!",
+  "source": "Hugging Face 博客",
+  "ts": 1796601600.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://huggingface.co/google/medgemma-2-E4B-it": {
   "title": "google/medgemma-2-E4B-it Any-to-Any • 8B • Updated 3 days ago • 4.58k • 312",
   "source": "Hugging Face Trending",
   "ts": 1796599257.544987,
   "desc": "",
-  "ord": 29
+  "ord": 26
  },
  "https://twitter.com/game00dev/status/2129709935953076495": {
   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -138,13 +299,6 @@
   "ts": 1796597589.0,
   "desc": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\nComments URL: https://news.ycombinator.com/item?id=50788769\nPoints: 228\n# Comments: 57",
   "ord": 1
- },
- "https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
-  "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-  "source": "Hacker News 头版",
-  "ts": 1796596365.0,
-  "desc": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536\nComments URL: https://news.ycombinator.com/item?id=50788570\nPoints: 229\n# Comments: 77",
-  "ord": 2
  },
  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": {
   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -207,7 +361,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": {
   "title": "strata-engine/Qwen4-35B-A3B-Strata Text Generation • 20B • Updated 2 days ago • 594k • 272",
@@ -221,7 +375,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 28
+  "ord": 25
  },
  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -277,14 +431,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 5
+  "ord": 6
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
   "source": "艾媒网",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 6
+  "ord": 4
  },
  "https://www.qbitai.com/2026/12/515585.html": {
   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -347,7 +501,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796515306.9830418,
   "desc": "",
-  "ord": 26
+  "ord": 29
  },
  "https://oleksgorpynich.com/blog/claude-drone": {
   "title": "I gave Claude a $100 drone and some instructions",
@@ -508,7 +662,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796461307.8593364,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -592,7 +746,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 26
+  "ord": 23
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -676,14 +830,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": {
   "title": "Qwen/Qwen4-35B-A3B-FP8 Image-Text-to-Text • 57B • Updated about 14 hours ago • 10 • 292",
   "source": "Hugging Face Trending",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 23
+  "ord": 27
  },
  "https://cottageindustry.ai/p/victory-conditions": {
   "title": "AI Victory Conditions",
@@ -837,14 +991,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 6
+  "ord": 7
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated about 3 hours ago • 654",
   "source": "Hugging Face Trending",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 17
+  "ord": 16
  },
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
   "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF Text Generation • 27B • Updated 9 days ago • 963k • 1.18k",
@@ -1306,42 +1460,42 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent": {
   "title": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual filesNovember 10, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 7
+  "ord": 8
  },
  "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1": {
   "title": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverageNovember 9, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 8
+  "ord": 9
  },
  "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index": {
   "title": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence IndexNovember 9, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 9
+  "ord": 10
  },
  "https://artificialanalysis.ai/articles/decision-index-v2": {
   "title": "Introducing the Artificial Analysis Decision Index v2November 8, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://artificialanalysis.ai/articles/vials-aa": {
   "title": "VIALS-AA: different paths to scientific image reasoningNovember 6, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://artificialanalysis.ai/articles/thinking-machines-releases-inkling-2-small-highest-scoring-open-weights-model-outside-of-chinia-upon-weights-release-it": {
   "title": "Thinking Machines Inkling 2 Small: the highest scoring open weights model outside of China pending weights releaseNovember 5, 2026",
@@ -2524,7 +2678,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5": {
   "title": "poseljacob/Inkling-2-Mini-tweet-v5 Updated 1 day ago • 222",
@@ -2545,7 +2699,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B": {
   "title": "sliderforthewin/Looped-Qwen3.8-27B Updated 3 days ago • 179",
@@ -3245,14 +3399,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://artificialanalysis.ai/articles/inkling-2-mini": {
   "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://www.iimedia.cn/c400/120512.html": {
   "title": "艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告",
@@ -3280,7 +3434,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 19
+  "ord": 22
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "title": "unsloth/Inkling-2-Mini-GGUF Image-Text-to-Text • 26B • Updated 8 days ago • 4.56M • 1.84k",
@@ -3308,7 +3462,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B": {
   "title": "mistralai/Mistral-Multimodal-Embed-1B Feature Extraction • 1B • Updated about 2 hours ago • 932 • 160",
@@ -4044,159 +4198,5 @@
   "ts": 1796010069.0,
   "desc": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
   "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/KBjynYygG9kQ0qSt.html": {
-  "title": "华系首款千伏旗舰正式上市！奕境X9纯电版树立30万级价值标杆",
-  "source": "雷峰网",
-  "ts": 1796009940.0,
-  "desc": "11月27日，奕境X9纯电版于2026广州国际车展正式上市，推出纯电后驱Max+、纯电四驱Ultra+两款车型，限时优惠价27.98万元、31.98万元，2026年12月27日24点前下定，至高可享4.4万元配置选装优惠。作为东风与华为乾崑全栈原生融合打造的第二代家庭旗舰，奕境X9纯电版首创“天擎智电”全域千伏平台，成为华系首个千伏纯电车型，汇聚东风核心三电技术与华为乾崑智能化成果，引领华系纯电迈入千伏时代。此次上市，奕境X9纯电版亮出“四大王牌”，涵盖全球首个量产千伏同轴电驱、全系标配四激光、全系搭载宁德时代千伏超充电池，以及最强双终身保障，是当之无愧的30万级华系纯电旗舰标杆。华系首款千伏",
-  "ord": 6
- },
- "https://www.leiphone.com/category/transportation/RRDsnsqsxEM3hmi0.html": {
-  "title": "2027款极氪7X广州车展上市，限时21.68万起",
-  "source": "雷峰网",
-  "ts": 1796009880.0,
-  "desc": "11月27日，在2026广州车展上，2027款极氪7X正式上市。新车共推出后驱Max版、后驱Max+版和四驱Ultra版三款配置版型，官方零售价分别为22.98万元、23.98万元和26.98万元。上市限时售价21.68万元起。七大豪华全面升级 产品实力持续进阶2027款极氪7X围绕豪华、智能、舒适等七大豪华配置进行产品升级，在延续原有安全与操控优势的基础上，全面提升豪华质感与智能体验，产品实力更加均衡，被不少媒体评价为“七边形战士”。安全性能进一步强化。2027款极氪7X全系标配爆胎安全稳行系统，车辆在高速行驶中发生爆胎时，系统可快速联动底盘与制动系统，主动调整车身姿态，保障车辆平稳制动。车",
-  "ord": 7
- },
- "https://www.leiphone.com/category/industrynews/Wxal8i83HJrf2eZz.html": {
-  "title": "启境汽车亮相广州车展，发布全新品牌标识，以超越豪华标准构建卓越服务",
-  "source": "雷峰网",
-  "ts": 1796009340.0,
-  "desc": "11月27日，2026广州国际汽车展览会正式启幕，启境汽车携新一代智能猎装启境GT7及阔五座智能百变SUV启境GX7亮相，同步发布启境卓越服务体系、高端用户生态以及亮相全新品牌LOGO，集中呈现广汽集团与华为乾崑深度产业融合成果。一年来，启境依托双大厂协同优势，产品稳步上市、交付规模落地、全国服务网络持续完善，品牌发展步入体系化落地的新阶段。为回馈广大用户的关注与支持，车展现场启境同步推出专属购车礼遇：消费者购车可享8000元购置税补贴，尾款直减；金融方案支持选择5年分期前3年0息；首任非营运车主可享整车及核心零部件终身质保。锚定L3分水岭，打造下一代智能汽车启境汽车是广汽集团携手华为乾崑打造",
-  "ord": 8
- },
- "https://www.leiphone.com/category/industrynews/CPoKrDhhwDq9e69s.html": {
-  "title": "树根科技亮相bauma CHINA 2026！在这里看见工业智能新未来",
-  "source": "雷峰网",
-  "ts": 1796008140.0,
-  "desc": "近日，bauma CHINA 2026在上海启幕。作为亚太地区极具影响力的工程机械行业盛会，本届展会围绕“新质无界，共生未来”主题，汇聚全球超30个国家和地区的预计4000余家参展商。树根科技基于“企业大脑”与“机器人大脑”两大战略，围绕工程机械行业，带来五大智能体、ROOTPILOT 3D智能施工辅助系统以及平衡重无人叉车等智能化软硬件产品。这些产品贯穿研发、生产、供应链、销售、服务等全业务环节，完整向海内外客户展示了企业的全栈式服务能力。展会期间，相关产品吸引了大量行业观众驻足参观，多位海外客户主动交流咨询。其中，“企业大脑”的最新成果——五大智能体备受关注。它们分别是设备维修、配件识别、",
-  "ord": 9
- },
- "https://www.producthunt.com/products/parallel-4": {
-  "title": "Parallel AI for Google Ads",
-  "source": "Product Hunt",
-  "ts": 1796007307.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html": {
-  "title": "阶跃认领匿名模型 HungerG，印奇透露 Step 5 即将正式发布",
-  "source": "雷峰网",
-  "ts": 1796005500.0,
-  "desc": "11 月 30 日，阶跃星辰官方发布一则预热视频，配文“HungerG, step into the light. Step 5 is coming.”，正式认领近期在海外开发者社区引发广泛关注的匿名模型 HungerG。随后，阶跃星辰董事长印奇也在社交平台发布该视频，进一步透露了模型相关信息：“HungerG，灵感来自《饥饿游戏》。它是 Step 5 的早期测试版本，和 Step 5 Preview 使用相同架构，但更聪明、也更高效。这几天看到很多开发者在测 HungerG，反馈很硬核，感谢社区的力量。Step 5 马上来，敬请期待！”此前，HungerG 在未公开研发团队、模型架构及参数等",
-  "ord": 10
- },
- "https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html": {
-  "title": "别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息",
-  "source": "雷峰网",
-  "ts": 1796002560.0,
-  "desc": "要闻提示1.SK海力士员工，人均全年奖金或近400万元2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报6.董明珠直播中爆粗口训斥员工！曾坦言骂员工并无恶意，是因为觉得他笨7.韩国主播直播展开iPhone Duo时屏幕直接碎裂，瞬间大量漏液8.马斯克畅想：SpaceX未来市值将达128000000000000000000美元今日头条SK海力士员工，人均全年奖金或近400万元11 月 29 日消息",
-  "ord": 0
- },
- "https://daily.ai225.com/daily/2026-11-30": {
-  "title": "2026-11-30 AI 日报 · Claude 可识别匿名审稿人，黄仁勋将赴国会作证，腾讯混元发布 3D 大模型",
-  "source": "AI 日报 · AI225",
-  "ts": 1796001061.0,
-  "desc": "今日 AI 安全与治理议题突出：研究称 Claude 仅凭审稿文本可识别超半数匿名审稿人；360 与北大论文揭示红队评测“刷分”现象；近 20 亿条登录凭证泄露，涉及 OpenAI 与 ChatGPT 账户。国际方面，黄仁勋本周赴美国国会作证；密码学审查组筹备发布声明，计算机科学家称 AI 实验室或已突破理论密码分析。产品侧，腾讯混元发布 Hy3D 3.6，Datadog 新增智能体在线实验能力；腾讯披露 WorkBuddy 年化毛收入超 5 亿美元，B 站 AI 知识内容消费时长增 108%。",
-  "ord": 0
- },
- "https://arxiv.org/abs/2611.33896": {
-  "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-  "source": "Hacker News 头版",
-  "ts": 1796000927.0,
-  "desc": "Article URL: https://arxiv.org/abs/2611.33896\nComments URL: https://news.ycombinator.com/item?id=50694426\nPoints: 46\n# Comments: 5",
-  "ord": 0
- },
- "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4": {
-  "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-  "source": "Hacker News 头版",
-  "ts": 1796000007.0,
-  "desc": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\nComments URL: https://news.ycombinator.com/item?id=50694304\nPoints: 84\n# Comments: 37",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513789.html": {
-  "title": "3年20倍，自动驾驶卡车开始收「复利」",
-  "source": "量子位",
-  "ts": 1795999301.0,
-  "desc": "原生货运物理AI",
-  "ord": 1
- },
- "https://www.iimedia.cn/c1061/120822.html": {
-  "title": "2026年中国AI智能眼镜翻译优势洞察：36.36%认可多模态一体化，超三成看重实时字幕",
-  "source": "艾媒网",
-  "ts": 1795997574.4477568,
-  "desc": "",
-  "ord": 4
- },
- "https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html": {
-  "title": "海尔大暖通整合效应显现：1+1大于2",
-  "source": "雷峰网",
-  "ts": 1795996920.0,
-  "desc": "2025年，海尔大暖通正式完成整合，战略核心直指“协同做大，系统提效”。时至今日，这场整合的成果已经显现：整体体现出来的不是简单的1+1资源累加，而是产生了大于2的乘数效应。家用空调、商用空调、热泵、热水器、净水等各个产业均实现了逆势增长。这个大于2的效应，究竟是怎么出来的？从单打独斗到协同共享，重构内部效率模型效应的第一层，来源于内部机制的彻底重塑。过去，各产业线如同单打独斗的独立兵团，如今则是底层能力全面拉通的协同共享。在研发端，从“各自为战”转向“技术共享”。过去空调、热泵、热水器分属不同体系，重复攻关多；整合后，底层研发平台得以打通。例如，家空与商空的电控平台拉通整合，内外机通讯协议实",
-  "ord": 1
- },
- "https://openai.com/index/people-must-remain-in-control-of-the-future": {
-  "title": "People must remain in control of the future",
-  "source": "OpenAI News",
-  "ts": 1795996800.0,
-  "desc": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-  "ord": 1
- },
- "https://openai.com/business/customer-stories/smart-biz-it-dots": {
-  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-  "source": "OpenAI News",
-  "ts": 1795996800.0,
-  "desc": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-  "ord": 2
- },
- "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
-  "title": "Claude and I Found a Dwarf Planet Candidate",
-  "source": "Hacker News 头版",
-  "ts": 1795995577.0,
-  "desc": "Article URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 12\n# Comments: 2",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/": {
-  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-  "source": "TechCrunch AI",
-  "ts": 1795989297.0,
-  "desc": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-  "ord": 0
- },
- "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3": {
-  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-  "source": "Hacker News 头版",
-  "ts": 1795988762.0,
-  "desc": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 240\n# Comments: 136",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": {
-  "title": "Jensen Huang scheduled to testify before Congress this week",
-  "source": "The Verge AI",
-  "ts": 1795988628.0,
-  "desc": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/": {
-  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-  "source": "TechCrunch AI",
-  "ts": 1795987771.0,
-  "desc": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-  "ord": 1
- },
- "https://twitter.com/AndrewCurran_/status/2127127873802911864": {
-  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-  "source": "Hacker News 头版",
-  "ts": 1795982042.0,
-  "desc": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864\nComments URL: https://news.ycombinator.com/item?id=50691466\nPoints: 305\n# Comments: 262",
-  "ord": 3
- },
- "https://huggingface.co/ai-sage/GigaChat4-708B-A41B": {
-  "title": "ai-sage/GigaChat4-708B-A41B Text Generation • 710B • Updated 2 days ago • 889 • 152",
-  "source": "Hugging Face Trending",
-  "ts": 1795974593.6889656,
-  "desc": "",
-  "ord": 29
  }
 }
