@@ -1,10 +1,59 @@
 {
+ "https://www.iimedia.cn/c1061/109181.html": {
+  "title": "2025年中国语音智能体用户职业类型分布数据分析",
+  "source": "艾媒网",
+  "ts": 1796617481.9532945,
+  "desc": "",
+  "ord": 3
+ },
+ "https://www.cnas.org/publications/reports/sovereign-agents": {
+  "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+  "source": "Hacker News 头版",
+  "ts": 1796613045.0,
+  "desc": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents\nComments URL: https://news.ycombinator.com/item?id=50790538\nPoints: 36\n# Comments: 17",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html": {
+  "title": "中国模型的大规模 RL 终于跑通了",
+  "source": "雷峰网",
+  "ts": 1796608740.0,
+  "desc": "算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。    作者丨郑佳美    编辑丨岑   峰                                                                                                       这几年，国产大模型的能力一直在往前走，但与全球前沿模型的差距一直有不同的声音。在高端算力获取受到限制，模型蒸馏面临更多约束，行业最大的问题是如何寻找新的突破口？如何用有限的算力把模型训练得更好，成了新的竞争方向。MiniMax 发布了 MiniMax M4，目前唯一可以大规模 RL 的",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-07": {
+  "title": "2026-12-07 AI 日报 · Gemini Robotics 2.5发布，AI基建巨额融资与芯片抢单并行",
+  "source": "AI 日报 · AI225",
+  "ts": 1796604778.0,
+  "desc": "本期聚焦具身模型、算力硬件与智能体落地。Google DeepMind发布Gemini Robotics 2.5，200余项任务成功率较前代提升30%至100%；MiniMax披露M4工程优化及国产芯片适配吞吐数据。算力与资本端，台积电产能吃紧推动亚马逊、谷歌洽谈三星2纳米代工，Baseten获30亿美元G轮融资。国内AI办公广告预算超十亿但成交有限，火山引擎曝光Seedance API诈骗案；Vercel推出人机智能体协同看板，AI气象模型延伸至新能源与大宗商品交易。",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html": {
+  "title": "德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换本土工厂不关闭；腾讯取消对外部模型额度比例限制；法拉第未来被纳斯达克通知退市",
+  "source": "雷峰网",
+  "ts": 1796604000.0,
+  "desc": "要闻提示1.德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭2.字节回应不蒸馏原因：最容易，但会带来长期问题3.腾讯向员工致歉！取消对外部模型额度比例限制4.贾跃亭的法拉第未来，被纳斯达克通知退市5.金山软件：雷军、求伯君签订终止协议，解除一致行动投票权6.桶装水告急，宗馥莉家族成员称娃哈哈集团“没人管”7.470元时薪保不住了！大众要求德国员工在薪资福利上让步，工会酝酿罢工8.黄仁勋之后马斯克或被国会质询！美国多家科技公司成立“作战室”，模拟应对质询今日头条德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭12月6日，根据梅赛德斯-奔驰集团股份公司与工会",
+  "ord": 1
+ },
  "https://huggingface.co/google/medgemma-2-E4B-it": {
   "title": "google/medgemma-2-E4B-it Any-to-Any • 8B • Updated 3 days ago • 4.58k • 312",
   "source": "Hugging Face Trending",
   "ts": 1796599257.544987,
   "desc": "",
   "ord": 29
+ },
+ "https://twitter.com/game00dev/status/2129709935953076495": {
+  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "source": "Hacker News 头版",
+  "ts": 1796597589.0,
+  "desc": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\nComments URL: https://news.ycombinator.com/item?id=50788769\nPoints: 228\n# Comments: 57",
+  "ord": 1
+ },
+ "https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
+  "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+  "source": "Hacker News 头版",
+  "ts": 1796596365.0,
+  "desc": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536\nComments URL: https://news.ycombinator.com/item?id=50788570\nPoints: 166\n# Comments: 53",
+  "ord": 2
  },
  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": {
   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -26,6 +75,13 @@
   "ts": 1796588962.0,
   "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
   "ord": 2
+ },
+ "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/": {
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "source": "Hacker News 头版",
+  "ts": 1796588953.0,
+  "desc": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\nComments URL: https://news.ycombinator.com/item?id=50787397\nPoints: 216\n# Comments: 199",
+  "ord": 3
  },
  "https://vectoral.com/blog/llm-honeypot-network": {
   "title": "Learnings from running an LLM honeypot network",
@@ -60,14 +116,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 23
+  "ord": 21
  },
  "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": {
   "title": "strata-engine/Qwen4-35B-A3B-Strata Text Generation • 20B • Updated 2 days ago • 594k • 272",
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B": {
   "title": "sliderforthewin/Looped-Qwen4-35B-A3B Updated 1 day ago • 228",
@@ -89,13 +145,6 @@
   "ts": 1796574075.0,
   "desc": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th",
   "ord": 0
- },
- "https://hy.tencent.ai/research/hymath?langVersion=en": {
-  "title": "Making open-source models reliable research assistants for mathematicians",
-  "source": "Hacker News 头版",
-  "ts": 1796573081.0,
-  "desc": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 705\n# Comments: 270",
-  "ord": 2
  },
  "https://twitter.com/ns123abc/status/2128911006709457268": {
   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
@@ -144,7 +193,7 @@
   "source": "艾媒网",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 5
+  "ord": 4
  },
  "https://www.qbitai.com/2026/12/515585.html": {
   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -445,7 +494,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -536,7 +585,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://cottageindustry.ai/p/victory-conditions": {
   "title": "AI Victory Conditions",
@@ -2384,7 +2433,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B": {
   "title": "sliderforthewin/Looped-Qwen3.8-27B Updated 3 days ago • 179",
@@ -4149,54 +4198,5 @@
   "ts": 1795889878.0,
   "desc": "Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.L",
   "ord": 0
- },
- "https://cs.stanford.edu/~knuth/moratorium.html": {
-  "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-  "source": "Hacker News 头版",
-  "ts": 1795888382.0,
-  "desc": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html\nComments URL: https://news.ycombinator.com/item?id=50680168\nPoints: 143\n# Comments: 16",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": {
-  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-  "source": "TechCrunch AI",
-  "ts": 1795888007.0,
-  "desc": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/11/513577.html": {
-  "title": "200亿美元…史上最贵AI自媒体",
-  "source": "量子位",
-  "ts": 1795876736.0,
-  "desc": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/11/513555.html": {
-  "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-  "source": "量子位",
-  "ts": 1795876155.0,
-  "desc": "这两天转投Gemini的有福了！",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513535.html": {
-  "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-  "source": "量子位",
-  "ts": 1795875170.0,
-  "desc": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-  "ord": 2
- },
- "https://github.com/RiccardoSottini/AffrescoUI": {
-  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-  "source": "Hacker News 头版",
-  "ts": 1795874979.0,
-  "desc": "Article URL: https://github.com/RiccardoSottini/AffrescoUI\nComments URL: https://news.ycombinator.com/item?id=50677861\nPoints: 97\n# Comments: 76",
-  "ord": 2
- },
- "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": {
-  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-  "source": "TechCrunch AI",
-  "ts": 1795874400.0,
-  "desc": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-  "ord": 1
  }
 }
