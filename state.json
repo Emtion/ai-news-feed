@@ -132,6 +132,13 @@
   "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
   "ord": 0
  },
+ "https://gwern.net/blog/2024/winning-arms-races": {
+  "title": "'Winning' AI Arms Races: Then What? (2024)",
+  "source": "Hacker News 头版",
+  "ts": 1796683649.0,
+  "desc": "Article URL: https://gwern.net/blog/2024/winning-arms-races\nComments URL: https://news.ycombinator.com/item?id=50801796\nPoints: 4\n# Comments: 3",
+  "ord": 2
+ },
  "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1": {
   "title": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -145,6 +152,13 @@
   "ts": 1796678615.0,
   "desc": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
   "ord": 0
+ },
+ "https://www.producthunt.com/products/trigger-dev": {
+  "title": "Trigger.dev: Agent observability",
+  "source": "Product Hunt",
+  "ts": 1796675960.0,
+  "desc": "",
+  "ord": 2
  },
  "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": {
   "title": "Suno wants to redefine what counts as AI-generated music with new label",
@@ -545,6 +559,13 @@
   "desc": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
   "ord": 0
  },
+ "https://www.producthunt.com/products/agent-by-tarrasmart": {
+  "title": "Agent+ by Tarrasmart",
+  "source": "Product Hunt",
+  "ts": 1796555935.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html": {
   "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
   "source": "雷峰网",
@@ -879,7 +900,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -3058,6 +3079,13 @@
   "desc": "要闻提示1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片2.宗馥莉接手娃哈哈后再起风波！核心基地停工17天，有员工称月薪到手只剩400元3.梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才4.宇树科技称正在评估“部分腿式机器人实施出口管制”影响，优必选称无直接影响5.曝智元完成数十亿元新融资，估值超600亿元6.vivo撤销GTM部，分设子系列GTM部门7.传魏牌CEO赵永坡内部系统已无法搜到，微博已停更多日8.OpenAI 新一轮融资遇阻，已调整为以 1.25 万亿美元估值筹集 200 亿美元今日头条英伟达 CEO 黄仁勋：公",
   "ord": 8
  },
+ "https://www.producthunt.com/products/axl-2": {
+  "title": "Webinar AI Skill by AXL",
+  "source": "Product Hunt",
+  "ts": 1796173635.0,
+  "desc": "",
+  "ord": 1
+ },
  "https://openai.com/index/expanding-our-salesforce-partnership": {
   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
   "source": "OpenAI News",
@@ -3567,7 +3595,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "title": "unsloth/Inkling-2-Mini-GGUF Image-Text-to-Text • 26B • Updated 8 days ago • 4.56M • 1.84k",
@@ -4170,33 +4198,5 @@
   "ts": 1796026440.0,
   "desc": "11月27日，零跑在广州车展上给Lafa5过了一次生日。发布会从欧洲首位Lafa5车主、摩托车手瓦伦丁·德比斯的祝福视频开始，接着播放车主过去一年里通勤、自驾和改装的片段。零跑把新品介绍做成“心愿开箱”，逐一揭晓新车色、新内饰和配置升级。蛋糕和音乐之外，这场周年派对也公布了最实在的消息：全新Lafa5正式上市，五款车型的限时优惠价为10.28万至12.88万元。对雷峰网而言，这场发布会的看点是零跑把什么样的硬件带进了这个价格带。过去一年，Lafa5靠低趴宽体、无框车门和两厢造型建立了辨识度。这次换新，零跑保留了这些特征，将超过40项升级分布在补能、底盘、座舱和舒适配置上。对打算把一辆运动两厢车",
   "ord": 8
- },
- "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": {
-  "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-  "source": "WIRED AI",
-  "ts": 1796025600.0,
-  "desc": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-  "ord": 0
- },
- "https://openai.com/business/customer-stories/netomi-2026": {
-  "title": "Netomi unlocks the agentic web for the enterprise",
-  "source": "OpenAI News",
-  "ts": 1796025600.0,
-  "desc": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/transportation/ZwpnbB1Ks0b7cQ51.html": {
-  "title": "从AURA到十万元级纯电SUV，奇瑞风云如何把设计变成产品竞争力？",
-  "source": "雷峰网",
-  "ts": 1796025480.0,
-  "desc": "11月27日，2026广州车展开幕。奇瑞风云在琶洲展馆A区3.1号馆发布品牌焕新计划，并带来全新概念车AURA。与AURA同台的还有纯电轿跑风云A9和纯电SUV风云T7。展台一侧，F.LAB风云咖啡角供应黑芝麻拿铁和融合广式凉茶的冰萃咖啡，观众可以在看车间隙坐下来歇一会儿。一台双门猎装概念车、两款面向大众市场的量产车，再加上一处可以坐下来的咖啡角，呈现了风云这次焕新的思路。自2023年11月以新能源序列身份发布，到2025年7月升级为独立品牌，风云逐渐建立起动力、电池和整车开发方面的技术体系。到了这届广州车展，它开始集中回答另一个问题：当消费者已经习惯在同一张表里比较续航、配置和价格，风云能靠",
-  "ord": 9
- },
- "https://www.qbitai.com/2026/11/513878.html": {
-  "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-  "source": "量子位",
-  "ts": 1796025432.0,
-  "desc": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-  "ord": 3
  }
 }
