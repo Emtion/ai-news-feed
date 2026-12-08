@@ -1,10 +1,346 @@
 {
+ "https://www.cloudquell.com/blog/claude-code-pricing/": {
+  "title": "Claude Code Pricing: What It Costs on a Subscription and on the API",
+  "source": "CloudQuell 发布日志",
+  "ts": 1796761493.5163033,
+  "desc": "",
+  "ord": 10
+ },
+ "https://artificialanalysis.ai/articles/ai-agents-office-work-browser": {
+  "title": "Browser-based office work for AI agents is solvedDecember 8, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1796761493.5163033,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.iimedia.cn/c1061/109559.html": {
+  "title": "2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%",
+  "source": "艾媒网",
+  "ts": 1796761493.5163033,
+  "desc": "",
+  "ord": 3
+ },
+ "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/": {
+  "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+  "source": "TechCrunch AI",
+  "ts": 1796760526.0,
+  "desc": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/allenai/specter3": {
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "source": "Hugging Face 博客",
+  "ts": 1796760381.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": {
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "source": "TechCrunch AI",
+  "ts": 1796759107.0,
+  "desc": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+  "ord": 1
+ },
+ "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": {
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "source": "Ars Technica",
+  "ts": 1796759087.0,
+  "desc": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+  "ord": 0
+ },
+ "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": {
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "source": "The Verge AI",
+  "ts": 1796758846.0,
+  "desc": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in",
+  "ord": 0
+ },
+ "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion": {
+  "title": "Why I worry about superhuman AI persuasion",
+  "source": "Hacker News 头版",
+  "ts": 1796757316.0,
+  "desc": "Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion\nComments URL: https://news.ycombinator.com/item?id=50813038\nPoints: 28\n# Comments: 31",
+  "ord": 0
+ },
+ "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "source": "The Verge AI",
+  "ts": 1796754080.0,
+  "desc": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": {
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "source": "TechCrunch AI",
+  "ts": 1796753042.0,
+  "desc": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": {
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "source": "TechCrunch AI",
+  "ts": 1796752800.0,
+  "desc": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+  "ord": 3
+ },
+ "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "source": "The Verge AI",
+  "ts": 1796752800.0,
+  "desc": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v",
+  "ord": 2
+ },
+ "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
+  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+  "source": "Hacker News 头版",
+  "ts": 1796752255.0,
+  "desc": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\nComments URL: https://news.ycombinator.com/item?id=50811663\nPoints: 78\n# Comments: 48",
+  "ord": 1
+ },
+ "https://claude.com/changelog/cyber-safeguards-cryptanalysis": {
+  "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "source": "Hacker News 头版",
+  "ts": 1796750379.0,
+  "desc": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis\nComments URL: https://news.ycombinator.com/item?id=50811208\nPoints: 22\n# Comments: 12",
+  "ord": 2
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+  "title": "Nano Banana 3",
+  "source": "Hacker News 头版",
+  "ts": 1796749435.0,
+  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\nComments URL: https://news.ycombinator.com/item?id=50810966\nPoints: 551\n# Comments: 277",
+  "ord": 3
+ },
+ "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": {
+  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+  "source": "TechCrunch AI",
+  "ts": 1796749238.0,
+  "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+  "ord": 4
+ },
+ "https://openrouter.ai/state-of-ai/2026": {
+  "title": "State of AI 2026 by OpenRouter",
+  "source": "Hacker News 头版",
+  "ts": 1796749216.0,
+  "desc": "Article URL: https://openrouter.ai/state-of-ai/2026\nComments URL: https://news.ycombinator.com/item?id=50810899\nPoints: 152\n# Comments: 54",
+  "ord": 4
+ },
+ "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": {
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "source": "TechCrunch AI",
+  "ts": 1796749200.0,
+  "desc": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+  "ord": 5
+ },
+ "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": {
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "source": "The Verge AI",
+  "ts": 1796749200.0,
+  "desc": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop o",
+  "ord": 3
+ },
+ "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/": {
+  "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+  "source": "WIRED AI",
+  "ts": 1796749200.0,
+  "desc": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+  "ord": 0
+ },
+ "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": {
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "source": "Google AI 博客",
+  "ts": 1796749200.0,
+  "desc": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "ord": 0
+ },
+ "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "source": "Google AI 博客",
+  "ts": 1796749200.0,
+  "desc": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/": {
+  "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+  "source": "TechCrunch AI",
+  "ts": 1796745600.0,
+  "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+  "ord": 6
+ },
+ "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": {
+  "title": "Nori launches an AI agent to help families manage their everyday lives",
+  "source": "TechCrunch AI",
+  "ts": 1796745600.0,
+  "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+  "ord": 7
+ },
+ "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones": {
+  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+  "source": "The Verge AI",
+  "ts": 1796745600.0,
+  "desc": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+  "ord": 4
+ },
+ "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/": {
+  "title": "Nvidia keeps finding out about chip diversion from journalists",
+  "source": "TechCrunch AI",
+  "ts": 1796744860.0,
+  "desc": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+  "ord": 8
+ },
+ "https://www.qbitai.com/2026/12/516051.html": {
+  "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+  "source": "量子位",
+  "ts": 1796744569.0,
+  "desc": "把中国智算实战经验带向全球",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/": {
+  "title": "Roblox brings its AI game creation tool Build to the US",
+  "source": "TechCrunch AI",
+  "ts": 1796744468.0,
+  "desc": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+  "ord": 9
+ },
+ "https://www.qbitai.com/2026/12/516032.html": {
+  "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+  "source": "量子位",
+  "ts": 1796743878.0,
+  "desc": "站到人与AI第一次交换意图的入口",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/": {
+  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+  "source": "TechCrunch AI",
+  "ts": 1796742082.0,
+  "desc": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+  "ord": 10
+ },
+ "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "source": "Hacker News 头版",
+  "ts": 1796741333.0,
+  "desc": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end\nComments URL: https://news.ycombinator.com/item?id=50809071\nPoints: 444\n# Comments: 327",
+  "ord": 5
+ },
+ "https://news.ycombinator.com/item?id=50808749": {
+  "title": "Ask HN: I'm burned out",
+  "source": "Hacker News 头版",
+  "ts": 1796739902.0,
+  "desc": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.It feels that I can't ke",
+  "ord": 6
+ },
+ "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "source": "Google DeepMind",
+  "ts": 1796739638.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/": {
+  "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+  "source": "TechCrunch AI",
+  "ts": 1796738400.0,
+  "desc": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+  "ord": 11
+ },
+ "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables": {
+  "title": "The Verge’s 2026 in review",
+  "source": "The Verge AI",
+  "ts": 1796736949.0,
+  "desc": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the",
+  "ord": 5
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
+  "title": "New York Times sues SpaceX over Grok copyright infringement",
+  "source": "The Verge AI",
+  "ts": 1796729734.0,
+  "desc": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot ",
+  "ord": 6
+ },
+ "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/": {
+  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+  "source": "TechCrunch AI",
+  "ts": 1796727600.0,
+  "desc": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+  "ord": 12
+ },
+ "https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html": {
+  "title": "千问创作上线HappyWan，首次生成限时免费",
+  "source": "雷峰网",
+  "ts": 1796727120.0,
+  "desc": "12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。 在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": {
+  "title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
+  "source": "雷峰网",
+  "ts": 1796727120.0,
+  "desc": "16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。    作者丨郑佳美    编辑丨岑   峰                                                                                                       刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 ",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/515992.html": {
+  "title": "倒计时1天！明天一起MEET2027！",
+  "source": "量子位",
+  "ts": 1796726006.0,
+  "desc": "就在明天，不见不散！",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html": {
+  "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
+  "source": "雷峰网",
+  "ts": 1796721900.0,
+  "desc": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。整机要走进真实场景、批量落地，前提是能以更低的成本、更快的节奏量产交付。整机成本的大头，落在关节上。麦肯锡 2026 年 4 月发布的人形机器人供应链分析指出，在整机核心硬件中，关节模组占物料清单（BOM）成本的 40% 至 60%，是最大的成本来源，也是拉开性能差距的首要因素。关节模组的成本，很大程度上决定了整机价格能降到哪里。整机降本，从关节开",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html": {
+  "title": "首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发",
+  "source": "雷峰网",
+  "ts": 1796721000.0,
+  "desc": "近日，礼来旗下口服小分子GLP-1体重管理药物穆优达®（奥氟格列隆钙片）正式上线美团买药，首批覆盖广州、深圳等城市连锁药店。该药是国内首个获批用于成人长期体重管理的口服小分子GLP-1药物。从获批上市到登陆用户“家门口的药店”，这款全球前沿创新药进入即时零售的周期大幅缩短至30天以内。雷峰网 雷峰网",
+  "ord": 3
+ },
+ "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/": {
+  "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+  "source": "WIRED AI",
+  "ts": 1796719986.0,
+  "desc": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html": {
+  "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
+  "source": "雷峰网",
+  "ts": 1796717580.0,
+  "desc": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国。这一判断将人形机器人的量产能力推向产业关注的焦点。2026年，人形机器人行业并不缺“量产”口号，缺的是把量产转化为真实生产力的路径。绝大多数人形机器人产品还停留在单台样机演示、小范围POC单点测试阶段，更多在实验室或展台完成能力展示，难以进入持续作业的真实产业环境。在这一背景下，极智嘉（Geek+，2590.",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/515980.html": {
+  "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+  "source": "量子位",
+  "ts": 1796717541.0,
+  "desc": "守护从终端到边缘的核心数据资产",
+  "ord": 3
+ },
+ "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "source": "OpenAI News",
+  "ts": 1796716800.0,
+  "desc": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html": {
+  "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万",
+  "source": "雷峰网",
+  "ts": 1796715840.0,
+  "desc": "12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。剪映插件（截图时间为12月4日晚，剪映插件上线一周）据介绍，该插件将自然语言交互与剪映剪辑能力相结合。口播场景下，用户一句话即可完成粗剪，包括去重、口误、卡顿调整、字幕添加等，生成后可继续对话修改，或在剪映多轨草稿中细调。由于采用官方插件直接接入，剪辑调用的稳定性与草稿安全也更有保障。作为豆包面向生产力场景推出的AI产品，豆包工作自8月25日发布以来持续拓展专业办公与内容创作能力。此前，豆包工作已陆续上线首批覆",
+  "ord": 5
+ },
  "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": {
   "title": "CohereLabs/cohere-transcribe-2.0 Automatic Speech Recognition • 2B • Updated about 17 hours ago • 10 • 303",
   "source": "Hugging Face Trending",
   "ts": 1796715710.6578372,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://huggingface.co/LumineResearch/Lumine2": {
   "title": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated 6 days ago • 4.01k • 612",
@@ -13,6 +349,20 @@
   "desc": "",
   "ord": 29
  },
+ "https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html": {
+  "title": "碳硅道统｜全维推演（16）：基础研究——文明的认知根系",
+  "source": "雷峰网",
+  "ts": 1796715660.0,
+  "desc": "基础研究，常常被大众简单视作科研领域的一个细分门类。但把视角拉长，穿透实验室、产业、政策，一直延伸到文明演化的尺度，它其实是一套多层嵌套的代际认知生产巨系统。在碳-硅异构文明的分析框架之下，它也是人类碳基心智对抗硅基系统概率性熵增的关键依托。这套系统产出的，不只有论文与实验数据。一方面它不断产出全新认知，拓展人类对客观世界的理解；另一方面，它同样生成极具价值的负向知识——负向知识，是通过实验、观测、逻辑推演或形式化证明，排除不成立的假说、识别理论失效边界，并记录不可行的技术路径。基础研究一边拓展未来的技术可能性，一边勘定理论边界、预警潜在系统风险。它是碳-硅异构文明向上生长的认知根系，同时又持",
+  "ord": 6
+ },
+ "https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html": {
+  "title": "全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式",
+  "source": "雷峰网",
+  "ts": 1796715480.0,
+  "desc": "联动前置：承接全维推演（1-14），沿用生物-电子混合系统六阶审计链条、八维问题域分析框架，为本系列高阶收敛推演。本推演构建一套异构基质-认知系统的概念研究纲领，开展混合意识、跨介质信息系统相关思想实验。左石-右火“推(TUI)”作为思想示意图，用来直观呈现模型逻辑。文中涉及的各类理论工具仅作研究参考，不能直接等同于本推演的实证结论。研究过程需要区分推演推论和客观实证，区分信息处理功能与主观体验，区分数据记录和主体连续性，区分思想图像与物理实在。前置说明本推演不认为符号本身能够产生物理效应。左石-右火只是思想实验使用的示意图。碳硅道统1-14推演作为本篇思考背景，不能直接当作本篇意识命题的实证",
+  "ord": 7
+ },
  "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593": {
   "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
   "source": "Hacker News 头版",
@@ -20,12 +370,33 @@
   "desc": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\nComments URL: https://news.ycombinator.com/item?id=50805124\nPoints: 0\n# Comments: 0",
   "ord": 0
  },
+ "https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html": {
+  "title": "帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”",
+  "source": "雷峰网",
+  "ts": 1796711820.0,
+  "desc": "近期，淘宝闪购“无声骑士”AI项目获选硅谷全球“创新图谱2026”，成为中国科技公司唯一代表。“创新图谱2026”聚焦在真实世界中运行、并拿出可量化成果的项目，尤其看重可规模化与全球影响力。包括非洲AI数学教育、AI工具加速新抗生素发现、灾害评估AI等在内，今年共有五个项目从200多个案例中脱颖而出。无声骑士”AI项目获选硅谷全球“创新图谱2026  图源：受访对象作为AI解决真实问题的代表，获选案例在Semafor主办的“硅谷与世界”峰会现场展示。该峰会于今年首度举办，面向科技界，讨论AI如何重塑经济、政策与安全，包括亚马逊创始人杰夫·贝佐斯、OpenAI首席执行官Sam Altman等人出",
+  "ord": 8
+ },
+ "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html": {
+  "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+  "source": "雷峰网",
+  "ts": 1796711340.0,
+  "desc": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面。强大的推理能力决定了思考的上限，丰富的环境交互决定了行动的广度，两者的合流，才是智能体走向实用化的前提。当智能体开始深度融入日常开发与办公，将其带入手机与个人电脑等终端设备便有了明确的现实意义。绝大多数工作的“现场”就在本地——代码仓库、未公开的商业文档与个人记录都存放在用户自己的设备中。让智能体直接运行在端侧，不仅能就近读取上下文、直接调用本地工具并随时",
+  "ord": 9
+ },
  "https://www.qbitai.com/2026/12/515954.html": {
   "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
   "source": "量子位",
   "ts": 1796709580.0,
   "desc": "87美元搓出复杂3D大作",
   "ord": 0
+ },
+ "https://openai.com/index/millennium-expands-openai-access": {
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "source": "OpenAI News",
+  "ts": 1796706000.0,
+  "desc": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+  "ord": 1
  },
  "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html": {
   "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
@@ -144,7 +515,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796680318.4613502,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": {
   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
@@ -180,6 +551,13 @@
   "ts": 1796666400.0,
   "desc": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
   "ord": 0
+ },
+ "https://www.producthunt.com/products/suncly": {
+  "title": "Suncly for Agent Tool Assurance",
+  "source": "Product Hunt",
+  "ts": 1796662615.0,
+  "desc": "",
+  "ord": 2
  },
  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": {
   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
@@ -222,6 +600,13 @@
   "ts": 1796646600.0,
   "desc": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia",
   "ord": 1
+ },
+ "https://www.producthunt.com/products/agnost-ai": {
+  "title": "Evals by Agnost AI",
+  "source": "Product Hunt",
+  "ts": 1796639650.0,
+  "desc": "",
+  "ord": 0
  },
  "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html": {
   "title": "扣子官宣品牌升级为“TRAE轻量版”",
@@ -284,7 +669,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796630774.7058568,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.qbitai.com/2026/12/515814.html": {
   "title": "评测，正在成为端侧AI的“最后一公里”",
@@ -438,7 +823,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796599257.544987,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://twitter.com/game00dev/status/2129709935953076495": {
   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -508,7 +893,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": {
   "title": "strata-engine/Qwen4-35B-A3B-Strata Text Generation • 20B • Updated 2 days ago • 594k • 272",
@@ -522,7 +907,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -585,14 +970,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 6
+  "ord": 7
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
   "source": "艾媒网",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://www.qbitai.com/2026/12/515585.html": {
   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -655,7 +1040,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796515306.9830418,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://oleksgorpynich.com/blog/claude-drone": {
   "title": "I gave Claude a $100 drone and some instructions",
@@ -816,7 +1201,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796461307.8593364,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -900,7 +1285,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -984,14 +1369,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": {
   "title": "Qwen/Qwen4-35B-A3B-FP8 Image-Text-to-Text • 57B • Updated about 14 hours ago • 10 • 292",
   "source": "Hugging Face Trending",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://cottageindustry.ai/p/victory-conditions": {
   "title": "AI Victory Conditions",
@@ -1145,7 +1530,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 7
+  "ord": 8
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated about 3 hours ago • 654",
@@ -1614,35 +1999,35 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent": {
   "title": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual filesNovember 10, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 8
+  "ord": 9
  },
  "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1": {
   "title": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverageNovember 9, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 9
+  "ord": 10
  },
  "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index": {
   "title": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence IndexNovember 9, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://artificialanalysis.ai/articles/decision-index-v2": {
   "title": "Introducing the Artificial Analysis Decision Index v2November 8, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://artificialanalysis.ai/articles/vials-aa": {
   "title": "VIALS-AA: different paths to scientific image reasoningNovember 6, 2026",
@@ -2328,14 +2713,14 @@
   "source": "CloudQuell 发布日志",
   "ts": 1796235756.7387424,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://www.cloudquell.com/blog/amazon-bedrock-cost-allocation/": {
   "title": "Amazon Bedrock Cost Allocation: How to Break Down Spend by Model, Token Type, and Team",
   "source": "CloudQuell 发布日志",
   "ts": 1796235756.7387424,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://www.cloudquell.com/blog/tokenops-ai-token-economics/": {
   "title": "TokenOps: How to Measure, Allocate and Control AI Token Costs",
@@ -2853,7 +3238,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B": {
   "title": "sliderforthewin/Looped-Qwen3.8-27B Updated 3 days ago • 179",
@@ -3560,14 +3945,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://artificialanalysis.ai/articles/inkling-2-mini": {
   "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 5
+  "ord": 6
  },
  "https://www.iimedia.cn/c400/120512.html": {
   "title": "艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告",
@@ -3595,7 +3980,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 24
+  "ord": 21
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "title": "unsloth/Inkling-2-Mini-GGUF Image-Text-to-Text • 26B • Updated 8 days ago • 4.56M • 1.84k",
@@ -3609,7 +3994,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 18
+  "ord": 20
  },
  "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
   "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF Image-Text-to-Text • 26B • Updated 2 days ago • 1.76M • 1.22k",
@@ -3813,390 +4198,5 @@
   "ts": 1796093460.0,
   "desc": " 图生视频榜单排名第一、每秒生成成本仅 0.5 元，Sand.ai 的 MAGI-2 实际表现如何？    作者丨Rhea    编辑丨李娜 岑峰                                                                                                        咱们先来看一条视频。这是我们用 MAGI-2 制作的一支架空宣传片，它是 Sand.ai 刚发布的视频模型。在 Artificial Analysis 的视频榜上，它的图生视频排全球第一：1165 分，紧跟它后面的是 Dreamina Seeda",
   "ord": 12
- },
- "https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html": {
-  "title": "阿里的 Qwen4-Max 能当我们的炒股搭子吗？我们真金白银做了一场测试",
-  "source": "雷峰网",
-  "ts": 1796093400.0,
-  "desc": "让四家国产大模型同样的金融分析任务：只有 Qwen4-Max 默认档的 Excel 打开重算无错误值，DeepSeek 最便宜，Kimi 最慢也最贵。    作者丨Rhea    编辑丨李娜 岑峰                                                                                                       11 月 16 日下午，我们的一位编辑在手机银行里买了 2,000 块钱的黄金，成交价 828.44 元一克，到手 2.4142 克。今年黄金市场的行情并不太好。上海黄金交易所的 Au99.99 从",
-  "ord": 13
- },
- "https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html": {
-  "title": "DeepSeek 让 AI 管理 AI，我们实测了super-agent：谁来监督AI「总管」？",
-  "source": "雷峰网",
-  "ts": 1796093280.0,
-  "desc": "模型调用仅花费 3.99 元，但人工介入和安全权限控制仍存在明显缺口。    作者丨Rhea    编辑丨李娜 岑峰                                                                                                       今年，DeepSeek 创始人梁文锋在一次投资者闭门交流中谈到 Agent 的发展方向。他认为，国内现阶段“最合理的做法应该是全力做通用的 Agent”。几个月后，10 月 31 日晚，DeepSeek Harness 团队在公众号发表了一篇一万六千字的长文《Super-age",
-  "ord": 14
- },
- "https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html": {
-  "title": "杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法",
-  "source": "雷峰网",
-  "ts": 1796093160.0,
-  "desc": "一个意外出圈的模型，一支新成立的产品团队。    作者丨李娜    编辑丨岑峰                                                                                                       受访者周宁（化名）向我们谈起为什么加入Kimi时，给了一个挺有意思的理由：“感觉 Kimi 还是有很多可以 storytelling 的地方，而 DeepSeek 给人的感觉更极客，甚至有点 nerdy。(对外表达欲低，行事非常低调)”这大致符合外界对两家公司的印象。(雷峰网)Kimi似乎总能为新模型找到一个鲜明的",
-  "ord": 15
- },
- "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html": {
-  "title": "实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量",
-  "source": "雷峰网",
-  "ts": 1796092980.0,
-  "desc": "时隔 101 天，智谱发布了 GLM-5.4。这次，智谱试图拓宽 Coding 的边界：写代码不只是为了开发软件，也可以用来制作视频、游戏和三维建筑。智谱将这个方向称为「泛 Coding」。在技术架构上，GLM-5.4 也引入了 Loop Transformer，尝试通过增加计算深度提升模型能力。（雷峰网）为了看看这次升级究竟带来了什么，我们以深圳 APEC 为题材，给 GLM-5.4 布置了三份作业：看照片搭建城市会客厅、开发一款 12 回合的贸易游戏、制作一部 60 秒的数字贸易解释短片。每项任务完成后，还要接受一轮修改。作为对照，我们让 11 月 17 日发布的 GPT-6.2 Astr",
-  "ord": 16
- },
- "https://www.leiphone.com/category/yanxishe/NdUwajJCKIlUG9Bg.html": {
-  "title": "姚顺雨带队近一年，腾讯混元追上来了吗？我们实测了Hy4",
-  "source": "雷峰网",
-  "ts": 1796092860.0,
-  "desc": "11 月 4 日，腾讯发布混元 Hy4 正式版。消息公布后，腾讯首席 AI 科学家姚顺雨在 X 上转发，称自己为团队在不到一年时间里取得的成绩感到自豪。(公众号：雷峰网)这份自信并非没有来由。去年底，姚顺雨从 OpenAI 加入腾讯，随后混元经历了研发团队整合和基础设施重建。从今年 4 月的 Hy3 preview、7 月的 Hy3 正式版，再到如今的 Hy4，腾讯的大模型迭代明显提速。过去总被认为在基础模型竞争中慢了半拍的腾讯，这次甚至在官方发布中宣称，混元首次跻身全球最强开源模型行列。Hy4 也确实拿出了些新东西。除了模型能力的提升，它第一次加入了视觉理解和电脑操作（Computer Us",
-  "ord": 17
- },
- "https://www.leiphone.com/category/yanxishe/ZYTi1W6UBP6isY73.html": {
-  "title": "Kimi K3.1 Pro 深度实测：理科满分，文科稍逊一筹",
-  "source": "雷峰网",
-  "ts": 1796092740.0,
-  "desc": "国内时间 10 月 24 日，月之暗面发布 Kimi K3.1 Pro。它和 7 月发布的 K3 用的是同一个底座，Artificial Analysis（下称 AA）的综合分从 44 涨到 55，在 215 个模型里排到第 4。 发布一周以来，K3.1 Pro 的跑分、价格和实际表现已经引发了不少讨论。我们也用网页版 Agent 和 Kimi Work 跑了 12 次任务，看看这款排名靠前的模型，真正交付的东西到底怎么样。(雷峰网)最新 X 上比较火的果冻动物测试该图由 K3.1 pro 一段提示词直接生成K3.1 Pro 发布一周，我们总结了一下发现讨论大致可以收拢到三件事上。能力基本获得",
-  "ord": 18
- },
- "https://www.leiphone.com/category/yanxishe/0885f0uZrZc4RiQV.html": {
-  "title": "29岁曾妍背后，字节正在组建一支怎样的AI军团？",
-  "source": "雷峰网",
-  "ts": 1796092680.0,
-  "desc": "近日，29岁的曾妍成为字节跳动最受关注的年轻AI研究员之一。（公众号：雷峰网）据爆料，她已升至字节原职级体系中的4-2，相当于高级总监或资深技术专家级别，相关岗位的年薪酬包据估计可达数百万元。据我们了解到的消息，在加入字节之前，曾妍曾在国内某互联网大厂实习，随后前往加拿大蒙特利尔大学攻读硕士，师从自然语言处理领域的资深学者聂建云，研究预训练语言模型与对话系统。一位熟悉她早年经历的人士向雷峰网回忆，她对技术近乎狂热，常常戴着耳机埋头写代码，性格“大大咧咧”，很好相处。在这位人士看来，曾妍后来能够在AI领域做出成绩，除了学术研究能力，或也与她实习期较早接触工业界、积累工程实践经验有关。（网传曾妍本",
-  "ord": 19
- },
- "https://daily.ai225.com/daily/2026-12-01": {
-  "title": "2026-12-01 AI 日报 · Anthropic 主动推迟下一代模型训练，OpenAI 同日呼吁为超级智能设限",
-  "source": "AI 日报 · AI225",
-  "ts": 1796087105.0,
-  "desc": "Anthropic 推迟下一代模型预训练至少六周，OpenAI 同日呼吁为超级智能设能力上限；Claude 据称得出的格密码结果，研究者称不影响 RSA 与主流加密货币。苹果与 OpenAI 互诉升级，中国扩大机器人出口管制，亚马逊推出 AI 办公套件并计划 2027 年底直销 Trainium。国内小米开源 Xiaomi-Lens-0，腾讯发布 Chatterfly。研究端有 Microsoft Research 的遗忘压力测试及 TRACE、TRIDENT 两篇智能体论文。",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/514038.html": {
-  "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
-  "source": "量子位",
-  "ts": 1796085623.0,
-  "desc": "不必从头训模型",
-  "ord": 6
- },
- "https://www.qbitai.com/2026/12/514008.html": {
-  "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-  "source": "量子位",
-  "ts": 1796085192.0,
-  "desc": "全球AI前沿研究，又盯上了游戏",
-  "ord": 7
- },
- "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
-  "title": "Anthropic says its AI hasn’t broken current encryption standards",
-  "source": "The Verge AI",
-  "ts": 1796079988.0,
-  "desc": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, w",
-  "ord": 0
- },
- "https://cirg.org/statements/1/": {
-  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-  "source": "Hacker News 头版",
-  "ts": 1796079332.0,
-  "desc": "Article URL: https://cirg.org/statements/1/\nComments URL: https://news.ycombinator.com/item?id=50707834\nPoints: 685\n# Comments: 342",
-  "ord": 2
- },
- "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design": {
-  "title": "inclusionAI/Ming-Image-0.2-Design Text-to-Image • Updated 4 days ago • 1.3k • 344",
-  "source": "Hugging Face Trending",
-  "ts": 1796077887.0296595,
-  "desc": "",
-  "ord": 29
- },
- "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
-  "title": "State of Open Source on Hugging Face: Fall 2026",
-  "source": "Hugging Face 博客",
-  "ts": 1796076902.0,
-  "desc": "",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/": {
-  "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-  "source": "TechCrunch AI",
-  "ts": 1796073460.0,
-  "desc": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-  "ord": 0
- },
- "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": {
-  "title": "The College Board says SAT test taker data was breached with help from AI",
-  "source": "The Verge AI",
-  "ts": 1796070772.0,
-  "desc": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools",
-  "ord": 0
- },
- "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": {
-  "title": "Amazon takes another shot at productivity software, this time with AI agents",
-  "source": "Ars Technica",
-  "ts": 1796069616.0,
-  "desc": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/": {
-  "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-  "source": "TechCrunch AI",
-  "ts": 1796069368.0,
-  "desc": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-  "ord": 1
- },
- "https://www.crowdgpt.net/": {
-  "title": "CrowdGPT – A Collaboratively Trained AI",
-  "source": "Hacker News 头版",
-  "ts": 1796068081.0,
-  "desc": "Article URL: https://www.crowdgpt.net/\nComments URL: https://news.ycombinator.com/item?id=50705136\nPoints: 133\n# Comments: 52",
-  "ord": 0
- },
- "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
-  "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-  "source": "The Verge AI",
-  "ts": 1796066047.0,
-  "desc": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition,",
-  "ord": 1
- },
- "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/": {
-  "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-  "source": "Hacker News 头版",
-  "ts": 1796062305.0,
-  "desc": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/\nComments URL: https://news.ycombinator.com/item?id=50703563\nPoints: 150\n# Comments: 124",
-  "ord": 1
- },
- "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/": {
-  "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-  "source": "WIRED AI",
-  "ts": 1796061723.0,
-  "desc": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/": {
-  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-  "source": "TechCrunch AI",
-  "ts": 1796058000.0,
-  "desc": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-  "ord": 2
- },
- "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": {
-  "title": "How agents are reshaping software engineering",
-  "source": "Google AI 博客",
-  "ts": 1796058000.0,
-  "desc": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-  "ord": 0
- },
- "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": {
-  "title": "A Visual Guide to Agent Harnesses",
-  "source": "Hacker News 头版",
-  "ts": 1796057117.0,
-  "desc": "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses\nComments URL: https://news.ycombinator.com/item?id=50702171\nPoints: 112\n# Comments: 17",
-  "ord": 2
- },
- "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/": {
-  "title": "Google backtracks on controversial AI training policy",
-  "source": "TechCrunch AI",
-  "ts": 1796057081.0,
-  "desc": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-  "ord": 3
- },
- "https://huggingface.co/blog/allenai/olmicro": {
-  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-  "source": "Hugging Face 博客",
-  "ts": 1796055459.0,
-  "desc": "",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/": {
-  "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-  "source": "TechCrunch AI",
-  "ts": 1796055345.0,
-  "desc": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-  "ord": 4
- },
- "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/": {
-  "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-  "source": "TechCrunch AI",
-  "ts": 1796054385.0,
-  "desc": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-  "ord": 5
- },
- "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/": {
-  "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-  "source": "TechCrunch AI",
-  "ts": 1796053519.0,
-  "desc": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-  "ord": 6
- },
- "https://twitter.com/justalexoki/status/2127397764250456277": {
-  "title": "Cryptanalytic result from Anthropic: paper title leaked",
-  "source": "Hacker News 头版",
-  "ts": 1796053296.0,
-  "desc": "See also \nhttps://www.theguardian.com/technology/2026/nov/30/anthropic...https://scottaaronson.blog/?p=10405\n\nComments URL: https://news.ycombinator.com/item?id=50701252\nPoints: 416\n# Comments: 555",
-  "ord": 4
- },
- "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": {
-  "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-  "source": "The Verge AI",
-  "ts": 1796051741.0,
-  "desc": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can in",
-  "ord": 2
- },
- "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
-  "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-  "source": "The Verge AI",
-  "ts": 1796051404.0,
-  "desc": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI t",
-  "ord": 3
- },
- "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
-  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-  "source": "Hugging Face 博客",
-  "ts": 1796051401.0,
-  "desc": "",
-  "ord": 1
- },
- "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/": {
-  "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-  "source": "TechCrunch AI",
-  "ts": 1796051153.0,
-  "desc": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-  "ord": 7
- },
- "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
-  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-  "source": "The Verge AI",
-  "ts": 1796050991.0,
-  "desc": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Offic",
-  "ord": 4
- },
- "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": {
-  "title": "We're rolling out a new model training control for Search Services History.",
-  "source": "Google AI 博客",
-  "ts": 1796050800.0,
-  "desc": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/11/513962.html": {
-  "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-  "source": "量子位",
-  "ts": 1796049813.0,
-  "desc": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-  "ord": 0
- },
- "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/": {
-  "title": "This startup uses AI to predict building and bridge collapses from space",
-  "source": "TechCrunch AI",
-  "ts": 1796048586.0,
-  "desc": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-  "ord": 8
- },
- "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/": {
-  "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-  "source": "TechCrunch AI",
-  "ts": 1796047903.0,
-  "desc": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-  "ord": 9
- },
- "https://huggingface.co/blog/nvidia/autofa": {
-  "title": "AutoFA: Towards Targeted AI Improvement",
-  "source": "Hugging Face 博客",
-  "ts": 1796046970.0,
-  "desc": "",
-  "ord": 2
- },
- "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/": {
-  "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-  "source": "TechCrunch AI",
-  "ts": 1796046470.0,
-  "desc": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-  "ord": 10
- },
- "https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html": {
-  "title": "「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷",
-  "source": "雷峰网",
-  "ts": 1796044800.0,
-  "desc": "DeepMind凭RT-2、PaLM-E等核心项目，汇聚了一批对VLA范式有底层创新的研究者，已成具身智能领域不可忽视的“黑手党”。    作者丨冯典俊    编辑丨岑   峰                                                                                                       Google DeepMind的机器人团队，有望成为“Robotics Mafia”（机器人黑手党）。公开信息显示，DeepMind早期机器人团队成员正流向各家创业公司、科技巨头，并在其中担任关键角色。“Mafia”是",
-  "ord": 0
- },
- "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": {
-  "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-  "source": "The Verge AI",
-  "ts": 1796044470.0,
-  "desc": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to suppor",
-  "ord": 5
- },
- "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
-  "title": "Edge AI in wonderland",
-  "source": "Hugging Face 博客",
-  "ts": 1796037392.0,
-  "desc": "",
-  "ord": 3
- },
- "https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html": {
-  "title": "FAST 最佳论文得主、微软亚研刘璟，将入职犹他大学，正招募 PhD 和 RA",
-  "source": "雷峰网",
-  "ts": 1796036280.0,
-  "desc": "聚焦 AI Systems、Agent Infrastructure 与 AI for Systems，探索大模型与 Agent 时代的下一代计算底座。作者丨张岂萍编辑丨张   驰微软亚洲研究院高级研究员刘璟（Jing Liu）今日在社交平台 X 宣布，将于 2027 年 1 月加入美国犹他大学（University of Utah），担任长聘轨助理教授（tenure-track Assistant Professor）。加入犹他大学后，她将围绕 AI Systems、Agent Infrastructure 和 AI for Systems 开展研究。目前，她已开放2027 年秋季或 202",
-  "ord": 1
- },
- "https://www.leiphone.com/category/academic/5ADg9nrwtl0sHCAe.html": {
-  "title": "港科大张军：空间智能攻克「看不见的信号」，预测误差降幅达 76.7%",
-  "source": "雷峰网",
-  "ts": 1796035560.0,
-  "desc": "AI 进入物理世界，无线信号也得补上。    作者丨张岂萍 幸丽娟    编辑丨幸丽娟                                                                                                       翻开各大顶会的论文清单，就能看到空间智能这个研究方向有多火：三维重建、场景生成、世界模型相关的工作一年比一年密，其中，CVPR 2025、2026连续两年，都把最佳论文颁给了3D和4D重建相关工作。三维世界，成为AI 理解物理世界、迈向真实世界的天然训练场。领域的研究者给这个训练场补空间信息，补物理规律，把",
-  "ord": 2
- },
- "https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html": {
-  "title": "空调巨头涌向AI机房，液冷市场要变天了？",
-  "source": "雷峰网",
-  "ts": 1796031120.0,
-  "desc": "过去几十年，格力、美的、海尔最擅长的一件事，是让人们生活得更凉快。如今，这些空调巨头开始琢磨另一件事：如何让高速运转的AI芯片不至于热得“罢工”。2026年，三家企业几乎同时加快了在液冷领域的布局。格力系企业牵手数据中心服务商光环新网，在昆山成立合资公司，切入液冷与算力基础设施；美的在顺德投资超过10亿元建设液冷智造基地，规划12条专业产线；海尔则在泰国罗勇布局数据中心温控设备制造，试图将这门生意延伸到海外市场。三家白电巨头，不约而同地把目光投向了AI机房。这并非偶然。一边是传统空调市场增长承压，行业竞争越来越激烈；另一边，AI算力需求激增，服务器的发热量不断攀升，催生出一个新的制冷市场。中金",
-  "ord": 3
- },
- "https://www.leiphone.com/category/chips/B6dJ2sBYAm3IwQd9.html": {
-  "title": "等不来合适的边缘算力，图像传感器巨头思特威决定孵化子公司威云创达自己造",
-  "source": "雷峰网",
-  "ts": 1796028840.0,
-  "desc": "作者 | 陈悦琳编辑 | 包永刚 “我们关注这一市场已经很久，却始终没有等到合适的解决方案，因此决定自己下场。”在威云创达首次上海新品发布会现场，威云创达CEO何金解释了公司布局一体机的原因。 从2023年大模型训推一体机兴起，到2025年DeepSeek掀起新一轮采购热潮，市场角逐的另一面是很快暴露的市场痛点：花上百万元购入的机器，在模型参数快速膨胀面前容易陷入算力不足或难以升级的困境；大参数模型的部署成本居高不下，退而求其次选择的小参数模型，又很难胜任复杂的实际业务。如何让算力从办公、问答等场景真正嵌入企业实际生产环节，成为彼时乃至现在不少厂商正在攻克的难题。 令人意外的是，在一体机赛道看",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/11/513919.html": {
-  "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-  "source": "量子位",
-  "ts": 1796028761.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/KF7WUEOJcvm8gAxU.html": {
-  "title": "阿里Accio启动品牌AI共建：120余家品牌举手加入，共建全球增长方案",
-  "source": "雷峰网",
-  "ts": 1796028000.0,
-  "desc": "对品牌企业而言，当下AI应用的难点已经不是“有没有工具”，而是能否真正对业务起到增长实效。 昨日，在分众2026年品牌高峰论坛上，阿里巴巴全球B2B总裁张阔宣布，旗下全球电商AI工作台Accio启动品牌AI共建计划，首批拟邀100家品牌企业，由FDE团队上门共建，一对一共建可落地的AI方案，让AI从辅助问答进入品牌的增长和交付环节。 结果计划一经发布，现场就有120余家头部品牌企业举手加入、登记合作意向。一位企业负责人当场表示：“报名！我来亲自抓这件事！”  “过去一年，哪些企业持续在AI上投入？又有哪些企业已经在营收、利润或效率上看到了明显变化？”这是张阔在现场问的两个问题，第二次举手的人明",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/NnkCQ4VHIfixzIKq.html": {
-  "title": "扛住手榴弹爆炸，广汽弹匣电池3.0刷新“不起火”边界",
-  "source": "雷峰网",
-  "ts": 1796027880.0,
-  "desc": "11月27日，广汽在广州车展发布了弹匣电池3.0技术，强化整车安全保障。随着新能源汽车大规模普及，电池安全始终是汽车行业的重中之重。今年7月，强制性国家标准GB 38031-2025《电动汽车用动力蓄电池安全要求》（以下简称“新国标”）正式实施，将“不起火、不爆炸”列为强制性要求，让电池安全门槛再度抬升。作为少数打通从原材料、电芯、电池包到整车集成全产业链环节的企业，广汽始终将电池安全放在技术创新首位，以体系化标准回应行业对电池安全的长期关注。广汽弹匣电池技术分享会现场弹匣技术，构筑全链路安全保障从2011年启动电池系统及电池管理技术的自研，到2017年开展电芯自主研发，再到2021年发布弹匣",
-  "ord": 6
- },
- "https://www.qbitai.com/2026/11/513915.html": {
-  "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-  "source": "量子位",
-  "ts": 1796027877.0,
-  "desc": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-  "ord": 2
- },
- "https://www.leiphone.com/category/transportation/5ERbt5juXvzEZerm.html": {
-  "title": "蔚来三品牌首次同台广州车展，一套技术体系如何支撑三种产品？",
-  "source": "雷峰网",
-  "ts": 1796027400.0,
-  "desc": "11月27日，第二十四届广州国际汽车展览会开幕。蔚来、乐道和firefly萤火虫首次同台亮相广州车展，共展出10款车型和12项全栈技术。蔚来展出了ES9地平线鎏金特别版，并正式推出ES8玄金揽月特别版，乐道带来新L60黑骑士版，萤火虫则把展台留给了几台融入城市文化的改装小车。蔚来创始人、董事长兼CEO李斌在发布会上公布，2026年前10个月，蔚来公司共交付新车334,547辆，同比增长38.5%，创同期新高。其中，广东市场交付47,618辆，同比增长62%。在雷峰网看来，这次同台提供了一个观察蔚来多品牌策略的窗口。同一家公司既卖40万元以上的大型SUV，也卖面向家庭用户的中型SUV和适合城市出",
-  "ord": 7
- },
- "https://www.leiphone.com/category/transportation/NDQt2eoCUCFoQgeT.html": {
-  "title": "零跑Lafa5在广州车展换新，十万元级纯电轿跑开始比什么？",
-  "source": "雷峰网",
-  "ts": 1796026440.0,
-  "desc": "11月27日，零跑在广州车展上给Lafa5过了一次生日。发布会从欧洲首位Lafa5车主、摩托车手瓦伦丁·德比斯的祝福视频开始，接着播放车主过去一年里通勤、自驾和改装的片段。零跑把新品介绍做成“心愿开箱”，逐一揭晓新车色、新内饰和配置升级。蛋糕和音乐之外，这场周年派对也公布了最实在的消息：全新Lafa5正式上市，五款车型的限时优惠价为10.28万至12.88万元。对雷峰网而言，这场发布会的看点是零跑把什么样的硬件带进了这个价格带。过去一年，Lafa5靠低趴宽体、无框车门和两厢造型建立了辨识度。这次换新，零跑保留了这些特征，将超过40项升级分布在补能、底盘、座舱和舒适配置上。对打算把一辆运动两厢车",
-  "ord": 8
  }
 }
