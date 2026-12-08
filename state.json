@@ -1,4 +1,137 @@
 {
+ "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": {
+  "title": "CohereLabs/cohere-transcribe-2.0 Automatic Speech Recognition • 2B • Updated about 17 hours ago • 10 • 303",
+  "source": "Hugging Face Trending",
+  "ts": 1796715710.6578372,
+  "desc": "",
+  "ord": 22
+ },
+ "https://huggingface.co/LumineResearch/Lumine2": {
+  "title": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated 6 days ago • 4.01k • 612",
+  "source": "Hugging Face Trending",
+  "ts": 1796715710.6578372,
+  "desc": "",
+  "ord": 29
+ },
+ "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593": {
+  "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+  "source": "Hacker News 头版",
+  "ts": 1796713238.0,
+  "desc": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\nComments URL: https://news.ycombinator.com/item?id=50805124\nPoints: 0\n# Comments: 0",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/515954.html": {
+  "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+  "source": "量子位",
+  "ts": 1796709580.0,
+  "desc": "87美元搓出复杂3D大作",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html": {
+  "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+  "source": "雷峰网",
+  "ts": 1796699460.0,
+  "desc": "12 月 8 日消息，阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可以一句话向微信联系人发送消息、发起语音或视频通话。发布以来，STEPX Neo 保持高频升级，产品能力与生态边界持续拓展，作为 AI 时代智能体终端的进化样本，持续为用户带来更好的使用体验。目前，微信、QQ 音乐、微信读书、WorkBuddy 等腾讯产品均已接入阶跃 Amoo，覆盖社交沟通、音乐娱乐、阅读学习、办公协作等高频场景。生活服务方面，用户也可通过与 Amoo 的对话，协同支付宝完成点单、用券和支付等操作。用户说出需求，Amoo 理解意",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html": {
+  "title": "雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台",
+  "source": "雷峰网",
+  "ts": 1796699160.0,
+  "desc": "雷峰网获悉，消费级 AR 品牌雷鸟创新（RayNeo）宣布完成由德礼高（DE RIGO）、广发信德、香江智景等机构共同投资的数亿元 C 轮融资，长飞基金、联通创新、金雨茂物、燕创资本、野草创投、鼎兴量子、英诺天使、容亿投资、TCL 等既有股东超额追投。目前，雷鸟创新已正式跻身全球科技独角兽行列。此前，权威数据机构 Omdia 披露，截至 2026 年第三季度，雷鸟创新智能眼镜出货量突破 100 万台，成为继 Meta 之后全球第二家达成这一里程碑的智能眼镜品牌，也是首个实现这一成绩的中国智能眼镜品牌。百万台出货与独角兽估值，中国智能眼镜迈过规模化双重门槛在消费电子领域，百万台出货是一个极具标志",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html": {
+  "title": "1688重启“B2B双11”商人节，多项采购优惠助力年终备货",
+  "source": "雷峰网",
+  "ts": 1796698800.0,
+  "desc": "12月8日，阿里巴巴旗下B2B平台1688宣布重启年度大促“商人节”。活动于12月8日预热，12月15日正式启动，12月16日至18日返场，主题为“好生意向全球，年终采购盛典”。 不同于面向消费者的购物节，商人节服务于批发、进货、找厂和定制等B2B采购需求，被称为“B2B行业的双11”。 活动期间，1688推出跨店每满200减20、单店满额包邮和店铺新客首单优惠三重叠加权益。其中，单店包邮门槛按行业分为200元、500元和1000元三档。除满减、包邮等促销权益外，本届商人节还推出了1元拿样，试图降低买家尝试新商品和新供应商的成本。   “B2B是一门复购生意，复购始于第一次交易。第一次拿样和试",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/515936.html": {
+  "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+  "source": "量子位",
+  "ts": 1796698708.0,
+  "desc": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/515917.html": {
+  "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+  "source": "量子位",
+  "ts": 1796698310.0,
+  "desc": "45秒直出、70个全模态参考",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/515914.html": {
+  "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+  "source": "量子位",
+  "ts": 1796698212.0,
+  "desc": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/515904.html": {
+  "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+  "source": "量子位",
+  "ts": 1796697587.0,
+  "desc": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/515899.html": {
+  "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+  "source": "量子位",
+  "ts": 1796697244.0,
+  "desc": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+  "ord": 5
+ },
+ "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html": {
+  "title": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
+  "source": "雷峰网",
+  "ts": 1796692980.0,
+  "desc": "要闻提示1.质询黄仁勋的23名参议员，19人接受了Anthropic政治献金！有人收了156万元2.小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨3.上一轮最高涨超500元！大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机4.MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT5.张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦6.虎牙提供危害社会公德内容网络表演被罚2万7.特斯拉、SpaceX 合并失败：估值条款未达成一致8.Anthropic CEO：支持全球暂停AI研发，前提是中国也参与今日头条质询黄仁",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/515891.html": {
+  "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+  "source": "量子位",
+  "ts": 1796691662.0,
+  "desc": "做出“影像云平台+大模型”长期运营新模式",
+  "ord": 6
+ },
+ "https://daily.ai225.com/daily/2026-12-08": {
+  "title": "2026-12-08 AI 日报 · 巨头结盟推动AI智能体互联，特斯拉SpaceX合并告吹",
+  "source": "AI 日报 · AI225",
+  "ts": 1796691250.0,
+  "desc": "今日 AI 行业迎来多项重要动态。国际方面，英伟达、微软、OpenAI 与 Notion 结盟推动智能体上下文互通；特斯拉与 SpaceX 因估值分歧终止合并谈判；Cohere 开源语音模型 Transcribe 2，GitHub 推出 Copilot Fusion，vLLM 将休眠显存降至 3 MiB。国内方面，摩尔线程完成单集群 2 万卡交付，MiniMax 开源 MFlashKV，中国电信发布 285B 星辰大模型。此外，新研究还揭示了 AI 订阅留存分化及智能体隐式偏好更新失效等问题。",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/515883.html": {
+  "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+  "source": "量子位",
+  "ts": 1796691007.0,
+  "desc": "MiniMax M4还在发力",
+  "ord": 7
+ },
+ "https://huggingface.co/blog/ssh-post-quantum": {
+  "title": "Post-quantum SSH on the Hub",
+  "source": "Hugging Face 博客",
+  "ts": 1796688000.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://getfrostbyte.dev/?via=hn": {
+  "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+  "source": "Hacker News 头版",
+  "ts": 1796686716.0,
+  "desc": "Hi HN! I'm Thomas.I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own p",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": {
+  "title": "Instinct and DoorDash team up for agent-led deliveries",
+  "source": "TechCrunch AI",
+  "ts": 1796685694.0,
+  "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1": {
   "title": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -41,6 +174,13 @@
   "desc": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
   "ord": 2
  },
+ "https://news.ycombinator.com/item?id=50796504": {
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "source": "Hacker News 头版",
+  "ts": 1796657946.0,
+  "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.I think the user's domain knowledge and the model's ability almost fully determine the q",
+  "ord": 2
+ },
  "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/": {
   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
   "source": "TechCrunch AI",
@@ -54,13 +194,6 @@
   "ts": 1796652000.0,
   "desc": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
   "ord": 4
- },
- "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": {
-  "title": "The Flattening of Culture Enters the A.I. Era",
-  "source": "Hacker News 头版",
-  "ts": 1796650635.0,
-  "desc": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era\nComments URL: https://news.ycombinator.com/item?id=50795092\nPoints: 146\n# Comments: 114",
-  "ord": 0
  },
  "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": {
   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
@@ -291,7 +424,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796599257.544987,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://twitter.com/game00dev/status/2129709935953076495": {
   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -375,7 +508,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -438,7 +571,7 @@
   "source": "艾媒网",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 4
+  "ord": 3
  },
  "https://www.qbitai.com/2026/12/515585.html": {
   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -501,7 +634,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796515306.9830418,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://oleksgorpynich.com/blog/claude-drone": {
   "title": "I gave Claude a $100 drone and some instructions",
@@ -746,7 +879,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -3434,7 +3567,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "title": "unsloth/Inkling-2-Mini-GGUF Image-Text-to-Text • 26B • Updated 8 days ago • 4.56M • 1.84k",
@@ -4065,138 +4198,5 @@
   "ts": 1796025432.0,
   "desc": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
   "ord": 3
- },
- "https://www.leiphone.com/category/transportation/juZ0qxthcAM24aBO.html": {
-  "title": "智己把全线控底盘铺向全系，9系旗舰的技术竞争走向哪里？",
-  "source": "雷峰网",
-  "ts": 1796023500.0,
-  "desc": "11月27日，2026广州车展开幕。智己汽车带来了全新一代L6、全新一代LS6和LS8 NEO纯电，并宣布全新智己LS9将于12月10日正式亮相。智己是本届车展唯一全系车型搭载全线控底盘的品牌，这套底盘也将成为全新LS9的全系标配。与它一同上车的，还有基于Momenta世界模型的IM AD ZETA辅助驾驶系统。车展上，旗舰车型通常承担展示品牌技术上限的任务。据了解，在全新LS9亮相之前，全新一代L6、全新一代LS6和LS8 NEO纯电已经把全线控底盘带进轿跑、家庭SUV和大五座SUV等不同细分市场。上汽多年投入的底盘技术由此覆盖到20万元级车型。当同一套底盘技术已经用在更亲民的车型上，一台全",
-  "ord": 10
- },
- "https://www.leiphone.com/category/transportation/4IgWS6KVQEkMmre3.html": {
-  "title": "搭配宁德40.9度大电池与 Momenta R7智驾，东风日产NX7限时价11.99万元起",
-  "source": "雷峰网",
-  "ts": 1796023200.0,
-  "desc": "11月27日，东风日产于广州车展举办人车生活 因你而变——东风日产NX7上市发布会，NX7正式上市，并同步开启全国交付。新车共推出三个级别，上市限时权益价11.99 万—13.99万元。其中，320 Pro版上市限时权益价11.99万元，入门即配宁德时代40.9度大电池；320 Max版上市限时权益价12.99万元，满配沙发厂舒适；320 Ultra激光雷达版上市限时权益价13.99万元，智能化实力第一梯队。12月31日前下定，可享至高价值43,000元权益。目前，新车的现车充足，上市即可交付。NX7定位“智能零压SUV”，在设计、电池、智能、舒适与品质五大维度全面进阶，以全能实力回应用户多元",
-  "ord": 11
- },
- "https://www.qbitai.com/2026/11/513872.html": {
-  "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-  "source": "量子位",
-  "ts": 1796022210.0,
-  "desc": "加速布局国产化推理服务新赛道",
-  "ord": 4
- },
- "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/": {
-  "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-  "source": "WIRED AI",
-  "ts": 1796022000.0,
-  "desc": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-  "ord": 1
- },
- "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html": {
-  "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
-  "source": "雷峰网",
-  "ts": 1796021880.0,
-  "desc": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。作者：张岂萍编辑：张   驰机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。医疗模型答对一道题，也不等于能进入临床。AI要真正进入产业，还得适应复杂任务、融入行业流程，并创造实际价值。2026年11月27日下午，第二十八届中国国际高新技术成果交易会AI先锋论坛之“大模型与智能体行业前沿应用论坛”，在深圳国际会展中心举行。论坛由陈清财博士主持。雷峰网现场观察发现，九位来自高校、科研机构和企业的嘉宾，围绕AI在多模态交互、机器人、医疗、物流、文旅和空天数据等领域的实践进行了分享。哈尔滨工业大",
-  "ord": 12
- },
- "https://www.leiphone.com/category/transportation/zoCvlaQatYtsUSdl.html": {
-  "title": "星途向上，奇瑞的技术家底如何变成品牌身价？",
-  "source": "雷峰网",
-  "ts": 1796021400.0,
-  "desc": "一辆面向全球销售的汽车，应该从什么时候开始考虑海外用户？是国内上市之后，再调整配置、寻找经销商，还是从研发立项开始，就把不同国家的法规、道路和使用习惯放进同一道考题？11月27日，在2026广州车展上迎来全球首秀的星途EX6，选择了后者。雷峰网了解到，这款定位“全球运动智混SUV”的新车，从研发源头便按照全球市场的要求开发。安全、底盘、动力与智能配置，都被放进同一套产品定义中。与它一起出现在展台上的，还有ES7、ES7 GT，以及EX7、2027款ES等车型。从SUV到轿跑，再到跨界猎装，星途这次展示的产品，已经能够覆盖不同的出行需求。但比车型数量更值得关注的是，它们正在共同回答一个问题：背靠",
-  "ord": 13
- },
- "https://www.leiphone.com/category/industrynews/8qd4GM3qhP2HOdCI.html": {
-  "title": "巢匠推出桌面工业级智能 CNC，NestWorks C500 京东早鸟价34,999",
-  "source": "雷峰网",
-  "ts": 1796021160.0,
-  "desc": "随着制造技术的发展，数控加工设备正在向更灵活的部署方式和更广泛的应用场景延伸。桌面 CNC 凭借相对紧凑的设备形态，为专业加工能力进入工作室、研发空间和企业生产创造了更多可能。不过，设备体积的缩小，并不意味着用户对加工能力的要求随之降低。当桌面 CNC 开始面向更专业的金属加工任务，其加工精度、运行稳定性、自动化程度和操作体验，都成为衡量产品能力的重要因素。巢匠科技推出的 NestWorks C500，将产品定位为“桌面工业级智能 CNC”，通过专业加工硬件、自动化辅助系统与智能化软件工作流的整合，探索桌面设备在专业金属加工领域的应用空间。 桌面 CNC 的应用空间，正在向哪些场景延伸？在产品",
-  "ord": 14
- },
- "https://www.qbitai.com/2026/11/513865.html": {
-  "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-  "source": "量子位",
-  "ts": 1796020456.0,
-  "desc": "无须传统仿真器或真机，练好后直接部署",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/11/513838.html": {
-  "title": "马斯克围观“Claude攻破RSA”，反转了",
-  "source": "量子位",
-  "ts": 1796018787.0,
-  "desc": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/6SJppaQAB460X5Fn.html": {
-  "title": "问界新M7亮相2026广州车展 ，搭载800V+整车一体L3级架构",
-  "source": "雷峰网",
-  "ts": 1796016600.0,
-  "desc": "11月27日，问界全系产品及最新技术成果亮相广州车展。问界新M7实力首秀，整车一体化L3架构创新分享，全方位诠释“智慧重塑豪华”的品牌理念。全系同台展出 问界新M7首秀亮相本届车展，问界M9、新M8、新M7、M6、M5同台展出。其中，问界新M7首次亮相车展，预售价30.98万元起，新车在颜值、舒适、交互、驾控、续航、辅助驾驶、安全等维度全面进阶，搭载了800V架构、整车一体L3级架构、华为乾崑智驾ADS 5和全维防碰撞5.0系统等高端配置。作为“幸福旗舰”，问界M7已累计交付超47万辆，稳居中国品牌30万级SUV车型累计销量第一。11月13日上市的问界新M8，汇聚1000多条用户建议，投入15",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/Ghv5XUTO4VENZ0i0.html": {
-  "title": "广汽传祺开辟智混新品类  明年将推三款HEV+车型",
-  "source": "雷峰网",
-  "ts": 1796014800.0,
-  "desc": "2026年11月27日，第二十四届广州国际汽车展览会正式启幕。汽车行业正处在战略机遇与转型攻坚叠加的关键阶段，智能电动化持续重塑竞争格局。广汽传祺在车展现场正式发布“价值金三角”战略，宣告品牌向“用户驱动型品牌”全面焕新。战略围绕厂、店、客三方价值共赢，以新形象、新技术、新产品、新服务四大抓手，交出智电时代的传祺答卷。车展现场还发布星源超级双擎技术，为用户带来不插电的高阶智电体验。价值金三角战略，实现厂、店、客三方价值共赢传祺“价值金三角”的核心，是以用户为中心，以数字化为底座，以新零售为纽带，以价值跃升为目标，实现客、店、厂三方共赢：通过迭代技术、升级产品和优化服务，为用户体验持续增值；通过",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html": {
-  "title": "800V碳化硅平台+5秒级破百，荣威家越07纯电版限时权益价13.28万元起",
-  "source": "雷峰网",
-  "ts": 1796013120.0,
-  "desc": "  11月27日，第二十四届广州国际汽车展览会启幕，上汽荣威家越序列纯电新作——荣威家越07纯电版正式上市。新车共推出3款车型，限时权益价13.28-14.98万元。作为全球首款AI原生汽车，自上市以来，荣威家越07增程版便凭借越级产品实力，迅速赢得家庭用户青睐，市场热度持续攀升。11月1日至今，累计交付已突破10,000台。依托荣威家越07增程版积累的市场口碑与用户基础，上汽荣威顺势推出纯电版本，精准切入主流家用纯电SUV细分市场，全面覆盖家庭用户多元能源出行需求。新车不仅搭载800V碳化硅高压平台、80.6kWh大容量磷酸铁锂电池，可实现651km CLTC纯电续航以及5.9秒的百公里加速",
-  "ord": 2
- },
- "https://www.iimedia.cn/c1061/109241.html": {
-  "title": "2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析",
-  "source": "艾媒网",
-  "ts": 1796012640.632708,
-  "desc": "",
-  "ord": 1
- },
- "https://www.iimedia.cn/c1061/120852.html": {
-  "title": "2026年中国消费者购买AI眼镜价位分析：2000至3999元成主流，中端价格带占据主导",
-  "source": "艾媒网",
-  "ts": 1796012640.632708,
-  "desc": "",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html": {
-  "title": "解读丨鸿蒙终端破亿，华为下一步如何落子？",
-  "source": "雷峰网",
-  "ts": 1796011500.0,
-  "desc": "2026年11月，华为正式宣布搭载HarmonyOS 5/6/7的手机、平板、电脑等终端设备数突破一亿，可获取的应用和服务超46万，注册开发者超1200万。鸿蒙用了约一年多时间，将终端规模扩大了近十倍。从2025年7月鸿蒙终端设备数突破1000万，跨过了“生死线”，到现在突破1亿，则迎来一个规模临界点。设备规模数的破亿，也将带动用户规模的破亿。华为轮值董事长徐直军曾在今年8月的鸿蒙生态大会上公开表示：100万用户可用于验证操作系统底层能力；1000万用户能及时发现用户体验问题并快速优化；而1亿用户，则意味着开发者可以在生态中实现商业闭环，生态由此进入自我驱动的正循环。如今鸿蒙迎来了新的机会。0",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/11/513824.html": {
-  "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-  "source": "量子位",
-  "ts": 1796010554.0,
-  "desc": "AI在数学领域开无双了……",
-  "ord": 2
- },
- "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html": {
-  "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
-  "source": "雷峰网",
-  "ts": 1796010420.0,
-  "desc": " 2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。汽车产品方面，小鹏集团携小鹏GX、G9L、X9、P7及MONA家族等多款车型亮相。其中，小鹏P7正式推出暮金灰、晨曦粉两款全新外观色，选装价格均为6,000元，并同步推出云境灰全新内饰色；MONA L05、MONA L03的新月银ROAM套装版也正式亮相。 小鹏IRON广州车展正式“上岗”，加速物理AI应用落地继小鹏科",
-  "ord": 4
- },
- "https://www.leiphone.com/category/industrynews/jdLz3h7vSPtIh0Y4.html": {
-  "title": "华为乾崑生态大会2026举行 联合众多伙伴共建繁荣生态",
-  "source": "雷峰网",
-  "ts": 1796010240.0,
-  "desc": "【2026年11月26日，广州】以“乾崑生态　共赴热爱”为主题的华为乾崑生态大会2026在广州举行，一汽红旗、奕境汽车、启境汽车、猛士汽车、阿维塔科技等车企代表，宁德时代、小红书、支付宝等生态伙伴及车主用户代表和媒体，共上千位嘉宾参会。覆盖26个品牌、超60款车型、智能化部件发货量破亿大会宣布，华为智能汽车解决方案累计搭载的车型品牌数量达到26个，搭载车型超过60款，智能化部件发货量超过1亿件。车型包括轿车、SUV、MPV，动力形式覆盖纯电、增程、混动、燃油等多种形式。2026年8月底，华为乾崑智驾搭载量、鸿蒙座舱搭载量双双突破200万。华为乾崑智驾首个100万搭载量的达成用了44个月，第二个",
-  "ord": 5
- },
- "https://www.qbitai.com/2026/11/513820.html": {
-  "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-  "source": "量子位",
-  "ts": 1796010069.0,
-  "desc": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
-  "ord": 0
  }
 }
