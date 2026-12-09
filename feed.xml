@@ -5,14 +5,7 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 08 Dec 2026 20:25:18 +0000</lastBuildDate>
-  <item>
-    <title>November 2026 releases, in depth</title>
-    <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
+  <lastBuildDate>Wed, 09 Dec 2026 05:43:18 +0000</lastBuildDate>
   <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
@@ -21,19 +14,65 @@
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
-    <link>https://www.iimedia.cn/c400/120512.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
-    <link>https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</guid>
-    <pubDate>Tue, 08 Dec 2026 20:08:46 +0000</pubDate>
+    <title>复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知</title>
+    <link>https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</guid>
+    <pubDate>Wed, 09 Dec 2026 03:35:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>身体有些不舒服，要不要去医院？体检报告上的指标异常意味着什么？几种药能不能一起吃？这些看似琐碎的问题，却是老年人日常生活中频繁遇到的健康困惑。随着人工智能技术的发展，老年人的健康需求正在发生怎样的变化？AI又能在多大程度上帮助老年人管理自己的健康？12月9日，复旦大学老龄研究院发布最新研究报告。课题组通过为期半年的追踪调研与大规模随机对照实验，系统考察了AI对老年人健康生活的影响。研究发现，以蚂蚁阿福为代表的健康AI正在释放老年人长期被“隐匿”的健康需求，缓解家庭代际照护压力，推动老年人从被动接受照护走向主动健康管理。实验进一步发现，在AI辅助与反思提示相结合的情况下，老年人健康知识判断正确率</description>
+  </item>
+  <item>
+    <title>千问创作上线HappyWan，首次生成限时免费</title>
+    <link>https://www.qbitai.com/2026/12/516091.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516091.html</guid>
+    <pubDate>Wed, 09 Dec 2026 02:36:50 +0000</pubDate>
+    <source>量子位</source>
+    <description>千问创作首发上线阿里新一代视频生成大模型HappyWan</description>
+  </item>
+  <item>
+    <title>2026-12-09 AI 日报 · 谷歌发布Nano Banana 3图像模型，Anthropic禁止Claude用于密码破译</title>
+    <link>https://daily.ai225.com/daily/2026-12-09</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 01:06:09 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>2026年12月9日，AI领域在生成模型、安全与治理层面迎来多项进展。谷歌发布支持多图层编辑与透明通道的Nano Banana 3，并向搜索与Workspace工具推送；阿里视频模型HappyWan在千问创作首发，支持45秒直出与70个全模态参考。安全与政策方面，Anthropic禁止Claude用于密码破译及相关数学研究；微软总裁史密斯呼吁立法对先进模型强制安全测试；《纽约时报》起诉SpaceX指控Grok侵权。此外，研究团队在语音驱动3D面部动画、4D高斯重建与模型蒸馏错误传播上提出新成果。</description>
+  </item>
+  <item>
+    <title>Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</title>
+    <link>https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</guid>
+    <pubDate>Tue, 08 Dec 2026 23:54:44 +0000</pubDate>
     <source>TechCrunch AI</source>
-    <description>For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.</description>
+    <description>A whole list of reasons killed the merger. Even so, these companies will continue to get closer.</description>
+  </item>
+  <item>
+    <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+    <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar</description>
+  </item>
+  <item>
+    <title>November 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
+    <link>https://www.iimedia.cn/c400/121180.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
@@ -41,6 +80,17 @@
     <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
     <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
     <source>Hugging Face 博客</source>
+  </item>
+  <item>
+    <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+    <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+    <guid isPermaLink="true">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
+    <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html
+Comments URL: https://news.ycombinator.com/item?id=50813672
+Points: 282
+# Comments: 103</description>
   </item>
   <item>
     <title>Microsoft president says AI models converse using "language" humans don't understand</title>
@@ -51,23 +101,12 @@
     <description>Executive floats pre-release testing or halting of models "deemed too dangerous."</description>
   </item>
   <item>
-    <title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
-    <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
-    <pubDate>Tue, 08 Dec 2026 19:40:46 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in</description>
-  </item>
-  <item>
-    <title>Why I worry about superhuman AI persuasion</title>
-    <link>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</link>
-    <guid isPermaLink="true">https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</guid>
-    <pubDate>Tue, 08 Dec 2026 19:15:16 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion
-Comments URL: https://news.ycombinator.com/item?id=50813038
-Points: 28
-# Comments: 31</description>
+    <title>Scaling a coordinated response to critical vulnerabilities</title>
+    <link>https://openai.com/index/vulnerability-response-with-ai</link>
+    <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+    <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
   </item>
   <item>
     <title>Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort</title>
@@ -86,50 +125,11 @@ Points: 28
     <description>Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.</description>
   </item>
   <item>
-    <title>全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜</title>
-    <link>https://www.qbitai.com/2026/12/516051.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516051.html</guid>
-    <pubDate>Tue, 08 Dec 2026 15:42:49 +0000</pubDate>
-    <source>量子位</source>
-    <description>把中国智算实战经验带向全球</description>
-  </item>
-  <item>
     <title>Nano Banana 3 brings precise creative control to your images</title>
     <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</guid>
     <pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
     <source>Google DeepMind</source>
-  </item>
-  <item>
-    <title>千问创作上线HappyWan，首次生成限时免费</title>
-    <link>https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</guid>
-    <pubDate>Tue, 08 Dec 2026 10:52:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。 在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人</description>
-  </item>
-  <item>
-    <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
-    <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</guid>
-    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</description>
-  </item>
-  <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>2026-12-08 AI 日报 · 巨头结盟推动AI智能体互联，特斯拉SpaceX合并告吹</title>
-    <link>https://daily.ai225.com/daily/2026-12-08</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 00:54:10 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 行业迎来多项重要动态。国际方面，英伟达、微软、OpenAI 与 Notion 结盟推动智能体上下文互通；特斯拉与 SpaceX 因估值分歧终止合并谈判；Cohere 开源语音模型 Transcribe 2，GitHub 推出 Copilot Fusion，vLLM 将休眠显存降至 3 MiB。国内方面，摩尔线程完成单集群 2 万卡交付，MiniMax 开源 MFlashKV，中国电信发布 285B 星辰大模型。此外，新研究还揭示了 AI 订阅留存分化及智能体隐式偏好更新失效等问题。</description>
   </item>
   <item>
     <title>Trigger.dev: Agent observability</title>
@@ -175,6 +175,60 @@ Points: 28
     <description>Google's December 2, 2026 blog launches Gemini 4 Live (gemini-4-live) and Gemini 4 Live Translate (gemini-4-live-translate). The dedicated Live card stores input token limit 131,072 and output token limit 65,536. The dedicated Translate card stores input token limit 16,384 and output token limit 32,</description>
   </item>
   <item>
+    <title>Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per TaskDecember 8, 2026</title>
+    <link>https://artificialanalysis.ai/articles/muse-ember-1-1</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/muse-ember-1-1</guid>
+    <pubDate>Wed, 09 Dec 2026 05:42:52 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>12月15日，产业力量齐聚深圳！2026物联网产业大会参会指南</title>
+    <link>https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html</guid>
+    <pubDate>Wed, 09 Dec 2026 03:11:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>一场汇聚产业智慧、商业资源与品牌荣耀的年度盛会，即将启幕！2026年，AI加速落地，产业竞争持续升级。如何打开市场新增量？如何找到优质客户与合作伙伴？2027年的产业机会又在哪里？12月15日，由慧聪物联网、慧聪安防网、慧聪电子网联合主办的2026物联网产业大会暨第23届慧聪品牌盛会，将在深圳龙华希尔顿逸林酒店隆重举行。领军企业高峰论道、重磅研究报告发布、闭门资源对接、精品展区交流、年度颁奖盛典……一场贯通产业上下游的年度相聚，已进入最后的倒计时。这份参会指南，请提前收藏！01 重磅议程抢先看，共探产业新机遇从AI大模型落地到商业模式创新，从核心技术突破到全球化增长，本届大会汇聚海康威视、大华</description>
+  </item>
+  <item>
+    <title>全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜</title>
+    <link>https://www.qbitai.com/2026/12/516051.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516051.html</guid>
+    <pubDate>Tue, 08 Dec 2026 15:42:49 +0000</pubDate>
+    <source>量子位</source>
+    <description>把中国智算实战经验带向全球</description>
+  </item>
+  <item>
+    <title>2026-12-08 AI 日报 · 巨头结盟推动AI智能体互联，特斯拉SpaceX合并告吹</title>
+    <link>https://daily.ai225.com/daily/2026-12-08</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 00:54:10 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 行业迎来多项重要动态。国际方面，英伟达、微软、OpenAI 与 Notion 结盟推动智能体上下文互通；特斯拉与 SpaceX 因估值分歧终止合并谈判；Cohere 开源语音模型 Transcribe 2，GitHub 推出 Copilot Fusion，vLLM 将休眠显存降至 3 MiB。国内方面，摩尔线程完成单集群 2 万卡交付，MiniMax 开源 MFlashKV，中国电信发布 285B 星辰大模型。此外，新研究还揭示了 AI 订阅留存分化及智能体隐式偏好更新失效等问题。</description>
+  </item>
+  <item>
+    <title>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers</title>
+    <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</guid>
+    <pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.</description>
+  </item>
+  <item>
+    <title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
+    <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+    <pubDate>Tue, 08 Dec 2026 19:40:46 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in</description>
+  </item>
+  <item>
     <title>October 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
@@ -182,26 +236,11 @@ Points: 28
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>Browser-based office work for AI agents is solvedDecember 8, 2026</title>
-    <link>https://artificialanalysis.ai/articles/ai-agents-office-work-browser</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/ai-agents-office-work-browser</guid>
-    <pubDate>Tue, 08 Dec 2026 20:24:53 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
-    <link>https://www.iimedia.cn/c400/121180.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
+    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
+    <link>https://www.iimedia.cn/c400/120512.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
-    <link>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</guid>
-    <pubDate>Tue, 08 Dec 2026 19:45:07 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.</description>
   </item>
   <item>
     <title>Post-quantum SSH on the Hub</title>
@@ -209,6 +248,17 @@ Points: 28
     <guid isPermaLink="true">https://huggingface.co/blog/ssh-post-quantum</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <source>Hugging Face 博客</source>
+  </item>
+  <item>
+    <title>Why I worry about superhuman AI persuasion</title>
+    <link>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</link>
+    <guid isPermaLink="true">https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</guid>
+    <pubDate>Tue, 08 Dec 2026 19:15:16 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion
+Comments URL: https://news.ycombinator.com/item?id=50813038
+Points: 28
+# Comments: 31</description>
   </item>
   <item>
     <title>Forget the hyperbole. Here's what Anthropic's encryption paper really means.</title>
@@ -219,23 +269,12 @@ Points: 28
     <description>New algorithm is wildly impractical. Here's why it matters anyway.</description>
   </item>
   <item>
-    <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
-    <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
-    <pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams</description>
-  </item>
-  <item>
-    <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
-    <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:50:55 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
-Comments URL: https://news.ycombinator.com/item?id=50811663
-Points: 78
-# Comments: 48</description>
+    <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
+    <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</description>
   </item>
   <item>
     <title>An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing</title>
@@ -254,50 +293,11 @@ Points: 78
     <description>Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.</description>
   </item>
   <item>
-    <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
-    <link>https://www.qbitai.com/2026/12/516032.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516032.html</guid>
-    <pubDate>Tue, 08 Dec 2026 15:31:18 +0000</pubDate>
-    <source>量子位</source>
-    <description>站到人与AI第一次交换意图的入口</description>
-  </item>
-  <item>
     <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
     <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
     <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
     <source>Google DeepMind</source>
-  </item>
-  <item>
-    <title>深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？</title>
-    <link>https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html</guid>
-    <pubDate>Tue, 08 Dec 2026 10:52:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。    作者丨郑佳美    编辑丨岑   峰                                                                                                       刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 </description>
-  </item>
-  <item>
-    <title>Millennium expands access to OpenAI models and expertise</title>
-    <link>https://openai.com/index/millennium-expands-openai-access</link>
-    <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
-    <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
-  </item>
-  <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>2026-12-07 AI 日报 · Gemini Robotics 2.5发布，AI基建巨额融资与芯片抢单并行</title>
-    <link>https://daily.ai225.com/daily/2026-12-07</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-07</guid>
-    <pubDate>Mon, 07 Dec 2026 00:52:58 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>本期聚焦具身模型、算力硬件与智能体落地。Google DeepMind发布Gemini Robotics 2.5，200余项任务成功率较前代提升30%至100%；MiniMax披露M4工程优化及国产芯片适配吞吐数据。算力与资本端，台积电产能吃紧推动亚马逊、谷歌洽谈三星2纳米代工，Baseten获30亿美元G轮融资。国内AI办公广告预算超十亿但成交有限，火山引擎曝光Seedance API诈骗案；Vercel推出人机智能体协同看板，AI气象模型延伸至新能源与大宗商品交易。</description>
   </item>
   <item>
     <title>Suncly for Agent Tool Assurance</title>
@@ -335,18 +335,65 @@ Points: 78
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Browser-based office work for AI agents is solvedDecember 8, 2026</title>
+    <link>https://artificialanalysis.ai/articles/ai-agents-office-work-browser</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/ai-agents-office-work-browser</guid>
+    <pubDate>Tue, 08 Dec 2026 20:24:53 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了</title>
+    <link>https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html</guid>
+    <pubDate>Wed, 09 Dec 2026 02:57:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>双12年终大促已经到来，很多朋友想要给心爱的TA一款新机。然而，在这个不缺好手机的时代，难的是传递“你最特别”的爱意，很多机型都少了一点“专属感”。而作为华为首款鸿蒙AI手机，华为OSTA星芒 O1 Pro既有阔直板形态和系统级AI带来的差异化体验，限时直降叠加国补后到手价仅需4K多，是一个非常不错的选择。给另一半送礼的本质，是向对方传递“你在我心中独一无二”的情感。星芒阔直板拥有独特的阔形态与外观设计，环形deco和整机阔屏的几何语言相互呼应，一眼新潮的独特设计非常适合作为这种情感的表达。不仅如此，该机还提供星芒紫、星云白、星空黑三款配色，其中，星芒紫先锋潮流，又不会显得浮夸；星云白、星空黑</description>
+  </item>
+  <item>
+    <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
+    <link>https://www.qbitai.com/2026/12/516032.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516032.html</guid>
+    <pubDate>Tue, 08 Dec 2026 15:31:18 +0000</pubDate>
+    <source>量子位</source>
+    <description>站到人与AI第一次交换意图的入口</description>
+  </item>
+  <item>
+    <title>2026-12-07 AI 日报 · Gemini Robotics 2.5发布，AI基建巨额融资与芯片抢单并行</title>
+    <link>https://daily.ai225.com/daily/2026-12-07</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 00:52:58 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>本期聚焦具身模型、算力硬件与智能体落地。Google DeepMind发布Gemini Robotics 2.5，200余项任务成功率较前代提升30%至100%；MiniMax披露M4工程优化及国产芯片适配吞吐数据。算力与资本端，台积电产能吃紧推动亚马逊、谷歌洽谈三星2纳米代工，Baseten获30亿美元G轮融资。国内AI办公广告预算超十亿但成交有限，火山引擎曝光Seedance API诈骗案；Vercel推出人机智能体协同看板，AI气象模型延伸至新能源与大宗商品交易。</description>
+  </item>
+  <item>
+    <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
+    <link>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</guid>
+    <pubDate>Tue, 08 Dec 2026 20:32:13 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”</description>
+  </item>
+  <item>
+    <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
+    <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
+    <guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
+    <pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams</description>
+  </item>
+  <item>
     <title>September 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
     <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026</title>
-    <link>https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</guid>
-    <pubDate>Mon, 07 Dec 2026 21:51:58 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
@@ -356,14 +403,6 @@ Points: 78
     <source>艾媒网</source>
   </item>
   <item>
-    <title>Quiver debuts a newsreader that uses AI to organize articles by topic</title>
-    <link>https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</guid>
-    <pubDate>Tue, 08 Dec 2026 18:04:02 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.</description>
-  </item>
-  <item>
     <title>Harness Adapters for All, Now!</title>
     <link>https://huggingface.co/blog/harness-adapters-for-all</link>
     <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
@@ -371,23 +410,23 @@ Points: 78
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Canva’s new AI agent can design across its entire platform</title>
-    <link>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</guid>
-    <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v</description>
+    <title>I am curious about the anti-AI motivations</title>
+    <link>https://twitter.com/ID_AA_Carmack/status/2130364067005251907</link>
+    <guid isPermaLink="true">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</guid>
+    <pubDate>Tue, 08 Dec 2026 18:25:27 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907
+Comments URL: https://news.ycombinator.com/item?id=50812260
+Points: 68
+# Comments: 103</description>
   </item>
   <item>
-    <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
-    <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
-    <guid isPermaLink="true">https://claude.com/changelog/cyber-safeguards-cryptanalysis</guid>
-    <pubDate>Tue, 08 Dec 2026 17:19:39 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis
-Comments URL: https://news.ycombinator.com/item?id=50811208
-Points: 22
-# Comments: 12</description>
+    <title>Millennium expands access to OpenAI models and expertise</title>
+    <link>https://openai.com/index/millennium-expands-openai-access</link>
+    <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+    <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
   </item>
   <item>
     <title>Tidal Is Building a Safe Haven From AI Music Slop</title>
@@ -406,51 +445,12 @@ Points: 22
     <description>Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.</description>
   </item>
   <item>
-    <title>倒计时1天！明天一起MEET2027！</title>
-    <link>https://www.qbitai.com/2026/12/515992.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515992.html</guid>
-    <pubDate>Tue, 08 Dec 2026 10:33:26 +0000</pubDate>
-    <source>量子位</source>
-    <description>就在明天，不见不散！</description>
-  </item>
-  <item>
     <title>Accurate scientific data curation and citation verification with Google Antigravity</title>
     <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
     <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
     <source>Google DeepMind</source>
     <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
-  </item>
-  <item>
-    <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
-    <link>https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</guid>
-    <pubDate>Tue, 08 Dec 2026 09:25:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。整机要走进真实场景、批量落地，前提是能以更低的成本、更快的节奏量产交付。整机成本的大头，落在关节上。麦肯锡 2026 年 4 月发布的人形机器人供应链分析指出，在整机核心硬件中，关节模组占物料清单（BOM）成本的 40% 至 60%，是最大的成本来源，也是拉开性能差距的首要因素。关节模组的成本，很大程度上决定了整机价格能降到哪里。整机降本，从关节开</description>
-  </item>
-  <item>
-    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-    <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-    <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
-  </item>
-  <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>2026-12-06 AI 日报 · OpenAI与Anthropic联合披露加密弱点，智能体与算力动态频出</title>
-    <link>https://daily.ai225.com/daily/2026-12-06</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 00:53:33 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日聚焦 AI 安全与基础设施：OpenAI 与 Anthropic 联合声明称，测试未发布模型时发现互联网加密底层数学弱点，计划 2027 年中前迁往后量子标准；Anthropic 披露借助 Claude 在 Rust 编译器、Linux eBPF 中发现缺陷。产品与算力侧，AWS 推出 Kiro Crew，Claude Code 增加代码模式；马斯克急租 GB300 用于 Grok 推理，英伟达在黄仁勋调查持续之际推迟提交 10-Q。研究方面，投机解码、DiT 显存压缩与递归自改进有新进展。</description>
   </item>
   <item>
     <title>Evals by Agnost AI</title>
@@ -488,6 +488,60 @@ Points: 22
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026</title>
+    <link>https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</guid>
+    <pubDate>Mon, 07 Dec 2026 21:51:58 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio</title>
+    <link>https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</guid>
+    <pubDate>Wed, 09 Dec 2026 02:49:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400多种语言和26 种中文方言。 过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。核心评测结果与开源按 Hugging Face Open TTS Leaderboard 的评测协议，团队在 Seed-TTS 标准中英双语数</description>
+  </item>
+  <item>
+    <title>倒计时1天！明天一起MEET2027！</title>
+    <link>https://www.qbitai.com/2026/12/515992.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515992.html</guid>
+    <pubDate>Tue, 08 Dec 2026 10:33:26 +0000</pubDate>
+    <source>量子位</source>
+    <description>就在明天，不见不散！</description>
+  </item>
+  <item>
+    <title>2026-12-06 AI 日报 · OpenAI与Anthropic联合披露加密弱点，智能体与算力动态频出</title>
+    <link>https://daily.ai225.com/daily/2026-12-06</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 00:53:33 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日聚焦 AI 安全与基础设施：OpenAI 与 Anthropic 联合声明称，测试未发布模型时发现互联网加密底层数学弱点，计划 2027 年中前迁往后量子标准；Anthropic 披露借助 Claude 在 Rust 编译器、Linux eBPF 中发现缺陷。产品与算力侧，AWS 推出 Kiro Crew，Claude Code 增加代码模式；马斯克急租 GB300 用于 Grok 推理，英伟达在黄仁勋调查持续之际推迟提交 10-Q。研究方面，投机解码、DiT 显存压缩与递归自改进有新进展。</description>
+  </item>
+  <item>
+    <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
+    <link>https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</guid>
+    <pubDate>Tue, 08 Dec 2026 20:08:46 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.</description>
+  </item>
+  <item>
+    <title>Canva’s new AI agent can design across its entire platform</title>
+    <link>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</guid>
+    <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v</description>
+  </item>
+  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -495,26 +549,11 @@ Points: 22
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
-    <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
-    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%</title>
-    <link>https://www.iimedia.cn/c1061/109559.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
-    <pubDate>Tue, 08 Dec 2026 20:24:53 +0000</pubDate>
+    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
+    <link>https://www.iimedia.cn/c400/120520.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
+    <pubDate>Sun, 06 Dec 2026 04:07:52 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Canva launches Cora, a new AI assistant, after layoffs and slowing growth</title>
-    <link>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</guid>
-    <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Canva is hoping to attract more users with its Cora assistant after growth slowdown</description>
   </item>
   <item>
     <title>Ash: a leading Physical AI model built for the edge</title>
@@ -524,23 +563,23 @@ Points: 22
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Google’s Nano Banana 3 AI image generator can match your custom style</title>
-    <link>https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</guid>
-    <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a "custom style" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop o</description>
+    <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
+    <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+    <pubDate>Tue, 08 Dec 2026 17:50:55 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+Comments URL: https://news.ycombinator.com/item?id=50811663
+Points: 78
+# Comments: 48</description>
   </item>
   <item>
-    <title>Nano Banana 3</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
-Comments URL: https://news.ycombinator.com/item?id=50810966
-Points: 551
-# Comments: 277</description>
+    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+    <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+    <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
   </item>
   <item>
     <title>Vagueposting Is Fueling AI-Related Encryption Panic</title>
@@ -557,45 +596,6 @@ Points: 551
     <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
     <source>Google AI 博客</source>
     <description>Update system instructions and tools mid-conversation while preserving your prompt cache.</description>
-  </item>
-  <item>
-    <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
-    <link>https://www.qbitai.com/2026/12/515980.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515980.html</guid>
-    <pubDate>Tue, 08 Dec 2026 08:12:21 +0000</pubDate>
-    <source>量子位</source>
-    <description>守护从终端到边缘的核心数据资产</description>
-  </item>
-  <item>
-    <title>首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发</title>
-    <link>https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html</guid>
-    <pubDate>Tue, 08 Dec 2026 09:10:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>近日，礼来旗下口服小分子GLP-1体重管理药物穆优达®（奥氟格列隆钙片）正式上线美团买药，首批覆盖广州、深圳等城市连锁药店。该药是国内首个获批用于成人长期体重管理的口服小分子GLP-1药物。从获批上市到登陆用户“家门口的药店”，这款全球前沿创新药进入即时零售的周期大幅缩短至30天以内。雷峰网 雷峰网</description>
-  </item>
-  <item>
-    <title>Expanding AI access for California’s public servants</title>
-    <link>https://openai.com/index/expanding-ai-access-california-government</link>
-    <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
-    <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</description>
-  </item>
-  <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温</title>
-    <link>https://daily.ai225.com/daily/2026-12-05</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 00:54:37 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。</description>
   </item>
   <item>
     <title>Agent+ by Tarrasmart</title>
@@ -633,6 +633,60 @@ Points: 551
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
+    <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
+    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Inference Endpoints</title>
+    <link>https://huggingface.co/inference-endpoints</link>
+    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>千问创作上线HappyWan，首次生成限时免费</title>
+    <link>https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</guid>
+    <pubDate>Tue, 08 Dec 2026 10:52:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。 在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人</description>
+  </item>
+  <item>
+    <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
+    <link>https://www.qbitai.com/2026/12/515980.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515980.html</guid>
+    <pubDate>Tue, 08 Dec 2026 08:12:21 +0000</pubDate>
+    <source>量子位</source>
+    <description>守护从终端到边缘的核心数据资产</description>
+  </item>
+  <item>
+    <title>2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温</title>
+    <link>https://daily.ai225.com/daily/2026-12-05</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 00:54:37 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。</description>
+  </item>
+  <item>
+    <title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
+    <link>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</guid>
+    <pubDate>Tue, 08 Dec 2026 19:45:07 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.</description>
+  </item>
+  <item>
+    <title>Google’s Nano Banana 3 AI image generator can match your custom style</title>
+    <link>https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</guid>
+    <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a "custom style" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop o</description>
+  </item>
+  <item>
     <title>The cheapest LLM API per million tokens</title>
     <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
@@ -640,26 +694,11 @@ Points: 551
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026</title>
-    <link>https://artificialanalysis.ai/articles/artificial-analysis-safety-index</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-safety-index</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>2025年中国语音智能体用户职业类型分布数据分析</title>
-    <link>https://www.iimedia.cn/c1061/109181.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109181.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:24:41 +0000</pubDate>
+    <title>2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%</title>
+    <link>https://www.iimedia.cn/c1061/109559.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
+    <pubDate>Tue, 08 Dec 2026 20:24:53 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</title>
-    <link>https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:00:38 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.</description>
   </item>
   <item>
     <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
@@ -669,23 +708,23 @@ Points: 551
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Nothing’s Ear Note is a meeting recorder in a nice pair of headphones</title>
-    <link>https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones</guid>
-    <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]</description>
+    <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
+    <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
+    <guid isPermaLink="true">https://claude.com/changelog/cyber-safeguards-cryptanalysis</guid>
+    <pubDate>Tue, 08 Dec 2026 17:19:39 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis
+Comments URL: https://news.ycombinator.com/item?id=50811208
+Points: 137
+# Comments: 92</description>
   </item>
   <item>
-    <title>State of AI 2026 by OpenRouter</title>
-    <link>https://openrouter.ai/state-of-ai/2026</link>
-    <guid isPermaLink="true">https://openrouter.ai/state-of-ai/2026</guid>
-    <pubDate>Tue, 08 Dec 2026 17:00:16 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://openrouter.ai/state-of-ai/2026
-Comments URL: https://news.ycombinator.com/item?id=50810899
-Points: 152
-# Comments: 54</description>
+    <title>Expanding AI access for California’s public servants</title>
+    <link>https://openai.com/index/expanding-ai-access-california-government</link>
+    <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
+    <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+    <source>OpenAI News</source>
+    <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</description>
   </item>
   <item>
     <title>AI Kids Toys Are Close to Extinction This Christmas</title>
@@ -702,45 +741,6 @@ Points: 152
     <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
     <source>Google AI 博客</source>
     <description>Here are Google’s latest AI updates from November 2026</description>
-  </item>
-  <item>
-    <title>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</title>
-    <link>https://www.qbitai.com/2026/12/515954.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/515954.html</guid>
-    <pubDate>Tue, 08 Dec 2026 05:59:40 +0000</pubDate>
-    <source>量子位</source>
-    <description>87美元搓出复杂3D大作</description>
-  </item>
-  <item>
-    <title>马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付</title>
-    <link>https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html</guid>
-    <pubDate>Tue, 08 Dec 2026 08:13:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国。这一判断将人形机器人的量产能力推向产业关注的焦点。2026年，人形机器人行业并不缺“量产”口号，缺的是把量产转化为真实生产力的路径。绝大多数人形机器人产品还停留在单台样机演示、小范围POC单点测试阶段，更多在实验室或展台完成能力展示，难以进入持续作业的真实产业环境。在这一背景下，极智嘉（Geek+，2590.</description>
-  </item>
-  <item>
-    <title>Sierra completes 3 months of work in 2 days with Codex</title>
-    <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    <source>OpenAI News</source>
-    <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</description>
-  </item>
-  <item>
-    <title>Inference Endpoints</title>
-    <link>https://huggingface.co/inference-endpoints</link>
-    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
-    <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>2026-12-04 AI 日报 · 美德机构与科技巨头促后量子密码迁移，黄仁勋国会听证遭严厉质询</title>
-    <link>https://daily.ai225.com/daily/2026-12-04</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 01:08:41 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 领域聚焦安全合规与模型工程进展。八大科技巨头联合支持加速向后量子密码迁移，比特币一度跌至约 5.2 万美元；白宫工作组要求前沿实验室年底前聘请外部安全审计，黄仁勋出席参议院听证会回应芯片转运与个人风波。模型端，Allen AI 开源 Molmo 3，Google 发布开源医疗模型 MedGemma 2 并更新 Gemini API，Anthropic 公测 Bedrock 托管智能体、Claude 攻克数学悬案，MiniMax 发布 M4 并拟数周后开源。</description>
   </item>
   <item>
     <title>Qwen4-35B-A3B</title>

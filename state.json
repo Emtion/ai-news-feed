@@ -1,4 +1,95 @@
 {
+ "https://artificialanalysis.ai/articles/muse-ember-1-1": {
+  "title": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per TaskDecember 8, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1796794972.9083288,
+  "desc": "",
+  "ord": 1
+ },
+ "https://huggingface.co/GensPI/Vidu-S3": {
+  "title": "GensPI/Vidu-S3 Image-to-Video • Updated 1 day ago • 348",
+  "source": "Hugging Face Trending",
+  "ts": 1796794972.9083288,
+  "desc": "",
+  "ord": 26
+ },
+ "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
+  "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF Image-Text-to-Text • 34.5M • Updated about 2 hours ago • 2.25M • 510",
+  "source": "Hugging Face Trending",
+  "ts": 1796794972.9083288,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html": {
+  "title": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知",
+  "source": "雷峰网",
+  "ts": 1796787300.0,
+  "desc": "身体有些不舒服，要不要去医院？体检报告上的指标异常意味着什么？几种药能不能一起吃？这些看似琐碎的问题，却是老年人日常生活中频繁遇到的健康困惑。随着人工智能技术的发展，老年人的健康需求正在发生怎样的变化？AI又能在多大程度上帮助老年人管理自己的健康？12月9日，复旦大学老龄研究院发布最新研究报告。课题组通过为期半年的追踪调研与大规模随机对照实验，系统考察了AI对老年人健康生活的影响。研究发现，以蚂蚁阿福为代表的健康AI正在释放老年人长期被“隐匿”的健康需求，缓解家庭代际照护压力，推动老年人从被动接受照护走向主动健康管理。实验进一步发现，在AI辅助与反思提示相结合的情况下，老年人健康知识判断正确率",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html": {
+  "title": "12月15日，产业力量齐聚深圳！2026物联网产业大会参会指南",
+  "source": "雷峰网",
+  "ts": 1796785860.0,
+  "desc": "一场汇聚产业智慧、商业资源与品牌荣耀的年度盛会，即将启幕！2026年，AI加速落地，产业竞争持续升级。如何打开市场新增量？如何找到优质客户与合作伙伴？2027年的产业机会又在哪里？12月15日，由慧聪物联网、慧聪安防网、慧聪电子网联合主办的2026物联网产业大会暨第23届慧聪品牌盛会，将在深圳龙华希尔顿逸林酒店隆重举行。领军企业高峰论道、重磅研究报告发布、闭门资源对接、精品展区交流、年度颁奖盛典……一场贯通产业上下游的年度相聚，已进入最后的倒计时。这份参会指南，请提前收藏！01 重磅议程抢先看，共探产业新机遇从AI大模型落地到商业模式创新，从核心技术突破到全球化增长，本届大会汇聚海康威视、大华",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html": {
+  "title": "送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了",
+  "source": "雷峰网",
+  "ts": 1796785020.0,
+  "desc": "双12年终大促已经到来，很多朋友想要给心爱的TA一款新机。然而，在这个不缺好手机的时代，难的是传递“你最特别”的爱意，很多机型都少了一点“专属感”。而作为华为首款鸿蒙AI手机，华为OSTA星芒 O1 Pro既有阔直板形态和系统级AI带来的差异化体验，限时直降叠加国补后到手价仅需4K多，是一个非常不错的选择。给另一半送礼的本质，是向对方传递“你在我心中独一无二”的情感。星芒阔直板拥有独特的阔形态与外观设计，环形deco和整机阔屏的几何语言相互呼应，一眼新潮的独特设计非常适合作为这种情感的表达。不仅如此，该机还提供星芒紫、星云白、星空黑三款配色，其中，星芒紫先锋潮流，又不会显得浮夸；星云白、星空黑",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html": {
+  "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+  "source": "雷峰网",
+  "ts": 1796784540.0,
+  "desc": "12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400多种语言和26 种中文方言。 过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。核心评测结果与开源按 Hugging Face Open TTS Leaderboard 的评测协议，团队在 Seed-TTS 标准中英双语数",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/516091.html": {
+  "title": "千问创作上线HappyWan，首次生成限时免费",
+  "source": "量子位",
+  "ts": 1796783810.0,
+  "desc": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-09": {
+  "title": "2026-12-09 AI 日报 · 谷歌发布Nano Banana 3图像模型，Anthropic禁止Claude用于密码破译",
+  "source": "AI 日报 · AI225",
+  "ts": 1796778369.0,
+  "desc": "2026年12月9日，AI领域在生成模型、安全与治理层面迎来多项进展。谷歌发布支持多图层编辑与透明通道的Nano Banana 3，并向搜索与Workspace工具推送；阿里视频模型HappyWan在千问创作首发，支持45秒直出与70个全模态参考。安全与政策方面，Anthropic禁止Claude用于密码破译及相关数学研究；微软总裁史密斯呼吁立法对先进模型强制安全测试；《纽约时报》起诉SpaceX指控Grok侵权。此外，研究团队在语音驱动3D面部动画、4D高斯重建与模型蒸馏错误传播上提出新成果。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/": {
+  "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+  "source": "TechCrunch AI",
+  "ts": 1796774084.0,
+  "desc": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": {
+  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "source": "TechCrunch AI",
+  "ts": 1796771211.0,
+  "desc": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+  "ord": 1
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "source": "The Verge AI",
+  "ts": 1796765460.0,
+  "desc": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": {
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "source": "TechCrunch AI",
+  "ts": 1796761933.0,
+  "desc": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+  "ord": 2
+ },
  "https://www.cloudquell.com/blog/claude-code-pricing/": {
   "title": "Claude Code Pricing: What It Costs on a Subscription and on the API",
   "source": "CloudQuell 发布日志",
@@ -11,7 +102,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796761493.5163033,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://www.iimedia.cn/c1061/109559.html": {
   "title": "2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%",
@@ -32,6 +123,13 @@
   "source": "Hugging Face 博客",
   "ts": 1796760381.0,
   "desc": "",
+  "ord": 0
+ },
+ "https://web.eecs.umich.edu/~paulgrub/essay.html": {
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "source": "Hacker News 头版",
+  "ts": 1796759850.0,
+  "desc": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html\nComments URL: https://news.ycombinator.com/item?id=50813672\nPoints: 282\n# Comments: 103",
   "ord": 0
  },
  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": {
@@ -62,6 +160,13 @@
   "desc": "Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion\nComments URL: https://news.ycombinator.com/item?id=50813038\nPoints: 28\n# Comments: 31",
   "ord": 0
  },
+ "https://twitter.com/ID_AA_Carmack/status/2130364067005251907": {
+  "title": "I am curious about the anti-AI motivations",
+  "source": "Hacker News 头版",
+  "ts": 1796754327.0,
+  "desc": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907\nComments URL: https://news.ycombinator.com/item?id=50812260\nPoints: 68\n# Comments: 103",
+  "ord": 1
+ },
  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
   "source": "The Verge AI",
@@ -90,6 +195,13 @@
   "desc": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v",
   "ord": 2
  },
+ "https://openai.com/index/vulnerability-response-with-ai": {
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "source": "OpenAI News",
+  "ts": 1796752800.0,
+  "desc": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "ord": 0
+ },
  "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
   "source": "Hacker News 头版",
@@ -101,15 +213,15 @@
   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
   "source": "Hacker News 头版",
   "ts": 1796750379.0,
-  "desc": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis\nComments URL: https://news.ycombinator.com/item?id=50811208\nPoints: 22\n# Comments: 12",
-  "ord": 2
+  "desc": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis\nComments URL: https://news.ycombinator.com/item?id=50811208\nPoints: 137\n# Comments: 92",
+  "ord": 3
  },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
   "title": "Nano Banana 3",
   "source": "Hacker News 头版",
   "ts": 1796749435.0,
-  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\nComments URL: https://news.ycombinator.com/item?id=50810966\nPoints: 551\n# Comments: 277",
-  "ord": 3
+  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\nComments URL: https://news.ycombinator.com/item?id=50810966\nPoints: 949\n# Comments: 473",
+  "ord": 4
  },
  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": {
   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
@@ -181,6 +293,13 @@
   "desc": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
   "ord": 4
  },
+ "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": {
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "source": "TechCrunch AI",
+  "ts": 1796745600.0,
+  "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+  "ord": 9
+ },
  "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/": {
   "title": "Nvidia keeps finding out about chip diversion from journalists",
   "source": "TechCrunch AI",
@@ -228,7 +347,7 @@
   "source": "Hacker News 头版",
   "ts": 1796739902.0,
   "desc": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.It feels that I can't ke",
-  "ord": 6
+  "ord": 7
  },
  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
   "title": "Nano Banana 3 brings precise creative control to your images",
@@ -250,6 +369,13 @@
   "ts": 1796736949.0,
   "desc": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the",
   "ord": 5
+ },
+ "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/": {
+  "title": "Local LLM development is here?",
+  "source": "Hacker News 头版",
+  "ts": 1796730209.0,
+  "desc": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/\nComments URL: https://news.ycombinator.com/item?id=50806994\nPoints: 309\n# Comments: 309",
+  "ord": 8
  },
  "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
   "title": "New York Times sues SpaceX over Grok copyright infringement",
@@ -340,7 +466,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796715710.6578372,
   "desc": "",
-  "ord": 23
+  "ord": 21
  },
  "https://huggingface.co/LumineResearch/Lumine2": {
   "title": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated 6 days ago • 4.01k • 612",
@@ -515,7 +641,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796680318.4613502,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": {
   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
@@ -823,7 +949,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796599257.544987,
   "desc": "",
-  "ord": 26
+  "ord": 24
  },
  "https://twitter.com/game00dev/status/2129709935953076495": {
   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -907,7 +1033,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 27
+  "ord": 25
  },
  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -970,14 +1096,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 7
+  "ord": 8
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
   "source": "艾媒网",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 4
+  "ord": 2
  },
  "https://www.qbitai.com/2026/12/515585.html": {
   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -1040,7 +1166,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796515306.9830418,
   "desc": "",
-  "ord": 29
+  "ord": 27
  },
  "https://oleksgorpynich.com/blog/claude-drone": {
   "title": "I gave Claude a $100 drone and some instructions",
@@ -1285,7 +1411,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796432175.2704668,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://daily.ai225.com/daily/2026-12-05": {
   "title": "2026-12-05 AI 日报 · Qwen4 端侧多模态模型开源，台积电追加千亿美元投资与美欧安全监管升温",
@@ -1369,7 +1495,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 5
+  "ord": 6
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": {
   "title": "Qwen/Qwen4-35B-A3B-FP8 Image-Text-to-Text • 57B • Updated about 14 hours ago • 10 • 292",
@@ -1530,7 +1656,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 8
+  "ord": 9
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated about 3 hours ago • 654",
@@ -1999,28 +2125,28 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent": {
   "title": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual filesNovember 10, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 9
+  "ord": 10
  },
  "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1": {
   "title": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverageNovember 9, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index": {
   "title": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence IndexNovember 9, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796335935.5954697,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://artificialanalysis.ai/articles/decision-index-v2": {
   "title": "Introducing the Artificial Analysis Decision Index v2November 8, 2026",
@@ -3133,7 +3259,7 @@
   "source": "艾媒网",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://www.iimedia.cn/c400/111060.html": {
   "title": "艾媒咨询 | 2025年中国机器人租赁产业市场状况及标杆企业经营数据分析报告",
@@ -3147,7 +3273,7 @@
   "source": "艾媒网",
   "ts": 1796208665.270843,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
   "title": "official documentation",
@@ -3945,14 +4071,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://artificialanalysis.ai/articles/inkling-2-mini": {
   "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 6
+  "ord": 7
  },
  "https://www.iimedia.cn/c400/120512.html": {
   "title": "艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告",
@@ -3980,7 +4106,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "title": "unsloth/Inkling-2-Mini-GGUF Image-Text-to-Text • 26B • Updated 8 days ago • 4.56M • 1.84k",
@@ -4072,131 +4198,5 @@
   "ts": 1796117953.0,
   "desc": "用更少的Token，兑现更强的智能。",
   "ord": 1
- },
- "https://www.qbitai.com/2026/12/514133.html": {
-  "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-  "source": "量子位",
-  "ts": 1796117158.0,
-  "desc": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-  "ord": 2
- },
- "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": {
-  "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-  "source": "TechCrunch AI",
-  "ts": 1796113800.0,
-  "desc": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": {
-  "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-  "source": "TechCrunch AI",
-  "ts": 1796112000.0,
-  "desc": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html": {
-  "title": "字节跳动发布音频创作模型Seed Audio 1.5",
-  "source": "雷峰网",
-  "ts": 1796109420.0,
-  "desc": "11 月 30 日，字节跳动发布新一代音频创作模型 Seed Audio 1.5。面向专业级创作场景，Seed Audio 1.5 新增视频参考和音频分轨能力，并将单次生成时长从 2 分钟提升至 6 分钟，还支持 30 个语种的视频翻配。Seed Audio 1.5 可基于自然语言提示词、参考音频、参考视频等多种输入，生成包含角色对白、情绪表达、环境音、配乐的完整音频内容，覆盖影视制作、有声书、播客、品牌音频等多类创作场景。目前，Seed Audio 1.5 已经接入即梦、剪映等产品，API 即将在火山引擎上线。在真实的视频创作场景中，仅靠文本逐项描述画面场景、人物、节奏与情绪，不仅制作成本高",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html": {
-  "title": "豆包工作独家接入即梦插件，上下文直接调用，视听创作全流程更顺畅",
-  "source": "雷峰网",
-  "ts": 1796109060.0,
-  "desc": "11月30日，豆包工作官宣独家接入“即梦插件”与“即梦短剧创作插件”。用户在豆包工作中处理文档、剧本及参考资料时，无需再将素材跨软件迁移，即可直接复用本地素材并结合对话上下文，调用即梦 Web 端的专业影视创作能力与即梦短剧工作室的成熟工作流，登录即梦团队版还支持积分共享与项目互通。插件页面“即梦插件”提供了可与豆包工作协同共创的专业画布，用户在对话框描述创作需求，即可调用即梦 Web 端系列模型。生成的作品会同步保存在即梦画布上，以节点形式呈现，上一步产出自动成为下一步输入，过程可见、可回溯、可调整。用户可以通过对话框继续与豆包工作共创，也可以直接在即梦画布上手动调整节点内容。“即梦插件”提",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html": {
-  "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
-  "source": "雷峰网",
-  "ts": 1796108880.0,
-  "desc": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，任务运行期间电脑需要保持唤醒，而 2",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/Khyc7evyhxY4fdqn.html": {
-  "title": "少年AI终端：在儿童手表和智能手机间劈开全新赛道",
-  "source": "雷峰网",
-  "ts": 1796108100.0,
-  "desc": "《扩大消费“十五五”规划》明确将智能穿戴列入扩大数字产品消费、增加新一代智能终端有效供给的重点领域。IDC数据显示，国内一季度穿戴设备出货1814万台，其中，儿童手表出货量442万台，同比上涨22.4%。市场开始对青少年等人群做精细化、场景化设计。（豆小宝智能科技创始人 王炜）近日，全球化智能可穿戴设备品牌“豆小宝”（全称：广东横琴豆小宝智能科技有限公司）发布了其自主研发的首款Pocket AI终端——Pocket AI Mini。据豆小宝官方资料，该产品定位为“比电话手表更有AI能力，比成人手机更有边界”的随身AI终端。高敏话题下的品类创新“Pocket AI终端，是豆小宝在功能单一的电话手",
-  "ord": 4
- },
- "https://www.leiphone.com/category/industrynews/YJHcDHBOr1oK2GuY.html": {
-  "title": "未来5年计划投入100亿元，OBSBOT寻影加码影像自动化",
-  "source": "雷峰网",
-  "ts": 1796105700.0,
-  "desc": "11月25日，智能影像品牌 OBSBOT 寻影举行十周年媒体见面会。围绕“让影像成为每个人自由表达的语言”这一主题，创始人兼 CEO 刘博首次系统阐述影像自动化的技术演进路径与未来发展方向，并宣布计划在未来五年投入100亿元用于影像自动化。现场，一场无需摄影师跟拍与导播手动切换画面的视频播客，直观展示了寻影在影像自动化上的阶段性成果。同日，寻影正式发布 Tail 2 先锋版、Tail Air 2 与 Meet 3 三款新品，以技术演示与新品发布呈现十周年的最新进展。从一场“无人化”视频播客，看寻影十年的影像自动化探索现场，寻影创始人兼 CEO 刘博、CTO 张明与相机业务负责人李亮围坐交流。在",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/sSYZ4AUQqijsIk5S.html": {
-  "title": "量价齐升破百万，行业预测极氪或将放缓追求销量增速",
-  "source": "雷峰网",
-  "ts": 1796104620.0,
-  "desc": "刚刚，最新数据出炉：极氪1-11月交付超35万辆，同比增82.5%，全球交付将突破100万辆。在市场竞争加剧、行业频现以价换量的背景下，极氪以近37万元的平均客单价，提前超额完成年度目标，实现高价值增长。出海方面，7X全球销量超24万辆；9X在中东、欧洲等市场售价超过保时捷，被称为“最贵中国车”，深受当地富豪欢迎。据悉，极氪全系在欧洲成交均价近50万，站稳豪华阵营。随着品牌迈入发展新阶段，极氪将继续坚持向上路线，远离行业价格战，维持价格体系稳定。行业预测，极氪或将放缓追求销量快速增长，转而寻求在更高价格区间的高质量经营。据悉，备受关注的极氪009光辉敦煌限定版将于12月中下旬正式发售，有望进一",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html": {
-  "title": "字节跳动语音合成模型Seed TTS 3.0发布",
-  "source": "雷峰网",
-  "ts": 1796103960.0,
-  "desc": "12 月 1 日，字节跳动新一代语音合成模型 Seed TTS 3.0 发布。模型在情绪控制、声音还原、多语种与方言支持三方面做了升级，可用于有声书、播客、影视配音，以及语音助手、智能客服、数字人等场景。目前，Seed TTS 3.0 API 通过火山引擎对外开放，同步接入即梦、剪映等应用。在定价方面，Seed TTS 3.0 付费单价为 1.5 元 / 万计费字符，相比上一代 Seed TTS 2.0 大幅下降。与同类模型 Eleven V4 相比，Seed TTS 3.0在中文场景下的价格约为二分之一，其他语种场景下的价格约为四分之一，具备显著优势。Seed TTS 3.0 原生支持覆盖情",
-  "ord": 7
- },
- "https://www.leiphone.com/category/transportation/ofQJpIsElbiPL8q0.html": {
-  "title": "北京现代接入宁德时代换电，合资品牌打响“中国方案”反击战",
-  "source": "雷峰网",
-  "ts": 1796101380.0,
-  "desc": "过去几年，中国品牌凭借电动化和智能化先发优势，在新能源市场占据了主导地位，合资品牌则普遍被认为转型慢了一步。但从近两年来看，合资反击的信号越来越清晰。11月27日的广州车展上，北京现代成为第一个加入换电体系的合资车企。换电车型命名为艾尼氪M，接入宁德时代巧克力换电系统，预计将在2027年发布。艾尼氪M源于艾尼氪品牌的水晶概念车。2020年，现代汽车推出高端品牌艾尼氪，加速向新能源转型。水晶概念车是品牌的第三款概念车。有接近北京现代设计团队的人士向我们表示，起名‘水星’，是因为水星体量最小、公转公转最快、离太阳最近。放在造型设计里，这个名字表达了对车型灵活性、速度感和力量的追求。“作为艾尼氪的入",
-  "ord": 8
- },
- "https://www.qbitai.com/2026/12/514127.html": {
-  "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-  "source": "量子位",
-  "ts": 1796101379.0,
-  "desc": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/514115.html": {
-  "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-  "source": "量子位",
-  "ts": 1796097675.0,
-  "desc": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/514071.html": {
-  "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-  "source": "量子位",
-  "ts": 1796096757.0,
-  "desc": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/zNxc5OYs9FcWtkv2.html": {
-  "title": "八百年甲路伞，搭上拼多多进村的快递车",
-  "source": "雷峰网",
-  "ts": 1796096100.0,
-  "desc": "景德镇的瓷器，甲路的伞。这句流传已久的老话，夸的就是江西省婺源县甲路村的国家级非物质文化遗产——甲路纸伞制作技艺。11月中旬的一天，村子里格外热闹。下午三点，几辆大巴拐进村里的伞艺基地，四百多名初二学生下了车，涌进制伞车间。基地依托原甲路小学改建而成，集生产、展览、研学服务于一体。平日里来研学、体验的访客源源不断，这天一下子挤进了这么多个孩子，更为这门传统技艺增添了朝气。前些年，米兰时装周的秀场上，某国际品牌给走秀的模特配了一把来自中国的非遗油纸伞，单把价值人民币数千元。那把在秀场被模特撑着的伞，与孩子们手里画的这种伞，传承自同一门手艺。 ▲ 研学的孩子们走进伞艺基地。展钊|摄按市级非遗代表性",
-  "ord": 9
- },
- "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html": {
-  "title": "百度开源文心Unlimited SVG，像人一样画出原始图像，0.5B 本地一键跑",
-  "source": "雷峰网",
-  "ts": 1796095560.0,
-  "desc": "12月1日，百度正式发布并开源文心 Unlimited SVG，能够以人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。该模型仅约 0.5B 激活参数，可实时生成超过 10,000 个 Token 的复杂 SVG 内容，让小模型也能拥有 GPT-6.2 Astra 级别的强视觉感知能力，探索语言模型迈向物理 AI 第一步。 与传统矢量化技术通过像素描点复现原图不同，文心 Unlimited SVG 能够理解图像中的物体、轮廓、颜色和空间关系，区分前景与背景，推理遮挡关系，并按照合理的图层顺序逐层重绘。生成的 SVG 包含精确坐标、图形分组和图层信息，支持",
-  "ord": 10
- },
- "https://www.leiphone.com/category/industrynews/X3G25FrBHrzCAVI2.html": {
-  "title": "后摩智能论文入选芯片界\"奥林匹克\"ISSCC 2027 ,系大陆企业级存算一体芯片首篇",
-  "source": "雷峰网",
-  "ts": 1796094900.0,
-  "desc": "（12月1日，北京）被誉为“芯片奥林匹克”的国际固态电路会议（ISSCC），是全球固态电路与片上系统领域最具影响力的学术会议之一，也是全球顶尖芯片企业、高校和科研机构集中展示前沿创新成果的重要舞台。2026年11月23日，ISSCC公布2027年入选论文名单，由后摩智能牵头，联合东南大学、北京大学完成的存算一体AI芯片研究成果成功入选，系大陆企业级存算一体芯片工作首篇。此次成果以完整芯片和真实大模型实测为基础，集中展现了中国AI芯片企业在架构、电路与系统协同创新上的研发实力。同时，以面向真实部署的系统创新，为国际芯片学术界贡献了来自产业一线的成果。据悉，ISSCC 2027将于2027年2月1",
-  "ord": 11
- },
- "https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html": {
-  "title": "热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测",
-  "source": "雷峰网",
-  "ts": 1796093460.0,
-  "desc": " 图生视频榜单排名第一、每秒生成成本仅 0.5 元，Sand.ai 的 MAGI-2 实际表现如何？    作者丨Rhea    编辑丨李娜 岑峰                                                                                                        咱们先来看一条视频。这是我们用 MAGI-2 制作的一支架空宣传片，它是 Sand.ai 刚发布的视频模型。在 Artificial Analysis 的视频榜上，它的图生视频排全球第一：1165 分，紧跟它后面的是 Dreamina Seeda",
-  "ord": 12
  }
 }
