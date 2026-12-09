@@ -1,4 +1,11 @@
 {
+ "https://www.anthropic.com/legal/aup": {
+  "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+  "source": "Hacker News 头版",
+  "ts": 1796797105.0,
+  "desc": "Article URL: https://www.anthropic.com/legal/aup\nComments URL: https://news.ycombinator.com/item?id=50819079\nPoints: 26\n# Comments: 21",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/muse-ember-1-1": {
   "title": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per TaskDecember 8, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -11,7 +18,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796794972.9083288,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
   "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF Image-Text-to-Text • 34.5M • Updated about 2 hours ago • 2.25M • 510",
@@ -19,6 +26,13 @@
   "ts": 1796794972.9083288,
   "desc": "",
   "ord": 29
+ },
+ "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html": {
+  "title": "阿里巴巴成立企业AI事业部 陈宇森领衔",
+  "source": "雷峰网",
+  "ts": 1796789640.0,
+  "desc": "12月9日，阿里巴巴宣布在ATH成立企业AI事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向未来AI时代打造统一的解决方案，服务企业客户的AI业务升级。企业AI事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。阿里巴巴方面认为，随着大模型在Coding和Agent能力上的突破，传统独立软件形态正迎来根本性变革，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构。因此，必须面向未来的技术变革进行业务整合，革新产品和服务模式。在组织安排上，丁宇负责千问办公和Qoder的产研工作，同时在技术线上汇报给集团CTO吴泽明；朋新宇在",
+  "ord": 0
  },
  "https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html": {
   "title": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知",
@@ -213,14 +227,14 @@
   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
   "source": "Hacker News 头版",
   "ts": 1796750379.0,
-  "desc": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis\nComments URL: https://news.ycombinator.com/item?id=50811208\nPoints: 137\n# Comments: 92",
+  "desc": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis\nComments URL: https://news.ycombinator.com/item?id=50811208\nPoints: 152\n# Comments: 96",
   "ord": 3
  },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
   "title": "Nano Banana 3",
   "source": "Hacker News 头版",
   "ts": 1796749435.0,
-  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\nComments URL: https://news.ycombinator.com/item?id=50810966\nPoints: 949\n# Comments: 473",
+  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\nComments URL: https://news.ycombinator.com/item?id=50810966\nPoints: 997\n# Comments: 489",
   "ord": 4
  },
  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": {
@@ -1033,7 +1047,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -1103,7 +1117,7 @@
   "source": "艾媒网",
   "ts": 1796530072.0551283,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://www.qbitai.com/2026/12/515585.html": {
   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -4085,7 +4099,7 @@
   "source": "艾媒网",
   "ts": 1796125692.682947,
   "desc": "",
-  "ord": 0
+  "ord": 2
  },
  "https://www.iimedia.cn/c1040/121056.html": {
   "title": "亚马逊推出AI办公产品挑战微软，中国职场AI工具普及率极高",
@@ -4184,19 +4198,5 @@
   "ts": 1796119080.0,
   "desc": "编者按：中国智能驾驶的十年创新史，绕不开两个名字：地平线和Momenta。2015年，余凯带着百度IDL那批做深度学习的人出来，决定去做芯片；2016年9月，曹旭东、夏炎从商汤出来，决定去做算法。两拨人事出一源——都是2012年AlexNet之后，中国最早一批把深度学习当真的人。十年过去，这两家公司成了这个行业里绕不开的两个坐标：地平线把征程系列做成了中国智驾的算力底座，是继Mobileye、英伟达之后全球第三家规模化供应智驾芯片的厂家；Momenta从算法起家，把城区NOA做成了Tier 1里最硬的一张牌。这是一对相爱相杀的对手，也是中国智驾行业里最值得尊敬的双雄——对手的分量，往往决定自己",
   "ord": 11
- },
- "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html": {
-  "title": "独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策",
-  "source": "雷峰网",
-  "ts": 1796118360.0,
-  "desc": "在当下的具身行业中，家庭陪伴、工厂搬运、物流分拣，是创业者切入最多的场景，有没有可能还有一些不为人知的场景，潜藏着巨大需求？检验检测或许是一个。这个行业的人力结构，决定了它对自动化有着刚性需求：实验室里最耗人的环节，不是仪器分析，而是分析之前的样品前处理——过滤、消解、稀释、定容。这些过程重复、琐碎、容易出错。过去几年，检验检测行业并非没有尝试过自动化。许多客户最初希望把实验室改造成工厂流水线，后来发现行不通：第三方检测一天要测二三十种样品，多的上百种，属于“重人力”“可替代”的行业。这是前地平线、爱芯元智高管龚惠民看到的机会。2026年9月，龚惠民成立观界启策。相比创业者扎堆的热门场景，团队",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/514193.html": {
-  "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-  "source": "量子位",
-  "ts": 1796117953.0,
-  "desc": "用更少的Token，兑现更强的智能。",
-  "ord": 1
  }
 }

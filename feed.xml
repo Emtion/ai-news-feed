@@ -5,7 +5,18 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 09 Dec 2026 05:43:18 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:48:01 +0000</lastBuildDate>
+  <item>
+    <title>Our policy now prohibits using Claude to research ways to break cryptography</title>
+    <link>https://www.anthropic.com/legal/aup</link>
+    <guid isPermaLink="true">https://www.anthropic.com/legal/aup</guid>
+    <pubDate>Wed, 09 Dec 2026 06:18:25 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.anthropic.com/legal/aup
+Comments URL: https://news.ycombinator.com/item?id=50819079
+Points: 26
+# Comments: 21</description>
+  </item>
   <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
@@ -21,12 +32,12 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知</title>
-    <link>https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</guid>
-    <pubDate>Wed, 09 Dec 2026 03:35:00 +0000</pubDate>
+    <title>阿里巴巴成立企业AI事业部 陈宇森领衔</title>
+    <link>https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html</guid>
+    <pubDate>Wed, 09 Dec 2026 04:14:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>身体有些不舒服，要不要去医院？体检报告上的指标异常意味着什么？几种药能不能一起吃？这些看似琐碎的问题，却是老年人日常生活中频繁遇到的健康困惑。随着人工智能技术的发展，老年人的健康需求正在发生怎样的变化？AI又能在多大程度上帮助老年人管理自己的健康？12月9日，复旦大学老龄研究院发布最新研究报告。课题组通过为期半年的追踪调研与大规模随机对照实验，系统考察了AI对老年人健康生活的影响。研究发现，以蚂蚁阿福为代表的健康AI正在释放老年人长期被“隐匿”的健康需求，缓解家庭代际照护压力，推动老年人从被动接受照护走向主动健康管理。实验进一步发现，在AI辅助与反思提示相结合的情况下，老年人健康知识判断正确率</description>
+    <description>12月9日，阿里巴巴宣布在ATH成立企业AI事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向未来AI时代打造统一的解决方案，服务企业客户的AI业务升级。企业AI事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。阿里巴巴方面认为，随着大模型在Coding和Agent能力上的突破，传统独立软件形态正迎来根本性变革，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构。因此，必须面向未来的技术变革进行业务整合，革新产品和服务模式。在组织安排上，丁宇负责千问办公和Qoder的产研工作，同时在技术线上汇报给集团CTO吴泽明；朋新宇在</description>
   </item>
   <item>
     <title>千问创作上线HappyWan，首次生成限时免费</title>
@@ -80,17 +91,6 @@
     <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
     <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
     <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
-    <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-    <guid isPermaLink="true">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-    <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html
-Comments URL: https://news.ycombinator.com/item?id=50813672
-Points: 282
-# Comments: 103</description>
   </item>
   <item>
     <title>Microsoft president says AI models converse using "language" humans don't understand</title>
@@ -175,6 +175,17 @@ Points: 282
     <description>Google's December 2, 2026 blog launches Gemini 4 Live (gemini-4-live) and Gemini 4 Live Translate (gemini-4-live-translate). The dedicated Live card stores input token limit 131,072 and output token limit 65,536. The dedicated Translate card stores input token limit 16,384 and output token limit 32,</description>
   </item>
   <item>
+    <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+    <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+    <guid isPermaLink="true">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
+    <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html
+Comments URL: https://news.ycombinator.com/item?id=50813672
+Points: 282
+# Comments: 103</description>
+  </item>
+  <item>
     <title>Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per TaskDecember 8, 2026</title>
     <link>https://artificialanalysis.ai/articles/muse-ember-1-1</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/muse-ember-1-1</guid>
@@ -189,12 +200,12 @@ Points: 282
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>12月15日，产业力量齐聚深圳！2026物联网产业大会参会指南</title>
-    <link>https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html</guid>
-    <pubDate>Wed, 09 Dec 2026 03:11:00 +0000</pubDate>
+    <title>复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知</title>
+    <link>https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</guid>
+    <pubDate>Wed, 09 Dec 2026 03:35:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>一场汇聚产业智慧、商业资源与品牌荣耀的年度盛会，即将启幕！2026年，AI加速落地，产业竞争持续升级。如何打开市场新增量？如何找到优质客户与合作伙伴？2027年的产业机会又在哪里？12月15日，由慧聪物联网、慧聪安防网、慧聪电子网联合主办的2026物联网产业大会暨第23届慧聪品牌盛会，将在深圳龙华希尔顿逸林酒店隆重举行。领军企业高峰论道、重磅研究报告发布、闭门资源对接、精品展区交流、年度颁奖盛典……一场贯通产业上下游的年度相聚，已进入最后的倒计时。这份参会指南，请提前收藏！01 重磅议程抢先看，共探产业新机遇从AI大模型落地到商业模式创新，从核心技术突破到全球化增长，本届大会汇聚海康威视、大华</description>
+    <description>身体有些不舒服，要不要去医院？体检报告上的指标异常意味着什么？几种药能不能一起吃？这些看似琐碎的问题，却是老年人日常生活中频繁遇到的健康困惑。随着人工智能技术的发展，老年人的健康需求正在发生怎样的变化？AI又能在多大程度上帮助老年人管理自己的健康？12月9日，复旦大学老龄研究院发布最新研究报告。课题组通过为期半年的追踪调研与大规模随机对照实验，系统考察了AI对老年人健康生活的影响。研究发现，以蚂蚁阿福为代表的健康AI正在释放老年人长期被“隐匿”的健康需求，缓解家庭代际照护压力，推动老年人从被动接受照护走向主动健康管理。实验进一步发现，在AI辅助与反思提示相结合的情况下，老年人健康知识判断正确率</description>
   </item>
   <item>
     <title>全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜</title>
@@ -236,10 +247,10 @@ Points: 282
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
-    <link>https://www.iimedia.cn/c400/120512.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
+    <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
+    <link>https://www.iimedia.cn/c400/119676.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -248,17 +259,6 @@ Points: 282
     <guid isPermaLink="true">https://huggingface.co/blog/ssh-post-quantum</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Why I worry about superhuman AI persuasion</title>
-    <link>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</link>
-    <guid isPermaLink="true">https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</guid>
-    <pubDate>Tue, 08 Dec 2026 19:15:16 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion
-Comments URL: https://news.ycombinator.com/item?id=50813038
-Points: 28
-# Comments: 31</description>
   </item>
   <item>
     <title>Forget the hyperbole. Here's what Anthropic's encryption paper really means.</title>
@@ -335,6 +335,17 @@ Points: 28
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Why I worry about superhuman AI persuasion</title>
+    <link>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</link>
+    <guid isPermaLink="true">https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</guid>
+    <pubDate>Tue, 08 Dec 2026 19:15:16 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion
+Comments URL: https://news.ycombinator.com/item?id=50813038
+Points: 28
+# Comments: 31</description>
+  </item>
+  <item>
     <title>Browser-based office work for AI agents is solvedDecember 8, 2026</title>
     <link>https://artificialanalysis.ai/articles/ai-agents-office-work-browser</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/ai-agents-office-work-browser</guid>
@@ -349,12 +360,12 @@ Points: 28
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了</title>
-    <link>https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html</guid>
-    <pubDate>Wed, 09 Dec 2026 02:57:00 +0000</pubDate>
+    <title>12月15日，产业力量齐聚深圳！2026物联网产业大会参会指南</title>
+    <link>https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html</guid>
+    <pubDate>Wed, 09 Dec 2026 03:11:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>双12年终大促已经到来，很多朋友想要给心爱的TA一款新机。然而，在这个不缺好手机的时代，难的是传递“你最特别”的爱意，很多机型都少了一点“专属感”。而作为华为首款鸿蒙AI手机，华为OSTA星芒 O1 Pro既有阔直板形态和系统级AI带来的差异化体验，限时直降叠加国补后到手价仅需4K多，是一个非常不错的选择。给另一半送礼的本质，是向对方传递“你在我心中独一无二”的情感。星芒阔直板拥有独特的阔形态与外观设计，环形deco和整机阔屏的几何语言相互呼应，一眼新潮的独特设计非常适合作为这种情感的表达。不仅如此，该机还提供星芒紫、星云白、星空黑三款配色，其中，星芒紫先锋潮流，又不会显得浮夸；星云白、星空黑</description>
+    <description>一场汇聚产业智慧、商业资源与品牌荣耀的年度盛会，即将启幕！2026年，AI加速落地，产业竞争持续升级。如何打开市场新增量？如何找到优质客户与合作伙伴？2027年的产业机会又在哪里？12月15日，由慧聪物联网、慧聪安防网、慧聪电子网联合主办的2026物联网产业大会暨第23届慧聪品牌盛会，将在深圳龙华希尔顿逸林酒店隆重举行。领军企业高峰论道、重磅研究报告发布、闭门资源对接、精品展区交流、年度颁奖盛典……一场贯通产业上下游的年度相聚，已进入最后的倒计时。这份参会指南，请提前收藏！01 重磅议程抢先看，共探产业新机遇从AI大模型落地到商业模式创新，从核心技术突破到全球化增长，本届大会汇聚海康威视、大华</description>
   </item>
   <item>
     <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
@@ -396,10 +407,10 @@ Points: 28
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
-    <link>https://www.iimedia.cn/c400/119676.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
+    <title>艾媒咨询 | 智能适配 风随人异——2026年AI空调行业消费者认知研究报告</title>
+    <link>https://www.iimedia.cn/c400/120512.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120512.html</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:12 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -408,17 +419,6 @@ Points: 28
     <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>I am curious about the anti-AI motivations</title>
-    <link>https://twitter.com/ID_AA_Carmack/status/2130364067005251907</link>
-    <guid isPermaLink="true">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</guid>
-    <pubDate>Tue, 08 Dec 2026 18:25:27 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907
-Comments URL: https://news.ycombinator.com/item?id=50812260
-Points: 68
-# Comments: 103</description>
   </item>
   <item>
     <title>Millennium expands access to OpenAI models and expertise</title>
@@ -488,6 +488,17 @@ Points: 68
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>I am curious about the anti-AI motivations</title>
+    <link>https://twitter.com/ID_AA_Carmack/status/2130364067005251907</link>
+    <guid isPermaLink="true">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</guid>
+    <pubDate>Tue, 08 Dec 2026 18:25:27 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907
+Comments URL: https://news.ycombinator.com/item?id=50812260
+Points: 68
+# Comments: 103</description>
+  </item>
+  <item>
     <title>SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026</title>
     <link>https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</guid>
@@ -502,12 +513,12 @@ Points: 68
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio</title>
-    <link>https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</guid>
-    <pubDate>Wed, 09 Dec 2026 02:49:00 +0000</pubDate>
+    <title>送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了</title>
+    <link>https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html</guid>
+    <pubDate>Wed, 09 Dec 2026 02:57:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400多种语言和26 种中文方言。 过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。核心评测结果与开源按 Hugging Face Open TTS Leaderboard 的评测协议，团队在 Seed-TTS 标准中英双语数</description>
+    <description>双12年终大促已经到来，很多朋友想要给心爱的TA一款新机。然而，在这个不缺好手机的时代，难的是传递“你最特别”的爱意，很多机型都少了一点“专属感”。而作为华为首款鸿蒙AI手机，华为OSTA星芒 O1 Pro既有阔直板形态和系统级AI带来的差异化体验，限时直降叠加国补后到手价仅需4K多，是一个非常不错的选择。给另一半送礼的本质，是向对方传递“你在我心中独一无二”的情感。星芒阔直板拥有独特的阔形态与外观设计，环形deco和整机阔屏的几何语言相互呼应，一眼新潮的独特设计非常适合作为这种情感的表达。不仅如此，该机还提供星芒紫、星云白、星空黑三款配色，其中，星芒紫先锋潮流，又不会显得浮夸；星云白、星空黑</description>
   </item>
   <item>
     <title>倒计时1天！明天一起MEET2027！</title>
@@ -549,10 +560,10 @@ Points: 68
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
-    <link>https://www.iimedia.cn/c400/120520.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
-    <pubDate>Sun, 06 Dec 2026 04:07:52 +0000</pubDate>
+    <title>2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%</title>
+    <link>https://www.iimedia.cn/c1061/109559.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
+    <pubDate>Tue, 08 Dec 2026 20:24:53 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -561,17 +572,6 @@ Points: 68
     <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
     <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
     <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
-    <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:50:55 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
-Comments URL: https://news.ycombinator.com/item?id=50811663
-Points: 78
-# Comments: 48</description>
   </item>
   <item>
     <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
@@ -633,6 +633,17 @@ Points: 78
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
+    <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+    <pubDate>Tue, 08 Dec 2026 17:50:55 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+Comments URL: https://news.ycombinator.com/item?id=50811663
+Points: 78
+# Comments: 48</description>
+  </item>
+  <item>
     <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
     <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
@@ -647,12 +658,12 @@ Points: 78
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>千问创作上线HappyWan，首次生成限时免费</title>
-    <link>https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</guid>
-    <pubDate>Tue, 08 Dec 2026 10:52:00 +0000</pubDate>
+    <title>昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio</title>
+    <link>https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</guid>
+    <pubDate>Wed, 09 Dec 2026 02:49:00 +0000</pubDate>
     <source>雷峰网</source>
-    <description>12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。 在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人</description>
+    <description>12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400多种语言和26 种中文方言。 过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。核心评测结果与开源按 Hugging Face Open TTS Leaderboard 的评测协议，团队在 Seed-TTS 标准中英双语数</description>
   </item>
   <item>
     <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
@@ -694,10 +705,10 @@ Points: 78
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%</title>
-    <link>https://www.iimedia.cn/c1061/109559.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
-    <pubDate>Tue, 08 Dec 2026 20:24:53 +0000</pubDate>
+    <title>2025年中国语音智能体用户职业类型分布数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109181.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109181.html</guid>
+    <pubDate>Mon, 07 Dec 2026 04:24:41 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -706,17 +717,6 @@ Points: 78
     <guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
-    <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
-    <guid isPermaLink="true">https://claude.com/changelog/cyber-safeguards-cryptanalysis</guid>
-    <pubDate>Tue, 08 Dec 2026 17:19:39 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis
-Comments URL: https://news.ycombinator.com/item?id=50811208
-Points: 137
-# Comments: 92</description>
   </item>
   <item>
     <title>Expanding AI access for California’s public servants</title>
