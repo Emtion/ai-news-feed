@@ -5,7 +5,22 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 10 Dec 2026 09:35:19 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 11:24:38 +0000</lastBuildDate>
+  <item>
+    <title>Build with Copilot</title>
+    <link>https://github.com/features/ai</link>
+    <guid isPermaLink="true">https://github.com/features/ai</guid>
+    <pubDate>Thu, 10 Dec 2026 11:24:16 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>21位AI一线大牛在北京分享的年度认知，已被300万人围观</title>
+    <link>https://www.qbitai.com/2026/12/516410.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516410.html</guid>
+    <pubDate>Thu, 10 Dec 2026 10:39:10 +0000</pubDate>
+    <source>量子位</source>
+    <description>激辩Agent时代</description>
+  </item>
   <item>
     <title>November 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
@@ -35,13 +50,6 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>GitHubRepository hosting, code review, and collaboration</title>
-    <link>https://github.com/platform</link>
-    <guid isPermaLink="true">https://github.com/platform</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>GitHub Trending</source>
-  </item>
-  <item>
     <title>阿里最新视频生成大模型 HappyWan 已上架百度词元所</title>
     <link>https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html</guid>
@@ -57,6 +65,17 @@
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</title>
+    <link>https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</link>
+    <guid isPermaLink="true">https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</guid>
+    <pubDate>Thu, 10 Dec 2026 08:34:00 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
+Comments URL: https://news.ycombinator.com/item?id=50835309
+Points: 32
+# Comments: 8</description>
+  </item>
+  <item>
     <title>An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing</title>
     <link>https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/</link>
     <guid isPermaLink="true">https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/</guid>
@@ -70,17 +89,6 @@
     <guid isPermaLink="true">https://www.producthunt.com/products/writesonic-2</guid>
     <pubDate>Thu, 10 Dec 2026 06:01:27 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>A bill to provide for federal oversight of frontier AI [pdf]</title>
-    <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
-    <guid isPermaLink="true">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
-    <pubDate>Thu, 10 Dec 2026 04:24:35 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
-Comments URL: https://news.ycombinator.com/item?id=50833479
-Points: 324
-# Comments: 214</description>
   </item>
   <item>
     <title>Nothing plans to be more than a challenger in AI wearables, says Carl Pei</title>
@@ -123,14 +131,6 @@ Points: 324
     <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</description>
   </item>
   <item>
-    <title>国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！</title>
-    <link>https://www.qbitai.com/2026/12/516225.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516225.html</guid>
-    <pubDate>Wed, 09 Dec 2026 15:49:30 +0000</pubDate>
-    <source>量子位</source>
-    <description>高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。</description>
-  </item>
-  <item>
     <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
     <link>https://www.iimedia.cn/c400/121180.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
@@ -153,6 +153,14 @@ Points: 324
     <source>Google DeepMind</source>
   </item>
   <item>
+    <title>Qwen4-35B-A3B open weights and live Qwen Cloud API</title>
+    <link>https://themodelgap.com/new-ai-models</link>
+    <guid isPermaLink="true">https://themodelgap.com/new-ai-models</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <source>The Model Gap</source>
+    <description>Qwen4-35B-A3B shipped on December 4, 2026 as Apache 2.0 open weights, with the API live on Qwen Cloud. The live card lists $0.06 input and $0.36 output per million tokens. Implicit cache is $0.003, five-minute explicit cache creation is $0.075, one-hour explicit cache creation is $0.12, and explicit</description>
+  </item>
+  <item>
     <title>Click here to view the guide</title>
     <link>https://api-docs.deepseek.com/guides/build_a_chatbot/</link>
     <guid isPermaLink="true">https://api-docs.deepseek.com/guides/build_a_chatbot/</guid>
@@ -165,6 +173,21 @@ Points: 324
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</guid>
     <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Trending repos</title>
+    <link>https://github.com/trending</link>
+    <guid isPermaLink="true">https://github.com/trending</guid>
+    <pubDate>Thu, 10 Dec 2026 11:24:16 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了</title>
+    <link>https://www.qbitai.com/2026/12/516403.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516403.html</guid>
+    <pubDate>Thu, 10 Dec 2026 09:09:23 +0000</pubDate>
+    <source>量子位</source>
+    <description>奖金和新股票也暂停了</description>
   </item>
   <item>
     <title>October 2026 releases, in depth</title>
@@ -195,13 +218,6 @@ Points: 324
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
-    <link>https://github.com/features/copilot</link>
-    <guid isPermaLink="true">https://github.com/features/copilot</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>GitHub Trending</source>
-  </item>
-  <item>
     <title>银河通用 2026 生态大会：发布全尺寸双足人形机器人</title>
     <link>https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html</guid>
@@ -217,6 +233,17 @@ Points: 324
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>A bill to provide for federal oversight of frontier AI [pdf]</title>
+    <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
+    <guid isPermaLink="true">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
+    <pubDate>Thu, 10 Dec 2026 04:24:35 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+Comments URL: https://news.ycombinator.com/item?id=50833479
+Points: 324
+# Comments: 214</description>
+  </item>
+  <item>
     <title>Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal</title>
     <link>https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/</link>
     <guid isPermaLink="true">https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/</guid>
@@ -230,17 +257,6 @@ Points: 324
     <guid isPermaLink="true">https://www.producthunt.com/products/g-suite-2</guid>
     <pubDate>Wed, 09 Dec 2026 17:41:08 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>GPUI Has Its Own Repository</title>
-    <link>https://zed.dev/blog/gpui-own-repository</link>
-    <guid isPermaLink="true">https://zed.dev/blog/gpui-own-repository</guid>
-    <pubDate>Wed, 09 Dec 2026 19:05:35 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://zed.dev/blog/gpui-own-repository
-Comments URL: https://news.ycombinator.com/item?id=50827147
-Points: 17
-# Comments: 4</description>
   </item>
   <item>
     <title>Nvidia just issued a slew of new warnings about problems with its business</title>
@@ -283,14 +299,6 @@ Points: 17
     <description>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</description>
   </item>
   <item>
-    <title>抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒</title>
-    <link>https://www.qbitai.com/2026/12/516214.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516214.html</guid>
-    <pubDate>Wed, 09 Dec 2026 15:22:15 +0000</pubDate>
-    <source>量子位</source>
-    <description>白菜价满血MiniMax H3</description>
-  </item>
-  <item>
     <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
     <link>https://www.iimedia.cn/c400/120520.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
@@ -310,6 +318,21 @@ Points: 17
     <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
     <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>GitHub Sponsors</title>
+    <link>https://github.com/open-source/sponsors</link>
+    <guid isPermaLink="true">https://github.com/open-source/sponsors</guid>
+    <pubDate>Thu, 10 Dec 2026 11:24:16 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2</title>
+    <link>https://www.qbitai.com/2026/12/516393.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516393.html</guid>
+    <pubDate>Thu, 10 Dec 2026 08:54:39 +0000</pubDate>
+    <source>量子位</source>
+    <description>触觉训练数据暴涨近10倍</description>
   </item>
   <item>
     <title>September 2026 releases, in depth</title>
@@ -340,13 +363,6 @@ Points: 17
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>ActionsCI/CD and automation</title>
-    <link>https://github.com/features/actions</link>
-    <guid isPermaLink="true">https://github.com/features/actions</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>GitHub Trending</source>
-  </item>
-  <item>
     <title>蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”</title>
     <link>https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html</guid>
@@ -362,6 +378,17 @@ Points: 17
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>GPUI Has Its Own Repository</title>
+    <link>https://zed.dev/blog/gpui-own-repository</link>
+    <guid isPermaLink="true">https://zed.dev/blog/gpui-own-repository</guid>
+    <pubDate>Wed, 09 Dec 2026 19:05:35 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://zed.dev/blog/gpui-own-repository
+Comments URL: https://news.ycombinator.com/item?id=50827147
+Points: 17
+# Comments: 4</description>
+  </item>
+  <item>
     <title>OpenAI ‘Power Users’ Are Driving Up Water and Energy Use</title>
     <link>https://www.wired.com/story/openai-power-users-water-and-energy-use/</link>
     <guid isPermaLink="true">https://www.wired.com/story/openai-power-users-water-and-energy-use/</guid>
@@ -375,17 +402,6 @@ Points: 17
     <guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
     <pubDate>Wed, 09 Dec 2026 10:31:35 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>Anthropic CEO Approved Torrenting Pirated Books for AI Training</title>
-    <link>https://twitter.com/i/trending/2130681329087906197</link>
-    <guid isPermaLink="true">https://twitter.com/i/trending/2130681329087906197</guid>
-    <pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://twitter.com/i/trending/2130681329087906197
-Comments URL: https://news.ycombinator.com/item?id=50826766
-Points: 48
-# Comments: 14</description>
   </item>
   <item>
     <title>Former product chief at X launches trust infrastructure startup called Foil</title>
@@ -428,14 +444,6 @@ Points: 48
     <description>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</description>
   </item>
   <item>
-    <title>AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027</title>
-    <link>https://www.qbitai.com/2026/12/516191.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516191.html</guid>
-    <pubDate>Wed, 09 Dec 2026 10:24:25 +0000</pubDate>
-    <source>量子位</source>
-    <description>技术闭环始终取决于核心业务场景。</description>
-  </item>
-  <item>
     <title>艾媒咨询 | 2026-2027年中国AI微短剧行业趋势白皮书</title>
     <link>https://www.iimedia.cn/c400/119676.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/119676.html</guid>
@@ -455,6 +463,21 @@ Points: 48
     <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
     <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Developer articles</title>
+    <link>https://github.com/resources/articles</link>
+    <guid isPermaLink="true">https://github.com/resources/articles</guid>
+    <pubDate>Thu, 10 Dec 2026 11:24:16 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光</title>
+    <link>https://www.qbitai.com/2026/12/516330.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516330.html</guid>
+    <pubDate>Thu, 10 Dec 2026 07:23:45 +0000</pubDate>
+    <source>量子位</source>
+    <description>12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办</description>
   </item>
   <item>
     <title>LLM API pricing comparison (all providers)</title>
@@ -485,13 +508,6 @@ Points: 48
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Code QualityQuality analysis, fixes, and enforcement</title>
-    <link>https://github.com/features/code-quality</link>
-    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>GitHub Trending</source>
-  </item>
-  <item>
     <title>大疆农业发布多款智能农机装备 首次推出自动补给与田间灌溉系统</title>
     <link>https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html</guid>
@@ -507,6 +523,17 @@ Points: 48
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>Anthropic CEO Approved Torrenting Pirated Books for AI Training</title>
+    <link>https://twitter.com/i/trending/2130681329087906197</link>
+    <guid isPermaLink="true">https://twitter.com/i/trending/2130681329087906197</guid>
+    <pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/i/trending/2130681329087906197
+Comments URL: https://news.ycombinator.com/item?id=50826766
+Points: 48
+# Comments: 14</description>
+  </item>
+  <item>
     <title>The Guy Behind Siri Wants to Make Online Shopping Less Scammy</title>
     <link>https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/</link>
     <guid isPermaLink="true">https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/</guid>
@@ -520,17 +547,6 @@ Points: 48
     <guid isPermaLink="true">https://www.producthunt.com/products/arena-5</guid>
     <pubDate>Tue, 08 Dec 2026 18:31:52 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
-    <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-    <guid isPermaLink="true">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</guid>
-    <pubDate>Wed, 09 Dec 2026 18:24:12 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
-Comments URL: https://news.ycombinator.com/item?id=50826435
-Points: 106
-# Comments: 33</description>
   </item>
   <item>
     <title>AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</title>
@@ -573,14 +589,6 @@ Points: 106
     <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
   </item>
   <item>
-    <title>暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体</title>
-    <link>https://www.qbitai.com/2026/12/516185.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516185.html</guid>
-    <pubDate>Wed, 09 Dec 2026 10:02:40 +0000</pubDate>
-    <source>量子位</source>
-    <description>构建智能的前沿，以及用智能去构建的前沿</description>
-  </item>
-  <item>
     <title>2025年中国白领工作者获取AI工具信息的主要渠道数据分析</title>
     <link>https://www.iimedia.cn/c1061/109183.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109183.html</guid>
@@ -600,6 +608,21 @@ Points: 106
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
     <pubDate>Wed, 02 Dec 2026 18:22:36 +0000</pubDate>
     <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Small and medium teams</title>
+    <link>https://github.com/team</link>
+    <guid isPermaLink="true">https://github.com/team</guid>
+    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！</title>
+    <link>https://www.qbitai.com/2026/12/516326.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516326.html</guid>
+    <pubDate>Thu, 10 Dec 2026 07:10:13 +0000</pubDate>
+    <source>量子位</source>
+    <description>Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组</description>
   </item>
   <item>
     <title>The cheapest LLM API per million tokens</title>
@@ -630,13 +653,6 @@ Points: 106
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>CodespacesCloud development environments</title>
-    <link>https://github.com/features/codespaces</link>
-    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
-    <pubDate>Wed, 02 Dec 2026 10:51:05 +0000</pubDate>
-    <source>GitHub Trending</source>
-  </item>
-  <item>
     <title>ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD</title>
     <link>https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html</guid>
@@ -652,6 +668,17 @@ Points: 106
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
+    <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+    <guid isPermaLink="true">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</guid>
+    <pubDate>Wed, 09 Dec 2026 18:24:12 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+Comments URL: https://news.ycombinator.com/item?id=50826435
+Points: 106
+# Comments: 33</description>
+  </item>
+  <item>
     <title>The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded</title>
     <link>https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/</link>
     <guid isPermaLink="true">https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/</guid>
@@ -665,17 +692,6 @@ Points: 106
     <guid isPermaLink="true">https://www.producthunt.com/products/trigger-dev</guid>
     <pubDate>Mon, 07 Dec 2026 20:39:20 +0000</pubDate>
     <source>Product Hunt</source>
-  </item>
-  <item>
-    <title>Anthropic tries to block Claude from being used to crack security systems</title>
-    <link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
-    <guid isPermaLink="true">https://www.bbc.com/news/articles/cmg46px4gee7o</guid>
-    <pubDate>Wed, 09 Dec 2026 17:06:21 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o
-Comments URL: https://news.ycombinator.com/item?id=50825328
-Points: 164
-# Comments: 156</description>
   </item>
   <item>
     <title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
@@ -718,14 +734,6 @@ Points: 164
     <description>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</description>
   </item>
   <item>
-    <title>浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕</title>
-    <link>https://www.qbitai.com/2026/12/516163.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516163.html</guid>
-    <pubDate>Wed, 09 Dec 2026 09:56:30 +0000</pubDate>
-    <source>量子位</source>
-    <description>整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。</description>
-  </item>
-  <item>
     <title>2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%</title>
     <link>https://www.iimedia.cn/c1061/109559.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
@@ -747,25 +755,19 @@ Points: 164
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>OpenAI vs Anthropic API pricing</title>
-    <link>https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/</guid>
-    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
+    <title>Financial services</title>
+    <link>https://github.com/solutions/industry/financial-services</link>
+    <guid isPermaLink="true">https://github.com/solutions/industry/financial-services</guid>
+    <pubDate>Thu, 10 Dec 2026 11:24:16 +0000</pubDate>
+    <source>GitHub Trending</source>
   </item>
   <item>
-    <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026</title>
-    <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
-    <pubDate>Thu, 03 Dec 2026 22:12:15 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>The Situation Report</title>
-    <link>https://www.anthropic.com/features/ebola-response</link>
-    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
-    <pubDate>Thu, 03 Dec 2026 13:23:22 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
+    <title>PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声</title>
+    <link>https://www.qbitai.com/2026/12/516318.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/516318.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:13:21 +0000</pubDate>
+    <source>量子位</source>
+    <description>「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办</description>
   </item>
 </channel>
 </rss>

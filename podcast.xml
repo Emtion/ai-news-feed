@@ -8,6 +8,39 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月10日速递：Build with Copilot</title>
+    <description>今日要点：Build with Copilot；21位AI一线大牛在北京分享的年度认知，已被300万人围观；November 2026 releases, in dep；阿里最新视频生成大模型 HappyWan 已上架百度词元所；QVAC TranscribePsy2: More Accu
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 10 日，今天信息量很大，咱们挑重点讲。
+女：先说说最炸的那条吧，黄仁勋年薪变一美元，这到底怎么回事？
+男：英伟达补交了延迟的季报，同时披露正被 SEC 等多部门调查，黄仁勋基本年薪降到一美元。
+女：降薪只是姿态吧，真正值得关注的是那份季报里藏了多少警告。
+男：没错，TechCrunch 说那份 10-Q 里全是警告，出口合规、中国销售、新云厂商问题都提到了。
+女：所以这不是一个人的薪水问题，是英伟达在给投资者打预防针，风险清单越拉越长。
+男：另一头博通把全年 AI 芯片收入预期上调到一千二百五十亿美元，算力这桌菜还在加码。
+女：一边是英伟达示警，一边是博通乐观，这温差本身就说明行业在分化。
+男：国内这边，阿里把最新视频模型 HappyWan 上架百度词元所，一次能生成四十五秒视频。
+女：四十五秒可不短，还支持七十个全模态参考，皮肤材质微表情都要还原，这是奔着商用去的。
+男：而且它选在百度词元所上架，说明模型原厂和分发平台开始抱团，开发者接资源更方便了。
+女：模型越来越强，分发渠道也在重新洗牌，这对中小开发者其实是好事。
+男：北京那边，二十一位 AI 一线大牛分享年度认知，三百万人围观，现场激辩 Agent 时代。
+女：Agent 这个词喊了一年多，现在大家争的其实是它到底能不能真正落地干活。
+男：银河通用也放话了，王鹤说 2028 年将迎来具身智能的 ChatGPT 时刻，还发布了全尺寸双足机器人。
+女：机器人加 Agent，一个管脑子一个管身体，这条线要是通了，想象空间确实大。
+男：安全方面，OpenAI 和月之暗面合作，给 ChatGPT 加了涉暴力对话的干预，会警告甚至暂停账号。
+女：这个挺微妙，模型开始主动打断对话，说明平台在把安全责任往产品层面前移。
+男：剩下几条一句话带过：众议院出了前沿 AI 联邦监管法案，谷歌给编码代理开放 Ultra 套餐。
+女：还有 Nothing 说自己在 AI 上要更快，黑森林实验室想用生成模型驱动机器人，南北阁小模型登顶。
+男：对，还有个小故事挺有意思，有人花七美元用 Claude 帮忙修好六台谷歌 WiFi。
+女：这算是 AI 当维修师傅的民间样本了，挺接地气。
+女：总结一句，今天的关键词是风险与落地并行，算力在分化，模型在找场景，安全在往前置，咱们下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261210</guid>
+    <pubDate>Thu, 10 Dec 2026 19:25:31 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261210.mp3" length="1177899" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月9日速递：Our policy now prohibits using Claude to</title>
     <description>今日要点：Our policy now prohibits using；阿里巴巴成立企业AI事业部 陈宇森领衔；千问创作上线HappyWan，首次生成限时免费；2026-12-09 AI 日报 · 谷歌发布Nano Ba；Elon Musk’s Tesla-SpaceX mega-
 

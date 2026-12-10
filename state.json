@@ -1,4 +1,46 @@
 {
+ "https://github.com/features/ai": {
+  "title": "Build with Copilot",
+  "source": "GitHub Trending",
+  "ts": 1796901856.946958,
+  "desc": "",
+  "ord": 7
+ },
+ "https://github.com/trending": {
+  "title": "Trending repos",
+  "source": "GitHub Trending",
+  "ts": 1796901856.946958,
+  "desc": "",
+  "ord": 8
+ },
+ "https://github.com/open-source/sponsors": {
+  "title": "GitHub Sponsors",
+  "source": "GitHub Trending",
+  "ts": 1796901856.946958,
+  "desc": "",
+  "ord": 9
+ },
+ "https://github.com/resources/articles": {
+  "title": "Developer articles",
+  "source": "GitHub Trending",
+  "ts": 1796901856.946958,
+  "desc": "",
+  "ord": 10
+ },
+ "https://github.com/solutions/industry/financial-services": {
+  "title": "Financial services",
+  "source": "GitHub Trending",
+  "ts": 1796901856.946958,
+  "desc": "",
+  "ord": 12
+ },
+ "https://www.qbitai.com/2026/12/516410.html": {
+  "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+  "source": "量子位",
+  "ts": 1796899150.0,
+  "desc": "激辩Agent时代",
+  "ord": 0
+ },
  "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
   "title": "November 2026 releases, in depth",
   "source": "CloudQuell 发布日志",
@@ -39,14 +81,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
   "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated about 15 hours ago • 106 • 420",
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 28
+  "ord": 25
  },
  "https://github.com/solutions/industry": {
   "title": "See all industries",
@@ -188,6 +230,20 @@
   "desc": "",
   "ord": 0
  },
+ "https://www.qbitai.com/2026/12/516403.html": {
+  "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+  "source": "量子位",
+  "ts": 1796893763.0,
+  "desc": "奖金和新股票也暂停了",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/516393.html": {
+  "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+  "source": "量子位",
+  "ts": 1796892879.0,
+  "desc": "触觉训练数据暴涨近10倍",
+  "ord": 2
+ },
  "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html": {
   "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”",
   "source": "雷峰网",
@@ -201,6 +257,13 @@
   "ts": 1796892420.0,
   "desc": "12 月 10 日，大疆农业发布三款智能农机装备：旗舰农业无人飞机 T120、智能补给站和SV 智能灌溉系统，覆盖空中植保和田间灌溉。其中，智能补给站与 SV 智能灌溉系统是大疆农业在无人机之外首次发布的两个新品类。随着农业无人机作业场景的不断深入，新的需求日益出现：在空中，夜间低光、扬尘雨雾、树木电线等复杂环境对无人机安全性能提出更高要求；在地面，无人机返航后仍需人工换电池、加药；在田间灌溉中，农户仍需频繁下田开关阀门。此次发布，也标志着大疆农业从农业无人机拓展到多品类智能农机装备——智能补给站补齐飞防流程中的地面补给环节，智能灌溉系统则将能力延伸至田间灌溉管理。具体来看，T120在喷洒、播",
   "ord": 3
+ },
+ "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/": {
+  "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+  "source": "Hacker News 头版",
+  "ts": 1796891640.0,
+  "desc": "Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/\nComments URL: https://news.ycombinator.com/item?id=50835309\nPoints: 32\n# Comments: 8",
+  "ord": 0
  },
  "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/": {
   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -223,11 +286,39 @@
   "desc": "具身智能可以更加直接地受益于通用大语言模型的进步。    作者丨张岂萍    编辑丨张   驰                                                                                                       第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文”，即可报名参会。AI Agent 正在全面入侵机器人。GPT-6 Astra 登顶",
   "ord": 5
  },
+ "https://www.qbitai.com/2026/12/516330.html": {
+  "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+  "source": "量子位",
+  "ts": 1796887425.0,
+  "desc": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+  "ord": 3
+ },
  "https://www.leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html": {
   "title": "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目",
   "source": "雷峰网",
   "ts": 1796886660.0,
   "desc": "随着AI加速走向产业一线，蚂蚁数科的AI生态圈也在持续扩容。记者今日在第二届蚂蚁数科生态伙伴大会上获悉，自“星澜计划”发布一年来，已有超过100家合作伙伴加入蚂蚁数科AI生态，联合落地近1000个AI项目，覆盖银行、保险、电力、汽车、零售、新能源等38个行业。如何让AI真正走进核心业务场景、持续创造结果，已成为产业AI智能化升级的核心命题。蚂蚁数科结合实践给出的解法是——智能体超级工厂。据了解，蚂蚁数科智能体超级工厂是一套支持企业规模化生产和管理智能体的基础设施（Agent Infra）。它就像一套工业化的产线，能将智能体项目的上线周期从按月计算压缩到小时级交付。面对复杂场景，蚂蚁数科FDE（",
+  "ord": 6
+ },
+ "https://www.qbitai.com/2026/12/516326.html": {
+  "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+  "source": "量子位",
+  "ts": 1796886613.0,
+  "desc": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/516318.html": {
+  "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+  "source": "量子位",
+  "ts": 1796883201.0,
+  "desc": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2026/12/516312.html": {
+  "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+  "source": "量子位",
+  "ts": 1796882843.0,
+  "desc": "一句话，说给全世界听。",
   "ord": 6
  },
  "https://www.producthunt.com/products/writesonic-2": {
@@ -243,6 +334,13 @@
   "ts": 1796876675.0,
   "desc": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\nComments URL: https://news.ycombinator.com/item?id=50833479\nPoints: 324\n# Comments: 214",
   "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/516244.html": {
+  "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+  "source": "量子位",
+  "ts": 1796875001.0,
+  "desc": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+  "ord": 7
  },
  "https://www.leiphone.com/category/industrynews/8PXgWjS3gZOYytYf.html": {
   "title": "腾讯音乐副总裁潘才俊发文支持谷建芬维权",
@@ -556,8 +654,8 @@
   "title": "Theta – A foundation model trained on neural network weights directly",
   "source": "Hacker News 头版",
   "ts": 1796828398.0,
-  "desc": "Article URL: https://weightspacelabs.ai/theta/\nComments URL: https://news.ycombinator.com/item?id=50823377\nPoints: 547\n# Comments: 177",
-  "ord": 3
+  "desc": "Article URL: https://weightspacelabs.ai/theta/\nComments URL: https://news.ycombinator.com/item?id=50823377\nPoints: 556\n# Comments: 180",
+  "ord": 4
  },
  "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/": {
   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
@@ -1754,7 +1852,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 25
+  "ord": 27
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B": {
   "title": "sliderforthewin/Looped-Qwen4-35B-A3B Updated 1 day ago • 228",
@@ -1894,7 +1992,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796515306.9830418,
   "desc": "",
-  "ord": 26
+  "ord": 28
  },
  "https://oleksgorpynich.com/blog/claude-drone": {
   "title": "I gave Claude a $100 drone and some instructions",
@@ -2637,6 +2735,13 @@
   "ts": 1796342400.0,
   "desc": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
   "ord": 1
+ },
+ "https://themodelgap.com/new-ai-models": {
+  "title": "Qwen4-35B-A3B open weights and live Qwen Cloud API",
+  "source": "The Model Gap",
+  "ts": 1796342400.0,
+  "desc": "Qwen4-35B-A3B shipped on December 4, 2026 as Apache 2.0 open weights, with the API live on Qwen Cloud. The live card lists $0.06 input and $0.36 output per million tokens. Implicit cache is $0.003, five-minute explicit cache creation is $0.075, one-hour explicit cache creation is $0.12, and explicit",
+  "ord": 0
  },
  "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": {
   "title": "Silicon Valley, is this your king?",
@@ -4093,110 +4198,5 @@
   "ts": 1796208665.270843,
   "desc": "",
   "ord": 22
- },
- "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B": {
-  "title": "sliderforthewin/Looped-Qwen3.8-27B Updated 3 days ago • 179",
-  "source": "Hugging Face Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 29
- },
- "https://github.com/platform": {
-  "title": "GitHubRepository hosting, code review, and collaboration",
-  "source": "GitHub Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 0
- },
- "https://github.com/features/copilot": {
-  "title": "CopilotAI coding agent for tasks, projects, and automated work",
-  "source": "GitHub Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 1
- },
- "https://github.com/features/actions": {
-  "title": "ActionsCI/CD and automation",
-  "source": "GitHub Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 2
- },
- "https://github.com/features/code-quality": {
-  "title": "Code QualityQuality analysis, fixes, and enforcement",
-  "source": "GitHub Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 3
- },
- "https://github.com/features/codespaces": {
-  "title": "CodespacesCloud development environments",
-  "source": "GitHub Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 4
- },
- "https://github.com/security/advanced-security/code-security": {
-  "title": "Code SecurityVulnerability detection and remediation",
-  "source": "GitHub Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 5
- },
- "https://github.com/security/advanced-security/secret-protection": {
-  "title": "Secret ProtectionSecret scanning and leak prevention",
-  "source": "GitHub Trending",
-  "ts": 1796208665.270843,
-  "desc": "",
-  "ord": 6
- },
- "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html": {
-  "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
-  "source": "雷峰网",
-  "ts": 1796206980.0,
-  "desc": " robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。    作者丨齐铖湧    编辑丨岑   峰                                                                                                       半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html": {
-  "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
-  "source": "雷峰网",
-  "ts": 1796204760.0,
-  "desc": "2026 年的 AI 视频赛道，热得发烫。而在这场混战的牌桌上，排名靠前的几家：快手可灵、字节 Seedance、阿里 HappyHorse，如果把操盘手的履历扒开，会发现一个颇有意思的巧合：他们都出自同一个地方 —— 阿里。盖坤，可灵 AI 公司董事兼 CEO，原快手高级副总裁，阿里妈妈 P10 出身；周畅，字节 Seed 多模态方向核心负责人，原阿里达摩院通义千问技术负责人；张迪，阿里集团VP，HappyHorse 视频生成项目负责人，原阿里妈妈技术专家。有人说，从杭州走出的多模态“一门三杰”，如今分赴三家大厂，各自手握重兵，把一场关于多模态未来的技术竞速，打成了阿里旧将之间的同门对决。也",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html": {
-  "title": "Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈",
-  "source": "雷峰网",
-  "ts": 1796204640.0,
-  "desc": "2025 年 2 月，沈俊潇飞抵旧金山。下了飞机就开始见投资人，短短两周，他拿到多家一线美元基金的意向，最终却出人意料地婉拒了大基金，选了专注种子轮的机构，迅速敲定 800 万美元融资，正式成立了 Memories.ai。这种反常与果断，几乎贯穿了他近几年的每一次关键抉择。2022 年初，经剑桥导师——欧洲 HCI+AR 交互领军者 Per Ola Kristensson 引荐，尚未毕业但已提前修完课程和论文的沈俊潇，一边挂着 PhD、一边全职加入 Meta Reality Labs Research 做 AR/VR 视觉算法。平台、待遇、项目都不缺，但他进 Meta 第一天便打定了“离职创业",
-  "ord": 2
- },
- "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html": {
-  "title": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153",
-  "source": "雷峰网",
-  "ts": 1796204220.0,
-  "desc": "模型先将一句设计需求拆解为版式、文字和素材规划，再将设计实现为可编辑的 HTML/CSS 代码，并根据实际渲染效果不断修正。    作者丨张岂萍    编辑丨张   驰                                                                                                       AI生成一张海报，看起来已经不算难。真正麻烦的是，生成之后还要修改。问题在于，现有的生成方法各有短板。文生图模型生成的通常是一张完整的图片，文字、背景和装饰元素融合在一起，缺少可以单独修改的结构。而传统布局生成方法虽然保留了文",
-  "ord": 3
- },
- "https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html": {
-  "title": "NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人",
-  "source": "雷峰网",
-  "ts": 1796203920.0,
-  "desc": "刘铁岩是首位以国内高校或科研院所的在职学者身份，在 NeurIPS 主会场进行特邀演讲的学者。    作者丨张岂萍    编辑丨张   驰                                                                                                       2026 年 12 月 6 日至 12 日，第 40 届 NeurIPS 将首次在澳大利亚举办，主会场设于悉尼国际会议中心（ICC Sydney），巴黎与亚特兰大卫星会场则于 12 月 9 日至 13 日举行。这是 NeurIPS 数十年来首次采用三地办会",
-  "ord": 4
- },
- "https://www.leiphone.com/category/private/UboslrC1S5X6Hrfq.html": {
-  "title": "高分拒，低分录？AAAI 2027放榜，录用率跌至13%",
-  "source": "雷峰网",
-  "ts": 1796203500.0,
-  "desc": "有人均分4.8录用，有人均分6.8被拒。作者丨张岂萍编辑丨张驰这两天，AAAI 2027 主会公布最终录用结果。第三方统计平台 OpenAccept 显示，本届主赛道共收到42,024篇完整论文投稿，最终录用5,545篇，录用率为13.19%。这一数据仅统计主赛道，不包括 AI for Social Impact 和 AI Alignment 两个特别赛道。雷峰网发现，相较于去年：投稿量增长约 77.5%。录取论文数量只增长约 33.1%。录取率下降了约 4.4 个百分点。这意味着 AAAI 2027 的难度增加不少。结果公布后，学术社区的讨论迅速升温。除了审稿分数与最终录用结果不完全对应，M",
-  "ord": 5
- },
- "https://www.qbitai.com/2026/12/514512.html": {
-  "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-  "source": "量子位",
-  "ts": 1796202228.0,
-  "desc": "一次性看懂中国人工智能的全貌",
-  "ord": 5
  }
 }
