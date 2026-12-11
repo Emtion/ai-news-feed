@@ -8,6 +8,46 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月11日速递：Storage Buckets</title>
+    <description>今日要点：Storage Buckets；After outcry, Chamberlain deci；27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同；AI agent Instinct rolls out it；How to Make Real Pixel Art Gam
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 11 日，我是老张，咱们今天挑几条真正值得聊的新闻讲讲。
+女：我是小林，今天信息量确实大，从车库门到芯片走私，再到小模型掀桌子，感觉每条背后都有故事。
+男：先说最接地气的一条，美国车库门巨头 Chamberlain 之前在新服务条款里给自己开了个永久授权，说用户数据它想怎么用就怎么用，包括拿去训练 AI。
+女：这不就是典型的条款陷阱吗，买个车库门还得把数据终身奉上，用户不炸才怪。
+男：对，舆论一闹，Chamberlain 周五改口了，明确说数据不归它所有，这条其实给所有智能硬件厂商提了个醒。
+女：我觉得更深一层是，智能家居收集的数据边界到底在哪，用户有没有真正的议价能力，这个问题迟早要摆上台面。
+男：第二条讲芯片。黄仁勋在众议院情报委员会的闭门听证会上宣布，英伟达要保留区域云端 AI 系统的所有权，防止芯片被走私。
+女：这个操作挺有意思，等于从卖硬件转向控系统，用所有权来卡走私的口子。
+男：但议员们并不买账，有共和党议员会后直接说这工作让人胃里难受，说明华盛顿对芯片流失中国的火气很大。
+女：而且有评论指出，大家光盯着英伟达的戏剧性场面，真正该讨论的为什么要把芯片挡在外面，反而没人认真吵。
+男：第三条是今天最提气的一条。百望自研的税务垂类模型 TAX Mind，只有 27B 参数，在 CTA 五科同题评测里拿了综合第一。
+女：等等，它赢的是谁？
+男：Qwen4-Max、MiniMax-M4、DeepSeek-v4.1、GLM-5.4，全是通用大模型里的狠角色，其中有的参数规模到了万亿级。
+女：27B 打赢万亿参数，这故事太适合讲了，得分率 92.46%，647 分多，说明专业场景里数据质量和领域深耕比堆参数管用。
+男：对，这基本是把参数规模不等于专业能力这句话，又结结实实摆到了桌面上。
+女：我补一句意义，垂直行业模型如果能用更小成本做到更准，那企业落地 AI 的账本会完全不一样。
+男：第四条，AI 智能体 Instinct 赶在被 WhatsApp 移除之前，推出了自己的独立 App。
+女：为什么被移除？
+男：平台对这类智能体的政策在收紧，Instinct 不是唯一一个，另一家叫 Twin 的创业公司也面临同样处境。
+女：这其实是个信号，寄生在大平台上的 AI 代理，随时可能被一脚踢开，早点建自己的入口是保命动作。
+男：第五条来自 Anthropic，他们向 150 多个国家开放了主动办公智能体 Claude Duet，今天在 Product Hunt 上也很热。
+女：主动办公这个词值得琢磨，意思是它不只是等你问，而是会主动推进任务，这会改变人和工具的协作节奏。
+男：还有一条跟钱有关，DeepSeek 被曝计划春节前提交科创板 IPO 申请，目标估值大概 2500 亿美元。
+女：这个估值放在国内科技公司里是天花板级别了，如果成真，对整个 AI 融资环境是个强心针。
+男：剩下几条一句话带过。Hugging Face 在推存储桶和 PB 级从 S3 流式拷贝，谷歌更新了 SynthID 检测器还上了验证 API。
+女：DeepMind 发了 AlphaFold Kinome 和语音转写模型，OpenAI 掏一亿美元贷款帮旧金山烂尾住房项目开工。
+男：苹果 HomeView 首次大更新，能直接跟 ChatGPT、Gemini、Claude 聊天，网易也发了基于 DSH 的 AI 办公产品。
+女：英伟达股价把黄仁勋带来的那波涨幅全吐回去了，还有篇讲用 AI 做真正像素游戏的帖子在 Hacker News 上很火。
+男：最后提一句，Artificial Analysis 出了个新榜单，专门给语音转文字 API 排名，看谁分得清每句话是谁说的。
+女：好，今天就聊到这。我的总结是，今天这几条新闻拼在一起，讲的是同一个道理，AI 的竞争正从堆规模转向控入口、控数据和深耕专业场景。下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261211</guid>
+    <pubDate>Fri, 11 Dec 2026 20:13:49 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261211.mp3" length="1797750" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月10日速递：Build with Copilot</title>
     <description>今日要点：Build with Copilot；21位AI一线大牛在北京分享的年度认知，已被300万人围观；November 2026 releases, in dep；阿里最新视频生成大模型 HappyWan 已上架百度词元所；QVAC TranscribePsy2: More Accu
 

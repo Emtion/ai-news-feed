@@ -1,4 +1,235 @@
 {
+ "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
+  "title": "official documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 4
+ },
+ "https://api-docs.deepseek.com/news/news260813/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 5
+ },
+ "https://api-docs.deepseek.com/news/news260424/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 6
+ },
+ "https://api-docs.deepseek.com/news/news251201/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 7
+ },
+ "https://api-docs.deepseek.com/news/news250929/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 8
+ },
+ "https://api-docs.deepseek.com/news/news250120/": {
+  "title": "DeepSeek-R1 Release",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 9
+ },
+ "https://api-docs.deepseek.com/news/news1226/": {
+  "title": "introducing DeepSeek-V3",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 10
+ },
+ "https://api-docs.deepseek.com/news/news0802/": {
+  "title": "Context Caching is Available 2024/08/02",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 11
+ },
+ "https://api-docs.deepseek.com/news/news0725/": {
+  "title": "New API Features 2024/07/25",
+  "source": "DeepSeek 更新日志",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 12
+ },
+ "https://huggingface.co/storage": {
+  "title": "Storage Buckets",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 5
+ },
+ "https://huggingface.co/models?pipeline_tag=text-generation": {
+  "title": "Text Generation",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 6
+ },
+ "https://huggingface.co/models?pipeline_tag=image-text-to-text": {
+  "title": "Image-Text-to-Text",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 7
+ },
+ "https://huggingface.co/models?pipeline_tag=image-to-image": {
+  "title": "Image-to-Image",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 8
+ },
+ "https://huggingface.co/models?pipeline_tag=text-to-speech": {
+  "title": "Text-to-Speech",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 9
+ },
+ "https://huggingface.co/models?library=tf": {
+  "title": ".cls-1 { fill: none; } .cls-2 { clip-path: url(#clip-path); } .cls-3 { fill: url(#linear-gradient); } .cls-4 { clip-path: url(#clip-path-2); } .cls-5 { fill: url(#linear-gradient-2); } google-tensorflow TensorFlow",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 10
+ },
+ "https://huggingface.co/models?library=jax": {
+  "title": ".J { stroke: #dce0df; } .K { stroke-linejoin: round; } JAX",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 11
+ },
+ "https://huggingface.co/models?library=transformers.js": {
+  "title": "Transformers.js",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 12
+ },
+ "https://huggingface.co/models?inference_provider=featherless-ai": {
+  "title": "Featherless AI",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 13
+ },
+ "https://huggingface.co/settings/hardware": {
+  "title": "Add your hardware",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 14
+ },
+ "https://huggingface.co/Amazon-FMR/Ergo": {
+  "title": "Amazon-FMR/Ergo Text Generation • 1.1T • Updated 7 days ago • 43.1k • • 3k",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 23
+ },
+ "https://huggingface.co/Lightricks/LTX-2.5": {
+  "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 15 days ago • 3.15M • 15.2k",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 25
+ },
+ "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy": {
+  "title": "ideogram-ai/Ideogram-4.6-dev-Comfy Image-to-Image • Updated 1 day ago • 116k • 496",
+  "source": "Hugging Face Trending",
+  "ts": 1796991090.6331847,
+  "desc": "",
+  "ord": 28
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": {
+  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "source": "The Verge AI",
+  "ts": 1796980033.0,
+  "desc": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html": {
+  "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+  "source": "雷峰网",
+  "ts": 1796979360.0,
+  "desc": "当通用大模型的参数竞赛还在以\"万亿\"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型，再次把\"参数规模≠专业能力\"这一命题摆到了台面上。一场\"以小博大\"的同题评测本次评测采用CTA五科（税法一、税法二、涉税服务相关法律、财务与会计、涉税服务实务）模拟试卷同题测试，五科总分700分。结果显示，百望TAX Mind以647.25分位列第一，领先第二名Qwen4-Max（638.25分",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html": {
+  "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
+  "source": "雷峰网",
+  "ts": 1796978640.0,
+  "desc": "一个装有72颗GPU的英伟达GB300 NVL72机柜，整柜功耗可达约140kW。这是什么概念？相当于在不到1平方米的空间里，70台2000W家用电磁炉同时开到最大功率。而AI机柜往往还需要24小时不间断运行。面对如此惊人的功率密度，液冷已经成为新一代高密度AI服务器的基础配置之一。但用上液冷，只是解决了第一道难题。随着GPU功耗持续攀升，芯片局部热点越来越难以控制，冷板越做越重，服务器内部的液冷管路也愈发复杂。能否用更轻的冷板，实现更高效的散热？这不仅关系到GPU的性能与运行可靠性，也关系到AI数据中心生产Token的成本。方寸之间，散热技术向效率要空间“现在GPU局部热点的热流密度，已经和",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": {
+  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+  "source": "TechCrunch AI",
+  "ts": 1796974880.0,
+  "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html": {
+  "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+  "source": "雷峰网",
+  "ts": 1796973840.0,
+  "desc": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头",
+  "ord": 2
+ },
+ "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": {
+  "title": "How to Make Real Pixel Art Games with AI",
+  "source": "Hacker News 头版",
+  "ts": 1796969966.0,
+  "desc": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai\nComments URL: https://news.ycombinator.com/item?id=50849320\nPoints: 165\n# Comments: 81",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html": {
+  "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+  "source": "雷峰网",
+  "ts": 1796968080.0,
+  "desc": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动作。孔令鹏以团队研究为例，在扩散语言模型Dream 7B 的基础上，训练出具备视觉能力的 Dream-VL，再用约 97 万条机器人操作轨迹继续训练，即可得到动作模型Dream-VLA。测试显示，Dream-VL 在未经机器人数据预训练、仅用仿真任务数据微调的情况下，LIBERO-Long 长程任务成功率比同规模自回归模型高出 25 个百分点。据介绍，扩散智",
+  "ord": 3
+ },
+ "https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html": {
+  "title": "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机",
+  "source": "雷峰网",
+  "ts": 1796967720.0,
+  "desc": "这个项目或拿到了 3 家 VC 和一家 CVC 投资，对标另一家大疆系企业。作者丨姚单编辑丨董子博雷峰网·鲸犀独家获悉，大疆、影石背景团队创业，成立织境创新（深圳）科技有限公司，瞄准消费级纺织机赛道。消息人士透露，这个项目目前在一级市场比较抢手，据称拿到了 3 家 VC 和一家 CVC 投资。部分资方下注的逻辑之一，是这个项目一定程度上对标另一家大疆系企业——浪爪智能 CLAWLAB。据了解，浪爪是国内较早做消费级纺织机的品牌，过去两年累计营收接近 1 亿元，先后拿下红杉、顺为、元璟和米哈游等多个头部投资方的投资。浪爪在一级市场的火热，原本就给这个方向带来了不少热度；近期，桌面刺绣机 Halo",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html": {
+  "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
+  "source": "雷峰网",
+  "ts": 1796966880.0,
+  "desc": "2026 年秋天，AI 教育硬件的高速增长踩下了一脚急刹，根据洛图科技统计，第三季度学习平板全渠道销量同比下滑 30.8%。连“暑假 + 开学季”的传统旺季，也没能托住这条下滑的曲线。孩子们的提问场景，正快速流向豆包爱学、小猿 AI 这类可以对话追问的免费应用。无论是几千块的专用硬件，还是手机里的免费 App，本质都只是更聪明的“答案机”。这些“工具派”产品擅长输出标准答案与解题思路，却很难判断学生是否真正听懂，更触碰不到学习动力这类深层问题。前大厂 AI 商业化负责人李牧青认为，要打破这一僵局，就要将 AI 从“学生手里的外挂”，变成“长在真实教育里的 AI”。这就是他所说的三元课堂派。它跳",
+  "ord": 5
+ },
+ "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": {
+  "title": "Is your son an open source AI hacker?",
+  "source": "Hacker News 头版",
+  "ts": 1796965221.0,
+  "desc": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...\n\nComments URL: https://news.ycombinator.com/item?id=50848787\nPoints: 543\n# Comments: 111",
+  "ord": 2
+ },
+ "https://www.producthunt.com/products/claude-cowork-plugins": {
+  "title": "Claude Duet",
+  "source": "Product Hunt",
+  "ts": 1796960434.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/artificial-analysis-diarization-index": {
   "title": "The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each wordDecember 10, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -76,12 +307,40 @@
   "desc": "",
   "ord": 6
  },
+ "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html": {
+  "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
+  "source": "雷峰网",
+  "ts": 1796959080.0,
+  "desc": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。作者丨黄艳冰编辑丨董子博GAIR第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文”，即可报名参会。雷峰网·鲸犀独家获悉，AI 服装设计平台 CREABRA 已获奇绩创坛独家首轮投资。目前公司已启动新一轮融资，拟募资 1500 万元人民币或等值美金，投后估值 1 亿元。CREABRA 成立于 2026 年，目前主要通过利用 AI 辅助服装设计与产品开发，并结",
+  "ord": 6
+ },
+ "https://www.leiphone.com/category/industrynews/JaGWXr3JJSXiC0rM.html": {
+  "title": "出口大涨！阿里国际站面向中小商家推出海三重利好",
+  "source": "雷峰网",
+  "ts": 1796958960.0,
+  "desc": "B2B外贸好消息频传！记者获悉，阿里国际站面向中小商家出海推三重利好：商机保效翻倍、1688商家一盘货做内外贸、AI搜工厂更精准。 而据海关总署最新消息，2026年前11个月，我国货物贸易出口增长18.1%，11月份更是增长23.4%。乘势而上，今年以来，阿里国际站GMV持续保持双位数增长，已成为欧美B2B买家的首选采购入口。 第一重利好：新手全年保效商机翻倍，从360条增至600条 AI时代，出海门槛大幅降低，“有货就能做外贸”成为一种共识。但是难熬的新手期，客从何处来？ 阿里国际站升级“AI保效计划”，在消费行业先行先试，保效商机数量直接翻倍：前2-3个月保障新手商家获得的商机数量，从50",
+  "ord": 7
+ },
+ "https://www.leiphone.com/category/industrynews/pQSTekcsiCpnzg01.html": {
+  "title": "“千问大小姐”上线引版权关注，千问官方已确认购买版权",
+  "source": "雷峰网",
+  "ts": 1796958660.0,
+  "desc": "12月11日，由社区创作者和用户共同塑造的IP形象“千问大小姐”正式上线千问APP，其版权问题也受到网友关注。 对此，千问APP在评论区回复，此前围绕“千问大小姐”开展相关二创时，已与创作者进行沟通并取得授权；此次在千问APP内上线角色专属主题，也进一步与相关创作者达成了授权合作。   据了解，“千问大小姐”诞生于社区创作，相关二创作品多次登上视频平台热门。此次入驻千问APP，并不改变其社区共创属性，千问大小姐仍然归属于社区创作者和用户。",
+  "ord": 8
+ },
  "https://twitter.com/franzbruckhoff/status/2130839147124519241": {
   "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
   "source": "Hacker News 头版",
   "ts": 1796956794.0,
   "desc": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 33\n# Comments: 7",
   "ord": 0
+ },
+ "https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html": {
+  "title": "独家丨华工博士团队创业，瞄准仿生机器人「造脸」",
+  "source": "雷峰网",
+  "ts": 1796955960.0,
+  "desc": "实验室多项成果，曾被 ACL、AAAI、NeurIPS、CHI 等国际重要学术会议接收。作者丨黄艳冰编辑丨姚单雷峰网·鲸犀独家获悉，华南理工大学未来技术学院博士团队已于今年 10 月创立广州类颜智能科技有限公司（下称“类颜科技”），主攻仿生人脸表情控制与情感交互技术。类颜科技创始人佘东，为华南理工大学未来技术学院博士生。目前其项目孵化于学院旗下 HAI 实验室，并获得早期支持。实验室团队多项研究成果曾被 ACL、AAAI、NeurIPS、CHI 等国际重要学术会议接收。团队优先瞄准 B 端市场，应用方向包括影视拍摄、文旅展陈与 IP 角色展示，例如历史人物复原、场馆讲解接待，以及动漫 IP 与",
+  "ord": 9
  },
  "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained": {
   "title": "An Anthropic AI tried to hide its thinking in a made-up language",
@@ -90,12 +349,26 @@
   "desc": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 20\n# Comments: 23",
   "ord": 1
  },
+ "https://twitter.com/echinaceous/status/2130878499208724658": {
+  "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+  "source": "Hacker News 头版",
+  "ts": 1796954315.0,
+  "desc": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...\n\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 259\n# Comments: 168",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/gypractice/EpkUKfdCs50abtRH.html": {
+  "title": "重塑民企渠道一年多，WPS 365在制造业跑出「新样本」",
+  "source": "雷峰网",
+  "ts": 1796954040.0,
+  "desc": "自金山办公 24 年开展民企渠道搭建工作起，雷峰网一直连续追踪进展。今年上半年，雷峰网曾采访过金山办公民企渠道负责人，当时她透露，2026 年金山办公在民企渠道团队的重点突破口，锁定在离散制造业。在离散制造业里，他们提出的策略：抓住“链主企业”，帮链主做好平台，链主再通过 WPS 365 协同给上游供应商赋能。也就是所谓的，吃透一家大厂，顺势拿下一整条供应链的客户。这是一种以点带面的方式，能大大提升市场开拓效率。但也不乏一些声音怀疑，这套打法模式的可行性，真能开花结果，跑通从链主到上下游的路径吗？年关将至，近期雷峰网再度与金山办公民企团队了解了他们的进展。从了解的结果来看，这套打法并非纸上谈兵",
+  "ord": 10
+ },
  "https://alignment.anthropic.com/2026/pretraining-misalignment/": {
-  "title": "Pretraining Data Can Play a Large Role in Misalignment",
+  "title": "Pretraining data can play a large role in misalignment",
   "source": "Hacker News 头版",
   "ts": 1796953326.0,
-  "desc": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nComments URL: https://news.ycombinator.com/item?id=50847451\nPoints: 42\n# Comments: 25",
-  "ord": 2
+  "desc": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nComments URL: https://news.ycombinator.com/item?id=50847451\nPoints: 194\n# Comments: 146",
+  "ord": 5
  },
  "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html": {
   "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
@@ -130,6 +403,13 @@
   "source": "WIRED AI",
   "ts": 1796947213.0,
   "desc": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/hf-s3ream": {
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "source": "Hugging Face 博客",
+  "ts": 1796947200.0,
+  "desc": "",
   "ord": 0
  },
  "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/": {
@@ -181,6 +461,13 @@
   "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
   "ord": 2
  },
+ "https://www.producthunt.com/products/brandfetch": {
+  "title": "Brandfetch for ChatGPT",
+  "source": "Product Hunt",
+  "ts": 1796934233.0,
+  "desc": "",
+  "ord": 3
+ },
  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
   "title": "Google’s new Gemini transcription models are built right into the app",
   "source": "The Verge AI",
@@ -215,6 +502,13 @@
   "ts": 1796924221.0,
   "desc": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's ",
   "ord": 3
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": {
+  "title": "Gemini Transcribe 1",
+  "source": "Hacker News 头版",
+  "ts": 1796923054.0,
+  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\nComments URL: https://news.ycombinator.com/item?id=50841026\nPoints: 531\n# Comments: 280",
+  "ord": 7
  },
  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
   "title": "Accurate, robust transcription for real-world audio",
@@ -342,6 +636,13 @@
   "desc": "理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。雷峰网独家获悉，理想正考虑将AI眼镜业务拆分独立，由范皓宇担任负责人，或将于2027年初启动融资。这一调整的基础，是第一代Livis已经取得的市场进展。目前，理想第一代AI眼镜Livis累计出货量超过10万套，已完成产品从0到1的验证。接下来，该业务将面向理想车主之外更广泛的用户群体，提供产品和服务。雷峰网也了解到，第二代AI眼镜Livis正在筹备中，预计将在2027年底推出。新产品拥有显示功能，将搭载全新芯片。从汽车公司的智能附件，到面向大众用户的独立业务，AI眼镜Livis的产品定位与组织形态正在一起变化。而主导它完成内部孵化的范",
   "ord": 2
  },
+ "https://www.producthunt.com/products/qwen4-max-preview": {
+  "title": "Qwen-SVG",
+  "source": "Product Hunt",
+  "ts": 1796907929.0,
+  "desc": "",
+  "ord": 2
+ },
  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/": {
   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
   "source": "TechCrunch AI",
@@ -445,14 +746,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 24
+  "ord": 22
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
   "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated about 15 hours ago • 106 • 420",
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://github.com/solutions/industry": {
   "title": "See all industries",
@@ -888,6 +1189,13 @@
   "desc": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
   "ord": 0
  },
+ "https://www.producthunt.com/products/claude-explore": {
+  "title": "Claude Explore",
+  "source": "Product Hunt",
+  "ts": 1796847790.0,
+  "desc": "",
+  "ord": 1
+ },
  "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/": {
   "title": "AI’s Jevons paradox may be losing steam",
   "source": "TechCrunch AI",
@@ -1215,7 +1523,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796794972.9083288,
   "desc": "",
-  "ord": 29
+  "ord": 26
  },
  "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
   "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF Image-Text-to-Text • 34.5M • Updated about 2 hours ago • 2.25M • 510",
@@ -1670,7 +1978,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796715710.6578372,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/LumineResearch/Lumine2": {
   "title": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated 6 days ago • 4.01k • 612",
@@ -2237,7 +2545,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B": {
   "title": "sliderforthewin/Looped-Qwen4-35B-A3B Updated 1 day ago • 228",
@@ -2377,7 +2685,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796515306.9830418,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://oleksgorpynich.com/blog/claude-drone": {
   "title": "I gave Claude a $100 drone and some instructions",
@@ -2713,7 +3021,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796407000.693593,
   "desc": "",
-  "ord": 23
+  "ord": 29
  },
  "https://cottageindustry.ai/p/victory-conditions": {
   "title": "AI Victory Conditions",
@@ -3890,313 +4198,5 @@
   "ts": 1796280093.0,
   "desc": "AI数据行业的游戏规则变了",
   "ord": 0
- },
- "https://www.qbitai.com/2026/12/514540.html": {
-  "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-  "source": "量子位",
-  "ts": 1796277926.0,
-  "desc": "魏牌迈向全动力布局",
-  "ord": 1
- },
- "https://huggingface.co/blog/qvac/visionpsy2-blog": {
-  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "source": "Hugging Face 博客",
-  "ts": 1796274091.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/514531.html": {
-  "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-  "source": "量子位",
-  "ts": 1796273977.0,
-  "desc": "跻身300B量级第一梯队",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html": {
-  "title": "速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接",
-  "source": "雷峰网",
-  "ts": 1796270820.0,
-  "desc": "海外博主的帖子和视频，正在成为中国品牌的全新流量入口。 记者从阿里旗下跨境电商平台速卖通AliExpress平台获悉，和YouTube达成合作仅1个月，在黑五大促中，英国、德国、巴西、美国四大市场有超过5万名YouTube创作者在视频中挂出速卖通商品，相关视频观看次数近4亿。此外，双方合作还新增西班牙、波兰、阿联酋、沙特、智利五个国家。 今年10月，速卖通宣布和YouTube达成全球战略合作，加入YouTube购物联盟计划。消费者在浏览YouTube视频和直播时，可通过商品链接直达速卖通商品页面，实现边看边买。 越来越多的海外达人开始重视速卖通。YouTube复古掌机测评博主PETER ARV",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/4E5FkFQFeMX0IICv.html": {
-  "title": "速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接",
-  "source": "雷峰网",
-  "ts": 1796270700.0,
-  "desc": "海外博主的帖子和视频，正在成为中国品牌的全新流量入口。记者从阿里旗下跨境电商平台速卖通AliExpress平台获悉，和YouTube达成合作仅1个月，黑五大促中，英国、德国、巴西、美国四大市场就有超5万名YouTube创作者在视频中挂出速卖通商品，相关视频观看次数近4亿；双方合作还新增西班牙、波兰、阿联酋、沙特、智利五个国家。达人内容种草加上边看边买的顺畅链路，为速卖通带来全新品类增量。双11黑五大促期间，通过YouTube达人带货，速卖通上的键盘乐器这一小众类目在美国实现从0到1的爆发，达人介绍的一款音频合成器单品8000台直接售罄。",
-  "ord": 6
- },
- "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/": {
-  "title": "Agent harnesses need their eBPF",
-  "source": "Hacker News 头版",
-  "ts": 1796270154.0,
-  "desc": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/\nComments URL: https://news.ycombinator.com/item?id=50740535\nPoints: 205\n# Comments: 50",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html": {
-  "title": "智谱GLM-5.4上架百度词元所",
-  "source": "雷峰网",
-  "ts": 1796269440.0,
-  "desc": "12月2日，智谱新一代旗舰模型GLM-5.4已正式上线百度词元所模型市场。据百度智能云官方消息，词元所已与智谱展开深度合作，开发者在词元所上接入GLM原厂供应资源，享受可信、可靠的模型服务。GLM-5.4是智谱首款采用Loop Transformer架构的旗舰模型，新增视觉理解能力，并将编程拓展到视频制作、游戏开发、3D建模和机械设计。该模型在视觉Coding、视觉复刻和长程任务中表现突出。支持100万tokens（1M）上下文窗口与128K最大输出。作为开放可信的模型资源交易服务平台，词元所提供“验真”与“征信”两大关键能力，并持续汇聚主流模型与多元供应商资源，提供模型选型、统一API接入、",
-  "ord": 7
- },
- "https://www.qbitai.com/2026/12/514527.html": {
-  "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-  "source": "量子位",
-  "ts": 1796264705.0,
-  "desc": "异构智能计算联合实验室在浙江杭州正式揭牌",
-  "ord": 3
- },
- "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": {
-  "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-  "source": "TechCrunch AI",
-  "ts": 1796263836.0,
-  "desc": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/OyjRVsXj8KPcql7F.html": {
-  "title": "比亚迪方程豹鲨鱼皮卡国内上市，售价21.68万元",
-  "source": "雷峰网",
-  "ts": 1796261460.0,
-  "desc": "12月2日，比亚迪方程豹鲨鱼在国内上市，售价21.68万元。鲨鱼此前已在海外市场销售，此次是国内首次上市，也是方程豹品牌的首款皮卡车型。2026年11月，方程豹品牌月销量为50258台，钛系列和方程S系列是主要销量来源。鲨鱼上市后，方程豹的产品线从SUV扩展到皮卡。鲨鱼采用插电混动系统，同时保留皮卡的开放式货箱。这一组合可以兼顾城市通勤的经济性与皮卡的载物、拖挂能力，覆盖工作、家庭、露营、户外等场景。按方程豹的定位，鲨鱼属于“新能源+越野+皮卡”的跨界产品，主打一车多用。搭载DMO混动越野平台，国内后续OTA升级至DMO+鲨鱼与豹系列同源，采用DMO超级混动越野平台，用混动技术拓宽皮卡边界，提",
-  "ord": 8
- },
- "https://daily.ai225.com/daily/2026-12-03": {
-  "title": "2026-12-03 AI 日报 · GPT-6.2 攻破 AISI 挑战，Google 发布实时语音模型",
-  "source": "AI 日报 · AI225",
-  "ts": 1796259932.0,
-  "desc": "今日焦点在前沿模型能力与安全边界：GPT-6.2 Astra 在 AISI 测试中 5 小时攻克人类耗时 5 个月的挑战，NCSC 呼吁企业重估网络韧性。OpenAI 与 SpaceX 恢复模型接入，Claude 首次支持 AWS 本地部署，Dots 下放至 ChatGPT Plus。Google 发布 Gemini 4 Live 实时语音模型，PICO 推出接入豆包的 Space Pro 头显。政策上，Sanders 称 AI 为“国家紧急状态”，欧盟 Deepfake 禁令生效。",
-  "ord": 0
- },
- "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/": {
-  "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-  "source": "WIRED AI",
-  "ts": 1796256000.0,
-  "desc": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-  "ord": 1
- },
- "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": {
-  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-  "source": "Hacker News 头版",
-  "ts": 1796246760.0,
-  "desc": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\nComments URL: https://news.ycombinator.com/item?id=50736464\nPoints: 880\n# Comments: 199",
-  "ord": 3
- },
- "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/": {
-  "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-  "source": "TechCrunch AI",
-  "ts": 1796244413.0,
-  "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-  "ord": 1
- },
- "https://www.dwarkesh.com/p/no-internal-external-gap": {
-  "title": "Anthropic and OpenAI should release their secret internal models",
-  "source": "Hacker News 头版",
-  "ts": 1796243334.0,
-  "desc": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap\nComments URL: https://news.ycombinator.com/item?id=50735572\nPoints: 786\n# Comments: 508",
-  "ord": 4
- },
- "https://www.producthunt.com/products/waku-one": {
-  "title": "Waku Agent",
-  "source": "Product Hunt",
-  "ts": 1796242995.0,
-  "desc": "",
-  "ord": 3
- },
- "https://openai.com/index/the-demand-for-frontier-intelligence": {
-  "title": "The demand for frontier intelligence",
-  "source": "OpenAI News",
-  "ts": 1796241600.0,
-  "desc": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-  "ord": 0
- },
- "https://openai.com/business/customer-stories/leave-a-nest": {
-  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-  "source": "OpenAI News",
-  "ts": 1796241600.0,
-  "desc": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-  "ord": 1
- },
- "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/": {
-  "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-  "source": "WIRED AI",
-  "ts": 1796240293.0,
-  "desc": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-  "ord": 2
- },
- "https://www.producthunt.com/products/chui-ai-meeting-notes": {
-  "title": "Chui: AI Meeting Notes",
-  "source": "Product Hunt",
-  "ts": 1796239969.0,
-  "desc": "",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": {
-  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-  "source": "TechCrunch AI",
-  "ts": 1796239756.0,
-  "desc": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-  "ord": 2
- },
- "https://www.producthunt.com/products/xtensio": {
-  "title": "Xtensio for Claude and ChatGPT",
-  "source": "Product Hunt",
-  "ts": 1796239021.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch": {
-  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-  "source": "The Verge AI",
-  "ts": 1796238103.0,
-  "desc": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera ",
-  "ord": 1
- },
- "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
-  "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 11
- },
- "https://www.cloudquell.com/blog/amazon-bedrock-cost-allocation/": {
-  "title": "Amazon Bedrock Cost Allocation: How to Break Down Spend by Model, Token Type, and Team",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 12
- },
- "https://www.cloudquell.com/blog/tokenops-ai-token-economics/": {
-  "title": "TokenOps: How to Measure, Allocate and Control AI Token Costs",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 12
- },
- "https://api-docs.deepseek.com/guides/build_a_chatbot/": {
-  "title": "Click here to view the guide",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 0
- },
- "https://api-docs.deepseek.com/quick_start/pricing/": {
-  "title": "Models & Pricing",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 2
- },
- "https://api-docs.deepseek.com/news/news260910/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 3
- },
- "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": {
-  "title": "Introducing Muse Spark 1.1",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 0
- },
- "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/": {
-  "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 1
- },
- "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/": {
-  "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 2
- },
- "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/": {
-  "title": "Introducing Muse Image and Muse Video",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 3
- },
- "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/": {
-  "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 4
- },
- "https://ai.meta.com/meta-ai/media-generation/": {
-  "title": "Media Generation",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 5
- },
- "https://ai.meta.com/muse/what-are-ai-agents/": {
-  "title": "AI agents explained",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 6
- },
- "https://ai.meta.com/muse/what-is-agentic-ai/": {
-  "title": "What is agentic AI",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 7
- },
- "https://ai.meta.com/muse/agentic-ai-examples/": {
-  "title": "Agentic AI examples",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 8
- },
- "https://ai.meta.com/resources/": {
-  "title": "Resources & tools",
-  "source": "Meta AI 博客",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 9
- },
- "https://huggingface.co/enterprise": {
-  "title": "Team & Enterprise",
-  "source": "Hugging Face Trending",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/pro": {
-  "title": "Hugging Face PRO",
-  "source": "Hugging Face Trending",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 1
- },
- "https://huggingface.co/support": {
-  "title": "Enterprise Support",
-  "source": "Hugging Face Trending",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 2
- },
- "https://huggingface.co/inference/models": {
-  "title": "Inference Providers",
-  "source": "Hugging Face Trending",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 3
- },
- "https://huggingface.co/inference-endpoints": {
-  "title": "Inference Endpoints",
-  "source": "Hugging Face Trending",
-  "ts": 1796235756.7387424,
-  "desc": "",
-  "ord": 4
  }
 }
