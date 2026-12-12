@@ -1,4 +1,298 @@
 {
+ "https://www.cloudquell.com/managed-finops/": {
+  "title": "Managed FinOps",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 20
+ },
+ "https://artificialanalysis.ai/leaderboards/models": {
+  "title": "LLM Leaderboard",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 13
+ },
+ "https://artificialanalysis.ai/models/recommend": {
+  "title": "Model Recommender",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 14
+ },
+ "https://artificialanalysis.ai/data-playground": {
+  "title": "Data Playground",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 15
+ },
+ "https://www.iimedia.cn/c400/120840.html": {
+  "title": "艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告",
+  "source": "艾媒网",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
+  "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.anthropic.com/claude-haiku-5-5": {
+  "title": "Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 3
+ },
+ "https://www.anthropic.com/claude-opus-5-5": {
+  "title": "Introducing Claude Opus 5.5Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 4
+ },
+ "https://www.anthropic.com/research/early-progress-drug-development": {
+  "title": "Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 5
+ },
+ "https://www.anthropic.com/features/ebola-response": {
+  "title": "The Situation Report",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 6
+ },
+ "https://www.anthropic.com/institute/econ-scenarios": {
+  "title": "Scenarios for our economic future",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 7
+ },
+ "https://www.anthropic.com/features/making-of-claude-code": {
+  "title": "The making of Claude Code",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 8
+ },
+ "https://www.anthropic.com/features/project-deal": {
+  "title": "Project Deal: our Claude-run marketplace experiment",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 9
+ },
+ "https://www.anthropic.com/features/claude-on-mars": {
+  "title": "The first AI-planned drive on Mars",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 10
+ },
+ "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 12
+ },
+ "https://www.anthropic.com/news/roadshow-launch": {
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 15
+ },
+ "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
+  "title": "AI for Science expands to foundations and research institutions",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 16
+ },
+ "https://www.anthropic.com/news/expanding-partnership-gsa": {
+  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 17
+ },
+ "https://www.anthropic.com/news/s1-sec": {
+  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 18
+ },
+ "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
+  "title": "Donating Agent Skills to the Agentic AI Foundation",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 19
+ },
+ "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
+  "title": "Open call for guest investigators in the life sciences",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 20
+ },
+ "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
+  "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 21
+ },
+ "https://www.anthropic.com/news/public-benefit-fund": {
+  "title": "Investing in the public benefit",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 22
+ },
+ "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
+  "title": "An update on independent evaluators",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 23
+ },
+ "https://www.anthropic.com/news/2026-us-midterms": {
+  "title": "Preparing for the 2026 US midterms",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 24
+ },
+ "https://www.anthropic.com/news/singapore-office-opening": {
+  "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 25
+ },
+ "https://www.anthropic.com/news/distillation-defenses": {
+  "title": "Strengthening our defenses against distillation attacks",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 26
+ },
+ "https://www.anthropic.com/news/anthropic-cyber-mission": {
+  "title": "Introducing the Anthropic Cyber Mission",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 27
+ },
+ "https://www.anthropic.com/news/2026-usage-policy-update": {
+  "title": "2026 Usage Policy update",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 28
+ },
+ "https://www.anthropic.com/news/genesis-mission-commitment": {
+  "title": "Building on our commitment to American scientific discovery",
+  "source": "Anthropic Newsroom",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 29
+ },
+ "https://api-docs.deepseek.com/": {
+  "title": "DeepSeek API Docs",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 1
+ },
+ "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": {
+  "title": "ACE-Music/ACE-Music-V1-Flash Text-to-Audio • Updated about 2 hours ago • 35 • 300",
+  "source": "Hugging Face Trending",
+  "ts": 1797073460.6109118,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
+  "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+  "source": "WIRED AI",
+  "ts": 1797071400.0,
+  "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+  "ord": 0
+ },
+ "https://news.ycombinator.com/item?id=50864361": {
+  "title": "One-shot fifteen minute game creation as an AI benchmark",
+  "source": "Hacker News 头版",
+  "ts": 1797070740.0,
+  "desc": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b",
+  "ord": 0
+ },
+ "https://www.danshapiro.com/blog/2026/12/search-smuggling/": {
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "source": "Hacker News 头版",
+  "ts": 1797055761.0,
+  "desc": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 131\n# Comments: 35",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html": {
+  "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+  "source": "雷峰网",
+  "ts": 1797055320.0,
+  "desc": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙东教",
+  "ord": 0
+ },
+ "https://rdui.app": {
+  "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+  "source": "Hacker News 头版",
+  "ts": 1797046722.0,
+  "desc": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid si",
+  "ord": 2
+ },
+ "https://eraofai.org/": {
+  "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+  "source": "Hacker News 头版",
+  "ts": 1797039276.0,
+  "desc": "Article URL: https://eraofai.org/\nComments URL: https://news.ycombinator.com/item?id=50861666\nPoints: 65\n# Comments: 21",
+  "ord": 3
+ },
+ "https://daily.ai225.com/daily/2026-12-12": {
+  "title": "2026-12-12 AI 日报 · OpenAI发布GPT-6.3 Astra，Anthropic推迟旗舰预训练",
+  "source": "AI 日报 · AI225",
+  "ts": 1797036777.0,
+  "desc": "今日AI领域重点聚焦前沿模型迭代与安全治理动向。OpenAI正式发布旗舰模型GPT-6.3 Astra，首次具备原生音视频理解能力并引入持续模式，同时将订阅用户额度提升至3倍。另一方面，Anthropic因内部Model 7触及预警阈值，将自动化AI研发风险评估调至“不确定”并推迟下一代旗舰模型预训练。政策与生态方面，美国两党议员提出《TRACE法案》拟要求开源模型下载实名登记，引发开源社区争议；arXiv也涌现出像素空间图像编辑与推理模型思维崩塌等重要研究。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": {
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+  "source": "TechCrunch AI",
+  "ts": 1797034281.0,
+  "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "source": "The Verge AI",
+  "ts": 1797030785.0,
+  "desc": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": {
+  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+  "source": "TechCrunch AI",
+  "ts": 1797022625.0,
+  "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+  "ord": 1
+ },
  "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
   "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
   "source": "CloudQuell 发布日志",
@@ -216,6 +510,13 @@
   "desc": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
   "ord": 2
  },
+ "https://news.ycombinator.com/item?id=50854831": {
+  "title": "Ask HN: Technical books for learning AI?",
+  "source": "Hacker News 头版",
+  "ts": 1797004635.0,
+  "desc": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 229\n# Comments: 107",
+  "ord": 7
+ },
  "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": {
   "title": "The minimalist phones are starting to figure it out",
   "source": "The Verge AI",
@@ -417,7 +718,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 15 days ago • 3.15M • 15.2k",
@@ -431,7 +732,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 25
+  "ord": 23
  },
  "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": {
   "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
@@ -1110,7 +1411,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/Nanbeige/Nanbeige4.3-3B": {
   "title": "Nanbeige/Nanbeige4.3-3B Text Generation • 4B • Updated about 3 hours ago • 8 • 528",
@@ -1901,7 +2202,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796794972.9083288,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html": {
   "title": "阿里巴巴成立企业AI事业部 陈宇森领衔",
@@ -2349,7 +2650,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796715710.6578372,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://huggingface.co/LumineResearch/Lumine2": {
   "title": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated 6 days ago • 4.01k • 612",
@@ -2909,14 +3210,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": {
   "title": "strata-engine/Qwen4-35B-A3B-Strata Text Generation • 20B • Updated 2 days ago • 594k • 272",
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B": {
   "title": "sliderforthewin/Looped-Qwen4-35B-A3B Updated 1 day ago • 228",
@@ -3217,7 +3518,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796461307.8593364,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -3897,306 +4198,5 @@
   "ts": 1796335935.5954697,
   "desc": "",
   "ord": 9
- },
- "https://www.cloudquell.com/cloud-cost-optimization/": {
-  "title": "Cloud cost optimization",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 15
- },
- "https://www.cloudquell.com/multi-cloud-cost-management/": {
-  "title": "Multi-cloud cost management",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 16
- },
- "https://www.cloudquell.com/cloud-cost-allocation/": {
-  "title": "Cloud cost allocation",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 17
- },
- "https://www.cloudquell.com/aws-cost-anomaly-detection/": {
-  "title": "AWS cost anomaly detection",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 18
- },
- "https://www.cloudquell.com/finops-mcp-server/": {
-  "title": "FinOps MCP server",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 14
- },
- "https://www.cloudquell.com/effective-coverage/": {
-  "title": "Effective Coverage %",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 19
- },
- "https://www.cloudquell.com/integrations/aws/": {
-  "title": "AWS integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 22
- },
- "https://www.cloudquell.com/integrations/bedrock/": {
-  "title": "Bedrock cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 23
- },
- "https://www.cloudquell.com/integrations/snowflake/": {
-  "title": "Snowflake integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 21
- },
- "https://www.cloudquell.com/integrations/openai/": {
-  "title": "OpenAI integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 28
- },
- "https://www.cloudquell.com/integrations/anthropic/": {
-  "title": "Anthropic integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 29
- },
- "https://www.cloudquell.com/integrations/azure/": {
-  "title": "Azure integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 24
- },
- "https://www.cloudquell.com/integrations/azure-openai/": {
-  "title": "Azure OpenAI cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 25
- },
- "https://www.cloudquell.com/integrations/gcp/": {
-  "title": "GCP integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 26
- },
- "https://www.cloudquell.com/integrations/vertex-ai/": {
-  "title": "Vertex AI cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 27
- },
- "https://www.cloudquell.com/subprocessors/": {
-  "title": "Sub-processors",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 29
- },
- "https://artificialanalysis.ai/": {
-  "title": "Artificial Analysis",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 0
- },
- "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters": {
-  "title": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 9
- },
- "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent": {
-  "title": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual filesNovember 10, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 11
- },
- "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1": {
-  "title": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverageNovember 9, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 12
- },
- "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index": {
-  "title": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence IndexNovember 9, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 12
- },
- "https://artificialanalysis.ai/articles/decision-index-v2": {
-  "title": "Introducing the Artificial Analysis Decision Index v2November 8, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 12
- },
- "https://artificialanalysis.ai/articles/vials-aa": {
-  "title": "VIALS-AA: different paths to scientific image reasoningNovember 6, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 12
- },
- "https://artificialanalysis.ai/articles/thinking-machines-releases-inkling-2-small-highest-scoring-open-weights-model-outside-of-chinia-upon-weights-release-it": {
-  "title": "Thinking Machines Inkling 2 Small: the highest scoring open weights model outside of China pending weights releaseNovember 5, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 12
- },
- "https://github.com/team": {
-  "title": "Small and medium teams",
-  "source": "GitHub Trending",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 11
- },
- "https://github.com/NebuSec/ArtexPot": {
-  "title": "Honeypots that hack the hacking agent back",
-  "source": "Hacker News 头版",
-  "ts": 1796332834.0,
-  "desc": "Article URL: https://github.com/NebuSec/ArtexPot\nComments URL: https://news.ycombinator.com/item?id=50752625\nPoints: 81\n# Comments: 25",
-  "ord": 5
- },
- "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/": {
-  "title": "Redmond WA Police secretly implemented AI mass surveillance",
-  "source": "Hacker News 头版",
-  "ts": 1796331527.0,
-  "desc": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/\nComments URL: https://news.ycombinator.com/item?id=50752383\nPoints: 80\n# Comments: 47",
-  "ord": 0
- },
- "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
-  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-  "source": "Hacker News 头版",
-  "ts": 1796329854.0,
-  "desc": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\nComments URL: https://news.ycombinator.com/item?id=50751970\nPoints: 53\n# Comments: 14",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": {
-  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-  "source": "The Verge AI",
-  "ts": 1796329366.0,
-  "desc": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": {
-  "title": "The most important indicator in AI hasn’t turned red yet",
-  "source": "TechCrunch AI",
-  "ts": 1796327995.0,
-  "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/": {
-  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-  "source": "TechCrunch AI",
-  "ts": 1796327531.0,
-  "desc": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-  "ord": 1
- },
- "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming": {
-  "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-  "source": "The Verge AI",
-  "ts": 1796320800.0,
-  "desc": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo",
-  "ord": 1
- },
- "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": {
-  "title": "Introducing mid-conversation instructions in the Gemini API",
-  "source": "Google AI 博客",
-  "ts": 1796320800.0,
-  "desc": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-  "ord": 0
- },
- "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": {
-  "title": "My AI shopping agent failed me on Black Friday",
-  "source": "The Verge AI",
-  "ts": 1796319772.0,
-  "desc": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono",
-  "ord": 2
- },
- "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/": {
-  "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-  "source": "TechCrunch AI",
-  "ts": 1796319394.0,
-  "desc": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-  "ord": 2
- },
- "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": {
-  "title": "LinkedIn still has a ton of AI posts",
-  "source": "The Verge AI",
-  "ts": 1796319005.0,
-  "desc": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, c",
-  "ord": 3
- },
- "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": {
-  "title": "The latest AI news we announced in November 2026",
-  "source": "Google AI 博客",
-  "ts": 1796317200.0,
-  "desc": "Here are Google’s latest AI updates from November 2026",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": {
-  "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-  "source": "TechCrunch AI",
-  "ts": 1796316008.0,
-  "desc": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-  "ord": 3
- },
- "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/": {
-  "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-  "source": "TechCrunch AI",
-  "ts": 1796315269.0,
-  "desc": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-  "ord": 4
- },
- "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": {
-  "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-  "source": "The Verge AI",
-  "ts": 1796315067.0,
-  "desc": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the",
-  "ord": 4
- },
- "https://www.producthunt.com/products/dots-by-openai": {
-  "title": "Dots for ChatGPT Plus",
-  "source": "Product Hunt",
-  "ts": 1796314415.0,
-  "desc": "",
-  "ord": 3
- },
- "https://huggingface.co/blog/allenai/molmo3": {
-  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-  "source": "Hugging Face 博客",
-  "ts": 1796313332.0,
-  "desc": "",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/": {
-  "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-  "source": "TechCrunch AI",
-  "ts": 1796312882.0,
-  "desc": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-  "ord": 5
  }
 }
