@@ -1,4 +1,137 @@
 {
+ "https://www.cloudquell.com/finops-mcp-server/": {
+  "title": "FinOps MCP server",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 14
+ },
+ "https://www.cloudquell.com/cloud-cost-optimization/": {
+  "title": "Cloud cost optimization",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 15
+ },
+ "https://www.cloudquell.com/multi-cloud-cost-management/": {
+  "title": "Multi-cloud cost management",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 16
+ },
+ "https://www.cloudquell.com/cloud-cost-allocation/": {
+  "title": "Cloud cost allocation",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 17
+ },
+ "https://www.cloudquell.com/aws-cost-anomaly-detection/": {
+  "title": "AWS cost anomaly detection",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 18
+ },
+ "https://www.cloudquell.com/effective-coverage/": {
+  "title": "Effective Coverage %",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 19
+ },
+ "https://www.cloudquell.com/integrations/aws/": {
+  "title": "AWS integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 22
+ },
+ "https://www.cloudquell.com/integrations/bedrock/": {
+  "title": "Bedrock cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 23
+ },
+ "https://www.cloudquell.com/integrations/azure/": {
+  "title": "Azure integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 24
+ },
+ "https://www.cloudquell.com/integrations/azure-openai/": {
+  "title": "Azure OpenAI cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 25
+ },
+ "https://www.cloudquell.com/integrations/gcp/": {
+  "title": "GCP integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 26
+ },
+ "https://www.cloudquell.com/integrations/vertex-ai/": {
+  "title": "Vertex AI cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 27
+ },
+ "https://www.cloudquell.com/integrations/openai/": {
+  "title": "OpenAI integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 28
+ },
+ "https://www.cloudquell.com/integrations/anthropic/": {
+  "title": "Anthropic integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 29
+ },
+ "https://artificialanalysis.ai/": {
+  "title": "Artificial Analysis",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 0
+ },
+ "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters": {
+  "title": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 9
+ },
+ "https://www.iimedia.cn/c1061/121566.html": {
+  "title": "2026年中国情感服务消费者对AI婚恋服务的期待：复盘脱单失败与沟通能力训练呼声较高，闭环服务需求明显",
+  "source": "艾媒网",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 2
+ },
+ "https://github.com/team": {
+  "title": "Small and medium teams",
+  "source": "GitHub Trending",
+  "ts": 1797078239.222722,
+  "desc": "",
+  "ord": 11
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": {
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "source": "The Verge AI",
+  "ts": 1797076800.0,
+  "desc": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod",
+  "ord": 0
+ },
  "https://www.cloudquell.com/managed-finops/": {
   "title": "Managed FinOps",
   "source": "CloudQuell 发布日志",
@@ -221,7 +354,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -235,6 +368,13 @@
   "source": "Hacker News 头版",
   "ts": 1797070740.0,
   "desc": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/516721.html": {
+  "title": "Qwen-SVG离大谱，连声音都能Coding了",
+  "source": "量子位",
+  "ts": 1797058270.0,
+  "desc": "纯代码Coding出有声视频",
   "ord": 0
  },
  "https://www.danshapiro.com/blog/2026/12/search-smuggling/": {
@@ -251,12 +391,33 @@
   "desc": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙东教",
   "ord": 0
  },
+ "https://www.qbitai.com/2026/12/516713.html": {
+  "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+  "source": "量子位",
+  "ts": 1797049303.0,
+  "desc": "机器人必须及时应对变化",
+  "ord": 1
+ },
  "https://rdui.app": {
   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
   "source": "Hacker News 头版",
   "ts": 1797046722.0,
   "desc": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid si",
   "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/516705.html": {
+  "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+  "source": "量子位",
+  "ts": 1797043940.0,
+  "desc": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/516677.html": {
+  "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+  "source": "量子位",
+  "ts": 1797043224.0,
+  "desc": "把自家生态整闭环了…",
+  "ord": 3
  },
  "https://eraofai.org/": {
   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
@@ -2202,7 +2363,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796794972.9083288,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html": {
   "title": "阿里巴巴成立企业AI事业部 陈宇森领衔",
@@ -4037,166 +4198,5 @@
   "ts": 1796350260.0,
   "desc": "一个聊天机器人，让航空公司赔了812加元，也赔上了信任。这是碳硅道统案例库首篇标杆复盘，我们用“道术错位”框架，拆解这起AI事故的深层逻辑。2022年11月，加拿大乘客杰克·莫法特的祖母离世，他需要安排丧亲出行，于是在加拿大航空官网咨询丧亲优惠票价，与网站内置聊天机器人展开交互。这款机器人是官网自动化客服渠道，负责政策答疑，但其内部考核指标、成本目标与底层技术细节并未对外公开。机器人告知莫法特，如果需要即刻出行，或是已经完成旅行，可以在机票签发日起90天之内提交丧亲优惠票价申请。但就在同个官网的政策页面，白纸黑字写明：旅行结束之后，不再受理丧亲票价的追溯申请。同一企业的官方渠道，输出了两套互相",
   "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html": {
-  "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”",
-  "source": "雷峰网",
-  "ts": 1796349780.0,
-  "desc": "2018年3月18日，美国亚利桑那州坦佩市。夜色中，一名推着自行车的行人横穿马路，被一台搭载Uber开发阶段自动驾驶系统的测试SUV撞击，行人当场死亡。依据NTSB调查报告记录：碰撞发生前5.6秒传感器已经探测到该行人，但系统始终未能将其准确识别为行人，也无法可靠预测行进轨迹；直至碰撞前约1.2秒，系统才判定碰撞迫近，而此时工况已经超出系统制动响应规格。同时系统在自动驾驶模式下被设计为禁止执行紧急制动与碰撞缓解动作，全部避险责任被移交车内安全员。这起悲剧的根源，并非某一个孤立算法bug，而是一套多层安全闸门连环崩塌的复合闸门失效。如果说Getty案是数字世界里规则定义的博弈，Uber事故则是物",
-  "ord": 7
- },
- "https://www.qbitai.com/2026/12/514888.html": {
-  "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-  "source": "量子位",
-  "ts": 1796348384.0,
-  "desc": "让认知与“感知行动”高效协作",
-  "ord": 7
- },
- "https://daily.ai225.com/daily/2026-12-04": {
-  "title": "2026-12-04 AI 日报 · 美德机构与科技巨头促后量子密码迁移，黄仁勋国会听证遭严厉质询",
-  "source": "AI 日报 · AI225",
-  "ts": 1796346521.0,
-  "desc": "今日 AI 领域聚焦安全合规与模型工程进展。八大科技巨头联合支持加速向后量子密码迁移，比特币一度跌至约 5.2 万美元；白宫工作组要求前沿实验室年底前聘请外部安全审计，黄仁勋出席参议院听证会回应芯片转运与个人风波。模型端，Allen AI 开源 Molmo 3，Google 发布开源医疗模型 MedGemma 2 并更新 Gemini API，Anthropic 公测 Bedrock 托管智能体、Claude 攻克数学悬案，MiniMax 发布 M4 并拟数周后开源。",
-  "ord": 0
- },
- "https://drawsolve.com/blog/building-with-ai": {
-  "title": "I quit big tech to build with AI",
-  "source": "Hacker News 头版",
-  "ts": 1796345748.0,
-  "desc": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent determini",
-  "ord": 3
- },
- "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/": {
-  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-  "source": "TechCrunch AI",
-  "ts": 1796344552.0,
-  "desc": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-  "ord": 0
- },
- "https://claude.com/resources/articles/introducing-personal-finance-in-claude": {
-  "title": "Personal Finance in Claude",
-  "source": "Hacker News 头版",
-  "ts": 1796343785.0,
-  "desc": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude\nComments URL: https://news.ycombinator.com/item?id=50754549\nPoints: 152\n# Comments: 149",
-  "ord": 4
- },
- "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": {
-  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-  "source": "TechCrunch AI",
-  "ts": 1796343252.0,
-  "desc": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-  "ord": 1
- },
- "https://huggingface.co/blog/qwen4": {
-  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-  "source": "Hugging Face 博客",
-  "ts": 1796342400.0,
-  "desc": "",
-  "ord": 0
- },
- "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
-  "title": "Sierra completes 3 months of work in 2 days with Codex",
-  "source": "OpenAI News",
-  "ts": 1796342400.0,
-  "desc": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-  "ord": 1
- },
- "https://themodelgap.com/new-ai-models": {
-  "title": "Qwen4-35B-A3B open weights and live Qwen Cloud API",
-  "source": "The Model Gap",
-  "ts": 1796342400.0,
-  "desc": "Qwen4-35B-A3B shipped on December 4, 2026 as Apache 2.0 open weights, with the API live on Qwen Cloud. The live card lists $0.06 input and $0.36 output per million tokens. Implicit cache is $0.003, five-minute explicit cache creation is $0.075, one-hour explicit cache creation is $0.12, and explicit",
-  "ord": 0
- },
- "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": {
-  "title": "Silicon Valley, is this your king?",
-  "source": "The Verge AI",
-  "ts": 1796339700.0,
-  "desc": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
-  "ord": 0
- },
- "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": {
-  "title": "Rumors of the encryption AI apocalypse keep coming",
-  "source": "The Verge AI",
-  "ts": 1796338754.0,
-  "desc": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": {
-  "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-  "source": "TechCrunch AI",
-  "ts": 1796336558.0,
-  "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-  "ord": 2
- },
- "https://www.wired.com/story/jensen-huangs-story-keeps-changing/": {
-  "title": "Jensen Huang’s Story Keeps Changing",
-  "source": "WIRED AI",
-  "ts": 1796335988.0,
-  "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-  "ord": 0
- },
- "https://www.cloudquell.com/blog/new-ai-models-october-2026/": {
-  "title": "October 2026 releases, in depth",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 1
- },
- "https://www.cloudquell.com/blog/new-ai-models-september-2026/": {
-  "title": "September 2026 releases, in depth",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 2
- },
- "https://www.cloudquell.com/blog/llm-api-pricing-comparison/": {
-  "title": "LLM API pricing comparison (all providers)",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 3
- },
- "https://www.cloudquell.com/blog/cheapest-llm-api/": {
-  "title": "The cheapest LLM API per million tokens",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 4
- },
- "https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/": {
-  "title": "OpenAI vs Anthropic API pricing",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 5
- },
- "https://www.cloudquell.com/ai-cost-management/": {
-  "title": "AI cost management: track AI spend next to your cloud bill",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 6
- },
- "https://www.cloudquell.com/blog/ai-spend-budget-alerts/": {
-  "title": "Set a budget on your AI spend before the invoice does",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 7
- },
- "https://www.cloudquell.com/blog/anthropic-api-cost-tracking/": {
-  "title": "Anthropic API cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 8
- },
- "https://www.cloudquell.com/blog/track-openai-api-costs/": {
-  "title": "How to track OpenAI API costs",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796335935.5954697,
-  "desc": "",
-  "ord": 9
  }
 }

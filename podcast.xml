@@ -8,6 +8,55 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月12日速递：Artificial Analysis</title>
+    <description>今日要点：Artificial Analysis；2026-2027年中国机器人行业发展白皮书；AI fan films have none of thei；Introducing Claude Fable 5.2 a；Click here to view the guide
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 12 日，星期六。
+女：今天信息量不小，你先说说最重磅的那条吧。
+男：OpenAI 正式发了 GPT-6.3 Astra，号称是他们面向最难工作的新旗舰。
+女：这个版本名字听着挺玄，它到底新在哪？
+男：第一次具备原生音视频理解能力，还引入了一个叫持续模式的东西。
+女：持续模式是什么意思，是能一直挂着干活吗？
+男：可以理解成模型能长时间保持上下文和任务状态，不用每次从头交代。
+女：那对普通用户有什么直接好处？
+男：订阅用户的额度直接提到三倍，等于加量不加价，这点挺实在。
+女：同一天 Anthropic 那边好像也有动作，是发新模型吗？
+男：对，他们发了 Claude Fable 5.2 和 Mythos 5.2，主打编程、金融和科研。
+女：听着像是冲着高难度技术活去的，跟 Astra 正面撞上了。
+男：还有个小而快的 Haiku 5.5，专攻摘要、子代理和浏览器操作这类高频活。
+女：不过我记得 Anthropic 今天还有一条更耐人寻味的消息。
+男：没错，他们因为内部 Model 7 触及预警阈值，把自动化 AI 研发的风险评估调成了不确定。
+女：然后呢，是不是意味着他们主动踩了刹车？
+男：他们推迟了下一代旗舰模型的预训练，这在竞赛节奏里算是很少见的决定。
+女：这其实是在说，模型自己参与研发快到需要设红线的程度了。
+男：说到红线，美国两党议员提了个 TRACE 法案，要求开源模型下载实名登记。
+女：这个在开源社区肯定炸锅，实名会不会把生态活力给压住？
+男：争议就在这，安全和开放之间的老矛盾，又被推到台面上了。
+女：模型之外，今天机器人那边也挺热闹，蚂蚁办了个越野赛。
+男：ATEC2026 在香港麦理浩径开赛，二十支队伍让机器人上山跑一公里环线。
+女：任务都有什么，光走路可不够看吧。
+男：越野行进、垃圾拾取分类、复杂地形越障，三项连着做，限时六十分钟。
+女：这有点像给具身智能设了场图灵测试，考的是真实世界的应变。
+男：对，酷哇那边也说了类似的话，通用大模型之外，机器人还得养成物理直觉。
+女：再看一条跟普通人更近的，WhatsApp 要上诈骗提醒功能了。
+男：它用本地运行的 AI 检测可疑对话，会临时挂起聊天并给出替代建议。
+女：本地跑这点挺关键，隐私不用全交出去，响应也更快。
+男：还有 Google 的 SynthID 检测器，现在也能识别 C2PA 内容凭证了。
+女：等于给 AI 生成内容多叠了一层溯源标签，找来源更方便。
+男：剩下几条我一句话带过，Qwen 能用纯代码生成有声视频，挺离谱。
+女：Meta 发了 Muse Spark 1.1，DeepSeek 更新了文档，CloudQuell 聊云账单差异。
+男：还有 Zoox 联创做了个变形配送机器人，主打免配送费。
+女：AI 拍的粉丝电影被吐槽没灵魂，只学了商业大片的皮毛。
+男：Google DeepMind 在帮电网缓解拥堵，毫秒级调度，挺务实。
+女：今天从模型竞赛讲到安全刹车，再到机器人上山，主线其实是 AI 正走进现实。
+女：好，今天就聊到这，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261212</guid>
+    <pubDate>Sat, 12 Dec 2026 20:25:17 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261212.mp3" length="1507419" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月11日速递：Storage Buckets</title>
     <description>今日要点：Storage Buckets；After outcry, Chamberlain deci；27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同；AI agent Instinct rolls out it；How to Make Real Pixel Art Gam
 
