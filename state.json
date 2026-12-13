@@ -1,4 +1,151 @@
 {
+ "https://www.cloudquell.com/blog/new-ai-models-october-2026/": {
+  "title": "October 2026 releases, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.cloudquell.com/blog/new-ai-models-september-2026/": {
+  "title": "September 2026 releases, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.cloudquell.com/blog/llm-api-pricing-comparison/": {
+  "title": "LLM API pricing comparison (all providers)",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 3
+ },
+ "https://www.cloudquell.com/blog/cheapest-llm-api/": {
+  "title": "The cheapest LLM API per million tokens",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 4
+ },
+ "https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/": {
+  "title": "OpenAI vs Anthropic API pricing",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 5
+ },
+ "https://www.cloudquell.com/ai-cost-management/": {
+  "title": "AI cost management: track AI spend next to your cloud bill",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 6
+ },
+ "https://www.cloudquell.com/blog/ai-spend-budget-alerts/": {
+  "title": "Set a budget on your AI spend before the invoice does",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 7
+ },
+ "https://www.cloudquell.com/blog/anthropic-api-cost-tracking/": {
+  "title": "Anthropic API cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 8
+ },
+ "https://www.cloudquell.com/blog/track-openai-api-costs/": {
+  "title": "How to track OpenAI API costs",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 9
+ },
+ "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B": {
+  "title": "ukisai/Swift-Qwen4-35B-A3B Image-Text-to-Text • 57B • Updated 1 day ago • 829 • 314",
+  "source": "Hugging Face Trending",
+  "ts": 1797130373.1342008,
+  "desc": "",
+  "ord": 29
+ },
+ "https://daily.ai225.com/daily/2026-12-13": {
+  "title": "2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破",
+  "source": "AI 日报 · AI225",
+  "ts": 1797123382.0,
+  "desc": "今日AI领域聚焦安全监管、商业化挑战与开源前沿进展。政策与安全方面，英国AISI发布首批前沿模型安全技术指南，前顶级实验室安全人员转向立法推动外部监管；产业层面，OpenAI被曝11月企业营收不及预期并推迟消费级硬件至2027年，Google暂停与Mercor合作，德州电网亦披露近七成拟建AI数据中心未落实客户。技术与开源生态亮点频现，AI2发布3D空间模型Molmo 3，全开源32B模型FM-Pochi达IMO铜牌水准，雷鸟创新发布第四代全彩光学系统，软硬件协同演进持续加速。",
+  "ord": 0
+ },
+ "https://math.mit.edu/~drew/erh/": {
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "source": "Hacker News 头版",
+  "ts": 1797115726.0,
+  "desc": "Article URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 184\n# Comments: 103",
+  "ord": 0
+ },
+ "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf": {
+  "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+  "source": "Hacker News 头版",
+  "ts": 1797114396.0,
+  "desc": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50870425\nPoints: 39\n# Comments: 11",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": {
+  "title": "Google may have paused its work with data labeling startup Mercor",
+  "source": "TechCrunch AI",
+  "ts": 1797108656.0,
+  "desc": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "source": "The Verge AI",
+  "ts": 1797102782.0,
+  "desc": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
+  "ord": 0
+ },
+ "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
+  "title": "The abc conjecture [pdf]",
+  "source": "Hacker News 头版",
+  "ts": 1797099074.0,
+  "desc": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 494\n# Comments: 477",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": {
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "source": "TechCrunch AI",
+  "ts": 1797098400.0,
+  "desc": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "source": "TechCrunch AI",
+  "ts": 1797096475.0,
+  "desc": "OpenAI reportedly missed most of its revenue targets in November.",
+  "ord": 2
+ },
+ "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "source": "The Verge AI",
+  "ts": 1797096297.0,
+  "desc": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html": {
+  "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+  "source": "雷峰网",
+  "ts": 1797083340.0,
+  "desc": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理、电子表格和演示文稿。但从整个赛道看，热度之下，AI办公落地仍是难题。企业AI和上一代SaaS、信息化、数字化建设有着明显不同：企业不再只是采购一套标准化软件，而是希望AI进入具体业务场景，帮助员工提效，甚至把",
+  "ord": 0
+ },
+ "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/": {
+  "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+  "source": "WIRED AI",
+  "ts": 1797080400.0,
+  "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+  "ord": 0
+ },
  "https://www.cloudquell.com/finops-mcp-server/": {
   "title": "FinOps MCP server",
   "source": "CloudQuell 发布日志",
@@ -354,7 +501,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 28
+  "ord": 24
  },
  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -362,6 +509,13 @@
   "ts": 1797071400.0,
   "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
   "ord": 0
+ },
+ "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html": {
+  "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
+  "source": "雷峰网",
+  "ts": 1797071100.0,
+  "desc": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。 开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙",
+  "ord": 1
  },
  "https://news.ycombinator.com/item?id=50864361": {
   "title": "One-shot fifteen minute game creation as an AI benchmark",
@@ -879,7 +1033,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 24
+  "ord": 26
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 15 days ago • 3.15M • 15.2k",
@@ -1245,6 +1399,13 @@
   "desc": "",
   "ord": 0
  },
+ "https://themodelgap.com/new-ai-models": {
+  "title": "OpenAI launches GPT-6.3 Astra — API id gpt-6.3-astra, $8/$40 per 1M tokens, 1,050,000-token context",
+  "source": "The Model Gap",
+  "ts": 1796947200.0,
+  "desc": "OpenAI released GPT-6.3 Astra on 2026-12-11 as API id gpt-6.3-astra. Standard short-context price is $8 input and $40 output per million tokens, cached input $0.40, the same standard price as GPT-6.2 Astra. Above 272,000 input tokens the model page charges $16 input and $60 output for the whole requ",
+  "ord": 0
+ },
  "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/": {
   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
   "source": "WIRED AI",
@@ -1572,14 +1733,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://huggingface.co/Nanbeige/Nanbeige4.3-3B": {
   "title": "Nanbeige/Nanbeige4.3-3B Text Generation • 4B • Updated about 3 hours ago • 8 • 528",
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
   "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated about 15 hours ago • 106 • 420",
@@ -2356,7 +2517,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796794972.9083288,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
   "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF Image-Text-to-Text • 34.5M • Updated about 2 hours ago • 2.25M • 510",
@@ -3371,14 +3532,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 17
+  "ord": 16
  },
  "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": {
   "title": "strata-engine/Qwen4-35B-A3B-Strata Text Generation • 20B • Updated 2 days ago • 594k • 272",
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 25
+  "ord": 28
  },
  "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B": {
   "title": "sliderforthewin/Looped-Qwen4-35B-A3B Updated 1 day ago • 228",
@@ -4015,7 +4176,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796373374.7147384,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
   "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF Text Generation • 27B • Updated 9 days ago • 963k • 1.18k",
@@ -4037,166 +4198,5 @@
   "ts": 1796370685.0,
   "desc": "",
   "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html": {
-  "title": "华为Mate X8开售即火爆，以全面进化诠释“华为史上最强大折叠”",
-  "source": "雷峰网",
-  "ts": 1796370540.0,
-  "desc": "12月4日，全新一代大折叠华为Mate X8迎来首销。全渠道同步开售之后，线上平台迅速售罄，线下门店客流云集、购机队伍有序排起，市场热度远超预期。从预约阶段持续攀升的关注度，到首销当日集中释放的抢购热潮，华为Mate X8延续大折叠系列一贯强劲的市场号召力，以“眼前一亮，大不一样”的全方位焕新体验，回应消费者对“史上最强大折叠”的热切期待。这份高涨的市场反响，首先来自消费者对华为Mate X8外观设计的认可。新机推出青云锦、紫金锦、丹霞锦、苍穹黑、雪域白五款焕新配色，并对背板、摄像头模组、腰线进行全面重构，辨识度与高级感同步拉满，是华为大折叠史上外观升级幅度最大的一次。其中，紫金锦沉稳大气而不",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html": {
-  "title": "2026稀土掘金JueJinXLab 年度大会观众报名开启",
-  "source": "雷峰网",
-  "ts": 1796370180.0,
-  "desc": "聚焦「AI 带来的新生意」，2026JueJinXLab年度大会开放观众报名2026 年 12 月 26 日（周六）09:00–17:00，2026JueJinXLab年度大会将在深圳举行。本届大会由稀土掘金主办，以「AI 带来的新生意」为主题，通过主论坛、四个分论坛、现场开放麦和 AI 作品展区，探讨 AI 如何让过去成本过高的产品与服务成为可能，以及开发者和小团队如何找到第一批愿意付费的客户。大会已开放线下观众报名，活动免费，采用审核制。据主办方介绍，目前已超过几百人报名，报名者以 AI 深度使用者和 AI 行业从业者为主。上午主论坛：主题演讲与圆桌对谈月比特科技创始人、IDEA 研究院荣",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html": {
-  "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-  "source": "雷峰网",
-  "ts": 1796370000.0,
-  "desc": "12月1日至4日，由新华社品牌工作办公室、新华网、新华社海南分社主办的2026企业家博鳌论坛系列活动在海南博鳌举行。作为系列活动之一，以“AI赋能 质效双升”为主题的2026人工智能与产业数字化创新论坛于2日举行。论坛期间，面壁智能副总裁周树峰接受新华网专访。周树峰认为，密度定律推动智能从云端走向端侧，智能普惠的落点是让每个人拥有“能力够强、就在身边、只属于自己”的智能。面壁智能副总裁周树峰接受新华网专访他表示，大模型的最大能力密度随时间呈指数级增长。也就是说，随着数据、算力、算法协同发展，实现相同智能水平所需要的参数会越来越少。他把这看作通用AI走向普惠的前提。面壁智能内部一直追踪两条曲线。",
-  "ord": 7
- },
- "https://www.leiphone.com/category/industrynews/ZSSWtlt2l4WenC2M.html": {
-  "title": "亚马逊云科技年度技术合作伙伴奖揭晓，中美AI数据厂商OceanBase、Snowflake分获区域奖",
-  "source": "雷峰网",
-  "ts": 1796369820.0,
-  "desc": "近日，在拉斯维加斯举行的亚马逊云科技re:Invent 2026 大会上，OceanBase 获得亚马逊云科技大中华区年度技术合作伙伴奖。该奖项旨在表彰合作伙伴依托亚马逊云科技降低成本、提升业务敏捷性以及加快业务创新的落地成果与商业化表现。奖项由亚马逊云科技专家小组基于严格的标准和第三方调研机构Canalys对申报数据进行审计评选而出。该奖项是对OceanBase 在亚马逊云科技Marketplace 上的业务进展和全球客户增长的进一步肯定和认可。本届亚马逊云科技年度技术合作伙伴奖的六家得主中，有三家来自AI数据基础设施领域。MongoDB、Snowflake 和 OceanBase 分别获得",
-  "ord": 8
- },
- "https://www.noemamag.com/intellectual-debt-after-generative-ai/": {
-  "title": "Intellectual Debt After Generative AI",
-  "source": "Hacker News 头版",
-  "ts": 1796369084.0,
-  "desc": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 41\n# Comments: 3",
-  "ord": 0
- },
- "https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html": {
-  "title": "中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？",
-  "source": "雷峰网",
-  "ts": 1796368740.0,
-  "desc": "个体理性叠加起来，反而产生集体非理性。这是经典的「囚徒困境」。如今，这场博弈正发生在扫地机器人行业。扫地机已经是一个认知度非常高的清洁电器品类。IDC数据显示，2025年全球家用清洁机器人市场出货量达3272万台，同比增长20.1%，其中扫地机器人出货2412.4万台，增长17.1%。全球出货量前五，清一色是中国厂商的名字。但牌桌的另一边，却没有多少人真正赢得了这场竞争。就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这",
-  "ord": 9
- },
- "https://www.qbitai.com/2026/12/515018.html": {
-  "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-  "source": "量子位",
-  "ts": 1796366267.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/514978.html": {
-  "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-  "source": "量子位",
-  "ts": 1796365835.0,
-  "desc": "全组共用一个AI同事，超丝滑！",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/514970.html": {
-  "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-  "source": "量子位",
-  "ts": 1796365790.0,
-  "desc": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/514935.html": {
-  "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-  "source": "量子位",
-  "ts": 1796365442.0,
-  "desc": "2026企业家博鳌论坛系列活动在海南博鳌举行",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/x1jmgfwEAygIFZjs.html": {
-  "title": "超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长",
-  "source": "雷峰网",
-  "ts": 1796365380.0,
-  "desc": "欧盟税改之下，速卖通逆势拿下新的好成绩。 据研究机构CBCommerce.eu最新发布的《2026欧洲跨境电商平台百强》报告显示，阿里旗下的跨境电商平台速卖通AliExpress超越eBay，冲进榜单前三。   不仅如此，从单个国家来看速卖通表现更加稳定。据意大利电商研究机构Yocabe最新发布的《2026电商平台版图》显示：欧盟税改以来，多个跨境电商平台网站流量下滑明显，在这波集体遇冷下，速卖通仍以1800万次的月均访问量位列意大利电商平台第三，在西班牙位列第二、法国荷兰均进入前五，进一步巩固市场地位。 值得注意的是，两份报告均将\"本地履约\"列为欧洲头部电商平台的核心竞争力，Yocabe还在",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/514932.html": {
-  "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-  "source": "量子位",
-  "ts": 1796365068.0,
-  "desc": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
-  "ord": 4
- },
- "https://www.leiphone.com/category/industrynews/hjq9nTFl42WMZo3Y.html": {
-  "title": "超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长",
-  "source": "雷峰网",
-  "ts": 1796365020.0,
-  "desc": "据研究机构CBCommerce.eu最新发布的《2026欧洲跨境电商平台百强》报告显示，阿里旗下的跨境电商平台速卖通AliExpress超越eBay逆势冲进欧洲前三。另一份来自意大利电商调研机构Yocabe的报告也显示，在多个跨境电商平台流量下滑的情况下，速卖通仍以1800万次月均访问量位列第三，在西班牙、荷兰等国家均稳居前五。本地化和Brand+成为速卖通在欧洲加速爆发的主要动力。 ",
-  "ord": 1
- },
- "https://www.producthunt.com/products/qwen3": {
-  "title": "Qwen4-35B-A3B",
-  "source": "Product Hunt",
-  "ts": 1796358842.0,
-  "desc": "",
-  "ord": 0
- },
- "https://futurism.com/artificial-intelligence/openai-financial-trouble": {
-  "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-  "source": "Hacker News 头版",
-  "ts": 1796357652.0,
-  "desc": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble\nComments URL: https://news.ycombinator.com/item?id=50756365\nPoints: 166\n# Comments: 145",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/514926.html": {
-  "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-  "source": "量子位",
-  "ts": 1796356644.0,
-  "desc": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-  "ord": 5
- },
- "https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html": {
-  "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026",
-  "source": "雷峰网",
-  "ts": 1796355000.0,
-  "desc": "2016 年的夏天，三百多人挤在一个会议厅里听 AI 方向的学者讲话。那一年，AlphaGo 刚刚击败李世石，整个行业都沉浸在“奇点要来了”的气氛里。中国工程院院士、鹏城实验室主任高文站上台，提醒在座各位，学术界和产业界之间，沟通平台太少了。他是大会主席，也是 GAIR 的发起人之一。那届大会，200 多位演讲者，话题横跨机器人、计算机视觉、语音识别、金融科技。边界很宽，野心很大。试图在学产之间架一座桥，这是第一届全球人工智能与机器人大会（GAIR）的底色。此后，大会没有停下脚步。2017 年，主题转向产业落地；2018 年，拆分成十几个垂直专场；2019 年，以人工智能四十周年为节点，把历史",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/514914.html": {
-  "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-  "source": "量子位",
-  "ts": 1796354616.0,
-  "desc": "许华哲创业最新交卷",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html": {
-  "title": "2026广州车展：小米HAD新版本发布，小米澎程系列累计交付超6万台",
-  "source": "雷峰网",
-  "ts": 1796351880.0,
-  "desc": "11月27日，第二十四届广州国际汽车展览会在广交会展馆拉开帷幕。小米汽车在D区17号馆 · 17202设展，并在发布会上正式发布小米辅助驾驶（Xiaomi HAD）最新版本，小米澎程N70以「智能可变大五座SUV」亮相，成为展台核心车型。自上市以来，小米澎程全系市场表现持续强劲，截至11月26日，累计交付已突破6万台。在刚刚过去的10月份，小米澎程全系延续热销态势：N70斩获增程车及中大型SUV销量冠军，N90荣获大型SUV销量冠军。小米汽车调研数据显示，小米澎程用户中50.3%此前开的是燃油车，家庭用户也占比达87.8%。N70：智能可变大五座SUVN70作为小米澎程系列的主力车型，共Pro",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html": {
-  "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
-  "source": "雷峰网",
-  "ts": 1796350800.0,
-  "desc": "2025年11月4日英国高等法院就Getty Images诉Stability-AI知识产权纠纷作出一审判决（基于英国高等法院2025年11月一审判决）。Getty Images在审判阶段主动放弃训练与开发、输出侵权及数据库权利侵权等多项主张；法院驳回了Getty“模型权重构成版权法意义上侵权复制品”的二次侵权主张。商标层面，法院认定v1.x、v2.x部分特定生成实例构成有限、历史性商标侵权，但未能证明SD XL、v1.6在英国真实用户场景下产生同类侵权水印。截至2026-12-03，本案仍处于上诉阶段。Getty Images获得上诉许可，试图重新界定模型权重的法律属性；Stability-",
-  "ord": 4
- },
- "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "title": "Qwen4-35B-A3B",
-  "source": "Hacker News 头版",
-  "ts": 1796350332.0,
-  "desc": "https://artificialanalysis.ai/models/qwen4-35b-a3b\n\nComments URL: https://news.ycombinator.com/item?id=50755448\nPoints: 613\n# Comments: 135",
-  "ord": 15
- },
- "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html": {
-  "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
-  "source": "雷峰网",
-  "ts": 1796350320.0,
-  "desc": "要闻提示1.巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完2.DeepSeek发布AI系统性风险管理政策3.微信正式适配iPhone Duo！苹果折叠屏公摊大黑边消失4.MiniMax、月之暗面开始招聘具身智能人才5.安克创新回应3C证书暂停：系标识印刷问题，不涉电芯安全6.奈雪的茶创始人夫妇已申报缴纳个税：企业生产运营未受影响7.冲上热搜！苹果输入法被指输入“学校”会自动联想到贵阳某中学，客服回应8.特斯拉已叫停车载AI芯片项目：开发过程遇阻，马斯克放弃AI4.5芯片今日头条巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完当地时间12",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/3URytRMcNPiXdWNF.html": {
-  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
-  "source": "雷峰网",
-  "ts": 1796350260.0,
-  "desc": "一个聊天机器人，让航空公司赔了812加元，也赔上了信任。这是碳硅道统案例库首篇标杆复盘，我们用“道术错位”框架，拆解这起AI事故的深层逻辑。2022年11月，加拿大乘客杰克·莫法特的祖母离世，他需要安排丧亲出行，于是在加拿大航空官网咨询丧亲优惠票价，与网站内置聊天机器人展开交互。这款机器人是官网自动化客服渠道，负责政策答疑，但其内部考核指标、成本目标与底层技术细节并未对外公开。机器人告知莫法特，如果需要即刻出行，或是已经完成旅行，可以在机票签发日起90天之内提交丧亲优惠票价申请。但就在同个官网的政策页面，白纸黑字写明：旅行结束之后，不再受理丧亲票价的追溯申请。同一企业的官方渠道，输出了两套互相",
-  "ord": 6
  }
 }
