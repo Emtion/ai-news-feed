@@ -1,10 +1,73 @@
 {
+ "https://www.iimedia.cn/c400/111150.html": {
+  "title": "艾媒咨询 | 2026年中国AI智能营销白皮书",
+  "source": "艾媒网",
+  "ts": 1797183498.1113026,
+  "desc": "",
+  "ord": 2
+ },
+ "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
+  "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 4 days ago • 28.5M • 3.69k",
+  "source": "Hugging Face Trending",
+  "ts": 1797183498.1113026,
+  "desc": "",
+  "ord": 17
+ },
+ "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
+  "title": "There’s more to the AI viking slop that’s circulating the internet",
+  "source": "TechCrunch AI",
+  "ts": 1797177600.0,
+  "desc": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": {
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "source": "TechCrunch AI",
+  "ts": 1797174000.0,
+  "desc": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/516918.html": {
+  "title": "2026年度AI十大趋势发布｜量子位智库",
+  "source": "量子位",
+  "ts": 1797172854.0,
+  "desc": "如何组织智能成为关键命题",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/516805.html": {
+  "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+  "source": "量子位",
+  "ts": 1797172532.0,
+  "desc": "量子计算将以“双指数规律”增长",
+  "ord": 1
+ },
+ "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/": {
+  "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+  "source": "WIRED AI",
+  "ts": 1797161400.0,
+  "desc": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+  "ord": 0
+ },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
   "title": "Qwen/Qwen4-35B-A3B Image-Text-to-Text • 57B • Updated 5 days ago • 269k • • 9.03k",
   "source": "Hugging Face Trending",
   "ts": 1797156475.9396214,
   "desc": "",
   "ord": 15
+ },
+ "https://www.qbitai.com/2026/12/516849.html": {
+  "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+  "source": "量子位",
+  "ts": 1797144773.0,
+  "desc": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/516837.html": {
+  "title": "OpenAI证明π与e代数独立，只用21页",
+  "source": "量子位",
+  "ts": 1797143406.0,
+  "desc": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+  "ord": 3
  },
  "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html": {
   "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
@@ -33,6 +96,27 @@
   "ts": 1797142860.0,
   "desc": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。当地消费者对产品性能、品质及售后服务有着较高要求，企业能否在这一市场长期保持领先，很大程度上体现了其综合竞争实力。自进入欧洲市场以来，追觅扫地机始终坚持核心技术创新，逐步扩大欧洲市场份额，并在高端价格段建立起领先优势。2023年，追觅推出行业内第一个搭载仿生机械臂技术的L20 Ultra扫地机，解决了长期",
   "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/516815.html": {
+  "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+  "source": "量子位",
+  "ts": 1797134417.0,
+  "desc": "“AI时代的奈飞正在冉冉升起”",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/516751.html": {
+  "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+  "source": "量子位",
+  "ts": 1797134066.0,
+  "desc": "数学家已验证",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2026/12/516739.html": {
+  "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+  "source": "量子位",
+  "ts": 1797133926.0,
+  "desc": "奥特曼：OpenAI彻底回来了",
+  "ord": 6
  },
  "https://www.cloudquell.com/blog/new-ai-models-october-2026/": {
   "title": "October 2026 releases, in depth",
@@ -136,7 +220,7 @@
   "title": "The abc conjecture [pdf]",
   "source": "Hacker News 头版",
   "ts": 1797099074.0,
-  "desc": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 558\n# Comments: 523",
+  "desc": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 597\n# Comments: 560",
   "ord": 0
  },
  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": {
@@ -529,7 +613,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 24
+  "ord": 22
  },
  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -1068,14 +1152,14 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 15 days ago • 3.15M • 15.2k",
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy": {
   "title": "ideogram-ai/Ideogram-4.6-dev-Comfy Image-to-Image • Updated 1 day ago • 116k • 496",
@@ -1229,7 +1313,7 @@
   "source": "艾媒网",
   "ts": 1796959531.0971124,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://www.anthropic.com/news/risk-report-updates": {
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -1775,7 +1859,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 22
+  "ord": 24
  },
  "https://huggingface.co/Nanbeige/Nanbeige4.3-3B": {
   "title": "Nanbeige/Nanbeige4.3-3B Text Generation • 4B • Updated about 3 hours ago • 8 • 528",
@@ -4114,89 +4198,5 @@
   "ts": 1796391338.0,
   "desc": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\nComments URL: https://news.ycombinator.com/item?id=50760520\nPoints: 396\n# Comments: 198",
   "ord": 4
- },
- "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": {
-  "title": "The biggest obstacle to runaway AI is paying for compute",
-  "source": "TechCrunch AI",
-  "ts": 1796389200.0,
-  "desc": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-  "ord": 0
- },
- "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
-  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-  "source": "The Verge AI",
-  "ts": 1796385600.0,
-  "desc": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid",
-  "ord": 1
- },
- "https://www.iimedia.cn/c1087/121022.html": {
-  "title": "机房越建越多，卖算力的人却没赚到钱？一文分析中国AI算力产业链",
-  "source": "艾媒网",
-  "ts": 1796384204.7285688,
-  "desc": "",
-  "ord": 3
- },
- "https://www.iimedia.cn/c1061/111224.html": {
-  "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
-  "source": "艾媒网",
-  "ts": 1796384204.7285688,
-  "desc": "",
-  "ord": 5
- },
- "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/": {
-  "title": "AI Kids Toys Are Close to Extinction This Christmas",
-  "source": "WIRED AI",
-  "ts": 1796382000.0,
-  "desc": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html": {
-  "title": "AI Coding狂飙，离企业生产力还有多远？",
-  "source": "雷峰网",
-  "ts": 1796380980.0,
-  "desc": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。”在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7×24小时工作上限、快速生成高复杂度代码、打破全栈工程师能力限制。但AI Coding是否已经像过去的软件行业一样，100%渗透到企业生产、制造和管理的各类场景中？“其实还没有。”在刘伟光看来，原因并不在于模",
-  "ord": 1
- },
- "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": {
-  "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-  "source": "WIRED AI",
-  "ts": 1796380200.0,
-  "desc": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/515055.html": {
-  "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
-  "source": "量子位",
-  "ts": 1796380184.0,
-  "desc": "全日制博士生可获18万/年助学金",
-  "ord": 0
- },
- "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html": {
-  "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
-  "source": "雷峰网",
-  "ts": 1796376900.0,
-  "desc": "模型进入实验室的速度，正在追上它进入办公室的速度。    作者丨周蕾    编辑丨岑峰                                                                                                       12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，该",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/ToowaQqwU6W8y2i3.html": {
-  "title": "2200MPa/2400MPa 小米超强钢获评“国际领先水平”",
-  "source": "雷峰网",
-  "ts": 1796375220.0,
-  "desc": "12月4日，小米汽车宣布，在近期由中国汽车工程学会组织的专题科技成果评价中，2200MPa/2400MPa 小米超强钢与高韧性超强钢项目通过专家评审，项目技术成果被一致认定 “具有原创性，达到国际领先水平”，并获得《科技成果评价证书》。评价专家组由中国工程院院士干勇领衔，孙逢春、苑世剑院士等 11 位院士及行业专家组成。“我们的汽车、新能源汽车水平已经很高，现在材料研发也跟上了，2200MPa/2400MPa 都实现突破引领，这是令人鼓舞的事。” 干勇院士表示。2400MPa意味着在一平方厘米的面积上可承受约24吨的重量。在现代车身安全设计中，乘员舱是核心保护区，应用更高强度的材料可降低碰撞时",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/515034.html": {
-  "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
-  "source": "量子位",
-  "ts": 1796374611.0,
-  "desc": "终于放大招了",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html": {
-  "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
-  "source": "雷峰网",
-  "ts": 1796374020.0,
-  "desc": "12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。全新桌面端可联动飞书、百度网盘、ComfyUI、Blender等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门槛。用户不仅可以一键导入本地素材，秒级呈现图片、视频和音频，也能将画布、生成流和工作室的新产物，以原始格式与质量，自动保存在本地。即使云端改名或删除，本地文件也不受影响。目前，即梦桌面端已可通过官网下载，支持macOS与Windows系统。最近一段时间，即梦产品更新频繁，先后上线短剧工作室、动效工作室、营销工作室等功",
-  "ord": 2
  }
 }
