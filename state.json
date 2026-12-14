@@ -1,4 +1,109 @@
 {
+ "https://www.cloudquell.com/blog/new-ai-models-december-2026/": {
+  "title": "December 2026 releases so far, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797234712.357562,
+  "desc": "",
+  "ord": 0
+ },
+ "https://huggingface.co/google/magenta-realtime-3": {
+  "title": "google/magenta-realtime-3 Audio-to-Audio • Updated 7 days ago • 15k • 462",
+  "source": "Hugging Face Trending",
+  "ts": 1797234712.357562,
+  "desc": "",
+  "ord": 28
+ },
+ "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF": {
+  "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF Image-Text-to-Text • 56B • Updated 3 days ago • 864k • 494",
+  "source": "Hugging Face Trending",
+  "ts": 1797234712.357562,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html": {
+  "title": "对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配",
+  "source": "雷峰网",
+  "ts": 1797225660.0,
+  "desc": "过去几年，中国新能源汽车市场有一个颇为有趣的现象，越来越多的车企开始把自己最好的技术，装进一辆以“9”命名的SUV里。从理想L9、问界M9，到后来的领克900、极氪9X、智己LS9、蔚来ES9，曾经属于少数车企的旗舰SUV市场，如今已经成为中国汽车品牌集中展示技术实力、争夺高端用户的主战场。在12月10日全新智己LS9 2.0预售发布会后的一场沟通会上，有人做了个粗略统计，过去两年，中国汽车市场已经出现了超过20款各式各样的“9系”车型。“今年的9系市场确实比较卷，所有友商都把最好的技术放在9系上，这个市场也从蓝海变成了红海。”智己汽车副总经理徐崟在接受包括雷峰网在内的受访时表示。一个随之而来",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html": {
+  "title": "速卖通在厦门启动“欧美新主场”招商：低成本开辟第二增长曲线",
+  "source": "雷峰网",
+  "ts": 1797223260.0,
+  "desc": "阿里速卖通宣布启动2027年第一轮大规模招商，计划2个月内在国内外举办近百场招商会，国内覆盖福建、广东、浙江、湖北、河南等核心跨境产业带，海外重点布局欧洲和美国。12月16日，速卖通“欧美新主场”招商会将在厦门举行，解读欧美市场趋势，公布最新招商政策，帮助中国商家低成本开辟第二增长曲线。公开信息显示，亚马逊全球开店跨境峰会也将于12月15日至17日在厦门举行。 欧洲和美国是中国商家出海的两大核心区域，市场规模大、消费力强、客单价高。2025年，欧洲面向消费者的电商交易额达9110亿欧元，美国零售电商销售额约1.23万亿美元，两地都是万亿美元量级的线上消费市场。刚过去的海外双11，速卖通在这两个",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html": {
+  "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+  "source": "雷峰网",
+  "ts": 1797222900.0,
+  "desc": "AI科技评论独家获悉，近日材料物理智能引擎公司元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资。本轮资金将用于跨尺度材料基础模型迭代、研发平台建设及产业试点。元材新界致力于构建面向真实物理世界的材料智能引擎，通过融合跨尺度材料基础模型、科学计算与仿真、实验验证及产业数据，打通从材料设计、工艺开发到工业制造的研发链路。公司的长期愿景是构建跨尺度材料模型，让AI对材料物理行为的理解转化为可验证、可制造的工程解决",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html": {
+  "title": "物理AI从加速走向兑现，  德勤的关键词是\"可复制性\"",
+  "source": "雷峰网",
+  "ts": 1797221040.0,
+  "desc": "物理AI从加速走向兑现，德勤的关键词是\"可复制性\"12月4日，德勤管理论坛·物理AI峰会在深圳举行。德勤亚太物理人工智能卓越中心主管合伙人孙晓臻在会上给出一组反差明显的数字：目前只有5%的企业认为物理AI正在改变自身组织，这一比例预计三年内升至41%；而真正完成物理AI整合的企业仅占3%，两年内有望升至18%。他们明明已经意识到了问题，却还没来得及采取行动解决。而这，正是今年德勤物理AI峰会的主题：物理AI如何从技术加速走向价值兑现？在德勤的框架里，物理AI指嵌入物理系统、能感知环境、实时决策并执行动作的人工智能，它能够在真实世界里完成\"感知—决策—行动\"的闭环。孙晓臻将其描述为连续的技术演进",
+  "ord": 3
+ },
+ "https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html": {
+  "title": "16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场",
+  "source": "雷峰网",
+  "ts": 1797216000.0,
+  "desc": "雷峰网消息，12月9日，在吉利银河300万之夜暨银河M8全球上市发布会上，吉利银河旗下首款长续航旗舰大五座SUV——银河M8正式上市。新车共推出230两驱激光版、360两驱激光版、360两驱旗舰版、330三电机四驱旗舰+版四款车型，官方指导价为17.98万-22.58万元，上市限时先享价分别为16.98万元、17.98万元、18.98万元和21.58万元。相比11月24日公布的19.98万-23.58万元的预售价，银河M8的起售价下探了3万元。其中，原本预售价为19.98万元的360两驱激光版，上市限时先享价下调了2万元。与此同时，吉利银河新增了一款纯电续航230公里的入门车型，进一步将价格门",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/chips/3Bd7lmv9Qjo9VLby.html": {
+  "title": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦",
+  "source": "雷峰网",
+  "ts": 1797213540.0,
+  "desc": "12月7日至11日，第46届 GITEX GLOBAL 在迪拜举行。九章云极 DataCanvas 参展，围绕主权 AI 与 AI 工厂两条主线，展示一套可在本地部署、可由本地伙伴运营、按实际用量结算的智算云能力。本届展会首次将展览迁至迪拜博览城的迪拜展览中心，官方主题定为“The Global Reset 2027 – Through a New Lens”，同时新设 GITEX Super Data Centre 展区，专供 AI 算力与数据中心基础设施展示。  九章云极将主题中的“重置”理解为需求结构的一次调整。全球每天产生的 Token 已远超人类直接输入的量，绝大部分发生在机器与机器",
+  "ord": 5
+ },
+ "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html": {
+  "title": "为什么这家新成立具身智能公司能连获产业方投资？",
+  "source": "雷峰网",
+  "ts": 1797212760.0,
+  "desc": "近日，慧启动元获多家产业方数千万元新一轮投资，上海某头部具身智能公司等多个产投方参与。放在当前具身智能融资环境里，这条消息真正值得看的，不是“又一家公司拿了钱”，而是产业方为什么愿意在早期阶段连续下注。先给结论：产业方押注的不是又一个机器人本体Demo，而是具身智能规模化应用的基础设施。慧启动元切的是一个更“脏活累活”的问题——机器人从单机能力走向真实作业的系统问题。用一句话说，就是让机器人不仅完成一个动作，而是完成一项工作。切口不是单点能力，而是“作业系统”。具身智能行业不缺会抓取、会行走、会巡检单点的演示，缺的是把感知、决策、设备能力组织进可执行、可反馈的作业流程。慧启动元的核心产品由具身",
+  "ord": 6
+ },
+ "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/": {
+  "title": "Young viewers are losing interest in AI-made content",
+  "source": "Hacker News 头版",
+  "ts": 1797212248.0,
+  "desc": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\nComments URL: https://news.ycombinator.com/item?id=50883914\nPoints: 434\n# Comments: 498",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-14": {
+  "title": "2026-12-14 AI 日报 · OpenAI公开12篇数学手稿，AI芯片融资今年达2320亿美元",
+  "source": "AI 日报 · AI225",
+  "ts": 1797209595.0,
+  "desc": "今日AI领域聚焦数学推理突破、算力基建与智能体工程实践。OpenAI在GitHub公开12篇数学手稿及Lean形式化证明代码，宣称证明扩展黎曼猜想等难题并获MIT学者部分核验。基建方面，年内AI芯片担保融资规模已达2320亿美元，微软Azure存储因主机代理内存损坏波及多地，内置向量检索的Azure HorizonDB亦上线。生态层面，Anthropic近50万人调研凸显用户对安全与独立思考的担忧，英伟达开源代码精简工具Nanolize，OpenAI披露Codex持续模式细节。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": {
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "source": "TechCrunch AI",
+  "ts": 1797198665.0,
+  "desc": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "ord": 0
+ },
+ "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036": {
+  "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+  "source": "Hacker News 头版",
+  "ts": 1797195631.0,
+  "desc": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036\nComments URL: https://news.ycombinator.com/item?id=50881178\nPoints: 0\n# Comments: 0",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": {
+  "title": "Claude users’ biggest request is AI safety",
+  "source": "TechCrunch AI",
+  "ts": 1797190397.0,
+  "desc": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+  "ord": 1
+ },
  "https://www.iimedia.cn/c400/111150.html": {
   "title": "艾媒咨询 | 2026年中国AI智能营销白皮书",
   "source": "艾媒网",
@@ -123,70 +228,70 @@
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://www.cloudquell.com/blog/new-ai-models-september-2026/": {
   "title": "September 2026 releases, in depth",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://www.cloudquell.com/blog/llm-api-pricing-comparison/": {
   "title": "LLM API pricing comparison (all providers)",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://www.cloudquell.com/blog/cheapest-llm-api/": {
   "title": "The cheapest LLM API per million tokens",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/": {
   "title": "OpenAI vs Anthropic API pricing",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 5
+  "ord": 6
  },
  "https://www.cloudquell.com/ai-cost-management/": {
   "title": "AI cost management: track AI spend next to your cloud bill",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 6
+  "ord": 7
  },
  "https://www.cloudquell.com/blog/ai-spend-budget-alerts/": {
   "title": "Set a budget on your AI spend before the invoice does",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 7
+  "ord": 8
  },
  "https://www.cloudquell.com/blog/anthropic-api-cost-tracking/": {
   "title": "Anthropic API cost tracking",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 8
+  "ord": 9
  },
  "https://www.cloudquell.com/blog/track-openai-api-costs/": {
   "title": "How to track OpenAI API costs",
   "source": "CloudQuell 发布日志",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 9
+  "ord": 10
  },
  "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B": {
   "title": "ukisai/Swift-Qwen4-35B-A3B Image-Text-to-Text • 57B • Updated 1 day ago • 829 • 314",
   "source": "Hugging Face Trending",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 26
+  "ord": 24
  },
  "https://daily.ai225.com/daily/2026-12-13": {
   "title": "2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破",
@@ -214,13 +319,6 @@
   "source": "The Verge AI",
   "ts": 1797102782.0,
   "desc": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
-  "ord": 0
- },
- "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
-  "title": "The abc conjecture [pdf]",
-  "source": "Hacker News 头版",
-  "ts": 1797099074.0,
-  "desc": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 597\n# Comments: 560",
   "ord": 0
  },
  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": {
@@ -263,91 +361,91 @@
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 14
+  "ord": 15
  },
  "https://www.cloudquell.com/cloud-cost-optimization/": {
   "title": "Cloud cost optimization",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 15
+  "ord": 16
  },
  "https://www.cloudquell.com/multi-cloud-cost-management/": {
   "title": "Multi-cloud cost management",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://www.cloudquell.com/cloud-cost-allocation/": {
   "title": "Cloud cost allocation",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://www.cloudquell.com/aws-cost-anomaly-detection/": {
   "title": "AWS cost anomaly detection",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://www.cloudquell.com/effective-coverage/": {
   "title": "Effective Coverage %",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://www.cloudquell.com/integrations/aws/": {
   "title": "AWS integration",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://www.cloudquell.com/integrations/bedrock/": {
   "title": "Bedrock cost tracking",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://www.cloudquell.com/integrations/azure/": {
   "title": "Azure integration",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.cloudquell.com/integrations/azure-openai/": {
   "title": "Azure OpenAI cost tracking",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://www.cloudquell.com/integrations/gcp/": {
   "title": "GCP integration",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://www.cloudquell.com/integrations/vertex-ai/": {
   "title": "Vertex AI cost tracking",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://www.cloudquell.com/integrations/openai/": {
   "title": "OpenAI integration",
   "source": "CloudQuell 发布日志",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.cloudquell.com/integrations/anthropic/": {
   "title": "Anthropic integration",
@@ -396,7 +494,7 @@
   "source": "CloudQuell 发布日志",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://artificialanalysis.ai/leaderboards/models": {
   "title": "LLM Leaderboard",
@@ -732,14 +830,14 @@
   "source": "CloudQuell 发布日志",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://www.cloudquell.com/blog/amazon-bedrock-cost-allocation/": {
   "title": "Amazon Bedrock Cost Allocation: How to Break Down Spend by Model, Token Type, and Team",
   "source": "CloudQuell 发布日志",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 12
+  "ord": 13
  },
  "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint": {
   "title": "Evaluating a Beam 2.0 Pre-RL CheckpointDecember 11, 2026",
@@ -1831,7 +1929,7 @@
   "source": "CloudQuell 发布日志",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://artificialanalysis.ai/articles/artificial-analysis-safety-index": {
   "title": "Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026",
@@ -1859,7 +1957,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://huggingface.co/Nanbeige/Nanbeige4.3-3B": {
   "title": "Nanbeige/Nanbeige4.3-3B Text Generation • 4B • Updated about 3 hours ago • 8 • 528",
@@ -2286,14 +2384,14 @@
   "source": "CloudQuell 发布日志",
   "ts": 1796849755.2826135,
   "desc": "",
-  "ord": 13
+  "ord": 14
  },
  "https://www.cloudquell.com/integrations/": {
   "title": "All integrations",
   "source": "CloudQuell 发布日志",
   "ts": 1796849755.2826135,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters": {
   "title": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parametersDecember 9, 2026",
@@ -2643,7 +2741,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796794972.9083288,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
   "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF Image-Text-to-Text • 34.5M • Updated about 2 hours ago • 2.25M • 510",
@@ -2741,7 +2839,7 @@
   "source": "CloudQuell 发布日志",
   "ts": 1796761493.5163033,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://artificialanalysis.ai/articles/ai-agents-office-work-browser": {
   "title": "Browser-based office work for AI agents is solvedDecember 8, 2026",
@@ -4100,103 +4198,5 @@
   "ts": 1796417892.0,
   "desc": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens",
   "ord": 1
- },
- "https://github.com/needlestack/lest-c64": {
-  "title": "C64 3D first person game written in assembly by an LLM",
-  "source": "Hacker News 头版",
-  "ts": 1796412805.0,
-  "desc": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 98\n# Comments: 32",
-  "ord": 3
- },
- "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": {
-  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-  "source": "TechCrunch AI",
-  "ts": 1796410335.0,
-  "desc": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-  "ord": 3
- },
- "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
-  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-  "source": "The Verge AI",
-  "ts": 1796409903.0,
-  "desc": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,",
-  "ord": 0
- },
- "https://spectrum.ieee.org/anthropic-ipo-security": {
-  "title": "Claude still falls for old jailbreak exploits",
-  "source": "Hacker News 头版",
-  "ts": 1796407399.0,
-  "desc": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 286\n# Comments: 164",
-  "ord": 5
- },
- "https://artificialanalysis.ai/articles/aa-robotics-sim": {
-  "title": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796407000.693593,
-  "desc": "",
-  "ord": 11
- },
- "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": {
-  "title": "Qwen/Qwen4-35B-A3B-FP8 Image-Text-to-Text • 57B • Updated about 14 hours ago • 10 • 292",
-  "source": "Hugging Face Trending",
-  "ts": 1796407000.693593,
-  "desc": "",
-  "ord": 29
- },
- "https://cottageindustry.ai/p/victory-conditions": {
-  "title": "AI Victory Conditions",
-  "source": "Hacker News 头版",
-  "ts": 1796402552.0,
-  "desc": "Article URL: https://cottageindustry.ai/p/victory-conditions\nComments URL: https://news.ycombinator.com/item?id=50763235\nPoints: 4\n# Comments: 0",
-  "ord": 0
- },
- "https://an.dywa.ng/ecc.html": {
-  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-  "source": "Hacker News 头版",
-  "ts": 1796400011.0,
-  "desc": "Article URL: https://an.dywa.ng/ecc.html\nComments URL: https://news.ycombinator.com/item?id=50762585\nPoints: 254\n# Comments: 163",
-  "ord": 2
- },
- "https://openai.com/index/expanding-ai-access-california-government": {
-  "title": "Expanding AI access for California’s public servants",
-  "source": "OpenAI News",
-  "ts": 1796400000.0,
-  "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-  "ord": 0
- },
- "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
-  "title": "Ash: a leading Physical AI model built for the edge",
-  "source": "Hugging Face 博客",
-  "ts": 1796398206.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html": {
-  "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
-  "source": "雷峰网",
-  "ts": 1796396880.0,
-  "desc": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。2026年12月4日，深圳全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向",
-  "ord": 0
- },
- "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": {
-  "title": "DoorDash systems were hacked using ‘automated AI tools’",
-  "source": "The Verge AI",
-  "ts": 1796392654.0,
-  "desc": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have",
-  "ord": 0
- },
- "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
-  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-  "source": "Hacker News 头版",
-  "ts": 1796392324.0,
-  "desc": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off\nComments URL: https://news.ycombinator.com/item?id=50760716\nPoints: 146\n# Comments: 99",
-  "ord": 3
- },
- "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/": {
-  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-  "source": "Hacker News 头版",
-  "ts": 1796391338.0,
-  "desc": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\nComments URL: https://news.ycombinator.com/item?id=50760520\nPoints: 396\n# Comments: 198",
-  "ord": 4
  }
 }

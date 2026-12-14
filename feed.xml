@@ -5,13 +5,13 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 13 Dec 2026 17:39:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 07:52:33 +0000</lastBuildDate>
   <item>
-    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
-    <link>https://www.iimedia.cn/c400/121180.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>December 2026 releases so far, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-december-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-december-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 07:51:52 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>Team &amp; Enterprise</title>
@@ -21,12 +21,46 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>There’s more to the AI viking slop that’s circulating the internet</title>
-    <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</guid>
-    <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+    <title>对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配</title>
+    <link>https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</guid>
+    <pubDate>Mon, 14 Dec 2026 05:21:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>过去几年，中国新能源汽车市场有一个颇为有趣的现象，越来越多的车企开始把自己最好的技术，装进一辆以“9”命名的SUV里。从理想L9、问界M9，到后来的领克900、极氪9X、智己LS9、蔚来ES9，曾经属于少数车企的旗舰SUV市场，如今已经成为中国汽车品牌集中展示技术实力、争夺高端用户的主战场。在12月10日全新智己LS9 2.0预售发布会后的一场沟通会上，有人做了个粗略统计，过去两年，中国汽车市场已经出现了超过20款各式各样的“9系”车型。“今年的9系市场确实比较卷，所有友商都把最好的技术放在9系上，这个市场也从蓝海变成了红海。”智己汽车副总经理徐崟在接受包括雷峰网在内的受访时表示。一个随之而来</description>
+  </item>
+  <item>
+    <title>Young viewers are losing interest in AI-made content</title>
+    <link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</link>
+    <guid isPermaLink="true">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:37:28 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
+Comments URL: https://news.ycombinator.com/item?id=50883914
+Points: 434
+# Comments: 498</description>
+  </item>
+  <item>
+    <title>2026-12-14 AI 日报 · OpenAI公开12篇数学手稿，AI芯片融资今年达2320亿美元</title>
+    <link>https://daily.ai225.com/daily/2026-12-14</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 00:53:15 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI领域聚焦数学推理突破、算力基建与智能体工程实践。OpenAI在GitHub公开12篇数学手稿及Lean形式化证明代码，宣称证明扩展黎曼猜想等难题并获MIT学者部分核验。基建方面，年内AI芯片担保融资规模已达2320亿美元，微软Azure存储因主机代理内存损坏波及多地，内置向量检索的Azure HorizonDB亦上线。生态层面，Anthropic近50万人调研凸显用户对安全与独立思考的担忧，英伟达开源代码精简工具Nanolize，OpenAI披露Codex持续模式细节。</description>
+  </item>
+  <item>
+    <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
+    <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</guid>
+    <pubDate>Sun, 13 Dec 2026 21:51:05 +0000</pubDate>
     <source>TechCrunch AI</source>
-    <description>These videos echo Viking-inspired imagery that lingers around far-right political movements.</description>
+    <description>Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
+    <link>https://www.iimedia.cn/c400/121180.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>2026年度AI十大趋势发布｜量子位智库</title>
@@ -43,40 +77,6 @@
     <pubDate>Sun, 13 Dec 2026 11:30:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.</description>
-  </item>
-  <item>
-    <title>IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</title>
-    <link>https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:22:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。针对欧洲家庭普遍存在的长毛地毯深度清洁、复杂门槛越障等实际痛点，追觅扫地机围绕高速数字马达、仿生机械臂技术及仿生机械足越障等核心技术持续迭代，将前沿创新转化为贴合当地生活的实用体验，旗下产品也屡次斩获德国iF设计奖、德国红点设计大奖等国际权威奖项。围绕高速数字马达、智能算法和仿生机械结构等核心技术，追觅扫地机持续推动技术研发与产品应用结合，并在全球市场拓展业务。</description>
-  </item>
-  <item>
-    <title>November 2026 releases, in depth</title>
-    <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
-    <pubDate>Thu, 10 Dec 2026 09:34:49 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破</title>
-    <link>https://daily.ai225.com/daily/2026-12-13</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 00:56:22 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日AI领域聚焦安全监管、商业化挑战与开源前沿进展。政策与安全方面，英国AISI发布首批前沿模型安全技术指南，前顶级实验室安全人员转向立法推动外部监管；产业层面，OpenAI被曝11月企业营收不及预期并推迟消费级硬件至2027年，Google暂停与Mercor合作，德州电网亦披露近七成拟建AI数据中心未落实客户。技术与开源生态亮点频现，AI2发布3D空间模型Molmo 3，全开源32B模型FM-Pochi达IMO铜牌水准，雷鸟创新发布第四代全彩光学系统，软硬件协同演进持续加速。</description>
-  </item>
-  <item>
-    <title>OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</title>
-    <link>https://math.mit.edu/~drew/erh/</link>
-    <guid isPermaLink="true">https://math.mit.edu/~drew/erh/</guid>
-    <pubDate>Sat, 12 Dec 2026 22:48:46 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://math.mit.edu/~drew/erh/
-Comments URL: https://news.ycombinator.com/item?id=50870672
-Points: 184
-# Comments: 103</description>
   </item>
   <item>
     <title>Researchers derailed AI cyberattacks with video games</title>
@@ -176,11 +176,11 @@ Points: 184
     <description>Executive floats pre-release testing or halting of models "deemed too dangerous."</description>
   </item>
   <item>
-    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
-    <link>https://www.iimedia.cn/c400/120520.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
-    <pubDate>Sun, 06 Dec 2026 04:07:52 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>November 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
+    <pubDate>Thu, 10 Dec 2026 09:34:49 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>Hugging Face PRO</title>
@@ -190,12 +190,46 @@ Points: 184
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
-    <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</guid>
-    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+    <title>速卖通在厦门启动“欧美新主场”招商：低成本开辟第二增长曲线</title>
+    <link>https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html</guid>
+    <pubDate>Mon, 14 Dec 2026 04:41:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>阿里速卖通宣布启动2027年第一轮大规模招商，计划2个月内在国内外举办近百场招商会，国内覆盖福建、广东、浙江、湖北、河南等核心跨境产业带，海外重点布局欧洲和美国。12月16日，速卖通“欧美新主场”招商会将在厦门举行，解读欧美市场趋势，公布最新招商政策，帮助中国商家低成本开辟第二增长曲线。公开信息显示，亚马逊全球开店跨境峰会也将于12月15日至17日在厦门举行。 欧洲和美国是中国商家出海的两大核心区域，市场规模大、消费力强、客单价高。2025年，欧洲面向消费者的电商交易额达9110亿欧元，美国零售电商销售额约1.23万亿美元，两地都是万亿美元量级的线上消费市场。刚过去的海外双11，速卖通在这两个</description>
+  </item>
+  <item>
+    <title>Bild AI (YC W25) Is a Founding Product Engineer</title>
+    <link>https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</link>
+    <guid isPermaLink="true">https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</guid>
+    <pubDate>Sun, 13 Dec 2026 21:00:31 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036
+Comments URL: https://news.ycombinator.com/item?id=50881178
+Points: 0
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破</title>
+    <link>https://daily.ai225.com/daily/2026-12-13</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-13</guid>
+    <pubDate>Sun, 13 Dec 2026 00:56:22 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI领域聚焦安全监管、商业化挑战与开源前沿进展。政策与安全方面，英国AISI发布首批前沿模型安全技术指南，前顶级实验室安全人员转向立法推动外部监管；产业层面，OpenAI被曝11月企业营收不及预期并推迟消费级硬件至2027年，Google暂停与Mercor合作，德州电网亦披露近七成拟建AI数据中心未落实客户。技术与开源生态亮点频现，AI2发布3D空间模型Molmo 3，全开源32B模型FM-Pochi达IMO铜牌水准，雷鸟创新发布第四代全彩光学系统，软硬件协同演进持续加速。</description>
+  </item>
+  <item>
+    <title>Claude users’ biggest request is AI safety</title>
+    <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</guid>
+    <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
     <source>TechCrunch AI</source>
-    <description>Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.</description>
+    <description>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
+    <link>https://www.iimedia.cn/c400/120520.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
+    <pubDate>Sun, 06 Dec 2026 04:07:52 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027</title>
@@ -212,40 +246,6 @@ Points: 184
     <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.</description>
-  </item>
-  <item>
-    <title>IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一</title>
-    <link>https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:21:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。近年来，追觅扫地机围绕高速数字马达、智能算法及仿生机械结构等核心技术持续创新，先后推出仿生机械臂、仿生机械足、蒸汽清洁等创新技术，不断提升产品在复杂家庭环境下的综合清洁能力。从核心技术突破到产品体验升级，追觅扫地机持续巩固在欧洲高端市场的竞争优势。此次出货量与销售额份额双双位居欧洲第一，也进一步体现了追觅扫地机技术创新与产品价值获得</description>
-  </item>
-  <item>
-    <title>October 2026 releases, in depth</title>
-    <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
-    <pubDate>Sun, 13 Dec 2026 02:52:53 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>2026-12-12 AI 日报 · OpenAI发布GPT-6.3 Astra，Anthropic推迟旗舰预训练</title>
-    <link>https://daily.ai225.com/daily/2026-12-12</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-12</guid>
-    <pubDate>Sat, 12 Dec 2026 00:52:57 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日AI领域重点聚焦前沿模型迭代与安全治理动向。OpenAI正式发布旗舰模型GPT-6.3 Astra，首次具备原生音视频理解能力并引入持续模式，同时将订阅用户额度提升至3倍。另一方面，Anthropic因内部Model 7触及预警阈值，将自动化AI研发风险评估调至“不确定”并推迟下一代旗舰模型预训练。政策与生态方面，美国两党议员提出《TRACE法案》拟要求开源模型下载实名登记，引发开源社区争议；arXiv也涌现出像素空间图像编辑与推理模型思维崩塌等重要研究。</description>
-  </item>
-  <item>
-    <title>The abc conjecture [pdf]</title>
-    <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
-    <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</guid>
-    <pubDate>Sat, 12 Dec 2026 18:11:14 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
-Comments URL: https://news.ycombinator.com/item?id=50867875
-Points: 597
-# Comments: 560</description>
   </item>
   <item>
     <title>OpenAI’s new water and power numbers are missing the big picture</title>
@@ -328,11 +328,11 @@ Points: 597
     <description>Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.</description>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Sun, 13 Dec 2026 17:38:18 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>October 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
+    <pubDate>Sun, 13 Dec 2026 02:52:53 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>Enterprise Support</title>
@@ -342,12 +342,46 @@ Points: 597
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Google may have paused its work with data labeling startup Mercor</title>
-    <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</guid>
-    <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
+    <title>独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎</title>
+    <link>https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html</guid>
+    <pubDate>Mon, 14 Dec 2026 04:35:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>AI科技评论独家获悉，近日材料物理智能引擎公司元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资。本轮资金将用于跨尺度材料基础模型迭代、研发平台建设及产业试点。元材新界致力于构建面向真实物理世界的材料智能引擎，通过融合跨尺度材料基础模型、科学计算与仿真、实验验证及产业数据，打通从材料设计、工艺开发到工业制造的研发链路。公司的长期愿景是构建跨尺度材料模型，让AI对材料物理行为的理解转化为可验证、可制造的工程解决</description>
+  </item>
+  <item>
+    <title>OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</title>
+    <link>https://math.mit.edu/~drew/erh/</link>
+    <guid isPermaLink="true">https://math.mit.edu/~drew/erh/</guid>
+    <pubDate>Sat, 12 Dec 2026 22:48:46 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://math.mit.edu/~drew/erh/
+Comments URL: https://news.ycombinator.com/item?id=50870672
+Points: 184
+# Comments: 103</description>
+  </item>
+  <item>
+    <title>2026-12-12 AI 日报 · OpenAI发布GPT-6.3 Astra，Anthropic推迟旗舰预训练</title>
+    <link>https://daily.ai225.com/daily/2026-12-12</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 00:52:57 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI领域重点聚焦前沿模型迭代与安全治理动向。OpenAI正式发布旗舰模型GPT-6.3 Astra，首次具备原生音视频理解能力并引入持续模式，同时将订阅用户额度提升至3倍。另一方面，Anthropic因内部Model 7触及预警阈值，将自动化AI研发风险评估调至“不确定”并推迟下一代旗舰模型预训练。政策与生态方面，美国两党议员提出《TRACE法案》拟要求开源模型下载实名登记，引发开源社区争议；arXiv也涌现出像素空间图像编辑与推理模型思维崩塌等重要研究。</description>
+  </item>
+  <item>
+    <title>There’s more to the AI viking slop that’s circulating the internet</title>
+    <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</guid>
+    <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
     <source>TechCrunch AI</source>
-    <description>The news is ostensibly unrelated to accusations about Mercor's business in China.</description>
+    <description>These videos echo Viking-inspired imagery that lingers around far-right political movements.</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Sun, 13 Dec 2026 17:38:18 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027</title>
@@ -364,37 +398,6 @@ Points: 597
     <pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.</description>
-  </item>
-  <item>
-    <title>2026年前三季度，追觅扫地机销额出货量位居欧洲第一</title>
-    <link>https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:21:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追觅扫地机通过持续的技术创新，逐步扩大欧洲市场份额，并在高端价格段建立优势。从率先推出仿生机械臂技术，解决扫地机沿边清洁难题，到引入180°C蒸汽清洁技术，拓展家庭深度清洁场景，追觅扫地机不断以技术创新带动产品迭代，推动市场份额持续提升。相较于单个季度的市场表现，前三季度的出货量与销售</description>
-  </item>
-  <item>
-    <title>September 2026 releases, in depth</title>
-    <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
-    <pubDate>Sun, 13 Dec 2026 02:52:53 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>2026-12-11 AI 日报 · 英伟达拟保留AI系统所有权防走私，DeepSeek传计划冲刺科创板IPO</title>
-    <link>https://daily.ai225.com/daily/2026-12-11</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 00:52:59 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日焦点集中在算力合规、行业融资与产品落地：黄仁勋在美众议院情报委员会闭门听证会上宣布，英伟达将保留区域云端AI系统所有权以防芯片走私；DeepSeek被曝计划春节前提交科创板IPO申请，目标估值约2500亿美元；Anthropic向150余国开放主动办公智能体Claude Duet。DeepMind发布AlphaFold Kinome与Gemini Transcribe语音模型，Anthropic研究显示不良行为在预训练阶段即已萌芽；英国上诉法院裁定AI模型权重本身不构成侵权复制品。</description>
-  </item>
-  <item>
-    <title>One-shot fifteen minute game creation as an AI benchmark</title>
-    <link>https://news.ycombinator.com/item?id=50864361</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50864361</guid>
-    <pubDate>Sat, 12 Dec 2026 10:19:00 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b</description>
   </item>
   <item>
     <title>AI fan films have none of their low-budget predecessors’ human charm</title>
@@ -478,11 +481,11 @@ Points: 597
     <description>Google Search Live now delivers visual responses to support voice conversations. Get the details.</description>
   </item>
   <item>
-    <title>2026年中国情感服务消费者对AI婚恋服务的期待：复盘脱单失败与沟通能力训练呼声较高，闭环服务需求明显</title>
-    <link>https://www.iimedia.cn/c1061/121566.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121566.html</guid>
-    <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>September 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
+    <pubDate>Sun, 13 Dec 2026 02:52:53 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>Inference Providers</title>
@@ -492,12 +495,43 @@ Points: 597
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
-    <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</guid>
-    <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+    <title>物理AI从加速走向兑现，  德勤的关键词是"可复制性"</title>
+    <link>https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html</guid>
+    <pubDate>Mon, 14 Dec 2026 04:04:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>物理AI从加速走向兑现，德勤的关键词是"可复制性"12月4日，德勤管理论坛·物理AI峰会在深圳举行。德勤亚太物理人工智能卓越中心主管合伙人孙晓臻在会上给出一组反差明显的数字：目前只有5%的企业认为物理AI正在改变自身组织，这一比例预计三年内升至41%；而真正完成物理AI整合的企业仅占3%，两年内有望升至18%。他们明明已经意识到了问题，却还没来得及采取行动解决。而这，正是今年德勤物理AI峰会的主题：物理AI如何从技术加速走向价值兑现？在德勤的框架里，物理AI指嵌入物理系统、能感知环境、实时决策并执行动作的人工智能，它能够在真实世界里完成"感知—决策—行动"的闭环。孙晓臻将其描述为连续的技术演进</description>
+  </item>
+  <item>
+    <title>One-shot fifteen minute game creation as an AI benchmark</title>
+    <link>https://news.ycombinator.com/item?id=50864361</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50864361</guid>
+    <pubDate>Sat, 12 Dec 2026 10:19:00 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b</description>
+  </item>
+  <item>
+    <title>2026-12-11 AI 日报 · 英伟达拟保留AI系统所有权防走私，DeepSeek传计划冲刺科创板IPO</title>
+    <link>https://daily.ai225.com/daily/2026-12-11</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 00:52:59 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日焦点集中在算力合规、行业融资与产品落地：黄仁勋在美众议院情报委员会闭门听证会上宣布，英伟达将保留区域云端AI系统所有权以防芯片走私；DeepSeek被曝计划春节前提交科创板IPO申请，目标估值约2500亿美元；Anthropic向150余国开放主动办公智能体Claude Duet。DeepMind发布AlphaFold Kinome与Gemini Transcribe语音模型，Anthropic研究显示不良行为在预训练阶段即已萌芽；英国上诉法院裁定AI模型权重本身不构成侵权复制品。</description>
+  </item>
+  <item>
+    <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
+    <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</guid>
+    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
     <source>TechCrunch AI</source>
-    <description>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</description>
+    <description>Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.</description>
+  </item>
+  <item>
+    <title>2026年中国情感服务消费者对AI婚恋服务的期待：复盘脱单失败与沟通能力训练呼声较高，闭环服务需求明显</title>
+    <link>https://www.iimedia.cn/c1061/121566.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121566.html</guid>
+    <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>OpenAI证明π与e代数独立，只用21页</title>
@@ -514,40 +548,6 @@ Points: 597
     <pubDate>Fri, 11 Dec 2026 00:00:13 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.</description>
-  </item>
-  <item>
-    <title>追觅扫地机欧洲市场双第一，筑牢增长基本盘</title>
-    <link>https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:21:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。当地消费者对产品性能、品质及售后服务有着较高要求，企业能否在这一市场长期保持领先，很大程度上体现了其综合竞争实力。自进入欧洲市场以来，追觅扫地机始终坚持核心技术创新，逐步扩大欧洲市场份额，并在高端价格段建立起领先优势。2023年，追觅推出行业内第一个搭载仿生机械臂技术的L20 Ultra扫地机，解决了长期</description>
-  </item>
-  <item>
-    <title>LLM API pricing comparison (all providers)</title>
-    <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
-    <pubDate>Sun, 13 Dec 2026 02:52:53 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>2026-12-10 AI 日报 · 英伟达补交季报披露监管调查，博通上调AI芯片预期、字节重整架构</title>
-    <link>https://daily.ai225.com/daily/2026-12-10</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 00:54:20 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日焦点集中在算力芯片与企业AI部署。英伟达补交延迟季报并披露正受SEC等多部门调查，同时将CEO黄仁勋至2028财年的基本年薪降至1美元；博通大幅上调全年AI芯片收入预期至1250亿美元。Nscale因融资延迟暂停为Anthropic数据中心施工。研发与产品侧，NVIDIA Nemotron-Cascade获NeurIPS 2026最佳论文，Anthropic上线异步工具调用，谷歌面向企业推出Gemini智能体，千寻智能开源具身基础模型Spirit v1.8，字节跳动则打破事业部制聚焦大模型。</description>
-  </item>
-  <item>
-    <title>Search smuggling: AI rigs its research to prove its point</title>
-    <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
-    <guid isPermaLink="true">https://www.danshapiro.com/blog/2026/12/search-smuggling/</guid>
-    <pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
-Comments URL: https://news.ycombinator.com/item?id=50863065
-Points: 131
-# Comments: 35</description>
   </item>
   <item>
     <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
@@ -630,11 +630,11 @@ Points: 131
     <description>We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.</description>
   </item>
   <item>
-    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
-    <link>https://www.iimedia.cn/c400/120840.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
-    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
-    <source>艾媒网</source>
+    <title>LLM API pricing comparison (all providers)</title>
+    <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
+    <pubDate>Sun, 13 Dec 2026 02:52:53 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
   <item>
     <title>Inference Endpoints</title>
@@ -644,12 +644,46 @@ Points: 131
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>OpenAI reportedly sees major revenue slowdown</title>
-    <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</guid>
-    <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
+    <title>16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场</title>
+    <link>https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html</guid>
+    <pubDate>Mon, 14 Dec 2026 02:40:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>雷峰网消息，12月9日，在吉利银河300万之夜暨银河M8全球上市发布会上，吉利银河旗下首款长续航旗舰大五座SUV——银河M8正式上市。新车共推出230两驱激光版、360两驱激光版、360两驱旗舰版、330三电机四驱旗舰+版四款车型，官方指导价为17.98万-22.58万元，上市限时先享价分别为16.98万元、17.98万元、18.98万元和21.58万元。相比11月24日公布的19.98万-23.58万元的预售价，银河M8的起售价下探了3万元。其中，原本预售价为19.98万元的360两驱激光版，上市限时先享价下调了2万元。与此同时，吉利银河新增了一款纯电续航230公里的入门车型，进一步将价格门</description>
+  </item>
+  <item>
+    <title>Search smuggling: AI rigs its research to prove its point</title>
+    <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+    <guid isPermaLink="true">https://www.danshapiro.com/blog/2026/12/search-smuggling/</guid>
+    <pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
+Comments URL: https://news.ycombinator.com/item?id=50863065
+Points: 131
+# Comments: 35</description>
+  </item>
+  <item>
+    <title>2026-12-10 AI 日报 · 英伟达补交季报披露监管调查，博通上调AI芯片预期、字节重整架构</title>
+    <link>https://daily.ai225.com/daily/2026-12-10</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 00:54:20 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日焦点集中在算力芯片与企业AI部署。英伟达补交延迟季报并披露正受SEC等多部门调查，同时将CEO黄仁勋至2028财年的基本年薪降至1美元；博通大幅上调全年AI芯片收入预期至1250亿美元。Nscale因融资延迟暂停为Anthropic数据中心施工。研发与产品侧，NVIDIA Nemotron-Cascade获NeurIPS 2026最佳论文，Anthropic上线异步工具调用，谷歌面向企业推出Gemini智能体，千寻智能开源具身基础模型Spirit v1.8，字节跳动则打破事业部制聚焦大模型。</description>
+  </item>
+  <item>
+    <title>Google may have paused its work with data labeling startup Mercor</title>
+    <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</guid>
+    <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
     <source>TechCrunch AI</source>
-    <description>OpenAI reportedly missed most of its revenue targets in November.</description>
+    <description>The news is ostensibly unrelated to accusations about Mercor's business in China.</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
+    <link>https://www.iimedia.cn/c400/120840.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
+    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027</title>
@@ -666,37 +700,6 @@ Points: 131
     <pubDate>Thu, 10 Dec 2026 23:21:20 +0000</pubDate>
     <source>WIRED AI</source>
     <description>“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.</description>
-  </item>
-  <item>
-    <title>AI办公进企业，WPS Comate的To B生意怎么做？</title>
-    <link>https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html</guid>
-    <pubDate>Sat, 12 Dec 2026 13:49:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理、电子表格和演示文稿。但从整个赛道看，热度之下，AI办公落地仍是难题。企业AI和上一代SaaS、信息化、数字化建设有着明显不同：企业不再只是采购一套标准化软件，而是希望AI进入具体业务场景，帮助员工提效，甚至把</description>
-  </item>
-  <item>
-    <title>The cheapest LLM API per million tokens</title>
-    <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
-    <pubDate>Sun, 13 Dec 2026 02:52:53 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>2026-12-09 AI 日报 · 谷歌发布Nano Banana 3图像模型，Anthropic禁止Claude用于密码破译</title>
-    <link>https://daily.ai225.com/daily/2026-12-09</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 01:06:09 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>2026年12月9日，AI领域在生成模型、安全与治理层面迎来多项进展。谷歌发布支持多图层编辑与透明通道的Nano Banana 3，并向搜索与Workspace工具推送；阿里视频模型HappyWan在千问创作首发，支持45秒直出与70个全模态参考。安全与政策方面，Anthropic禁止Claude用于密码破译及相关数学研究；微软总裁史密斯呼吁立法对先进模型强制安全测试；《纽约时报》起诉SpaceX指控Grok侵权。此外，研究团队在语音驱动3D面部动画、4D高斯重建与模型蒸馏错误传播上提出新成果。</description>
-  </item>
-  <item>
-    <title>Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)</title>
-    <link>https://rdui.app</link>
-    <guid isPermaLink="true">https://rdui.app</guid>
-    <pubDate>Sat, 12 Dec 2026 03:38:42 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid si</description>
   </item>
   <item>
     <title>OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
