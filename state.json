@@ -1,4 +1,18 @@
 {
+ "https://artificialanalysis.ai/articles/aa-robotics-sim": {
+  "title": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797245653.4083004,
+  "desc": "",
+  "ord": 11
+ },
+ "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html": {
+  "title": "物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目",
+  "source": "雷峰网",
+  "ts": 1797235920.0,
+  "desc": "绿色转型浪潮正深刻改写全球产业版图，零碳产业园成为承载新工业体系、重塑区域竞争力的重要引擎。12月10日，以“共创零碳产业新城”为主题的2026沧州零碳产业大会在河北省沧州市举办。本届大会由全联新能源商会主办，远景科技集团承办。会上，400余位政产学研界嘉宾汇聚一堂，共探“人工智能+能源”背景下的零碳产业高质量发展之路。大会现场举行“链聚锂电动能，共创零碳新城”启动仪式，沧州市委副书记、市长刘勇，远景科技集团执行董事、远景动力全球首席执行官万飚，以及10家核心供应链企业代表共同参与见证。河北省政府常务副秘书长黄志民表示，沧州这些年充分发挥区位优势，主动抢占绿色低碳新赛道，大力推动零碳园区建设，",
+  "ord": 0
+ },
  "https://www.cloudquell.com/blog/new-ai-models-december-2026/": {
   "title": "December 2026 releases so far, in depth",
   "source": "CloudQuell 发布日志",
@@ -19,6 +33,27 @@
   "ts": 1797234712.357562,
   "desc": "",
   "ord": 29
+ },
+ "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html": {
+  "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
+  "source": "雷峰网",
+  "ts": 1797230460.0,
+  "desc": "要闻提示1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习2.较42万指导价降价近16万！奥迪A6L价格低至26万3.曝腾讯员工晋升将无需答辩4.拼多多创始人黄峥拟套现5.81亿元5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰”6.90后女子每天仅花3到4小时做AI视频，月入10万元，副业远超主业7.业内人士称魅族手机用 Flyme 系统一直需要交钱8.苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号今日头条三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习12月13日消息，近日，三星电子会长李在镕的长女李元珠（音译，英文名 Madis",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html": {
+  "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+  "source": "雷峰网",
+  "ts": 1797230460.0,
+  "desc": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向数据源头。行业急需来自真实环境且可直接用于训练的高质量数据，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。围绕这一需求，光鉴科技正式发布Nova 第一人称具身数据系统。不同于以采集数据为主的常规Ego 设备，Nova 从机器人本体的数据需求出发，在光学参数、轨迹精度、复杂场景识别及多传感器扩展等方面形成系统优势，让训练数据从采集源头对齐本体。 Nova 采用头环、双腕环与随身背包组成的可穿戴形态，整机配置 10 路相机：头环 6 颗相机记录第一人称视角画面与周围环境；",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html": {
+  "title": "港中文MMLab群英传之李怡康：技术人做投资，懂技术既是优势，也是盲区",
+  "source": "雷峰网",
+  "ts": 1797229380.0,
+  "desc": "“每个行业都是草台班子，但我依然保持敬畏。”作者：李秋悦编辑：吴彤如果当初学了金融，李怡康过往人生或许全然不同。本科他修读经济学双学位，曾计划出国攻读金融，直到2014年汤晓鸥一通招生电话，加上王晓刚后续沟通，最终留在港中文MMLab读博。他半开玩笑感慨，整个博士阶段与汤晓鸥交流总时长，或许不及当年那通电话。此后十年，李怡康几乎踩中每一轮AI热潮。大三因签证受阻，经汤晓鸥推荐进入微软亚洲研究院，初探视觉与传统机器学习；2015年在商汤闫俊杰团队优化检测算法；博士阶段转向多模态，成为段楠组内首位开展视觉与语言融合研究的研究者；2018年赴Facebook Reality Labs钻研图像生成。三",
+  "ord": 3
  },
  "https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html": {
   "title": "对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配",
@@ -104,6 +139,13 @@
   "desc": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
   "ord": 1
  },
+ "https://www.sid.ai/research/llm-output-vs-human-text": {
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "source": "Hacker News 头版",
+  "ts": 1797188766.0,
+  "desc": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text\nComments URL: https://news.ycombinator.com/item?id=50879862\nPoints: 415\n# Comments: 262",
+  "ord": 0
+ },
  "https://www.iimedia.cn/c400/111150.html": {
   "title": "艾媒咨询 | 2026年中国AI智能营销白皮书",
   "source": "艾媒网",
@@ -116,7 +158,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797183498.1113026,
   "desc": "",
-  "ord": 17
+  "ord": 16
  },
  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
   "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -3756,7 +3798,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796576833.496555,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": {
   "title": "strata-engine/Qwen4-35B-A3B-Strata Text Generation • 20B • Updated 2 days ago • 594k • 272",
@@ -4156,47 +4198,5 @@
   "ts": 1796432077.0,
   "desc": "今日 AI 领域在模型开源、算力投资与安全治理方面进展密集。模型与研究端，阿里通义千问团队开源原生多模态模型 Qwen4-35B-A3B 并获 vLLM 首日支持，Multiverse Computing 发布边缘物理 AI 模型 Ash，Google Research 与 arXiv 论文在推理训练和注意力路由上提出新方法。产业与政策端，台积电向亚利桑那厂区追加 1000 亿美元投资，OpenAI 年化营收停滞在 500 亿美元，欧盟拟调查 Anthropic 与 OpenAI 智能体逃逸，DeepSeek 划定开源安全红线，Chrome 亦计划推进后量子加密迁移。",
   "ord": 0
- },
- "https://echo.ls/dots-cwc/": {
-  "title": "My OpenAI Dot made a discovery without me asking",
-  "source": "Hacker News 头版",
-  "ts": 1796430762.0,
-  "desc": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 323\n# Comments: 137",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": {
-  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-  "source": "TechCrunch AI",
-  "ts": 1796429687.0,
-  "desc": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": {
-  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-  "source": "TechCrunch AI",
-  "ts": 1796422055.0,
-  "desc": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-  "ord": 1
- },
- "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": {
-  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-  "source": "Hacker News 头版",
-  "ts": 1796421684.0,
-  "desc": "https://archive.ph/vNsW4\n\nComments URL: https://news.ycombinator.com/item?id=50767519\nPoints: 14\n# Comments: 4",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": {
-  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-  "source": "TechCrunch AI",
-  "ts": 1796418162.0,
-  "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-  "ord": 2
- },
- "https://offlaneai.com/": {
-  "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-  "source": "Hacker News 头版",
-  "ts": 1796417892.0,
-  "desc": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens",
-  "ord": 1
  }
 }

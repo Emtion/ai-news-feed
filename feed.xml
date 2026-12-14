@@ -5,7 +5,22 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 14 Dec 2026 07:52:33 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:54:50 +0000</lastBuildDate>
+  <item>
+    <title>Artificial Analysis</title>
+    <link>https://artificialanalysis.ai/</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
+    <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目</title>
+    <link>https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html</guid>
+    <pubDate>Mon, 14 Dec 2026 08:12:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>绿色转型浪潮正深刻改写全球产业版图，零碳产业园成为承载新工业体系、重塑区域竞争力的重要引擎。12月10日，以“共创零碳产业新城”为主题的2026沧州零碳产业大会在河北省沧州市举办。本届大会由全联新能源商会主办，远景科技集团承办。会上，400余位政产学研界嘉宾汇聚一堂，共探“人工智能+能源”背景下的零碳产业高质量发展之路。大会现场举行“链聚锂电动能，共创零碳新城”启动仪式，沧州市委副书记、市长刘勇，远景科技集团执行董事、远景动力全球首席执行官万飚，以及10家核心供应链企业代表共同参与见证。河北省政府常务副秘书长黄志民表示，沧州这些年充分发挥区位优势，主动抢占绿色低碳新赛道，大力推动零碳园区建设，</description>
+  </item>
   <item>
     <title>December 2026 releases so far, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-december-2026/</link>
@@ -19,14 +34,6 @@
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配</title>
-    <link>https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</guid>
-    <pubDate>Mon, 14 Dec 2026 05:21:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>过去几年，中国新能源汽车市场有一个颇为有趣的现象，越来越多的车企开始把自己最好的技术，装进一辆以“9”命名的SUV里。从理想L9、问界M9，到后来的领克900、极氪9X、智己LS9、蔚来ES9，曾经属于少数车企的旗舰SUV市场，如今已经成为中国汽车品牌集中展示技术实力、争夺高端用户的主战场。在12月10日全新智己LS9 2.0预售发布会后的一场沟通会上，有人做了个粗略统计，过去两年，中国汽车市场已经出现了超过20款各式各样的“9系”车型。“今年的9系市场确实比较卷，所有友商都把最好的技术放在9系上，这个市场也从蓝海变成了红海。”智己汽车副总经理徐崟在接受包括雷峰网在内的受访时表示。一个随之而来</description>
   </item>
   <item>
     <title>Young viewers are losing interest in AI-made content</title>
@@ -85,13 +92,6 @@ Points: 434
     <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
     <source>The Verge AI</source>
     <description>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei</description>
-  </item>
-  <item>
-    <title>Artificial Analysis</title>
-    <link>https://artificialanalysis.ai/</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
-    <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>GitHubRepository hosting, code review, and collaboration</title>
@@ -176,6 +176,21 @@ Points: 434
     <description>Executive floats pre-release testing or halting of models "deemed too dangerous."</description>
   </item>
   <item>
+    <title>Evaluating a Beam 2.0 Pre-RL CheckpointDecember 11, 2026</title>
+    <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌</title>
+    <link>https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:41:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>要闻提示1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习2.较42万指导价降价近16万！奥迪A6L价格低至26万3.曝腾讯员工晋升将无需答辩4.拼多多创始人黄峥拟套现5.81亿元5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰”6.90后女子每天仅花3到4小时做AI视频，月入10万元，副业远超主业7.业内人士称魅族手机用 Flyme 系统一直需要交钱8.苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号今日头条三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习12月13日消息，近日，三星电子会长李在镕的长女李元珠（音译，英文名 Madis</description>
+  </item>
+  <item>
     <title>November 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
@@ -188,14 +203,6 @@ Points: 434
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>速卖通在厦门启动“欧美新主场”招商：低成本开辟第二增长曲线</title>
-    <link>https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html</guid>
-    <pubDate>Mon, 14 Dec 2026 04:41:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>阿里速卖通宣布启动2027年第一轮大规模招商，计划2个月内在国内外举办近百场招商会，国内覆盖福建、广东、浙江、湖北、河南等核心跨境产业带，海外重点布局欧洲和美国。12月16日，速卖通“欧美新主场”招商会将在厦门举行，解读欧美市场趋势，公布最新招商政策，帮助中国商家低成本开辟第二增长曲线。公开信息显示，亚马逊全球开店跨境峰会也将于12月15日至17日在厦门举行。 欧洲和美国是中国商家出海的两大核心区域，市场规模大、消费力强、客单价高。2025年，欧洲面向消费者的电商交易额达9110亿欧元，美国零售电商销售额约1.23万亿美元，两地都是万亿美元量级的线上消费市场。刚过去的海外双11，速卖通在这两个</description>
   </item>
   <item>
     <title>Bild AI (YC W25) Is a Founding Product Engineer</title>
@@ -254,13 +261,6 @@ Points: 0
     <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
     <source>The Verge AI</source>
     <description>OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl</description>
-  </item>
-  <item>
-    <title>Evaluating a Beam 2.0 Pre-RL CheckpointDecember 11, 2026</title>
-    <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>CopilotAI coding agent for tasks, projects, and automated work</title>
@@ -328,6 +328,21 @@ Points: 0
     <description>Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.</description>
   </item>
   <item>
+    <title>OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026</title>
+    <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统</title>
+    <link>https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:41:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向数据源头。行业急需来自真实环境且可直接用于训练的高质量数据，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。围绕这一需求，光鉴科技正式发布Nova 第一人称具身数据系统。不同于以采集数据为主的常规Ego 设备，Nova 从机器人本体的数据需求出发，在光学参数、轨迹精度、复杂场景识别及多传感器扩展等方面形成系统优势，让训练数据从采集源头对齐本体。 Nova 采用头环、双腕环与随身背包组成的可穿戴形态，整机配置 10 路相机：头环 6 颗相机记录第一人称视角画面与周围环境；</description>
+  </item>
+  <item>
     <title>October 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
@@ -342,23 +357,15 @@ Points: 0
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎</title>
-    <link>https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html</guid>
-    <pubDate>Mon, 14 Dec 2026 04:35:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>AI科技评论独家获悉，近日材料物理智能引擎公司元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资。本轮资金将用于跨尺度材料基础模型迭代、研发平台建设及产业试点。元材新界致力于构建面向真实物理世界的材料智能引擎，通过融合跨尺度材料基础模型、科学计算与仿真、实验验证及产业数据，打通从材料设计、工艺开发到工业制造的研发链路。公司的长期愿景是构建跨尺度材料模型，让AI对材料物理行为的理解转化为可验证、可制造的工程解决</description>
-  </item>
-  <item>
-    <title>OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</title>
-    <link>https://math.mit.edu/~drew/erh/</link>
-    <guid isPermaLink="true">https://math.mit.edu/~drew/erh/</guid>
-    <pubDate>Sat, 12 Dec 2026 22:48:46 +0000</pubDate>
+    <title>AI is writing the equivalent of the public internet every 15 days</title>
+    <link>https://www.sid.ai/research/llm-output-vs-human-text</link>
+    <guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
+    <pubDate>Sun, 13 Dec 2026 19:06:06 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://math.mit.edu/~drew/erh/
-Comments URL: https://news.ycombinator.com/item?id=50870672
-Points: 184
-# Comments: 103</description>
+    <description>Article URL: https://www.sid.ai/research/llm-output-vs-human-text
+Comments URL: https://news.ycombinator.com/item?id=50879862
+Points: 415
+# Comments: 262</description>
   </item>
   <item>
     <title>2026-12-12 AI 日报 · OpenAI发布GPT-6.3 Astra，Anthropic推迟旗舰预训练</title>
@@ -406,13 +413,6 @@ Points: 184
     <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
     <source>The Verge AI</source>
     <description>Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod</description>
-  </item>
-  <item>
-    <title>OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026</title>
-    <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>ActionsCI/CD and automation</title>
@@ -481,6 +481,21 @@ Points: 184
     <description>Google Search Live now delivers visual responses to support voice conversations. Get the details.</description>
   </item>
   <item>
+    <title>The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each wordDecember 10, 2026</title>
+    <link>https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</guid>
+    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>港中文MMLab群英传之李怡康：技术人做投资，懂技术既是优势，也是盲区</title>
+    <link>https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:23:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>“每个行业都是草台班子，但我依然保持敬畏。”作者：李秋悦编辑：吴彤如果当初学了金融，李怡康过往人生或许全然不同。本科他修读经济学双学位，曾计划出国攻读金融，直到2014年汤晓鸥一通招生电话，加上王晓刚后续沟通，最终留在港中文MMLab读博。他半开玩笑感慨，整个博士阶段与汤晓鸥交流总时长，或许不及当年那通电话。此后十年，李怡康几乎踩中每一轮AI热潮。大三因签证受阻，经汤晓鸥推荐进入微软亚洲研究院，初探视觉与传统机器学习；2015年在商汤闫俊杰团队优化检测算法；博士阶段转向多模态，成为段楠组内首位开展视觉与语言融合研究的研究者；2018年赴Facebook Reality Labs钻研图像生成。三</description>
+  </item>
+  <item>
     <title>September 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
@@ -495,20 +510,15 @@ Points: 184
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>物理AI从加速走向兑现，  德勤的关键词是"可复制性"</title>
-    <link>https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html</guid>
-    <pubDate>Mon, 14 Dec 2026 04:04:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>物理AI从加速走向兑现，德勤的关键词是"可复制性"12月4日，德勤管理论坛·物理AI峰会在深圳举行。德勤亚太物理人工智能卓越中心主管合伙人孙晓臻在会上给出一组反差明显的数字：目前只有5%的企业认为物理AI正在改变自身组织，这一比例预计三年内升至41%；而真正完成物理AI整合的企业仅占3%，两年内有望升至18%。他们明明已经意识到了问题，却还没来得及采取行动解决。而这，正是今年德勤物理AI峰会的主题：物理AI如何从技术加速走向价值兑现？在德勤的框架里，物理AI指嵌入物理系统、能感知环境、实时决策并执行动作的人工智能，它能够在真实世界里完成"感知—决策—行动"的闭环。孙晓臻将其描述为连续的技术演进</description>
-  </item>
-  <item>
-    <title>One-shot fifteen minute game creation as an AI benchmark</title>
-    <link>https://news.ycombinator.com/item?id=50864361</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50864361</guid>
-    <pubDate>Sat, 12 Dec 2026 10:19:00 +0000</pubDate>
+    <title>OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</title>
+    <link>https://math.mit.edu/~drew/erh/</link>
+    <guid isPermaLink="true">https://math.mit.edu/~drew/erh/</guid>
+    <pubDate>Sat, 12 Dec 2026 22:48:46 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b</description>
+    <description>Article URL: https://math.mit.edu/~drew/erh/
+Comments URL: https://news.ycombinator.com/item?id=50870672
+Points: 184
+# Comments: 103</description>
   </item>
   <item>
     <title>2026-12-11 AI 日报 · 英伟达拟保留AI系统所有权防走私，DeepSeek传计划冲刺科创板IPO</title>
@@ -556,13 +566,6 @@ Points: 184
     <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
     <source>The Verge AI</source>
     <description>Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor</description>
-  </item>
-  <item>
-    <title>The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each wordDecember 10, 2026</title>
-    <link>https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</guid>
-    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>Code QualityQuality analysis, fixes, and enforcement</title>
@@ -630,6 +633,21 @@ Points: 184
     <description>We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.</description>
   </item>
   <item>
+    <title>Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1December 10, 2026</title>
+    <link>https://artificialanalysis.ai/articles/aa-calendarbench</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-calendarbench</guid>
+    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配</title>
+    <link>https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</guid>
+    <pubDate>Mon, 14 Dec 2026 05:21:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>过去几年，中国新能源汽车市场有一个颇为有趣的现象，越来越多的车企开始把自己最好的技术，装进一辆以“9”命名的SUV里。从理想L9、问界M9，到后来的领克900、极氪9X、智己LS9、蔚来ES9，曾经属于少数车企的旗舰SUV市场，如今已经成为中国汽车品牌集中展示技术实力、争夺高端用户的主战场。在12月10日全新智己LS9 2.0预售发布会后的一场沟通会上，有人做了个粗略统计，过去两年，中国汽车市场已经出现了超过20款各式各样的“9系”车型。“今年的9系市场确实比较卷，所有友商都把最好的技术放在9系上，这个市场也从蓝海变成了红海。”智己汽车副总经理徐崟在接受包括雷峰网在内的受访时表示。一个随之而来</description>
+  </item>
+  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -644,23 +662,12 @@ Points: 184
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场</title>
-    <link>https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html</guid>
-    <pubDate>Mon, 14 Dec 2026 02:40:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>雷峰网消息，12月9日，在吉利银河300万之夜暨银河M8全球上市发布会上，吉利银河旗下首款长续航旗舰大五座SUV——银河M8正式上市。新车共推出230两驱激光版、360两驱激光版、360两驱旗舰版、330三电机四驱旗舰+版四款车型，官方指导价为17.98万-22.58万元，上市限时先享价分别为16.98万元、17.98万元、18.98万元和21.58万元。相比11月24日公布的19.98万-23.58万元的预售价，银河M8的起售价下探了3万元。其中，原本预售价为19.98万元的360两驱激光版，上市限时先享价下调了2万元。与此同时，吉利银河新增了一款纯电续航230公里的入门车型，进一步将价格门</description>
-  </item>
-  <item>
-    <title>Search smuggling: AI rigs its research to prove its point</title>
-    <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
-    <guid isPermaLink="true">https://www.danshapiro.com/blog/2026/12/search-smuggling/</guid>
-    <pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
+    <title>One-shot fifteen minute game creation as an AI benchmark</title>
+    <link>https://news.ycombinator.com/item?id=50864361</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50864361</guid>
+    <pubDate>Sat, 12 Dec 2026 10:19:00 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
-Comments URL: https://news.ycombinator.com/item?id=50863065
-Points: 131
-# Comments: 35</description>
+    <description>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b</description>
   </item>
   <item>
     <title>2026-12-10 AI 日报 · 英伟达补交季报披露监管调查，博通上调AI芯片预期、字节重整架构</title>
@@ -708,13 +715,6 @@ Points: 131
     <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
     <source>The Verge AI</source>
     <description>OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this informat</description>
-  </item>
-  <item>
-    <title>Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1December 10, 2026</title>
-    <link>https://artificialanalysis.ai/articles/aa-calendarbench</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-calendarbench</guid>
-    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
     <title>CodespacesCloud development environments</title>
