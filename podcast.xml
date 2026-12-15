@@ -8,6 +8,58 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月16日速递：Container Repos</title>
+    <description>今日要点：Container Repos；Wikimedia says its hardware co；‘Good for Her’: Ro’s CEO Says ；Ash drives a real robot arm fr；HarnessKG: Evolving Hypergraph
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 15 日，咱们聊聊今天最值得关注的几条 AI 新闻。
+女：好呀，今天有什么重磅消息？先给我来个开场白。
+男：先说个有点荒诞的，维基百科的母公司说，因为内存涨价，他们的硬件成本在过去一年翻了三倍。
+女：翻了三倍？那他们本来就不富裕吧，靠捐款活着呢。
+男：对，而且他们还抱怨 AI 爬虫流量太大，服务器扛不住，等于一边被涨价割，一边被爬虫薅。
+女：这真是雪上加霜，那他们打算怎么办，限制爬虫吗？
+男：博客里没细说，但意思很明确，AI 时代的基础设施成本正在重新分配，谁在免费搭车得算清楚。
+女：嗯，这其实是个信号，AI 不光烧自己的算力，还在烧别人的。
+男：第二条，英伟达 reportedly 暂停了对中国的 AI 芯片出货，尽管按现行出口管制法律它是可以卖的。
+女：可以卖却不卖，这就有意思了，是怕什么还是被什么吓到了？
+男：报道没给明确原因，但结合最近的风向，更像是主动避险，不想踩到政策红线。
+女：所以这不是法律问题，是商业判断问题，英伟达在给自己留后路。
+男：没错，芯片这门生意，现在政治权重比性能权重还高。
+女：那中国这边的替代方案呢，今天有消息吗？
+男：有，DeepSeek 更新了 V4.1-Flash，说是英伟达和昇腾联合训练的，算是给国产算力站台。
+女：联合训练这个说法挺微妙，说明两边都在找折中方案。
+男：第三条，OpenAI 和 Anthropic 发了个联合声明，讲他们在密码学上的新进展，还呼吁美国赶紧转向后量子标准。
+女：两家竞争对手一起发声明，这画面不多见啊。
+男：因为这事关安全，他们各自在测试未发布模型时发现了密码学上的弱点，觉得得赶紧提醒政府。
+女：所以 AI 越强，越能帮人找漏洞，也越能帮人补漏洞，双刃剑。
+男：对，而且他们主动支持政府推后量子加密，等于承认现有加密体系有被 AI 加速攻破的风险。
+女：这比什么模型跑分都重要，是底层安全的事。
+男：第四条，Google 和 MIT 做了个研究，看科学家到底怎么用 AI，结论是主要用来省时间和回答新问题。
+女：省时间好理解，回答新问题是什么意思？
+男：就是科学家拿 AI 去探索自己领域之外的问题，跨学科找灵感，不只是写代码改论文。
+女：那这算不算 AI 在帮人做科研的早期信号？
+男：算，而且研究还发现 AI 已经触及近五分之四的职业，但九成对话发生在工作之外。
+女：九成在工作之外，说明大家拿 AI 当生活助手多过当生产力工具。
+男：对，这个反差挺值得琢磨的。
+女：第五条，美团上线了 AI 浏览器 Tabbit 2.0，中文名叫页问，主打本地任务模式。
+男：本地任务模式是关键，以前 AI 浏览器在云端跑，现在能直接在你电脑上处理大文件。
+女：还能一句话搭个桌面小软件，这听着像给普通人开的低代码入口。
+男：对，他们还做了多账户数据隔离和 Linux 客户端，明显是想往生产力工具靠。
+女：从能回答到帮完成，这个转变挺实在的。
+男：最后一条，OpenAI 说企业级 AI 使用在 2026 年翻了一倍多，但公司之间的差距也在拉大。
+女：翻倍是好事，差距拉大就有点担心了，领先者和落后者会越差越远。
+男：报告里管这叫前沿企业和普通企业的分化，智能体在各行各业铺开，但用法深浅差很多。
+女：所以明年拼的不是用不用 AI，而是用得多深、多系统。
+男：对，剩下的新闻我一句话带过，Hugging Face 上容器仓库和机器人臂项目挺热，Stack Overflow 出了智能体版，Freebuff 拿了 1500 万美元靠广告养免费工具，还有苹果 Siri 跨应用、豆包手机助手下线系统级 GUI 智能体这些。
+女：听着今天的主线就是智能体落地和算力成本重分配。
+男：差不多，一边是能力往本地和终端走，一边是基础设施的钱越来越难挣。
+女：那今天就聊到这，总结一句，AI 越往现实里扎，算力、安全、企业分化这些老问题就越绕不开，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261216</guid>
+    <pubDate>Wed, 16 Dec 2026 00:56:28 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261216.mp3" length="1935810" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月14日速递：物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目</title>
     <description>今日要点：物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目；December 2026 releases so far,；Young viewers are losing inter；2026-12-14 AI 日报 · OpenAI公开12篇；In 2027, Apple could launch sm
 
@@ -1156,47 +1208,6 @@ B：好，今天就聊到这，下期见。</description>
     <guid isPermaLink="false">ep-20261116-3</guid>
     <pubDate>Mon, 16 Nov 2026 10:37:18 +0800</pubDate>
     <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261116-3.mp3" length="1284915" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>11月16日速递：Team &amp; Enterprise（第2版）</title>
-    <description>今日要点：Team &amp; Enterprise；What Picasso taught me about b；October 2026 releases, in dept；Artificial Analysis；2026年中国AI行车记录仪品牌10强
-
-【本期文字稿】
-A：欢迎收听 AI 行业速递，今天是 2026 年 11 月 15 日，我是 A。
-B：我是 B，今天这期信息量有点大，资本、人事、模型全挤在一起了。
-A：先说最大的事，Anthropic 的 IPO 据报拿到了大约六倍认购，最高可能募资九百零四亿美元。
-B：六倍认购是什么概念，是市场真的这么看好，还是大家都怕错过？
-A：更像是怕错过，因为招股书里写得很清楚，算力采购是他们最深的商业困境。
-B：也就是说，钱募到了，但未来营收能不能覆盖那九千多亿美元的算力承诺，还是个问号。
-A：对，纽约时报有篇人读招股书的文章，说这份文件把风险写得相当直白。
-B：那另一条震动行业的事，就是黄仁勋辞职了吧。
-A：没错，报道说他的离职可能涉及高风险商业担保，现在超过十一万五千人签名要求他回归。
-B：而且英伟达的安全主管八月就悄悄离职了，这事的时间线很耐人寻味。
-A：TechCrunch 直接追问，英伟达的安全团队当时到底在哪。
-B：马斯克等科技高管也签了那份请愿，这说明大家担心的不只是一个人，而是整条供应链。
-A：技术侧也有大动作，Anthropic 发布了 Claude Fable 5.2 和 Claude Mythos 5.2。
-B：官方说这是他们最强的模型，主打编程、金融和科学研究这些硬活。
-A：他们还宣布把一部分股份投入一个公共利益基金，公司越大，这个基金占比越高。
-B：这个结构挺有意思，等于把公益写进了增长曲线里。
-A：Meta 那边发布了 Muse Spark 1.1，还在和匹兹堡大学合作，用 AI 改造辅助机器人。
-B：Runway 开源了机器人模型 Praxis-1，OpenAI 也重组了机器人团队，机器人这条线明显在升温。
-A：应用层有个挺好玩的东西，卡内基梅隆的学生做了叫 OATs 的墨水屏小挂件。
-B：它给植物、滑板、哑铃装上性格，变成会催你的虚拟宠物，这个思路很讨巧。
-A：不过 WIRED 有篇吐槽，说 YouTube Music 和 Spotify 的 AI DJ 尬聊和假冷知识，把听歌氛围全毁了。
-B：合成主持人这事，看来技术不是问题，分寸感才是。
-A：还有几条一句话带过：Hugging Face 在推团队和企业版，CloudQuell 发了十月更新详解。
-B：GitHub 上 Copilot 和代码协作类项目继续霸榜，DeepSeek 更新了 API 文档。
-A：艾媒出了中国 AI 行车记录仪和会议耳机的品牌十强，超聚变创业板 IPO 过会。
-B：Artificial Analysis 那边新增了一个多模态知识代理基准，专门测复杂视觉文件下的知识工作能力。
-A：还有篇 Hacker News 头版的文章挺有意思，讲毕加索能教我们怎么构建 AI 智能体。
-B：这个角度我喜欢，艺术家的取舍和智能体的边界，说不定真是同一件事。
-A：今天的故事线其实很清楚，资本在狂奔，治理在摇晃，模型在往上顶。
-B：一句话总结，AI 行业正在用创纪录的钱，回答一个最老的问题：谁来负责。
-B：感谢收听，我们下期见。</description>
-    <link>https://emtion.github.io/ai-news-feed/</link>
-    <guid isPermaLink="false">ep-20261116-2</guid>
-    <pubDate>Mon, 16 Nov 2026 02:00:36 +0800</pubDate>
-    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261116-2.mp3" length="1407459" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
