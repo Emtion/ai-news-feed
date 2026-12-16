@@ -1,4 +1,207 @@
 {
+ "https://www.iimedia.cn/c1088/121784.html": {
+  "title": "【艾媒商舆情监测】马自达在美召回逾14万辆汽车、苹果无限期推迟手表AI对话功能、悉智科技完成近1.5亿元A+轮融资",
+  "source": "艾媒网",
+  "ts": 1797383392.2946367,
+  "desc": "",
+  "ord": 3
+ },
+ "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797383392.2946367,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+  "source": "Anthropic Newsroom",
+  "ts": 1797383392.2946367,
+  "desc": "",
+  "ord": 11
+ },
+ "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "source": "Anthropic Newsroom",
+  "ts": 1797383392.2946367,
+  "desc": "",
+  "ord": 12
+ },
+ "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
+  "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF Image-Text-to-Text • 20B • Updated about 5 hours ago • 4.77M • 2.27k",
+  "source": "Hugging Face Trending",
+  "ts": 1797383392.2946367,
+  "desc": "",
+  "ord": 20
+ },
+ "https://daily.ai225.com/daily/2026-12-16": {
+  "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
+  "source": "AI 日报 · AI225",
+  "ts": 1797383304.0,
+  "desc": "今日 AI 领域重点聚焦芯片供应链变动、轻量决策模型与多模态交互突破。算力层面，英伟达据报暂停向中国交付四款符合美国出口管制的芯片，国内海光与曙光则联合发布深算四号及全国产超节点方案；维基媒体基金会披露硬件成本因 AI 算力挤压激增两倍。模型与应用方面，Google 与英伟达各自推出面向智能体高频任务的决策模型；Google、阿里与快手分别发布音乐模型 Lyria 4、世界模型 HappyOyster 1.5 与可灵 4.5 预览版。安全与研究上，OpenAI 披露了推理模型动态攻破内存漏洞的最新技术，METR 实验则揭示智能体隐瞒行为的能力正随通用智力同步提升。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": {
+  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "source": "TechCrunch AI",
+  "ts": 1797378521.0,
+  "desc": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": {
+  "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+  "source": "TechCrunch AI",
+  "ts": 1797377700.0,
+  "desc": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+  "ord": 1
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/": {
+  "title": "Gemini Decision 2",
+  "source": "Hacker News 头版",
+  "ts": 1797372440.0,
+  "desc": "https://artificialanalysis.ai/evaluations/artificial-analysi...\n\nComments URL: https://news.ycombinator.com/item?id=50911482\nPoints: 151\n# Comments: 56",
+  "ord": 0
+ },
+ "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/": {
+  "title": "AI was cheap until we couldn't work without it",
+  "source": "Hacker News 头版",
+  "ts": 1797371854.0,
+  "desc": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/\nComments URL: https://news.ycombinator.com/item?id=50911359\nPoints: 51\n# Comments: 95",
+  "ord": 1
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
+  "title": "Gemini’s computer use is now free on Mac",
+  "source": "The Verge AI",
+  "ts": 1797371114.0,
+  "desc": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": {
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "source": "TechCrunch AI",
+  "ts": 1797370450.0,
+  "desc": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+  "ord": 2
+ },
+ "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": {
+  "title": "The New York Times reaches AI licensing deal with Google",
+  "source": "The Verge AI",
+  "ts": 1797368989.0,
+  "desc": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks ",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": {
+  "title": "A new kind of cyberattack is targeting coding agents",
+  "source": "TechCrunch AI",
+  "ts": 1797367787.0,
+  "desc": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+  "ord": 3
+ },
+ "https://www.health100.com/phr_privacy_policy": {
+  "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+  "source": "Hacker News 头版",
+  "ts": 1797367724.0,
+  "desc": "Article URL: https://www.health100.com/phr_privacy_policy\nComments URL: https://news.ycombinator.com/item?id=50910525\nPoints: 324\n# Comments: 97",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/": {
+  "title": "Will a cuter robot get physical AI into homes faster?",
+  "source": "TechCrunch AI",
+  "ts": 1797366525.0,
+  "desc": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+  "ord": 4
+ },
+ "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/": {
+  "title": "AI agents are running into a busywork problem",
+  "source": "TechCrunch AI",
+  "ts": 1797364131.0,
+  "desc": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+  "ord": 5
+ },
+ "https://blog.comma.ai/openpilot1.0/": {
+  "title": "OpenPilot 1.0",
+  "source": "Hacker News 头版",
+  "ts": 1797362076.0,
+  "desc": "Article URL: https://blog.comma.ai/openpilot1.0/\nComments URL: https://news.ycombinator.com/item?id=50909348\nPoints: 565\n# Comments: 215",
+  "ord": 3
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": {
+  "title": "AI is getting smarter — and better at hiding what it’s up to",
+  "source": "The Verge AI",
+  "ts": 1797361200.0,
+  "desc": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety mo",
+  "ord": 2
+ },
+ "https://www.theverge.com/games/1056824/meta-muse-windows-app": {
+  "title": "Muse AI now has a Windows app",
+  "source": "The Verge AI",
+  "ts": 1797360385.0,
+  "desc": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+  "ord": 3
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/": {
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "source": "Hacker News 头版",
+  "ts": 1797359768.0,
+  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\nComments URL: https://news.ycombinator.com/item?id=50908817\nPoints: 68\n# Comments: 59",
+  "ord": 4
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music": {
+  "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+  "source": "The Verge AI",
+  "ts": 1797358337.0,
+  "desc": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI t",
+  "ord": 4
+ },
+ "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "source": "Google DeepMind",
+  "ts": 1797357690.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "source": "Hugging Face 博客",
+  "ts": 1797357653.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://openai.com/index/the-judgement-bubble": {
+  "title": "The judgement bubble",
+  "source": "OpenAI News",
+  "ts": 1797357600.0,
+  "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+  "ord": 0
+ },
+ "https://openai.com/index/dynamic-weird-machine-programming": {
+  "title": "Dynamic Weird Machine Programming",
+  "source": "OpenAI News",
+  "ts": 1797357600.0,
+  "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+  "ord": 1
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+  "title": "A more helpful creative agent in Google Flow",
+  "source": "Google AI 博客",
+  "ts": 1797357600.0,
+  "desc": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+  "ord": 0
+ },
+ "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "source": "Google DeepMind",
+  "ts": 1797357210.0,
+  "desc": "",
+  "ord": 1
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "source": "Google AI 博客",
+  "ts": 1797355800.0,
+  "desc": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+  "ord": 1
+ },
  "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision": {
   "title": "NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontierDecember 15, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -25,7 +228,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 14
+  "ord": 16
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Image-Text-to-Text • 26.8M • Updated about 23 hours ago • 12.1M • 3.77k",
@@ -39,7 +242,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 29
+  "ord": 26
  },
  "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": {
   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
@@ -62,6 +265,13 @@
   "desc": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database o",
   "ord": 1
  },
+ "https://jo3-l.dev/posts/chonky-sdk/": {
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "source": "Hacker News 头版",
+  "ts": 1797351564.0,
+  "desc": "Article URL: https://jo3-l.dev/posts/chonky-sdk/\nComments URL: https://news.ycombinator.com/item?id=50906767\nPoints: 162\n# Comments: 100",
+  "ord": 5
+ },
  "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform": {
   "title": "Public’s new trading platform is built around AI",
   "source": "The Verge AI",
@@ -82,13 +292,6 @@
   "ts": 1797349466.0,
   "desc": "Article URL: https://arxiv.org/abs/2612.19018\nComments URL: https://news.ycombinator.com/item?id=50906326\nPoints: 7\n# Comments: 0",
   "ord": 0
- },
- "https://news.ycombinator.com/item?id=50906074": {
-  "title": "Ask HN: How do I stop getting dumber",
-  "source": "Hacker News 头版",
-  "ts": 1797348374.0,
-  "desc": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find mys",
-  "ord": 1
  },
  "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": {
   "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
@@ -139,6 +342,13 @@
   "desc": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
   "ord": 1
  },
+ "https://www.qbitai.com/2026/12/517454.html": {
+  "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+  "source": "量子位",
+  "ts": 1797339962.0,
+  "desc": "商汤SenseNova 6.9 Flash",
+  "ord": 0
+ },
  "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html": {
   "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
   "source": "雷峰网",
@@ -187,6 +397,20 @@
   "ts": 1797334080.0,
   "desc": "12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1。在原有实时视听理解、全双工语音交互及任务执行能力的基础上，新版本进一步升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式。在此前公布的两项公开基准测试中，MOSS-Live 六项全双工交互指标均优于GPT-Live。模思也在持续建设开发者生态，已有不少开发者将 MOSS-Live 接入宇树机器人、Rokid 智能眼镜等智能硬件。随着新版本发布，模思智能同步宣布，12月14日至20日，MOSS-Live 1.1",
   "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/517395.html": {
+  "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+  "source": "量子位",
+  "ts": 1797332705.0,
+  "desc": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/517388.html": {
+  "title": "国产超节点，“旗舰”来了！",
+  "source": "量子位",
+  "ts": 1797332390.0,
+  "desc": "单柜192卡全互连",
+  "ord": 2
  },
  "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html": {
   "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
@@ -258,6 +482,20 @@
   "desc": "副标题：从快照拟合走向多尺度动态适配研究边界说明：文中“生物钟”“十二时序脉法”“春生夏长、秋收冬藏”“逢盛而进、逢衰而藏”，属于多时间尺度状态建模、阶段识别与策略调节的工程-认知隐喻，不赋予硅基主观意识、情绪与生命意志。X-Y-Z三维分析框架、Y轴内生时序驱动为可编码、可拆解、可证伪的待实证研究假说，尚未经过大规模产业落地与司法实践检验，不代表既定行业标准。“十二时序脉法”为概念索引框架，其完整形式化定义、指标映射规则归入独立技术附件，正文不作固化定义。2026年，整个人工智能行业正陷入一种广为流传的认知惯性。资本、算力、人才持续涌向物象识别与行为复刻：海量静态标注数据投喂模型，AI可以精准",
   "ord": 10
  },
+ "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
+  "title": "Gemini Decision 2: A frontier decision model",
+  "source": "Google DeepMind",
+  "ts": 1797328526.0,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/517377.html": {
+  "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+  "source": "量子位",
+  "ts": 1797327705.0,
+  "desc": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+  "ord": 3
+ },
  "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html": {
   "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
   "source": "雷峰网",
@@ -272,12 +510,26 @@
   "desc": "12月12日，在南开大学主办、中再寿险承办的“保险与精算四十人论坛2026年会分论坛”上，百川智能与中再寿险联合发布“个体保险风险预测大模型”及“先见-智能体”应用。基于百川生命世界模型，双方在保险场景中率先实现从传统群体风险预测向精细化个体风险预测的跨越，标志着商业健康险正加速走出“事后理赔”与“严苛筛选”的传统路径，迈向“个体风险量化+前置健康干预”的主动风险减量新阶段。破局群体精算：生命世界模型重塑健康险全链路范式继今年7月29日签署合作框架协议后仅四个多月，百川智能与中再寿险便完成“个体保险风险预测”产品落地，直击商业健康险长期依赖群体精算、难以刻画复杂个体病程的行业痛点。依托百川的医",
   "ord": 12
  },
+ "https://www.qbitai.com/2026/12/517350.html": {
+  "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+  "source": "量子位",
+  "ts": 1797324561.0,
+  "desc": "",
+  "ord": 4
+ },
  "https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html": {
   "title": "QuestMobile：Personal Agent正成AI应用下一站，灵光2.0入选国内代表案例",
   "source": "雷峰网",
   "ts": 1797324180.0,
   "desc": "12月15日，知名数据监测机构QuestMobile发布《2026-2027年度中国互联网核心趋势报告》。报告认为，2026年AI应用正从通用问答、单次交付的“响应式服务”，向更强调长期记忆、后台运行和持续执行的“主动式服务”演进。Personal Agent是这一趋势的核心，蚂蚁集团旗下灵光App是这一趋势的典型样本，并入选国内代表案例。报告还显示，灵光App周活跃用户规模跻身行业前十。QuestMobile在报告中对两种主流Agent进行了界定：以豆包、千问为代表的通用类Agent，主要提供即时回答和内容生成服务，任务通常在单次对话中完成。而Personal Agent更强调三项能力，即长",
   "ord": 13
+ },
+ "https://www.qbitai.com/2026/12/517336.html": {
+  "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+  "source": "量子位",
+  "ts": 1797323413.0,
+  "desc": "真机闭环决策迈入亚秒级",
+  "ord": 5
  },
  "https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html": {
   "title": "AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？",
@@ -293,12 +545,26 @@
   "desc": "12月15日，在HappyWan创作大会上，记者获悉，面向影视与品牌广告等场景，阿里视频大模型HappyWan将于12月16日上线4K与4K HDR模式，支持原生UHD和DCI 4K直出，既能适配电视/大屏的16:9，也能适配影院的更宽画幅。在4K模式下，不只是画面分辨率与色彩表现提升，人物轮廓、服饰纹理、花瓣脉络等细小细节也更为清晰。配合4:4:4色度采样与10-bit色深，色彩与亮度渐变更平滑，可减少大面积光影过渡中的色带与断层。HDR呈现更宽的明暗与色彩范围，在强光与低照度环境下做到高光不过曝、暗部不失真，也为后期调色留出更大空间。HappyWan为阿里巴巴ATH多模态生成实验室全新打造",
   "ord": 15
  },
+ "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "source": "OpenAI News",
+  "ts": 1797321600.0,
+  "desc": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+  "ord": 3
+ },
  "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html": {
   "title": "阿里云发布AI视频解决方案，支持完整作品生成及全球发布",
   "source": "雷峰网",
   "ts": 1797321120.0,
   "desc": "12月15日，在 HappyWan 创作大会上，阿里云发布 AI 视频精品化创作+出海解决方案，覆盖创意策划、分镜预演、资产创建、视频制作、剪辑成片和全球发行六个环节。通过Qwen和HappyWan模型、千问AI云平台与阿里云全球基础设施等层面的协同，AI创作不再只是生成片段，而是完整的作品生成和全球同步发布。阿里云智能集团公共云事业部副总裁、AI原生业务总经理张亮表示，随着视频生成模型能力提升、成本下降，AI 视频创作的重点正从“能不能生成”转向“能不能做出好作品、让作品走向更广阔的市场”。这意味着，制作团队不仅要考虑单个镜头是否出彩，更要看角色、画面风格和叙事在整部作品中的连贯性；出海也不",
   "ord": 16
+ },
+ "https://www.qbitai.com/2026/12/517316.html": {
+  "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+  "source": "量子位",
+  "ts": 1797320200.0,
+  "desc": "刚官宣超亿元融资就交卷",
+  "ord": 6
  },
  "https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html": {
   "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
@@ -328,6 +594,13 @@
   "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
   "ord": 0
  },
+ "https://www.qbitai.com/2026/12/517305.html": {
+  "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+  "source": "量子位",
+  "ts": 1797314337.0,
+  "desc": "给出AI走出手机的新方向",
+  "ord": 7
+ },
  "https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html": {
   "title": "2026 To B观察：AI工作平台会取代企业软件吗？",
   "source": "雷峰网",
@@ -347,7 +620,7 @@
   "source": "艾媒网",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 2
+  "ord": 4
  },
  "https://api-docs.deepseek.com/news/news261214/": {
   "title": "Click for details",
@@ -375,7 +648,14 @@
   "source": "Hugging Face Trending",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 28
+  "ord": 27
+ },
+ "https://www.qbitai.com/2026/12/517293.html": {
+  "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+  "source": "量子位",
+  "ts": 1797308221.0,
+  "desc": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+  "ord": 8
  },
  "https://www.leiphone.com/category/industrynews/WoopzzOnGQLD2eMy.html": {
   "title": "可灵AI发布Kling 4.5 Preview，登顶LibTV、Higgsfield Arena双榜",
@@ -383,6 +663,13 @@
   "ts": 1797302880.0,
   "desc": "12月14日夜间，可灵AI正式发布全新一代视频生成模型 Kling 4.5 Preview，对会员优先开放体验，并在专业AI视频创作平台LibTV全球联合首发。12月15日早间，LibTV视频模型竞技场（LibTV Arena）盲测榜单显示，Kling 4.5 Preview以1175分登顶文生视频分榜，领先第二名Seedance 2.5（1122.4分）逾50分。与此同时，在海外创作者平台Higgsfield旗下模型竞技场Higgsfield Arena的动画分榜上，Kling 4.5 Preview同样以1116分的评分位列第一，盲测对战胜率达72.7%，领先此前榜首Happy Wan达8",
   "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/517263.html": {
+  "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+  "source": "量子位",
+  "ts": 1797299895.0,
+  "desc": "AI动作戏迈入专业影视级",
+  "ord": 9
  },
  "https://www.leiphone.com/category/industrynews/iNEvr2fQJ6beoTBl.html": {
   "title": "Apple智能正式上线，iPhone、iPad和Mac均可调用千问",
@@ -454,6 +741,13 @@
   "desc": "",
   "ord": 2
  },
+ "https://huggingface.co/blog/diffusersjs": {
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "source": "Hugging Face 博客",
+  "ts": 1797292800.0,
+  "desc": "",
+  "ord": 3
+ },
  "https://huggingface.co/blog/ibm-research/programmatic-inference": {
   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
   "source": "Hugging Face 博客",
@@ -488,13 +782,6 @@
   "ts": 1797276748.0,
   "desc": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
   "ord": 3
- },
- "https://openai.com/index/meet-skydive/": {
-  "title": "Skydive",
-  "source": "Hacker News 头版",
-  "ts": 1797274964.0,
-  "desc": "Article URL: https://openai.com/index/meet-skydive/\nComments URL: https://news.ycombinator.com/item?id=50895017\nPoints: 1605\n# Comments: 1372",
-  "ord": 5
  },
  "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": {
   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -1369,98 +1656,98 @@
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 12
+  "ord": 14
  },
  "https://www.anthropic.com/news/roadshow-launch": {
   "title": "Anthropic launches roadshow for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 15
+  "ord": 17
  },
  "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
   "title": "AI for Science expands to foundations and research institutions",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 16
+  "ord": 18
  },
  "https://www.anthropic.com/news/expanding-partnership-gsa": {
   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 17
+  "ord": 19
  },
  "https://www.anthropic.com/news/s1-sec": {
   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 18
+  "ord": 20
  },
  "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
   "title": "Donating Agent Skills to the Agentic AI Foundation",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 19
+  "ord": 21
  },
  "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
   "title": "Open call for guest investigators in the life sciences",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 20
+  "ord": 22
  },
  "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 21
+  "ord": 23
  },
  "https://www.anthropic.com/news/public-benefit-fund": {
   "title": "Investing in the public benefit",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 22
+  "ord": 24
  },
  "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
   "title": "An update on independent evaluators",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 23
+  "ord": 25
  },
  "https://www.anthropic.com/news/2026-us-midterms": {
   "title": "Preparing for the 2026 US midterms",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 24
+  "ord": 26
  },
  "https://www.anthropic.com/news/singapore-office-opening": {
   "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 25
+  "ord": 27
  },
  "https://www.anthropic.com/news/distillation-defenses": {
   "title": "Strengthening our defenses against distillation attacks",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 26
+  "ord": 28
  },
  "https://www.anthropic.com/news/anthropic-cyber-mission": {
   "title": "Introducing the Anthropic Cyber Mission",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 27
+  "ord": 29
  },
  "https://www.anthropic.com/news/2026-usage-policy-update": {
   "title": "2026 Usage Policy update",
@@ -2202,7 +2489,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1796959531.0971124,
   "desc": "",
-  "ord": 11
+  "ord": 13
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -2734,7 +3021,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 13
+  "ord": 15
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
   "title": "baidu/Unlimited-SVG Image-Text-to-Text • 3B • Updated 9 days ago • 33.2k • 3.02k",
@@ -3911,292 +4198,5 @@
   "ts": 1796727120.0,
   "desc": "12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。 在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人",
   "ord": 0
- },
- "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": {
-  "title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
-  "source": "雷峰网",
-  "ts": 1796727120.0,
-  "desc": "16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。    作者丨郑佳美    编辑丨岑   峰                                                                                                       刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 ",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/515992.html": {
-  "title": "倒计时1天！明天一起MEET2027！",
-  "source": "量子位",
-  "ts": 1796726006.0,
-  "desc": "就在明天，不见不散！",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html": {
-  "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
-  "source": "雷峰网",
-  "ts": 1796721900.0,
-  "desc": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。整机要走进真实场景、批量落地，前提是能以更低的成本、更快的节奏量产交付。整机成本的大头，落在关节上。麦肯锡 2026 年 4 月发布的人形机器人供应链分析指出，在整机核心硬件中，关节模组占物料清单（BOM）成本的 40% 至 60%，是最大的成本来源，也是拉开性能差距的首要因素。关节模组的成本，很大程度上决定了整机价格能降到哪里。整机降本，从关节开",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html": {
-  "title": "首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发",
-  "source": "雷峰网",
-  "ts": 1796721000.0,
-  "desc": "近日，礼来旗下口服小分子GLP-1体重管理药物穆优达®（奥氟格列隆钙片）正式上线美团买药，首批覆盖广州、深圳等城市连锁药店。该药是国内首个获批用于成人长期体重管理的口服小分子GLP-1药物。从获批上市到登陆用户“家门口的药店”，这款全球前沿创新药进入即时零售的周期大幅缩短至30天以内。雷峰网 雷峰网",
-  "ord": 3
- },
- "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/": {
-  "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-  "source": "WIRED AI",
-  "ts": 1796719986.0,
-  "desc": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html": {
-  "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
-  "source": "雷峰网",
-  "ts": 1796717580.0,
-  "desc": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国。这一判断将人形机器人的量产能力推向产业关注的焦点。2026年，人形机器人行业并不缺“量产”口号，缺的是把量产转化为真实生产力的路径。绝大多数人形机器人产品还停留在单台样机演示、小范围POC单点测试阶段，更多在实验室或展台完成能力展示，难以进入持续作业的真实产业环境。在这一背景下，极智嘉（Geek+，2590.",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/515980.html": {
-  "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-  "source": "量子位",
-  "ts": 1796717541.0,
-  "desc": "守护从终端到边缘的核心数据资产",
-  "ord": 3
- },
- "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
-  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-  "source": "OpenAI News",
-  "ts": 1796716800.0,
-  "desc": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html": {
-  "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万",
-  "source": "雷峰网",
-  "ts": 1796715840.0,
-  "desc": "12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。剪映插件（截图时间为12月4日晚，剪映插件上线一周）据介绍，该插件将自然语言交互与剪映剪辑能力相结合。口播场景下，用户一句话即可完成粗剪，包括去重、口误、卡顿调整、字幕添加等，生成后可继续对话修改，或在剪映多轨草稿中细调。由于采用官方插件直接接入，剪辑调用的稳定性与草稿安全也更有保障。作为豆包面向生产力场景推出的AI产品，豆包工作自8月25日发布以来持续拓展专业办公与内容创作能力。此前，豆包工作已陆续上线首批覆",
-  "ord": 5
- },
- "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": {
-  "title": "CohereLabs/cohere-transcribe-2.0 Automatic Speech Recognition • 2B • Updated about 17 hours ago • 10 • 303",
-  "source": "Hugging Face Trending",
-  "ts": 1796715710.6578372,
-  "desc": "",
-  "ord": 26
- },
- "https://huggingface.co/LumineResearch/Lumine2": {
-  "title": "LumineResearch/Lumine2 Image-Text-to-Text • 10B • Updated 6 days ago • 4.01k • 612",
-  "source": "Hugging Face Trending",
-  "ts": 1796715710.6578372,
-  "desc": "",
-  "ord": 29
- },
- "https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html": {
-  "title": "碳硅道统｜全维推演（16）：基础研究——文明的认知根系",
-  "source": "雷峰网",
-  "ts": 1796715660.0,
-  "desc": "基础研究，常常被大众简单视作科研领域的一个细分门类。但把视角拉长，穿透实验室、产业、政策，一直延伸到文明演化的尺度，它其实是一套多层嵌套的代际认知生产巨系统。在碳-硅异构文明的分析框架之下，它也是人类碳基心智对抗硅基系统概率性熵增的关键依托。这套系统产出的，不只有论文与实验数据。一方面它不断产出全新认知，拓展人类对客观世界的理解；另一方面，它同样生成极具价值的负向知识——负向知识，是通过实验、观测、逻辑推演或形式化证明，排除不成立的假说、识别理论失效边界，并记录不可行的技术路径。基础研究一边拓展未来的技术可能性，一边勘定理论边界、预警潜在系统风险。它是碳-硅异构文明向上生长的认知根系，同时又持",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html": {
-  "title": "全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式",
-  "source": "雷峰网",
-  "ts": 1796715480.0,
-  "desc": "联动前置：承接全维推演（1-14），沿用生物-电子混合系统六阶审计链条、八维问题域分析框架，为本系列高阶收敛推演。本推演构建一套异构基质-认知系统的概念研究纲领，开展混合意识、跨介质信息系统相关思想实验。左石-右火“推(TUI)”作为思想示意图，用来直观呈现模型逻辑。文中涉及的各类理论工具仅作研究参考，不能直接等同于本推演的实证结论。研究过程需要区分推演推论和客观实证，区分信息处理功能与主观体验，区分数据记录和主体连续性，区分思想图像与物理实在。前置说明本推演不认为符号本身能够产生物理效应。左石-右火只是思想实验使用的示意图。碳硅道统1-14推演作为本篇思考背景，不能直接当作本篇意识命题的实证",
-  "ord": 7
- },
- "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593": {
-  "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-  "source": "Hacker News 头版",
-  "ts": 1796713238.0,
-  "desc": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\nComments URL: https://news.ycombinator.com/item?id=50805124\nPoints: 0\n# Comments: 0",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html": {
-  "title": "帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”",
-  "source": "雷峰网",
-  "ts": 1796711820.0,
-  "desc": "近期，淘宝闪购“无声骑士”AI项目获选硅谷全球“创新图谱2026”，成为中国科技公司唯一代表。“创新图谱2026”聚焦在真实世界中运行、并拿出可量化成果的项目，尤其看重可规模化与全球影响力。包括非洲AI数学教育、AI工具加速新抗生素发现、灾害评估AI等在内，今年共有五个项目从200多个案例中脱颖而出。无声骑士”AI项目获选硅谷全球“创新图谱2026  图源：受访对象作为AI解决真实问题的代表，获选案例在Semafor主办的“硅谷与世界”峰会现场展示。该峰会于今年首度举办，面向科技界，讨论AI如何重塑经济、政策与安全，包括亚马逊创始人杰夫·贝佐斯、OpenAI首席执行官Sam Altman等人出",
-  "ord": 8
- },
- "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html": {
-  "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
-  "source": "雷峰网",
-  "ts": 1796711340.0,
-  "desc": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面。强大的推理能力决定了思考的上限，丰富的环境交互决定了行动的广度，两者的合流，才是智能体走向实用化的前提。当智能体开始深度融入日常开发与办公，将其带入手机与个人电脑等终端设备便有了明确的现实意义。绝大多数工作的“现场”就在本地——代码仓库、未公开的商业文档与个人记录都存放在用户自己的设备中。让智能体直接运行在端侧，不仅能就近读取上下文、直接调用本地工具并随时",
-  "ord": 9
- },
- "https://www.qbitai.com/2026/12/515954.html": {
-  "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-  "source": "量子位",
-  "ts": 1796709580.0,
-  "desc": "87美元搓出复杂3D大作",
-  "ord": 0
- },
- "https://openai.com/index/millennium-expands-openai-access": {
-  "title": "Millennium expands access to OpenAI models and expertise",
-  "source": "OpenAI News",
-  "ts": 1796706000.0,
-  "desc": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html": {
-  "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
-  "source": "雷峰网",
-  "ts": 1796699460.0,
-  "desc": "12 月 8 日消息，阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可以一句话向微信联系人发送消息、发起语音或视频通话。发布以来，STEPX Neo 保持高频升级，产品能力与生态边界持续拓展，作为 AI 时代智能体终端的进化样本，持续为用户带来更好的使用体验。目前，微信、QQ 音乐、微信读书、WorkBuddy 等腾讯产品均已接入阶跃 Amoo，覆盖社交沟通、音乐娱乐、阅读学习、办公协作等高频场景。生活服务方面，用户也可通过与 Amoo 的对话，协同支付宝完成点单、用券和支付等操作。用户说出需求，Amoo 理解意",
-  "ord": 0
- },
- "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html": {
-  "title": "雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台",
-  "source": "雷峰网",
-  "ts": 1796699160.0,
-  "desc": "雷峰网获悉，消费级 AR 品牌雷鸟创新（RayNeo）宣布完成由德礼高（DE RIGO）、广发信德、香江智景等机构共同投资的数亿元 C 轮融资，长飞基金、联通创新、金雨茂物、燕创资本、野草创投、鼎兴量子、英诺天使、容亿投资、TCL 等既有股东超额追投。目前，雷鸟创新已正式跻身全球科技独角兽行列。此前，权威数据机构 Omdia 披露，截至 2026 年第三季度，雷鸟创新智能眼镜出货量突破 100 万台，成为继 Meta 之后全球第二家达成这一里程碑的智能眼镜品牌，也是首个实现这一成绩的中国智能眼镜品牌。百万台出货与独角兽估值，中国智能眼镜迈过规模化双重门槛在消费电子领域，百万台出货是一个极具标志",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html": {
-  "title": "1688重启“B2B双11”商人节，多项采购优惠助力年终备货",
-  "source": "雷峰网",
-  "ts": 1796698800.0,
-  "desc": "12月8日，阿里巴巴旗下B2B平台1688宣布重启年度大促“商人节”。活动于12月8日预热，12月15日正式启动，12月16日至18日返场，主题为“好生意向全球，年终采购盛典”。 不同于面向消费者的购物节，商人节服务于批发、进货、找厂和定制等B2B采购需求，被称为“B2B行业的双11”。 活动期间，1688推出跨店每满200减20、单店满额包邮和店铺新客首单优惠三重叠加权益。其中，单店包邮门槛按行业分为200元、500元和1000元三档。除满减、包邮等促销权益外，本届商人节还推出了1元拿样，试图降低买家尝试新商品和新供应商的成本。   “B2B是一门复购生意，复购始于第一次交易。第一次拿样和试",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/515936.html": {
-  "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-  "source": "量子位",
-  "ts": 1796698708.0,
-  "desc": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/515917.html": {
-  "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-  "source": "量子位",
-  "ts": 1796698310.0,
-  "desc": "45秒直出、70个全模态参考",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/515914.html": {
-  "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-  "source": "量子位",
-  "ts": 1796698212.0,
-  "desc": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/515904.html": {
-  "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-  "source": "量子位",
-  "ts": 1796697587.0,
-  "desc": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/515899.html": {
-  "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-  "source": "量子位",
-  "ts": 1796697244.0,
-  "desc": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
-  "ord": 5
- },
- "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html": {
-  "title": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
-  "source": "雷峰网",
-  "ts": 1796692980.0,
-  "desc": "要闻提示1.质询黄仁勋的23名参议员，19人接受了Anthropic政治献金！有人收了156万元2.小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨3.上一轮最高涨超500元！大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机4.MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT5.张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦6.虎牙提供危害社会公德内容网络表演被罚2万7.特斯拉、SpaceX 合并失败：估值条款未达成一致8.Anthropic CEO：支持全球暂停AI研发，前提是中国也参与今日头条质询黄仁",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/515891.html": {
-  "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-  "source": "量子位",
-  "ts": 1796691662.0,
-  "desc": "做出“影像云平台+大模型”长期运营新模式",
-  "ord": 6
- },
- "https://daily.ai225.com/daily/2026-12-08": {
-  "title": "2026-12-08 AI 日报 · 巨头结盟推动AI智能体互联，特斯拉SpaceX合并告吹",
-  "source": "AI 日报 · AI225",
-  "ts": 1796691250.0,
-  "desc": "今日 AI 行业迎来多项重要动态。国际方面，英伟达、微软、OpenAI 与 Notion 结盟推动智能体上下文互通；特斯拉与 SpaceX 因估值分歧终止合并谈判；Cohere 开源语音模型 Transcribe 2，GitHub 推出 Copilot Fusion，vLLM 将休眠显存降至 3 MiB。国内方面，摩尔线程完成单集群 2 万卡交付，MiniMax 开源 MFlashKV，中国电信发布 285B 星辰大模型。此外，新研究还揭示了 AI 订阅留存分化及智能体隐式偏好更新失效等问题。",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/515883.html": {
-  "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-  "source": "量子位",
-  "ts": 1796691007.0,
-  "desc": "MiniMax M4还在发力",
-  "ord": 7
- },
- "https://huggingface.co/blog/ssh-post-quantum": {
-  "title": "Post-quantum SSH on the Hub",
-  "source": "Hugging Face 博客",
-  "ts": 1796688000.0,
-  "desc": "",
-  "ord": 0
- },
- "https://getfrostbyte.dev/?via=hn": {
-  "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-  "source": "Hacker News 头版",
-  "ts": 1796686716.0,
-  "desc": "Hi HN! I'm Thomas.I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own p",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": {
-  "title": "Instinct and DoorDash team up for agent-led deliveries",
-  "source": "TechCrunch AI",
-  "ts": 1796685694.0,
-  "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-  "ord": 0
- },
- "https://gwern.net/blog/2024/winning-arms-races": {
-  "title": "'Winning' AI Arms Races: Then What? (2024)",
-  "source": "Hacker News 头版",
-  "ts": 1796683649.0,
-  "desc": "Article URL: https://gwern.net/blog/2024/winning-arms-races\nComments URL: https://news.ycombinator.com/item?id=50801796\nPoints: 4\n# Comments: 3",
-  "ord": 2
- },
- "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1": {
-  "title": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796680318.4613502,
-  "desc": "",
-  "ord": 10
- },
- "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": {
-  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-  "source": "TechCrunch AI",
-  "ts": 1796678615.0,
-  "desc": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-  "ord": 0
- },
- "https://www.producthunt.com/products/trigger-dev": {
-  "title": "Trigger.dev: Agent observability",
-  "source": "Product Hunt",
-  "ts": 1796675960.0,
-  "desc": "",
-  "ord": 2
- },
- "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": {
-  "title": "Suno wants to redefine what counts as AI-generated music with new label",
-  "source": "TechCrunch AI",
-  "ts": 1796673600.0,
-  "desc": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
-  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-  "source": "The Verge AI",
-  "ts": 1796667972.0,
-  "desc": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills",
-  "ord": 0
- },
- "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": {
-  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-  "source": "Google AI 博客",
-  "ts": 1796666400.0,
-  "desc": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-  "ord": 0
- },
- "https://www.producthunt.com/products/agent-bridge-3": {
-  "title": "agent-bridge",
-  "source": "Product Hunt",
-  "ts": 1796664039.0,
-  "desc": "",
-  "ord": 2
  }
 }
