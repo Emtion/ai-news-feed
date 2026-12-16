@@ -1,4 +1,32 @@
 {
+ "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism": {
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "source": "The Verge AI",
+  "ts": 1797422400.0,
+  "desc": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries",
+  "ord": 0
+ },
+ "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/": {
+  "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+  "source": "WIRED AI",
+  "ts": 1797421500.0,
+  "desc": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+  "ord": 0
+ },
+ "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/": {
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "source": "Hacker News 头版",
+  "ts": 1797418952.0,
+  "desc": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/\nComments URL: https://news.ycombinator.com/item?id=50917761\nPoints: 160\n# Comments: 96",
+  "ord": 0
+ },
+ "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/": {
+  "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+  "source": "WIRED AI",
+  "ts": 1797418800.0,
+  "desc": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+  "ord": 1
+ },
  "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1": {
   "title": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -12,6 +40,62 @@
   "ts": 1797416078.5320284,
   "desc": "",
   "ord": 29
+ },
+ "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html": {
+  "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
+  "source": "雷峰网",
+  "ts": 1797414960.0,
+  "desc": "Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文”，即",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html": {
+  "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
+  "source": "雷峰网",
+  "ts": 1797414840.0,
+  "desc": "开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。然而，一年多过去了，当年支付定金的消费者至今仍未收到过这款机器人，官方也无任何最新进度公布。围绕NEO的交付问题，海外社交平台近期出现了不少质疑声。有消息称，受供应链及产能不足等因素影",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html": {
+  "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
+  "source": "雷峰网",
+  "ts": 1797414780.0,
+  "desc": "从1万小时到100万小时的“数据军备竞赛”，正捧出新的独角兽。【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       机器人数据赛道独角兽名单再添一员。12月9日，海外机器人数据公司Mecka AI宣布完成1.26亿美元C轮融资，估值达14亿美元，由光速创投（Lightspeed Venture Partners）领投，Intel Capital、红杉资本、SBVA、Alphabet旗下投资机",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/industrynews/lORzNdBAX1hY3RSX.html": {
+  "title": "美团医药健康服务超8000万家庭，同比增长20%",
+  "source": "雷峰网",
+  "ts": 1797414720.0,
+  "desc": "近日，美团医药健康披露了最新业务进展。截至今年11月底，其建档家庭已突破8000万户，同比增长20%，相当于每六户中国家庭中就有一户在使用美团的医药健康服务。同期，会员产品“家庭健康卡”付费用户破300万；今年4月上线的AI助手“小团健康管家”，在未做推广的情况下月活用户破1500万。从24小时看病买药向家庭健康管理延伸，美团医药健康正加速拓宽业务边界。 ",
+  "ord": 3
+ },
+ "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html": {
+  "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
+  "source": "雷峰网",
+  "ts": 1797414720.0,
+  "desc": "周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       01上周最值得关注的消息▎银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控”12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。此前其硬件依赖外部采购及与宇树联合研发，此次补齐意味着本体环节不再受制于人。同步升级",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html": {
+  "title": "「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？",
+  "source": "雷峰网",
+  "ts": 1797414540.0,
+  "desc": "LeCun力推的下一代AI架构，迎来了新的突破？    作者丨冯典俊    编辑丨岑   峰                                                                                                       一位来自浙江大学的博士生，在海外AI圈引发了热议。12月13日晚，浙江大学博士生孙俊涵（Junhan Sun）在X平台上发文称：“我已经彻底解决了JEPA。一个新时代——多模态时代——即将到来。我会将其开源。”短短三句话，迅速引爆海外社区。截至目前，该帖浏览量已达736万，获得2.4万次点赞、超380",
+  "ord": 5
+ },
+ "https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html": {
+  "title": "24小时抢建东南亚智算中心的人，开始盘算如何停工止损",
+  "source": "雷峰网",
+  "ts": 1797414480.0,
+  "desc": "“时间就是金钱，效率就是生命。”四十多年前的时代标语，曾经是东南亚智算中心建设潮中不少中国人的写照——为了尽早交付算力，施工团队24小时作业是常有的事。如今，抢工期的人反倒开始拖工期。在新加坡从事数据中心机电设计的Ryan了解到，部分已经进入机电施工阶段的项目，原本半年的工期可能会延长至两年。转折源于11月19日生效的一纸新规——美国商务部工业与安全局（BIS）进一步收紧了先进芯片跨境流转及远程算力访问的许可要求。监管收紧早有风声，但忙于在东南亚抢建机房的许多人未曾料到，政策的急刹车会来得如此突然。眼下，业主盘算着如何止损，承包商和供应商担忧着如何回款，而随这场建设热潮出海的人，也开始重新考虑",
+  "ord": 6
+ },
+ "https://www.leiphone.com/category/ai/XcwVD4Vee2P2OPYh.html": {
+  "title": "量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗 ？",
+  "source": "雷峰网",
+  "ts": 1797414420.0,
+  "desc": "比起解答一道物理题，从未知现象中发现物理定律，对大模型而言是一个更大的挑战。    作者丨冯典俊    编辑丨岑   峰                                                                                                       如果给AI一个从未见过的宇宙，它能否像牛顿、爱因斯坦一样，独立发现这个宇宙的物理定律？科学家们还真做了这样一个实验。12月15日，西蒙斯基金会（Simons Foundation）官网发文，介绍了一项有关大模型科学发现能力的研究。研究人员构建了22个虚拟宇宙，并为其设定不同",
+  "ord": 7
  },
  "https://twitter.com/ArtificialAnlys/status/2133008110524805444": {
   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
@@ -139,6 +223,13 @@
   "desc": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\nComments URL: https://news.ycombinator.com/item?id=50913292\nPoints: 69\n# Comments: 71",
   "ord": 4
  },
+ "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "source": "OpenAI News",
+  "ts": 1797379200.0,
+  "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+  "ord": 0
+ },
  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": {
   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
   "source": "TechCrunch AI",
@@ -220,7 +311,7 @@
   "title": "OpenPilot 1.0",
   "source": "Hacker News 头版",
   "ts": 1797362076.0,
-  "desc": "Article URL: https://blog.comma.ai/openpilot1.0/\nComments URL: https://news.ycombinator.com/item?id=50909348\nPoints: 873\n# Comments: 313",
+  "desc": "Article URL: https://blog.comma.ai/openpilot1.0/\nComments URL: https://news.ycombinator.com/item?id=50909348\nPoints: 929\n# Comments: 324",
   "ord": 7
  },
  "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": {
@@ -236,13 +327,6 @@
   "ts": 1797360385.0,
   "desc": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
   "ord": 3
- },
- "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/": {
-  "title": "Lyria 4: Evolving music generation into co-production",
-  "source": "Hacker News 头版",
-  "ts": 1797359768.0,
-  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\nComments URL: https://news.ycombinator.com/item?id=50908817\nPoints: 116\n# Comments: 106",
-  "ord": 8
  },
  "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music": {
   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
@@ -326,7 +410,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 16
+  "ord": 15
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Image-Text-to-Text • 26.8M • Updated about 23 hours ago • 12.1M • 3.77k",
@@ -1705,14 +1789,14 @@
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://www.anthropic.com/claude-opus-5-5": {
   "title": "Introducing Claude Opus 5.5Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://www.anthropic.com/research/early-progress-drug-development": {
   "title": "Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
@@ -1761,105 +1845,105 @@
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 14
+  "ord": 13
  },
  "https://www.anthropic.com/news/roadshow-launch": {
   "title": "Anthropic launches roadshow for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 17
+  "ord": 16
  },
  "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
   "title": "AI for Science expands to foundations and research institutions",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://www.anthropic.com/news/expanding-partnership-gsa": {
   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://www.anthropic.com/news/s1-sec": {
   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
   "title": "Donating Agent Skills to the Agentic AI Foundation",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
   "title": "Open call for guest investigators in the life sciences",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://www.anthropic.com/news/public-benefit-fund": {
   "title": "Investing in the public benefit",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
   "title": "An update on independent evaluators",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://www.anthropic.com/news/2026-us-midterms": {
   "title": "Preparing for the 2026 US midterms",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://www.anthropic.com/news/singapore-office-opening": {
   "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://www.anthropic.com/news/distillation-defenses": {
   "title": "Strengthening our defenses against distillation attacks",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://www.anthropic.com/news/anthropic-cyber-mission": {
   "title": "Introducing the Anthropic Cyber Mission",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.anthropic.com/news/2026-usage-policy-update": {
   "title": "2026 Usage Policy update",
   "source": "Anthropic Newsroom",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.anthropic.com/news/genesis-mission-commitment": {
   "title": "Building on our commitment to American scientific discovery",
@@ -2433,7 +2517,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": {
   "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
@@ -2594,7 +2678,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1796959531.0971124,
   "desc": "",
-  "ord": 13
+  "ord": 3
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -3133,7 +3217,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 15
+  "ord": 14
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
   "title": "baidu/Unlimited-SVG Image-Text-to-Text • 3B • Updated 9 days ago • 33.2k • 3.02k",
@@ -3147,7 +3231,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
   "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated about 15 hours ago • 106 • 420",
@@ -4114,89 +4198,5 @@
   "ts": 1796753042.0,
   "desc": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
   "ord": 2
- },
- "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": {
-  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-  "source": "TechCrunch AI",
-  "ts": 1796752800.0,
-  "desc": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-  "ord": 3
- },
- "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
-  "title": "Canva’s new AI agent can design across its entire platform",
-  "source": "The Verge AI",
-  "ts": 1796752800.0,
-  "desc": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v",
-  "ord": 2
- },
- "https://openai.com/index/vulnerability-response-with-ai": {
-  "title": "Scaling a coordinated response to critical vulnerabilities",
-  "source": "OpenAI News",
-  "ts": 1796752800.0,
-  "desc": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-  "ord": 0
- },
- "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
-  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-  "source": "Hacker News 头版",
-  "ts": 1796752255.0,
-  "desc": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\nComments URL: https://news.ycombinator.com/item?id=50811663\nPoints: 78\n# Comments: 48",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": {
-  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-  "source": "TechCrunch AI",
-  "ts": 1796749238.0,
-  "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-  "ord": 4
- },
- "https://openrouter.ai/state-of-ai/2026": {
-  "title": "State of AI 2026 by OpenRouter",
-  "source": "Hacker News 头版",
-  "ts": 1796749216.0,
-  "desc": "Article URL: https://openrouter.ai/state-of-ai/2026\nComments URL: https://news.ycombinator.com/item?id=50810899\nPoints: 152\n# Comments: 54",
-  "ord": 4
- },
- "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": {
-  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-  "source": "TechCrunch AI",
-  "ts": 1796749200.0,
-  "desc": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-  "ord": 5
- },
- "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": {
-  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-  "source": "The Verge AI",
-  "ts": 1796749200.0,
-  "desc": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop o",
-  "ord": 3
- },
- "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/": {
-  "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-  "source": "WIRED AI",
-  "ts": 1796749200.0,
-  "desc": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-  "ord": 0
- },
- "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": {
-  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-  "source": "Google AI 博客",
-  "ts": 1796749200.0,
-  "desc": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-  "ord": 0
- },
- "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
-  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-  "source": "Google AI 博客",
-  "ts": 1796749200.0,
-  "desc": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/": {
-  "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-  "source": "TechCrunch AI",
-  "ts": 1796745600.0,
-  "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-  "ord": 6
  }
 }
