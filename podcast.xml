@@ -8,6 +8,48 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月16日速递：New DeepSeek Flash gains 12 points on th（第2版）</title>
+    <description>今日要点：New DeepSeek Flash gains 12 po；冰雪大世界开园！海尔大暖通第4年提供AI采暖方案；Meta brings Muse to India afte；AI提效 抢占海外增量市场——2026-2027年全球微短剧；2026-12-16 AI 日报 · 英伟达据报暂停多款合规
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 16 日，咱们先聊最炸的一条。
+女：是不是英伟达那个芯片的事？我看好多群里都在传。
+男：对，英伟达据报暂停向中国交付四款本来合规的芯片，等于把门又关紧了一点。
+女：合规的都停，那国内厂商怎么办，这不逼着大家自己造吗？
+男：所以同一天海光和曙光联合发了深算四号，还有全国产的超节点方案。
+女：这节奏有点像你越卡我，我越要自己把整条链子搭起来。
+男：而且维基媒体基金会说硬件成本因为 AI 算力挤压涨了两倍，算力真是到处抢。
+女：那模型这边呢，今天是不是也有几个挺有意思的发布？
+男：商汤的 SenseNova 6.9 Flash 用代码重建了整个卢浮宫，关键它还是个 Flash 模型。
+女：Flash 一般图的是快和便宜，能重建卢浮宫说明代码能力上了一个台阶。
+男：DeepSeek 新 Flash 在 Artificial Analysis 的编程智能体指数上涨了 12 分。
+女：12 分在这个榜上不算小数目，看来轻量模型正在往专业任务里钻。
+男：另外英伟达的 Nemotron 3.5 Decision 登上了开放权重决策指数前沿。
+女：决策模型这个词最近老出现，是不是智能体干活时专门负责拿主意的？
+男：差不多，Google 也发了面向智能体高频任务的决策模型，方向很一致。
+女：那普通用户能摸到的东西呢，Gemini 那个电脑操作是不是免费了？
+男：对，Gemini 的 computer use 在 Mac 上免费开放，能在后台窗口帮你干杂活。
+女：这个意义挺大，等于把智能体从聊天框里放出来，直接接管桌面。
+男：Google 还发了 Lyria 4 音乐模型，主打把音乐生成变成共同创作。
+女：阿里和快手也分别发了音乐和世界模型，多模态这条线今天特别热闹。
+男：还有 Google Flow 的创作智能体进实验预览，能把简报直接变成多镜头视频。
+女：再补一条，纽约时报和 Google 签了多年 AI 内容授权协议。
+男：国内这边支付宝就业服务覆盖 1.8 亿用户，AI 智能体促就业近 1500 万人次。
+女：企业人工招聘成本最高降九成，这个数字对中小公司挺有吸引力。
+男：剩下几条一句话带过，Meta 把 Muse 带到印度，首发只上 iOS。
+女：Allstate 承认大宕机是 AI 驱动的网络攻击造成的，这事得警惕。
+男：马自达在美召回十四万辆车，苹果无限期推迟手表 AI 对话功能。
+女：还有海尔连续第四年给哈尔滨冰雪大世界做 AI 采暖方案。
+男：OpenAI 那边发了篇讲判断力泡沫的文章，说超级智能也替代不了人的判断。
+女：今天的主线其实很清楚，算力被卡，模型往专业任务走，智能体开始接管桌面。
+女：一句话总结，芯片在收紧，能力在分散，真正的竞争是谁能把智能体落到日常里。
+女：今天就聊到这，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261216-2</guid>
+    <pubDate>Wed, 16 Dec 2026 18:15:57 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261216-2.mp3" length="1349520" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月16日速递：Container Repos</title>
     <description>今日要点：Container Repos；Wikimedia says its hardware co；‘Good for Her’: Ro’s CEO Says ；Ash drives a real robot arm fr；HarnessKG: Evolving Hypergraph
 
@@ -1167,47 +1209,6 @@
     <guid isPermaLink="false">ep-20261117</guid>
     <pubDate>Tue, 17 Nov 2026 13:11:32 +0800</pubDate>
     <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261117.mp3" length="1793844" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>11月16日速递：2026年中国AI会议耳机品牌10强（第3版）</title>
-    <description>今日要点：2026年中国AI会议耳机品牌10强；&quot;Who is Hiring?&quot; postings stuc；Apple launches new app to stud；Apple’s new study looks to imp；2026-11-16 AI 日报 · 英伟达风波引国会收紧芯
-
-【本期文字稿】
-A：欢迎收听 AI 行业速递，今天是 2026 年 11 月 16 日，星期一。
-B：今天信息量挺大，先从哪条说起？
-A：先说英伟达，这事已经从公司八卦升级成国会层面的芯片出口问题了。
-B：我听说有媒体披露，黄仁勋高管的前关联方曾替中国代购近一百二十亿美元芯片？
-A：对，还有报道说英伟达曾投资初创公司，人为制造 GPU 短缺，两党正在酝酿收紧出口规则。
-B：这直接反映到股价上了吧？
-A：全球芯片股较峰值回撤近四成，同时超过十一万五千人请愿要求恢复黄仁勋职务。
-B：听起来他本人可能还在谋划回归，这出戏远没结束。
-A：再看资本侧，Anthropic 的 IPO 据报获得约六倍认购，最高拟募资九百零四亿美元。
-B：这个数字太夸张了，CEO 自己怎么说？
-A：他说算力采购是最深层的商业困境，近九千亿美元的承诺能不能被未来营收覆盖，还是未知数。
-B：一边是创纪录融资，一边是天文数字的支出，这矛盾挺值得盯。
-A：科研方面，OpenAI 披露 GPT-6 Astra 帮研究者把标准模型的格点定义推进成了详细证明。
-B：也就是说 AI 开始参与基础物理的数学工作了？
-A：对，他们还上线了专门的科学博客，分享研究者的实操方法和第一手经验。
-B：模型侧今天也有动作，Anthropic 发了 Claude Fable 5.2 和 Mythos 5.2。
-A：主打编码、金融和科学这类硬核技术工作，Meta 那边也更新了 Muse Spark 1.1。
-B：说完模型说应用，苹果今天宣布了一个新研究项目。
-A：他们推出新应用，研究人们怎么用对话式 AI 回答日常医疗问题，以及回答到底有没有用。
-B：这个挺关键，AI 健康工具最缺的就是真实效果数据。
-A：教育这条也挺扎心，有家长花七万五千美元送孩子去 Alpha 的 AI 学校。
-B：结果呢？
-A：一半学生没达到数学目标，高价和效果之间的落差被摆到了台面上。
-B：就业市场也有信号，Hacker News 上的招聘帖数量接近十二年低点。
-A：而 AI 已经渗透到大约一半的岗位，招聘萎缩和 AI 普及同时发生。
-B：这个组合让人不太好判断，是效率提升还是岗位被替代。
-A：剩下几条一句话带过：印度芯片初创 Bharat Semi 拿了两千四百万美元种子轮。
-B：AI 会议耳机品牌十强出炉，AI 玩具超四成家庭看重情感陪伴。
-A：还有 Spotify 和 YouTube Music 的 AI DJ 被吐槽尬聊毁氛围，openEuler 发了智能体基础设施方案。
-B：今天从芯片政治到 AI 看病、AI 上学，主线其实是同一件事：AI 跑得太快，规则和验证还在追。
-B：好，今天就聊到这，下期见。</description>
-    <link>https://emtion.github.io/ai-news-feed/</link>
-    <guid isPermaLink="false">ep-20261116-3</guid>
-    <pubDate>Mon, 16 Nov 2026 10:37:18 +0800</pubDate>
-    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261116-3.mp3" length="1284915" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>

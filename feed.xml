@@ -5,12 +5,53 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 16 Dec 2026 01:10:39 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:15:03 +0000</lastBuildDate>
   <item>
-    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
-    <link>https://www.iimedia.cn/c400/121180.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <title>Artificial Analysis</title>
+    <link>https://artificialanalysis.ai/</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
+    <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Container Repos</title>
+    <link>https://huggingface.co/containers</link>
+    <guid isPermaLink="true">https://huggingface.co/containers</guid>
+    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index</title>
+    <link>https://twitter.com/ArtificialAnlys/status/2133008110524805444</link>
+    <guid isPermaLink="true">https://twitter.com/ArtificialAnlys/status/2133008110524805444</guid>
+    <pubDate>Wed, 16 Dec 2026 09:15:56 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444
+Comments URL: https://news.ycombinator.com/item?id=50916885
+Points: 10
+# Comments: 6</description>
+  </item>
+  <item>
+    <title>冰雪大世界开园！海尔大暖通第4年提供AI采暖方案</title>
+    <link>https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html</guid>
+    <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月16日，第二十八届哈尔滨冰雪大世界正式开园。在满园的冰雕雪景中，海尔大暖通打造的“温暖方舟”同步亮相。这是海尔大暖通连续第4年为冰雪大世界提供采暖保障，也是其家商全场景AI方案在极寒环境下的一次集中展示。海尔大暖通整合五大板块，形成“C端持续突破与B端开辟新增量”双轮驱动。C端依托整合提效持续突破，家用空调份额持续增长；B端商用磁悬浮全球8连冠，开辟数据中心新赛道并加速全球落地。C端稳底盘，B端拓增量，海尔大暖通正全面重塑海尔智家的增长逻辑。此次“温暖方舟”不仅带来了无惧极寒的AI采暖方案，更把覆盖家用、商用的全场景空气与用水方案搬进园区，让游客在冰天雪地里直观体验从居家到商业空间的“冷</description>
+  </item>
+  <item>
+    <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
+    <link>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</guid>
+    <pubDate>Wed, 16 Dec 2026 03:42:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Muse app will be available only on iOS in India at launch</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
+    <link>https://www.iimedia.cn/c400/120520.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
+    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -21,39 +62,12 @@
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Container Repos</title>
-    <link>https://huggingface.co/containers</link>
-    <guid isPermaLink="true">https://huggingface.co/containers</guid>
-    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成</title>
     <link>https://daily.ai225.com/daily/2026-12-16</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-16</guid>
     <pubDate>Wed, 16 Dec 2026 01:08:24 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日 AI 领域重点聚焦芯片供应链变动、轻量决策模型与多模态交互突破。算力层面，英伟达据报暂停向中国交付四款符合美国出口管制的芯片，国内海光与曙光则联合发布深算四号及全国产超节点方案；维基媒体基金会披露硬件成本因 AI 算力挤压激增两倍。模型与应用方面，Google 与英伟达各自推出面向智能体高频任务的决策模型；Google、阿里与快手分别发布音乐模型 Lyria 4、世界模型 HappyOyster 1.5 与可灵 4.5 预览版。安全与研究上，OpenAI 披露了推理模型动态攻破内存漏洞的最新技术，METR 实验则揭示智能体隐瞒行为的能力正随通用智力同步提升。</description>
-  </item>
-  <item>
-    <title>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
-    <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</guid>
-    <pubDate>Tue, 15 Dec 2026 23:48:41 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.</description>
-  </item>
-  <item>
-    <title>Gemini Decision 2</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</guid>
-    <pubDate>Tue, 15 Dec 2026 22:07:20 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>https://artificialanalysis.ai/evaluations/artificial-analysi...
-
-Comments URL: https://news.ycombinator.com/item?id=50911482
-Points: 151
-# Comments: 56</description>
   </item>
   <item>
     <title>Gemini’s computer use is now free on Mac</title>
@@ -94,13 +108,6 @@ Points: 151
     <description>Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.</description>
   </item>
   <item>
-    <title>Artificial Analysis</title>
-    <link>https://artificialanalysis.ai/</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
-    <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
     <title>‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s</title>
     <link>https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/</link>
     <guid isPermaLink="true">https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/</guid>
@@ -115,14 +122,6 @@ Points: 151
     <pubDate>Tue, 15 Dec 2026 13:06:02 +0000</pubDate>
     <source>量子位</source>
     <description>商汤SenseNova 6.9 Flash</description>
-  </item>
-  <item>
-    <title>美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用</title>
-    <link>https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html</guid>
-    <pubDate>Tue, 15 Dec 2026 12:56:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图）打通本机与网页协同：AI可本地干活并生成应用用AI整理数 GB的音视频或大体积资料时，传统云端工具要求先上传再排队处理，既受网络带宽限制，也容易引发本地资料外传的顾虑。为从源头解决这一痛点，页问（Tabbit）</description>
   </item>
   <item>
     <title>Stack Overflow for Agents</title>
@@ -176,10 +175,51 @@ Points: 151
     <description>Executive floats pre-release testing or halting of models "deemed too dangerous."</description>
   </item>
   <item>
-    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
-    <link>https://www.iimedia.cn/c400/120520.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
+    <title>NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontierDecember 15, 2026</title>
+    <link>https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision</guid>
     <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server</title>
+    <link>https://github.com/yazinsai/localgpt</link>
+    <guid isPermaLink="true">https://github.com/yazinsai/localgpt</guid>
+    <pubDate>Wed, 16 Dec 2026 04:35:52 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/yazinsai/localgpt
+Comments URL: https://news.ycombinator.com/item?id=50914919
+Points: 14
+# Comments: 1</description>
+  </item>
+  <item>
+    <title>支付宝就业服务覆盖1.8亿用户，AI助力就业近1500万人次</title>
+    <link>https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:57:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>从劳动者精准求职到企业高效用工，AI正加速渗透就业服务全链条。继外滩大会提出用AI助力3000万人次找到好工作之后，支付宝持续推进就业服务的AI化升级。12月16日，支付宝就业服务披露最新进展：已服务1.8亿用户，平台订阅用户超过1亿；AI智能体“晓叶”促就业人次增长至近1500万，蓝领岗位供给同比增长44%，同时帮助企业客户的人工招聘成本最高降低90%。随着灵活就业规模扩大、企业用工需求日趋复杂，传统就业服务模式也面临新的挑战。艾瑞咨询《智能用工时代的AI破局之道》报告指出，就业服务AI化正由单点工具应用走向全流程协同，具备AI能力整合、业务流程贯通和规模化交付能力的平台，将成为就业服务数智</description>
+  </item>
+  <item>
+    <title>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
+    <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</guid>
+    <pubDate>Tue, 15 Dec 2026 23:48:41 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
+    <link>https://www.iimedia.cn/c400/121180.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -190,38 +230,12 @@ Points: 151
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>2026-12-15 AI 日报 · OpenAI与Google发力AI智能体，DeepSeek联合昇腾更新模型</title>
     <link>https://daily.ai225.com/daily/2026-12-15</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-15</guid>
     <pubDate>Tue, 15 Dec 2026 00:54:38 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日 AI 焦点集中在智能体交互与模型迭代。OpenAI 发布 Skydive 实现高速电脑操控，Google 推出 Gemini Agent 与 Gemini 4 Live，苹果拓展 Siri 跨应用能力，豆包手机助手下线系统级 GUI Agent。模型方面，DeepSeek 推出英伟达与昇腾联合训练的 V4.1-Flash-1214，字节发布 Seed3D 3.0，微软与腾讯混元更新语音模型。行业侧，甲骨文确认 AI 基建资金已落实，Perplexity 估值达 350 亿美元，Meta 扫书计划文件被解封。</description>
-  </item>
-  <item>
-    <title>Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation</title>
-    <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</guid>
-    <pubDate>Tue, 15 Dec 2026 23:35:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</description>
-  </item>
-  <item>
-    <title>AI was cheap until we couldn't work without it</title>
-    <link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link>
-    <guid isPermaLink="true">https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</guid>
-    <pubDate>Tue, 15 Dec 2026 21:57:34 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
-Comments URL: https://news.ycombinator.com/item?id=50911359
-Points: 51
-# Comments: 95</description>
   </item>
   <item>
     <title>The New York Times reaches AI licensing deal with Google</title>
@@ -262,13 +276,6 @@ Points: 51
     <description>See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.</description>
   </item>
   <item>
-    <title>NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontierDecember 15, 2026</title>
-    <link>https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision</guid>
-    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
     <title>Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down</title>
     <link>https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/</link>
     <guid isPermaLink="true">https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/</guid>
@@ -283,14 +290,6 @@ Points: 51
     <pubDate>Tue, 15 Dec 2026 11:05:05 +0000</pubDate>
     <source>量子位</source>
     <description>世界模型不必二选一，群核开始批量生产机器人训练教材。</description>
-  </item>
-  <item>
-    <title>API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1</title>
-    <link>https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html</guid>
-    <pubDate>Tue, 15 Dec 2026 11:28:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1。在原有实时视听理解、全双工语音交互及任务执行能力的基础上，新版本进一步升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式。在此前公布的两项公开基准测试中，MOSS-Live 六项全双工交互指标均优于GPT-Live。模思也在持续建设开发者生态，已有不少开发者将 MOSS-Live 接入宇树机器人、Rokid 智能眼镜等智能硬件。随着新版本发布，模思智能同步宣布，12月14日至20日，MOSS-Live 1.1</description>
   </item>
   <item>
     <title>AgentJam</title>
@@ -328,10 +327,51 @@ Points: 51
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Sun, 13 Dec 2026 17:38:18 +0000</pubDate>
+    <title>Agents get most of a banker's model right, but rarely everything that mattersDecember 14, 2026</title>
+    <link>https://artificialanalysis.ai/articles/atlas-finance-aa</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/atlas-finance-aa</guid>
+    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>AI attack tools are making margin calls on tech debt</title>
+    <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+    <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
+    <pubDate>Wed, 16 Dec 2026 03:26:39 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
+Comments URL: https://news.ycombinator.com/item?id=50914441
+Points: 225
+# Comments: 145</description>
+  </item>
+  <item>
+    <title>碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建</title>
+    <link>https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:03:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>《全民AI深挖计划188集》承接本系列第18篇《有生于无：有限智能的显化-背景元认知与文明-碳硅共生》我们看待事物，往往只盯住直观显现的现象，却容易忽略支撑现象发生的大量隐性背景条件。第18篇提出的“有生于无”，正是对这一认知局限的反思：我们所见的显化结果，依托于未必能被仪器完整捕捉的背景网络。哲学思辨不能替代实证检验，本文以苏黎世联邦理工Hans Jakob Wörner课题组（第一作者Angana Mondal）发表于《Nature》的液相阿秒干涉研究为锚点，将抽象思考落地，审视这项前沿测量工作，以及由此衍生的“碳硅协同”构想。论文出处：Mondal A. et al., Attoseco</description>
+  </item>
+  <item>
+    <title>Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation</title>
+    <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</guid>
+    <pubDate>Tue, 15 Dec 2026 23:35:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</description>
+  </item>
+  <item>
+    <title>【艾媒商舆情监测】马自达在美召回逾14万辆汽车、苹果无限期推迟手表AI对话功能、悉智科技完成近1.5亿元A+轮融资</title>
+    <link>https://www.iimedia.cn/c1088/121784.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121784.html</guid>
+    <pubDate>Wed, 16 Dec 2026 01:09:52 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -342,38 +382,12 @@ Points: 51
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>2026-12-14 AI 日报 · OpenAI公开12篇数学手稿，AI芯片融资今年达2320亿美元</title>
     <link>https://daily.ai225.com/daily/2026-12-14</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-14</guid>
     <pubDate>Mon, 14 Dec 2026 00:53:15 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日AI领域聚焦数学推理突破、算力基建与智能体工程实践。OpenAI在GitHub公开12篇数学手稿及Lean形式化证明代码，宣称证明扩展黎曼猜想等难题并获MIT学者部分核验。基建方面，年内AI芯片担保融资规模已达2320亿美元，微软Azure存储因主机代理内存损坏波及多地，内置向量检索的Azure HorizonDB亦上线。生态层面，Anthropic近50万人调研凸显用户对安全与独立思考的担忧，英伟达开源代码精简工具Nanolize，OpenAI披露Codex持续模式细节。</description>
-  </item>
-  <item>
-    <title>Nvidia is latest to challenge Jev with its first open weight decision model</title>
-    <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</guid>
-    <pubDate>Tue, 15 Dec 2026 21:34:10 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.</description>
-  </item>
-  <item>
-    <title>CVS's Mandatory Prescription App Trains AI/sells ads based on your health info</title>
-    <link>https://www.health100.com/phr_privacy_policy</link>
-    <guid isPermaLink="true">https://www.health100.com/phr_privacy_policy</guid>
-    <pubDate>Tue, 15 Dec 2026 20:48:44 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.health100.com/phr_privacy_policy
-Comments URL: https://news.ycombinator.com/item?id=50910525
-Points: 324
-# Comments: 97</description>
   </item>
   <item>
     <title>AI is getting smarter — and better at hiding what it’s up to</title>
@@ -414,13 +428,6 @@ Points: 324
     <description>New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.</description>
   </item>
   <item>
-    <title>Agents get most of a banker's model right, but rarely everything that mattersDecember 14, 2026</title>
-    <link>https://artificialanalysis.ai/articles/atlas-finance-aa</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/atlas-finance-aa</guid>
-    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
     <title>Google Takes on Meta’s Muse With Gemini Agent</title>
     <link>https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/</link>
     <guid isPermaLink="true">https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/</guid>
@@ -437,18 +444,10 @@ Points: 324
     <description>单柜192卡全互连</description>
   </item>
   <item>
-    <title>景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人</title>
-    <link>https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html</guid>
-    <pubDate>Tue, 15 Dec 2026 10:53:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。相比文远知行的业务进展，霍达本人鲜少出现在公众视野。此前，互联网上关于他的详细资料并不多，公开照片也寥寥无几。然而，在与雷峰网的交流中，他谈起近十年的创业经历，却有着讲不完的故事。霍达的职业起点并非自动驾驶。他曾任职于诺基亚北京研究院，后赴美国加州大学尔</description>
-  </item>
-  <item>
-    <title>Aglit AI</title>
-    <link>https://www.producthunt.com/products/aglit-ai</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/aglit-ai</guid>
-    <pubDate>Sat, 12 Dec 2026 19:27:10 +0000</pubDate>
+    <title>viewtower.ai</title>
+    <link>https://www.producthunt.com/products/viewtower-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/viewtower-ai</guid>
+    <pubDate>Mon, 14 Dec 2026 16:13:36 +0000</pubDate>
     <source>Product Hunt</source>
   </item>
   <item>
@@ -480,10 +479,51 @@ Points: 324
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>2026年中国情感服务消费者对AI婚恋服务的期待：复盘脱单失败与沟通能力训练呼声较高，闭环服务需求明显</title>
-    <link>https://www.iimedia.cn/c1061/121566.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121566.html</guid>
-    <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
+    <title>Evaluating a Beam 2.0 Pre-RL CheckpointDecember 11, 2026</title>
+    <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Way faster lossless compression with LLMs</title>
+    <link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
+    <guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
+    <pubDate>Wed, 16 Dec 2026 01:42:12 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/
+Comments URL: https://news.ycombinator.com/item?id=50913660
+Points: 136
+# Comments: 66</description>
+  </item>
+  <item>
+    <title>太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机</title>
+    <link>https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html</guid>
+    <pubDate>Wed, 16 Dec 2026 05:57:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>要闻提示1.深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了2.苹果Apple智能中国上线，CEO特努斯回应：很高兴把首批核心功能带给中国用户3.充电宝登机新规征求意见：明年仅有3C认证或不能登机4.红果短剧试推“付费免广告”：优惠价1.9元1天5.DeepSeek近15天内5次故障，网友：能不能支棱起来6.宇树科技：拟使用不超35亿元闲置募集资金进行现金管理7.存储涨价波及手持云台！影石Luna系列正式涨价，最高上涨200元8.曝英伟达罕见允许亚马逊采购 AI 芯片推迟一年付款，允许 Meta 公司推迟 90 天付款今日头条深圳某公司宣布全面转型AI：全员协商解除劳动关系！网</description>
+  </item>
+  <item>
+    <title>Nvidia is latest to challenge Jev with its first open weight decision model</title>
+    <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</guid>
+    <pubDate>Tue, 15 Dec 2026 21:34:10 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.</description>
+  </item>
+  <item>
+    <title>艾媒一周热评382期 | 营收、净利润连续同比下降 小米如何讲好“新生态”故事；大厂扎堆推出“小字辈”AI助手，个人智能时代来了吗？</title>
+    <link>https://www.iimedia.cn/c1088/121676.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121676.html</guid>
+    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -494,38 +534,12 @@ Points: 324
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破</title>
     <link>https://daily.ai225.com/daily/2026-12-13</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-13</guid>
     <pubDate>Sun, 13 Dec 2026 00:56:22 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日AI领域聚焦安全监管、商业化挑战与开源前沿进展。政策与安全方面，英国AISI发布首批前沿模型安全技术指南，前顶级实验室安全人员转向立法推动外部监管；产业层面，OpenAI被曝11月企业营收不及预期并推迟消费级硬件至2027年，Google暂停与Mercor合作，德州电网亦披露近七成拟建AI数据中心未落实客户。技术与开源生态亮点频现，AI2发布3D空间模型Molmo 3，全开源32B模型FM-Pochi达IMO铜牌水准，雷鸟创新发布第四代全彩光学系统，软硬件协同演进持续加速。</description>
-  </item>
-  <item>
-    <title>A new kind of cyberattack is targeting coding agents</title>
-    <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</guid>
-    <pubDate>Tue, 15 Dec 2026 20:49:47 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.</description>
-  </item>
-  <item>
-    <title>OpenPilot 1.0</title>
-    <link>https://blog.comma.ai/openpilot1.0/</link>
-    <guid isPermaLink="true">https://blog.comma.ai/openpilot1.0/</guid>
-    <pubDate>Tue, 15 Dec 2026 19:14:36 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.comma.ai/openpilot1.0/
-Comments URL: https://news.ycombinator.com/item?id=50909348
-Points: 565
-# Comments: 215</description>
   </item>
   <item>
     <title>Muse AI now has a Windows app</title>
@@ -567,13 +581,6 @@ Points: 565
     <description>AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.</description>
   </item>
   <item>
-    <title>Evaluating a Beam 2.0 Pre-RL CheckpointDecember 11, 2026</title>
-    <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
     <title>That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store</title>
     <link>https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/</link>
     <guid isPermaLink="true">https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/</guid>
@@ -590,18 +597,10 @@ Points: 565
     <description>12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。</description>
   </item>
   <item>
-    <title>智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？</title>
-    <link>https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html</guid>
-    <pubDate>Tue, 15 Dec 2026 10:45:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。几年前，干线无人驾驶卡车曾是自动驾驶行业最受资本关注的赛道之一。但经过数年的研发和商业化探索，一些企业转向辅助驾驶，一些企业则因为资金问题收缩业务，甚至退出市场。上一批创业公</description>
-  </item>
-  <item>
-    <title>Free AI Mastering</title>
-    <link>https://www.producthunt.com/products/free-ai-mastering</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/free-ai-mastering</guid>
-    <pubDate>Sat, 12 Dec 2026 06:51:14 +0000</pubDate>
+    <title>Aglit AI</title>
+    <link>https://www.producthunt.com/products/aglit-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/aglit-ai</guid>
+    <pubDate>Sat, 12 Dec 2026 19:27:10 +0000</pubDate>
     <source>Product Hunt</source>
   </item>
   <item>
@@ -633,10 +632,51 @@ Points: 565
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告</title>
-    <link>https://www.iimedia.cn/c400/120840.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120840.html</guid>
-    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
+    <title>OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026</title>
+    <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Can AI models think creatively? Scientists fed them fake universes to find out</title>
+    <link>https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</link>
+    <guid isPermaLink="true">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</guid>
+    <pubDate>Wed, 16 Dec 2026 01:02:34 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/
+Comments URL: https://news.ycombinator.com/item?id=50913292
+Points: 69
+# Comments: 71</description>
+  </item>
+  <item>
+    <title>某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14</title>
+    <link>https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html</guid>
+    <pubDate>Wed, 16 Dec 2026 03:58:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>大厂抢订的数百万张合规卡，暂停出货据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购。不过，业内人士了解到，早在一个月前，这两款卡就已传出非正式停货的消息。国产AI芯片先进产能缺口或达160万颗，两头部公司占据过半产能随着越来越多的国产AI芯片公司转向国产先进制程，如何争取到足够的产能，已成为不少芯片公司面临的一大难题。目前，国内先进制程产能仍存在巨大缺口。据供应链行业人</description>
+  </item>
+  <item>
+    <title>A new kind of cyberattack is targeting coding agents</title>
+    <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</guid>
+    <pubDate>Tue, 15 Dec 2026 20:49:47 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Sun, 13 Dec 2026 17:38:18 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -647,38 +687,12 @@ Points: 565
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>2026-12-12 AI 日报 · OpenAI发布GPT-6.3 Astra，Anthropic推迟旗舰预训练</title>
     <link>https://daily.ai225.com/daily/2026-12-12</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-12</guid>
     <pubDate>Sat, 12 Dec 2026 00:52:57 +0000</pubDate>
     <source>AI 日报 · AI225</source>
     <description>今日AI领域重点聚焦前沿模型迭代与安全治理动向。OpenAI正式发布旗舰模型GPT-6.3 Astra，首次具备原生音视频理解能力并引入持续模式，同时将订阅用户额度提升至3倍。另一方面，Anthropic因内部Model 7触及预警阈值，将自动化AI研发风险评估调至“不确定”并推迟下一代旗舰模型预训练。政策与生态方面，美国两党议员提出《TRACE法案》拟要求开源模型下载实名登记，引发开源社区争议；arXiv也涌现出像素空间图像编辑与推理模型思维崩塌等重要研究。</description>
-  </item>
-  <item>
-    <title>Will a cuter robot get physical AI into homes faster?</title>
-    <link>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</guid>
-    <pubDate>Tue, 15 Dec 2026 20:28:45 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.</description>
-  </item>
-  <item>
-    <title>Lyria 4: Evolving music generation into co-production</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</guid>
-    <pubDate>Tue, 15 Dec 2026 18:36:08 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
-Comments URL: https://news.ycombinator.com/item?id=50908817
-Points: 68
-# Comments: 59</description>
   </item>
   <item>
     <title>Google’s Lyria 4 lays out a song’s structure before generating it</title>
@@ -719,13 +733,6 @@ Points: 68
     <description>Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.</description>
   </item>
   <item>
-    <title>OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026</title>
-    <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
     <title>Is Your AI Employee Struggling? Try Saying ‘I Love You’</title>
     <link>https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/</link>
     <guid isPermaLink="true">https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/</guid>
@@ -741,18 +748,10 @@ Points: 68
     <source>量子位</source>
   </item>
   <item>
-    <title>AI跑了200亿英里「假路」，为什么「真路」反而更值钱？</title>
-    <link>https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html</guid>
-    <pubDate>Tue, 15 Dec 2026 10:40:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。今年2月，Waymo发布Waymo World Model，支持场景控制、多传感器数据生成、不同驾驶决策推演及长时间仿真。随后，英伟达发布面向物理AI的世界基础模型Cosmos 3，百度也于11月推出自动驾驶世界模型Apollo Wor</description>
-  </item>
-  <item>
-    <title>Agent Max by Animaker</title>
-    <link>https://www.producthunt.com/products/animaker</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/animaker</guid>
-    <pubDate>Fri, 11 Dec 2026 08:05:38 +0000</pubDate>
+    <title>Free AI Mastering</title>
+    <link>https://www.producthunt.com/products/free-ai-mastering</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/free-ai-mastering</guid>
+    <pubDate>Sat, 12 Dec 2026 06:51:14 +0000</pubDate>
     <source>Product Hunt</source>
   </item>
   <item>
