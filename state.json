@@ -1,4 +1,81 @@
 {
+ "https://www.cloudquell.com/blog/cloud-ai-budget-2027/": {
+  "title": "How to Plan Your 2027 Cloud and AI Budget",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797500808.4706163,
+  "desc": "",
+  "ord": 11
+ },
+ "https://news.ycombinator.com/item?id=50933107": {
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "source": "Hacker News 头版",
+  "ts": 1797499092.0,
+  "desc": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already availa",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/weiwu/059h1fTLIadVB1GO.html": {
+  "title": "京东方的下一块“好屏”：从面板供应走向场景共创",
+  "source": "雷峰网",
+  "ts": 1797493500.0,
+  "desc": "一台电视的“高端”，正在变得越来越难以用一张参数表来定义。更高的亮度、更多的背光分区、更广的色域和更快的刷新率，仍然是显示技术进步的重要指标，但消费者最终面对的不是实验室里的单项数据，而是客厅里的复杂环境：白天有窗外自然光，晚上有顶灯和环境灯；有人正对屏幕观影，也有人从侧面观看；游戏画面快速切换时，拖影、反光和暗部细节都可能影响体验。12月14日，BOE（京东方）携手创维推出壁纸电视A7H Ultra。与其说这是一场围绕单款电视的新品发布，不如说它呈现了京东方对高端LCD显示的一种思路变化：面板不再只是整机中的一个核心零部件，而是需要从真实场景出发，与整机品牌共同定义产品、验证技术，再把技术能",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html": {
+  "title": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
+  "source": "雷峰网",
+  "ts": 1797491940.0,
+  "desc": "过去，3000瓦是一个服务器机柜的功耗。如今，也可以是一颗国产AI芯片的功耗。当192颗这样的芯片被装进同一个机柜，整机功耗突破1兆瓦，重量能超过4吨。这是国产算力厂商在先进制程受限的背景下，给出的一种解题思路。单颗芯片的性能有差距，就通过更大规模的芯粒封装、更高的功耗以及更高速的片间互联，实现系统级高性能。只是，随着越来越多的芯片被塞进超节点，原本困扰芯片设计厂商的工艺难题，也开始变成了数据中心的供电、散热、承重乃至投资回报问题。国产算力可以用系统工程换取性能，但这笔账究竟划不划算？单柜能装192张卡，十万卡集群却选了96卡方案这台重逾4吨的超节点，还没进机房，就先给发布会的布展出了道难题。",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html": {
+  "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
+  "source": "雷峰网",
+  "ts": 1797488280.0,
+  "desc": "12月17日消息，记者获悉，在新模型HappyWan的推动下，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。HappyWan上线后迅速爆火，阿里视频模型单日收入一周时间暴增250%。HappyWan正在改变视频模型市场格局。凭借行业SOTA水平的视频生成能力和具有竞争力的定价，HappyWan迅速吸引了大批企业客户。部分企业已开始削减对其他头部视频模型的采购支出，将预算转向HappyWan。HappyWan单次可生成最长45秒、包含对白和配乐的视频，一次最多支持70个图片、视频和音频参考素材，API价格每秒0.3元",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": {
+  "title": "How Higgsfield built a fast-growing business around AI video",
+  "source": "TechCrunch AI",
+  "ts": 1797483204.0,
+  "desc": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html": {
+  "title": "阿里速卖通Brand+入选联合国报告",
+  "source": "雷峰网",
+  "ts": 1797478740.0,
+  "desc": "阿里巴巴旗下跨境电商平台速卖通的“Brand+品牌出海计划”，日前入选联合国《2026中国上市公司全球化发展报告》。报告指出，速卖通Brand+的成功实践为中国企业高质量出海提供了重要启示：跨境出海进入品牌化、高质量发展的新阶段，速卖通已经从单纯的销售渠道向品牌成长基础设施跃迁。  （速卖通Brand+被写进联合国报告） 2025年9月，速卖通启动Brand+超级品牌出海计划，提供全链路、一体化解决方案，打造品牌出海全新主场，帮助中国品牌在海外建立品牌认知，实现长期经营。 速卖通Brand+一方面通过站内营销IP、海外达人矩阵、线下营销能力建设，帮助品牌高效触达海外消费者；另一方面，加速在海外",
+  "ord": 3
+ },
+ "https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html": {
+  "title": "碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵",
+  "source": "雷峰网",
+  "ts": 1797478560.0,
+  "desc": "《全民AI深挖计划188集》承接第20篇《证据分级框架：文明级认知审计元方法论》全域跨篇联动：第17篇铜-硅共晶体系、第19篇盐水阿秒干涉、第12篇心智涌现勘伪、第14篇生物-电子混合六阶审计、跨尺度生命动力学、AI算力深挖体系、具身智能、道统文稿生产规范、公域传播风控、文明分布式备份、人机冲突边界、集体认知共同体前言｜反身原点：从对外证据审计走向标尺自身的压力测试第20篇搭建文明级认知审计元方法论，形成命题诊断、证据分层、权限划分、全域闭环审计的评判标尺，用于评判外部主张。本篇调转这套评判工具，对碳硅道统自身开展完整反身性自勘。许多宏大思想体系走向认知闭合，问题往往并非来自外部批判，而是内部",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/industrynews/mngD82KVxiRsDUix.html": {
+  "title": "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论",
+  "source": "雷峰网",
+  "ts": 1797478500.0,
+  "desc": "前言认知失真，大多不源于原始数据出错，而产生于证据流转的缝隙：观测被模型二次解读为绝对推论，文稿自带的限定边界在传播中被剥离，同源内容反复转发被误当作多源印证，共识热度被混淆为证据强度。隐喻实体化、证据等级渗漏、跨层越界推论、群体确认偏误，在各个认知环节悄然滋生。本文不设置简单的黑白对错判据，构建一套可落地、可复核、可迭代、可自我审计的元方法论。这套方法论自身，同样要接受这套标准的审视。六条公理一，命题存在，不等于命题成立。二，命题可检验，不等于证据充分。三，证据充分，不等于推导必然正确。四，结论成立，不等于现实干预获得授权。五，规则有效，不等于规则免于审查。六，审计结果只有阶段性效力，不存在",
+  "ord": 5
+ },
+ "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html": {
+  "title": "投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026",
+  "source": "雷峰网",
+  "ts": 1797478200.0,
+  "desc": "算法公平可以被转化为数学条件，却无法被压缩成一个通用指标。不同公平标准各有取舍，模型评估最终仍要回到具体任务、现实环境和受到影响的人。    作者丨张岂萍    编辑丨张   驰                                                                                                       十年前，一个今天看来理所当然的问题，在机器学习圈却几乎是个无人关心的话题：算法会不会歧视人。它当时甚至不在 NeurIPS 的征稿范围内，不少研究者认为，这根本不是 AI 应该研究的问题。2026 年 12 月 8 ",
+  "ord": 6
+ },
+ "https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html": {
+  "title": "SuperMimic作者廖洽源开源roto，让动作重定向不再穿模",
+  "source": "雷峰网",
+  "ts": 1797477900.0,
+  "desc": "顶会论文收官之夜交流会报名中，欢迎扫码报名。捕捉到人类动作，不代表机器人就能照着做。    作者丨张岂萍    编辑丨张   驰                                                                                                    CoRL 2026 最佳论文《SuperMimic》第一作者、加州大学伯克利分校博士生廖洽源，在 GitHub 开源了新项目 roto。这一次，他将目光投向了机器人训练前的动作数据处理环节。人类做一个下蹲、转身动作，动作捕捉系统就能记录下完整的运动轨迹。但人和机器人的身体",
+  "ord": 7
+ },
  "https://www.iimedia.cn/c400/110974.html": {
   "title": "艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报",
   "source": "艾媒网",
@@ -6,12 +83,19 @@
   "desc": "",
   "ord": 1
  },
+ "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html": {
+  "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+  "source": "雷峰网",
+  "ts": 1797477240.0,
+  "desc": "顶会论文收官之夜交流会报名中，欢迎扫码报名。实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。    作者丨张岂萍                                                                                              “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？”“Skydive is a robot foundation model！”“RUA这回是真的solve了。灵巧手都解决了。”“作为robotics专业的学生，看",
+  "ord": 8
+ },
  "https://www.cloudquell.com/blog/claude-code-pricing/": {
   "title": "Claude Code Pricing: What It Costs on a Subscription and on the API",
   "source": "CloudQuell 发布日志",
   "ts": 1797474191.9802005,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://artificialanalysis.ai/articles/muse-ember-1-1": {
   "title": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per TaskDecember 8, 2026",
@@ -34,6 +118,13 @@
   "desc": "",
   "ord": 5
  },
+ "https://www.leiphone.com/category/industrynews/bFWzVPf9lmTztVFQ.html": {
+  "title": "比亚迪就钛7外观争议在英国起诉捷豹路虎",
+  "source": "雷峰网",
+  "ts": 1797474060.0,
+  "desc": "近日，比亚迪在英国对捷豹路虎提起诉讼，以法律行动捍卫自身权益。比亚迪英国方面表示，方程豹钛7是比亚迪自主独立设计的成果，坚决否认任何有关其侵犯捷豹路虎知识产权的说法。比亚迪同时强调，将坚定支持自己的设计师，保护他们的创造力及尊重作品的原创性，并采取一切可用的法律途径捍卫自身立场，依法应对海外设计权争议。针对2026年11月20日荷兰海牙地区法院对钛7发布的临时禁令，比亚迪此前已明确表态：坚决否认相关指控，并将提起上诉维护自身权益。按程序，JLR须在6个月内提起实体诉讼，目前案件尚无实体诉讼。相关法律人士指出，此前钛7荷兰案关键节点是新车进入市场的时点、与赔偿金额关联度不高，\"诉讼的作用更多是拖",
+  "ord": 9
+ },
  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": {
   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
   "source": "TechCrunch AI",
@@ -54,6 +145,13 @@
   "ts": 1797466918.0,
   "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
   "ord": 1
+ },
+ "https://openai.com/business/customer-stories/perfectted": {
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "source": "OpenAI News",
+  "ts": 1797465600.0,
+  "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+  "ord": 0
  },
  "https://news.ycombinator.com/item?id=50927814": {
   "title": "I don't want your goddamn Claude output",
@@ -115,7 +213,7 @@
   "title": "Muse Ember 1.1",
   "source": "Hacker News 头版",
   "ts": 1797453113.0,
-  "desc": "Article URL: https://dev.meta.ai/models/muse-ember\nComments URL: https://news.ycombinator.com/item?id=50925648\nPoints: 137\n# Comments: 57",
+  "desc": "Article URL: https://dev.meta.ai/models/muse-ember\nComments URL: https://news.ycombinator.com/item?id=50925648\nPoints: 184\n# Comments: 81",
   "ord": 2
  },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/": {
@@ -237,6 +335,13 @@
   "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
   "ord": 7
  },
+ "https://www.producthunt.com/products/clueso": {
+  "title": "Clueso AI",
+  "source": "Product Hunt",
+  "ts": 1797431023.0,
+  "desc": "",
+  "ord": 1
+ },
  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": {
   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
   "source": "TechCrunch AI",
@@ -263,6 +368,13 @@
   "source": "雷峰网",
   "ts": 1797425520.0,
   "desc": "新能源车上堆料不难，难的是让用户真正受益。12月16日，埃安超级纯电轿车Ray7推出702后驱EMB宁德版，上市限时价13.47万元，以芯片级驱制融合架构、EMB全电线控制动、DriveONE多合一电驱与iTrack智能扭矩控制系统四项核心技术，把驾控乐趣与安全余量一次给足，进一步拓宽13万级纯电轿车的体验边界。以技术赋能，带来十分尽兴交付以来，Ray7的续航表现经受住了真实场景检验：日常轻松跑出“9字头”电耗，全民挑战赛中最低跑出8.4度；乌鲁木齐至赛里木湖的低温实测中，2℃环境下满电行驶663.3公里，平均百公里电耗仅10.3度，打破“纯电车怕冷”的固有印象，并拿下中汽信科“纯电车型最佳能",
+  "ord": 0
+ },
+ "https://www.producthunt.com/products/gemini-decision-2": {
+  "title": "Gemini Decision 2",
+  "source": "Product Hunt",
+  "ts": 1797425134.0,
+  "desc": "",
   "ord": 0
  },
  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
@@ -515,7 +627,7 @@
   "source": "艾媒网",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 3
+  "ord": 2
  },
  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
   "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
@@ -1180,7 +1292,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://www.qbitai.com/2026/12/517293.html": {
   "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
@@ -2125,7 +2237,7 @@
   "source": "艾媒网",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
@@ -2433,7 +2545,7 @@
   "source": "CloudQuell 发布日志",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 12
+  "ord": 13
  },
  "https://www.cloudquell.com/blog/amazon-bedrock-cost-allocation/": {
   "title": "Amazon Bedrock Cost Allocation: How to Break Down Spend by Model, Token Type, and Team",
@@ -2860,7 +2972,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy": {
   "title": "ideogram-ai/Ideogram-4.6-dev-Comfy Image-to-Image • Updated 1 day ago • 116k • 496",
@@ -3581,7 +3693,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796895289.639548,
   "desc": "",
-  "ord": 26
+  "ord": 28
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
   "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated about 15 hours ago • 106 • 420",
@@ -4086,117 +4198,5 @@
   "ts": 1796840418.0,
   "desc": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr",
   "ord": 0
- },
- "https://openai.com/index/violence-interventions-in-chatgpt": {
-  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-  "source": "OpenAI News",
-  "ts": 1796839200.0,
-  "desc": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/": {
-  "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-  "source": "TechCrunch AI",
-  "ts": 1796838619.0,
-  "desc": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-  "ord": 3
- },
- "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/": {
-  "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-  "source": "TechCrunch AI",
-  "ts": 1796838467.0,
-  "desc": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-  "ord": 4
- },
- "https://www.producthunt.com/products/g-suite-2": {
-  "title": "Gemini Minis",
-  "source": "Product Hunt",
-  "ts": 1796838068.0,
-  "desc": "",
-  "ord": 2
- },
- "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing": {
-  "title": "The transition to post-quantum cryptography is urgent but confusing",
-  "source": "The Verge AI",
-  "ts": 1796837657.0,
-  "desc": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about ",
-  "ord": 1
- },
- "https://www.bbc.com/news/articles/cmg46px4gee7o": {
-  "title": "Anthropic tries to block Claude from being used to crack security systems",
-  "source": "Hacker News 头版",
-  "ts": 1796835981.0,
-  "desc": "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o\nComments URL: https://news.ycombinator.com/item?id=50825328\nPoints: 164\n# Comments: 156",
-  "ord": 3
- },
- "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
-  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-  "source": "Hugging Face 博客",
-  "ts": 1796835889.0,
-  "desc": "",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/": {
-  "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-  "source": "TechCrunch AI",
-  "ts": 1796835600.0,
-  "desc": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-  "ord": 5
- },
- "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": {
-  "title": "We’re co-designing an AI research assistant for policymakers.",
-  "source": "Google AI 博客",
-  "ts": 1796835600.0,
-  "desc": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/": {
-  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-  "source": "TechCrunch AI",
-  "ts": 1796833800.0,
-  "desc": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-  "ord": 6
- },
- "https://openai.com/index/mazda-openai-automotive-design-astra": {
-  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-  "source": "OpenAI News",
-  "ts": 1796832000.0,
-  "desc": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/516225.html": {
-  "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-  "source": "量子位",
-  "ts": 1796831370.0,
-  "desc": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/": {
-  "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-  "source": "TechCrunch AI",
-  "ts": 1796829926.0,
-  "desc": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-  "ord": 7
- },
- "https://www.qbitai.com/2026/12/516214.html": {
-  "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-  "source": "量子位",
-  "ts": 1796829735.0,
-  "desc": "白菜价满血MiniMax H3",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/": {
-  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-  "source": "TechCrunch AI",
-  "ts": 1796826600.0,
-  "desc": "Google has launched its own breed of cute little AI helpers.",
-  "ord": 8
- },
- "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
-  "title": "Google is rolling out its Gemini AI agent for work",
-  "source": "The Verge AI",
-  "ts": 1796826600.0,
-  "desc": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gem",
-  "ord": 2
  }
 }
