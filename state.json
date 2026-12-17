@@ -1,4 +1,74 @@
 {
+ "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview": {
+  "title": "Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision IndexDecember 17, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797525175.7527485,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.iimedia.cn/c1061/111224.html": {
+  "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
+  "source": "艾媒网",
+  "ts": 1797525175.7527485,
+  "desc": "",
+  "ord": 1
+ },
+ "https://huggingface.co/LoyalAI/loyal-6gb": {
+  "title": "LoyalAI/loyal-6gb Text Generation • 27B • Updated 1 day ago • 90.2k • 354",
+  "source": "Hugging Face Trending",
+  "ts": 1797525175.7527485,
+  "desc": "",
+  "ord": 29
+ },
+ "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": {
+  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+  "source": "TechCrunch AI",
+  "ts": 1797520876.0,
+  "desc": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+  "ord": 0
+ },
+ "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
+  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+  "source": "The Verge AI",
+  "ts": 1797519600.0,
+  "desc": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both A",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": {
+  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+  "source": "TechCrunch AI",
+  "ts": 1797517822.0,
+  "desc": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+  "ord": 1
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
+  "title": "What artists taught us about creative tools in 2026",
+  "source": "Google AI 博客",
+  "ts": 1797516000.0,
+  "desc": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+  "ord": 0
+ },
+ "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": {
+  "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+  "source": "The Verge AI",
+  "ts": 1797514200.0,
+  "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions",
+  "ord": 1
+ },
+ "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/": {
+  "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+  "source": "WIRED AI",
+  "ts": 1797507900.0,
+  "desc": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/": {
+  "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+  "source": "WIRED AI",
+  "ts": 1797501600.0,
+  "desc": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+  "ord": 1
+ },
  "https://www.cloudquell.com/blog/cloud-ai-budget-2027/": {
   "title": "How to Plan Your 2027 Cloud and AI Budget",
   "source": "CloudQuell 发布日志",
@@ -26,6 +96,13 @@
   "ts": 1797491940.0,
   "desc": "过去，3000瓦是一个服务器机柜的功耗。如今，也可以是一颗国产AI芯片的功耗。当192颗这样的芯片被装进同一个机柜，整机功耗突破1兆瓦，重量能超过4吨。这是国产算力厂商在先进制程受限的背景下，给出的一种解题思路。单颗芯片的性能有差距，就通过更大规模的芯粒封装、更高的功耗以及更高速的片间互联，实现系统级高性能。只是，随着越来越多的芯片被塞进超节点，原本困扰芯片设计厂商的工艺难题，也开始变成了数据中心的供电、散热、承重乃至投资回报问题。国产算力可以用系统工程换取性能，但这笔账究竟划不划算？单柜能装192张卡，十万卡集群却选了96卡方案这台重逾4吨的超节点，还没进机房，就先给发布会的布展出了道难题。",
   "ord": 1
+ },
+ "https://www.producthunt.com/products/google": {
+  "title": "Gemini Live 1 & Gemini Live Duplex 1",
+  "source": "Product Hunt",
+  "ts": 1797491733.0,
+  "desc": "",
+  "ord": 0
  },
  "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html": {
   "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
@@ -102,14 +179,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797474191.9802005,
   "desc": "",
-  "ord": 8
+  "ord": 9
  },
  "https://artificialanalysis.ai/articles/ai-agents-office-work-browser": {
   "title": "Browser-based office work for AI agents is solvedDecember 8, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797474191.9802005,
   "desc": "",
-  "ord": 9
+  "ord": 10
  },
  "https://ai.meta.com/media-generation/": {
   "title": "Media Generation",
@@ -152,6 +229,20 @@
   "ts": 1797465600.0,
   "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
   "ord": 0
+ },
+ "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "source": "Hugging Face 博客",
+  "ts": 1797465600.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/smolswarm": {
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "source": "Hugging Face 博客",
+  "ts": 1797465600.0,
+  "desc": "",
+  "ord": 1
  },
  "https://news.ycombinator.com/item?id=50927814": {
   "title": "I don't want your goddamn Claude output",
@@ -207,13 +298,6 @@
   "source": "TechCrunch AI",
   "ts": 1797453487.0,
   "desc": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-  "ord": 2
- },
- "https://dev.meta.ai/models/muse-ember": {
-  "title": "Muse Ember 1.1",
-  "source": "Hacker News 头版",
-  "ts": 1797453113.0,
-  "desc": "Article URL: https://dev.meta.ai/models/muse-ember\nComments URL: https://news.ycombinator.com/item?id=50925648\nPoints: 184\n# Comments: 81",
   "ord": 2
  },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/": {
@@ -445,14 +529,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797416078.5320284,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://huggingface.co/Cloudflare/clef-2": {
   "title": "Cloudflare/clef-2 Image-Text-to-Text • 57B • Updated 5 days ago • 2.17k • 426",
   "source": "Hugging Face Trending",
   "ts": 1797416078.5320284,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html": {
   "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
@@ -851,7 +935,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
@@ -1257,7 +1341,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://www.iimedia.cn/c1088/121676.html": {
   "title": "艾媒一周热评382期 | 营收、净利润连续同比下降 小米如何讲好“新生态”故事；大厂扎堆推出“小字辈”AI助手，个人智能时代来了吗？",
@@ -1999,7 +2083,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://daily.ai225.com/daily/2026-12-13": {
   "title": "2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破",
@@ -2181,7 +2265,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797078239.222722,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://www.iimedia.cn/c1061/121566.html": {
   "title": "2026年中国情感服务消费者对AI婚恋服务的期待：复盘脱单失败与沟通能力训练呼声较高，闭环服务需求明显",
@@ -2559,14 +2643,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://www.iimedia.cn/c400/121180.html": {
   "title": "艾媒咨询 | 2026-2027年中国机器人行业发展白皮书",
@@ -2979,7 +3063,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": {
   "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
@@ -3119,14 +3203,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796959531.0971124,
   "desc": "",
-  "ord": 5
+  "ord": 6
  },
  "https://artificialanalysis.ai/articles/aa-calendarbench": {
   "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1December 10, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796959531.0971124,
   "desc": "",
-  "ord": 6
+  "ord": 7
  },
  "https://www.iimedia.cn/c1088/121536.html": {
   "title": "12月11日AI新产品讯息：千问办公餐饮版上线、谷歌推出Gemini “Minis”虚拟同事、网易发布国内首个基于DSH的AI办公产品",
@@ -3463,6 +3547,13 @@
   "ts": 1796922400.0,
   "desc": "",
   "ord": 0
+ },
+ "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps": {
+  "title": "Security Testing for Replit, Claude Code",
+  "source": "Product Hunt",
+  "ts": 1796922166.0,
+  "desc": "",
+  "ord": 1
  },
  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
   "title": "New updates to SynthID Detector",
@@ -4107,96 +4198,5 @@
   "ts": 1796850000.0,
   "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
   "ord": 2
- },
- "https://www.cloudquell.com/dpa/": {
-  "title": "GDPRDPA with SCCs",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796849755.2826135,
-  "desc": "",
-  "ord": 14
- },
- "https://www.cloudquell.com/integrations/": {
-  "title": "All integrations",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796849755.2826135,
-  "desc": "",
-  "ord": 22
- },
- "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters": {
-  "title": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parametersDecember 9, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796849755.2826135,
-  "desc": "",
-  "ord": 7
- },
- "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/": {
-  "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-  "source": "TechCrunch AI",
-  "ts": 1796849593.0,
-  "desc": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-  "ord": 0
- },
- "https://www.producthunt.com/products/claude-explore": {
-  "title": "Claude Explore",
-  "source": "Product Hunt",
-  "ts": 1796847790.0,
-  "desc": "",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/": {
-  "title": "AI’s Jevons paradox may be losing steam",
-  "source": "TechCrunch AI",
-  "ts": 1796846670.0,
-  "desc": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-  "ord": 1
- },
- "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/": {
-  "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-  "source": "WIRED AI",
-  "ts": 1796845500.0,
-  "desc": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-  "ord": 0
- },
- "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
-  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-  "source": "Hugging Face 博客",
-  "ts": 1796843693.0,
-  "desc": "",
-  "ord": 0
- },
- "https://zed.dev/blog/gpui-own-repository": {
-  "title": "GPUI Has Its Own Repository",
-  "source": "Hacker News 头版",
-  "ts": 1796843135.0,
-  "desc": "Article URL: https://zed.dev/blog/gpui-own-repository\nComments URL: https://news.ycombinator.com/item?id=50827147\nPoints: 17\n# Comments: 4",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/": {
-  "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-  "source": "TechCrunch AI",
-  "ts": 1796842800.0,
-  "desc": "Anthropic is also releasing a curated page of public artifacts.",
-  "ord": 2
- },
- "https://twitter.com/i/trending/2130681329087906197": {
-  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-  "source": "Hacker News 头版",
-  "ts": 1796841830.0,
-  "desc": "Article URL: https://twitter.com/i/trending/2130681329087906197\nComments URL: https://news.ycombinator.com/item?id=50826766\nPoints: 48\n# Comments: 14",
-  "ord": 1
- },
- "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": {
-  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-  "source": "Hacker News 头版",
-  "ts": 1796840652.0,
-  "desc": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\nComments URL: https://news.ycombinator.com/item?id=50826435\nPoints: 106\n# Comments: 33",
-  "ord": 2
- },
- "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare": {
-  "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-  "source": "The Verge AI",
-  "ts": 1796840418.0,
-  "desc": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr",
-  "ord": 0
  }
 }
