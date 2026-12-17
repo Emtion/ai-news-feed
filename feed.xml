@@ -5,7 +5,14 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:24:25 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 03:24:17 +0000</lastBuildDate>
+  <item>
+    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
+    <link>https://www.iimedia.cn/c400/120520.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
+    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
   <item>
     <title>December 2026 releases so far, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-december-2026/</link>
@@ -112,13 +119,6 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
-    <link>https://www.iimedia.cn/c400/120520.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
-    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>How Deutsche Telekom turns conversation into connection</title>
     <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
     <guid isPermaLink="true">https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
@@ -162,6 +162,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <source>The Model Gap</source>
     <description>OpenAI released GPT-6.3 Astra on 2026-12-11 as API id gpt-6.3-astra. Standard short-context price is $8 input and $40 output per million tokens, cached input $0.40, the same standard price as GPT-6.2 Astra. Above 272,000 input tokens the model page charges $16 input and $60 output for the whole requ</description>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
+    <link>https://www.iimedia.cn/c400/121180.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>November 2026 releases, in depth</title>
@@ -269,13 +276,6 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
-    <link>https://www.iimedia.cn/c400/121180.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>How Brex is testing Daybreak to speed up security reviews</title>
     <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
     <guid isPermaLink="true">https://openai.com/business/customer-stories/brex-daybreak-security-reviews</guid>
@@ -311,6 +311,13 @@
     <guid isPermaLink="true">https://github.com/features/copilot</guid>
     <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
     <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
+    <link>https://www.iimedia.cn/c400/110974.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
+    <pubDate>Thu, 17 Dec 2026 03:23:26 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>October 2026 releases, in depth</title>
@@ -357,8 +364,8 @@
     <source>Hacker News 头版</source>
     <description>Article URL: https://dev.meta.ai/models/muse-ember
 Comments URL: https://news.ycombinator.com/item?id=50925648
-Points: 127
-# Comments: 52</description>
+Points: 137
+# Comments: 57</description>
   </item>
   <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
@@ -421,13 +428,6 @@ Points: 127
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>【艾媒商舆情监测】马自达在美召回逾14万辆汽车、苹果无限期推迟手表AI对话功能、悉智科技完成近1.5亿元A+轮融资</title>
-    <link>https://www.iimedia.cn/c1088/121784.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121784.html</guid>
-    <pubDate>Wed, 16 Dec 2026 01:09:52 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>The judgement bubble</title>
     <link>https://openai.com/index/the-judgement-bubble</link>
     <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
@@ -463,6 +463,13 @@ Points: 127
     <guid isPermaLink="true">https://github.com/features/actions</guid>
     <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
     <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>艾媒一周热评382期 | 营收、净利润连续同比下降 小米如何讲好“新生态”故事；大厂扎堆推出“小字辈”AI助手，个人智能时代来了吗？</title>
+    <link>https://www.iimedia.cn/c1088/121676.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121676.html</guid>
+    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>September 2026 releases, in depth</title>
@@ -573,13 +580,6 @@ Points: 103
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>艾媒一周热评382期 | 营收、净利润连续同比下降 小米如何讲好“新生态”故事；大厂扎堆推出“小字辈”AI助手，个人智能时代来了吗？</title>
-    <link>https://www.iimedia.cn/c1088/121676.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121676.html</guid>
-    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>Dynamic Weird Machine Programming</title>
     <link>https://openai.com/index/dynamic-weird-machine-programming</link>
     <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
@@ -615,6 +615,13 @@ Points: 103
     <guid isPermaLink="true">https://github.com/features/code-quality</guid>
     <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
     <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Sun, 13 Dec 2026 17:38:18 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
     <title>LLM API pricing comparison (all providers)</title>
@@ -723,13 +730,6 @@ Points: 73
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Sun, 13 Dec 2026 17:38:18 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>How Meesho lets AI clear low-risk pull requests</title>

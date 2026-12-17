@@ -1,4 +1,11 @@
 {
+ "https://www.iimedia.cn/c400/110974.html": {
+  "title": "艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报",
+  "source": "艾媒网",
+  "ts": 1797477806.4221146,
+  "desc": "",
+  "ord": 1
+ },
  "https://www.cloudquell.com/blog/claude-code-pricing/": {
   "title": "Claude Code Pricing: What It Costs on a Subscription and on the API",
   "source": "CloudQuell 发布日志",
@@ -108,7 +115,7 @@
   "title": "Muse Ember 1.1",
   "source": "Hacker News 头版",
   "ts": 1797453113.0,
-  "desc": "Article URL: https://dev.meta.ai/models/muse-ember\nComments URL: https://news.ycombinator.com/item?id=50925648\nPoints: 127\n# Comments: 52",
+  "desc": "Article URL: https://dev.meta.ai/models/muse-ember\nComments URL: https://news.ycombinator.com/item?id=50925648\nPoints: 137\n# Comments: 57",
   "ord": 2
  },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/": {
@@ -508,7 +515,7 @@
   "source": "艾媒网",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 1
+  "ord": 3
  },
  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
   "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
@@ -536,7 +543,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -2307,7 +2314,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -4191,12 +4198,5 @@
   "ts": 1796826600.0,
   "desc": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gem",
   "ord": 2
- },
- "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/": {
-  "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-  "source": "TechCrunch AI",
-  "ts": 1796824800.0,
-  "desc": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-  "ord": 9
  }
 }
