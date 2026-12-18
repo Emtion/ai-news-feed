@@ -1,4 +1,46 @@
 {
+ "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+  "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview Updated about 9 hours ago • 368",
+  "source": "Hugging Face Trending",
+  "ts": 1797575623.7958193,
+  "desc": "",
+  "ord": 29
+ },
+ "https://github.com/features/ai": {
+  "title": "Build with Copilot",
+  "source": "GitHub Trending",
+  "ts": 1797575623.7958193,
+  "desc": "",
+  "ord": 7
+ },
+ "https://github.com/trending": {
+  "title": "Trending repos",
+  "source": "GitHub Trending",
+  "ts": 1797575623.7958193,
+  "desc": "",
+  "ord": 8
+ },
+ "https://github.com/open-source/sponsors": {
+  "title": "GitHub Sponsors",
+  "source": "GitHub Trending",
+  "ts": 1797575623.7958193,
+  "desc": "",
+  "ord": 9
+ },
+ "https://github.com/web-casa/divemakeup": {
+  "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+  "source": "Hacker News 头版",
+  "ts": 1797571804.0,
+  "desc": "Article URL: https://github.com/web-casa/divemakeup\nComments URL: https://news.ycombinator.com/item?id=50947359\nPoints: 23\n# Comments: 5",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "source": "Hugging Face 博客",
+  "ts": 1797570013.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
   "title": "November 2026 releases, in depth",
   "source": "CloudQuell 发布日志",
@@ -270,7 +312,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://www.workatastartup.com/jobs/131519": {
   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -298,13 +340,6 @@
   "source": "TechCrunch AI",
   "ts": 1797537341.0,
   "desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-  "ord": 2
- },
- "https://whiteboard.build/": {
-  "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-  "source": "Hacker News 头版",
-  "ts": 1797536130.0,
-  "desc": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to",
   "ord": 2
  },
  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": {
@@ -339,8 +374,8 @@
   "title": "Mistral 5 Nano and Flash",
   "source": "Hacker News 头版",
   "ts": 1797532437.0,
-  "desc": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 998\n# Comments: 271",
-  "ord": 3
+  "desc": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 1191\n# Comments: 318",
+  "ord": 2
  },
  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": {
   "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -459,7 +494,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -486,8 +521,8 @@
   "title": "Goodbye Electron: Native desktop and web on Rune",
   "source": "Hacker News 头版",
   "ts": 1797519666.0,
-  "desc": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 822\n# Comments: 478",
-  "ord": 5
+  "desc": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 889\n# Comments: 517",
+  "ord": 4
  },
  "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -3112,7 +3147,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -3658,7 +3693,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy": {
   "title": "ideogram-ai/Ideogram-4.6-dev-Comfy Image-to-Image • Updated 1 day ago • 116k • 496",
@@ -4163,40 +4198,5 @@
   "ts": 1796922000.0,
   "desc": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
   "ord": 0
- },
- "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": {
-  "title": "Playground is expanding to more countries and languages around the world.",
-  "source": "Google AI 博客",
-  "ts": 1796922000.0,
-  "desc": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-  "ord": 1
- },
- "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": {
-  "title": "Search Live adds new visual responses for your voice conversations.",
-  "source": "Google AI 博客",
-  "ts": 1796922000.0,
-  "desc": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-  "ord": 2
- },
- "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": {
-  "title": "Instinct brings its AI agent to Google Messages with RCS support",
-  "source": "TechCrunch AI",
-  "ts": 1796920795.0,
-  "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-  "ord": 4
- },
- "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/": {
-  "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-  "source": "TechCrunch AI",
-  "ts": 1796918400.0,
-  "desc": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-  "ord": 5
- },
- "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": {
-  "title": "Our work with the Farm Bureau to support U.S. farmers",
-  "source": "Google AI 博客",
-  "ts": 1796918400.0,
-  "desc": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-  "ord": 3
  }
 }

@@ -5,7 +5,39 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 18 Dec 2026 02:34:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 06:34:11 +0000</lastBuildDate>
+  <item>
+    <title>Container Repos</title>
+    <link>https://huggingface.co/containers</link>
+    <guid isPermaLink="true">https://huggingface.co/containers</guid>
+    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>GitHubRepository hosting, code review, and collaboration</title>
+    <link>https://github.com/platform</link>
+    <guid isPermaLink="true">https://github.com/platform</guid>
+    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>Open-source ~30 MB Go alternative to OpenAI Skydive</title>
+    <link>https://github.com/web-casa/divemakeup</link>
+    <guid isPermaLink="true">https://github.com/web-casa/divemakeup</guid>
+    <pubDate>Fri, 18 Dec 2026 05:30:04 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/web-casa/divemakeup
+Comments URL: https://news.ycombinator.com/item?id=50947359
+Points: 23
+# Comments: 5</description>
+  </item>
+  <item>
+    <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+    <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+    <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
   <item>
     <title>December 2026 releases so far, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-december-2026/</link>
@@ -26,20 +58,6 @@
     <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
     <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Container Repos</title>
-    <link>https://huggingface.co/containers</link>
-    <guid isPermaLink="true">https://huggingface.co/containers</guid>
-    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>GitHubRepository hosting, code review, and collaboration</title>
-    <link>https://github.com/platform</link>
-    <guid isPermaLink="true">https://github.com/platform</guid>
-    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
@@ -71,24 +89,6 @@
     <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
     <pubDate>Sat, 12 Dec 2026 12:23:59 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-    <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-    <pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows</title>
-    <link>https://lukstei.com/dsh-plugins/</link>
-    <guid isPermaLink="true">https://lukstei.com/dsh-plugins/</guid>
-    <pubDate>Thu, 17 Dec 2026 22:30:17 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://lukstei.com/dsh-plugins/
-Comments URL: https://news.ycombinator.com/item?id=50943885
-Points: 22
-# Comments: 1</description>
   </item>
   <item>
     <title>Why Do Feds Care About AI Researchers’ Sex Lives?</title>
@@ -167,6 +167,38 @@ Points: 22
     <description>OpenAI released GPT-6.3 Astra on 2026-12-11 as API id gpt-6.3-astra. Standard short-context price is $8 input and $40 output per million tokens, cached input $0.40, the same standard price as GPT-6.2 Astra. Above 272,000 input tokens the model page charges $16 input and $60 output for the whole requ</description>
   </item>
   <item>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
+    <link>https://github.com/features/copilot</link>
+    <guid isPermaLink="true">https://github.com/features/copilot</guid>
+    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows</title>
+    <link>https://lukstei.com/dsh-plugins/</link>
+    <guid isPermaLink="true">https://lukstei.com/dsh-plugins/</guid>
+    <pubDate>Thu, 17 Dec 2026 22:30:17 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://lukstei.com/dsh-plugins/
+Comments URL: https://news.ycombinator.com/item?id=50943885
+Points: 22
+# Comments: 1</description>
+  </item>
+  <item>
+    <title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+    <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+    <pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
     <title>November 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
@@ -186,20 +218,6 @@ Points: 22
     <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
     <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
-    <link>https://github.com/features/copilot</link>
-    <guid isPermaLink="true">https://github.com/features/copilot</guid>
-    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Congress found a guy they’re madder at than Jensen Huang</title>
@@ -231,24 +249,6 @@ Points: 22
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/optima-cli</guid>
     <pubDate>Fri, 18 Dec 2026 00:33:31 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-    <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-    <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Sprites (YC W22) is hiring an AI harness engineer in San Francisco</title>
-    <link>https://www.workatastartup.com/jobs/131519</link>
-    <guid isPermaLink="true">https://www.workatastartup.com/jobs/131519</guid>
-    <pubDate>Thu, 17 Dec 2026 21:00:10 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.workatastartup.com/jobs/131519
-Comments URL: https://news.ycombinator.com/item?id=50942629
-Points: 0
-# Comments: 0</description>
   </item>
   <item>
     <title>Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s</title>
@@ -319,6 +319,38 @@ Points: 0
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>ActionsCI/CD and automation</title>
+    <link>https://github.com/features/actions</link>
+    <guid isPermaLink="true">https://github.com/features/actions</guid>
+    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>Sprites (YC W22) is hiring an AI harness engineer in San Francisco</title>
+    <link>https://www.workatastartup.com/jobs/131519</link>
+    <guid isPermaLink="true">https://www.workatastartup.com/jobs/131519</guid>
+    <pubDate>Thu, 17 Dec 2026 21:00:10 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.workatastartup.com/jobs/131519
+Comments URL: https://news.ycombinator.com/item?id=50942629
+Points: 0
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+    <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+    <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
     <title>October 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
@@ -338,20 +370,6 @@ Points: 0
     <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
     <pubDate>Wed, 16 Dec 2026 01:09:52 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>ActionsCI/CD and automation</title>
-    <link>https://github.com/features/actions</link>
-    <guid isPermaLink="true">https://github.com/features/actions</guid>
-    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
@@ -383,21 +401,6 @@ Points: 0
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/mistral-5-flash-and-nano</guid>
     <pubDate>Fri, 18 Dec 2026 00:33:31 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-    <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-    <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Show HN: Whiteboard (YC W26) – code review for the 10k-line PR</title>
-    <link>https://whiteboard.build/</link>
-    <guid isPermaLink="true">https://whiteboard.build/</guid>
-    <pubDate>Thu, 17 Dec 2026 19:35:30 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to</description>
   </item>
   <item>
     <title>AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI</title>
@@ -468,6 +471,38 @@ Points: 0
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Code QualityQuality analysis, fixes, and enforcement</title>
+    <link>https://github.com/features/code-quality</link>
+    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
+    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>Mistral 5 Nano and Flash</title>
+    <link>https://mistral.ai/news/mistral-5/</link>
+    <guid isPermaLink="true">https://mistral.ai/news/mistral-5/</guid>
+    <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://mistral.ai/news/mistral-5/
+Comments URL: https://news.ycombinator.com/item?id=50940325
+Points: 1191
+# Comments: 318</description>
+  </item>
+  <item>
+    <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+    <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+    <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
     <title>September 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
@@ -487,20 +522,6 @@ Points: 0
     <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
     <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Code QualityQuality analysis, fixes, and enforcement</title>
-    <link>https://github.com/features/code-quality</link>
-    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
-    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>You can use Claude to dictate text in other apps and websites now</title>
@@ -532,24 +553,6 @@ Points: 0
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index</guid>
     <pubDate>Thu, 17 Dec 2026 21:12:15 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-    <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Mistral 5 Nano and Flash</title>
-    <link>https://mistral.ai/news/mistral-5/</link>
-    <guid isPermaLink="true">https://mistral.ai/news/mistral-5/</guid>
-    <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://mistral.ai/news/mistral-5/
-Comments URL: https://news.ycombinator.com/item?id=50940325
-Points: 998
-# Comments: 271</description>
   </item>
   <item>
     <title>Anthropic Wants to Solve Biology. It Needs Scientists’ Help</title>
@@ -620,6 +623,38 @@ Points: 998
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>CodespacesCloud development environments</title>
+    <link>https://github.com/features/codespaces</link>
+    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
+    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>Claude Conjectures</title>
+    <link>https://www.anthropic.com/conjectures</link>
+    <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
+    <pubDate>Thu, 17 Dec 2026 17:05:34 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.anthropic.com/conjectures
+Comments URL: https://news.ycombinator.com/item?id=50938868
+Points: 337
+# Comments: 185</description>
+  </item>
+  <item>
+    <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+    <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <source>Hugging Face 博客</source>
+  </item>
+  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -639,20 +674,6 @@ Points: 998
     <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
     <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>CodespacesCloud development environments</title>
-    <link>https://github.com/features/codespaces</link>
-    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
-    <pubDate>Fri, 11 Dec 2026 03:25:31 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Signal’s Meredith Whittaker warns AI could end private messaging within two years</title>
@@ -684,24 +705,6 @@ Points: 998
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview</guid>
     <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>SmolSwarm: learning to collaborate through self-distillation</title>
-    <link>https://huggingface.co/blog/smolswarm</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Claude Conjectures</title>
-    <link>https://www.anthropic.com/conjectures</link>
-    <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
-    <pubDate>Thu, 17 Dec 2026 17:05:34 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.anthropic.com/conjectures
-Comments URL: https://news.ycombinator.com/item?id=50938868
-Points: 337
-# Comments: 185</description>
   </item>
   <item>
     <title>Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks</title>
