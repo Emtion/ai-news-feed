@@ -1,4 +1,116 @@
 {
+ "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
+  "title": "November 2026 releases, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.iimedia.cn/c1061/121798.html": {
+  "title": "2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好",
+  "source": "艾媒网",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.anthropic.com/news/ipo-close": {
+  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+  "source": "Anthropic Newsroom",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 14
+ },
+ "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
+  "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated 8 days ago • 9.18k • 1.36k",
+  "source": "Hugging Face Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 25
+ },
+ "https://github.com/resources/articles": {
+  "title": "Developer articles",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 10
+ },
+ "https://github.com/solutions/industry/financial-services": {
+  "title": "Financial services",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 12
+ },
+ "https://github.com/solutions/industry": {
+  "title": "See all industries",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 13
+ },
+ "https://github.com/customer-stories": {
+  "title": "Customer Stories",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 14
+ },
+ "https://github.com/solutions/executive-insights": {
+  "title": "Business insights",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 15
+ },
+ "https://github.com/security/advanced-security": {
+  "title": "GitHub Advanced SecurityEnterprise-grade code security",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 16
+ },
+ "https://github.com/features/copilot/copilot-business": {
+  "title": "Copilot for businessEnterprise-grade AI features",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 17
+ },
+ "https://github.com/enterprise/premium-support": {
+  "title": "Premium SupportEnterprise-grade 24/7 support",
+  "source": "GitHub Trending",
+  "ts": 1797561209.505576,
+  "desc": "",
+  "ord": 18
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
+  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "source": "The Verge AI",
+  "ts": 1797559315.0,
+  "desc": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": {
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "source": "TechCrunch AI",
+  "ts": 1797557545.0,
+  "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-18": {
+  "title": "2026-12-18 AI 日报 · Mistral、Meta、腾讯混元发新模型，Anthropic 推语音与生物探索",
+  "source": "AI 日报 · AI225",
+  "ts": 1797556761.0,
+  "desc": "今日 AI 领域模型发布密集：Mistral 联合英伟达推出 5 Nano 与 Flash 开源预览版；Meta 发布 Muse Video 2 与 Image 2；腾讯混元发布 Hy Image3.5 正式版；Physical Intelligence 推出机器人模型 π1。Anthropic 上线桌面语音输入、零数据保留方案，设 1 亿美元基金征集生物学猜想。Character.AI 破产拍卖落定并剔除未成年人数据；美国商务部拟对违规流入中国的芯片远程锁死；Grok 面临非正常死亡诉讼。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": {
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "source": "TechCrunch AI",
+  "ts": 1797555720.0,
+  "desc": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+  "ord": 1
+ },
  "https://artificialanalysis.ai/articles/optima-cli": {
   "title": "Introducing the Optima CLI: build and run evals from your terminal or coding agentDecember 17, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -158,7 +270,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://www.workatastartup.com/jobs/131519": {
   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -186,6 +298,13 @@
   "source": "TechCrunch AI",
   "ts": 1797537341.0,
   "desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+  "ord": 2
+ },
+ "https://whiteboard.build/": {
+  "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+  "source": "Hacker News 头版",
+  "ts": 1797536130.0,
+  "desc": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to",
   "ord": 2
  },
  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": {
@@ -220,8 +339,8 @@
   "title": "Mistral 5 Nano and Flash",
   "source": "Hacker News 头版",
   "ts": 1797532437.0,
-  "desc": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 878\n# Comments: 238",
-  "ord": 1
+  "desc": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 998\n# Comments: 271",
+  "ord": 3
  },
  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": {
   "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -367,8 +486,8 @@
   "title": "Goodbye Electron: Native desktop and web on Rune",
   "source": "Hacker News 头版",
   "ts": 1797519666.0,
-  "desc": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 783\n# Comments: 449",
-  "ord": 3
+  "desc": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 822\n# Comments: 478",
+  "ord": 5
  },
  "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -1194,7 +1313,7 @@
   "source": "艾媒网",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
   "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
@@ -1222,7 +1341,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -1446,14 +1565,14 @@
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 19
+  "ord": 21
  },
  "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B": {
   "title": "SteelmanLabs/Dexter-1-0.8B Robotics • Updated 4 days ago • 1.57k • 452",
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": {
   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
@@ -1859,7 +1978,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://www.qbitai.com/2026/12/517293.html": {
   "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
@@ -4079,124 +4198,5 @@
   "ts": 1796918400.0,
   "desc": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
   "ord": 3
- },
- "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": {
-  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-  "source": "TechCrunch AI",
-  "ts": 1796916013.0,
-  "desc": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-  "ord": 6
- },
- "https://huggingface.co/blog/allenai/google-cloud-neurips": {
-  "title": "Training the next Olmo with Google Cloud TPUs",
-  "source": "Hugging Face 博客",
-  "ts": 1796915152.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": {
-  "title": "Meet the man who designed Anthropic’s wild corporate structure",
-  "source": "The Verge AI",
-  "ts": 1796914800.0,
-  "desc": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a ",
-  "ord": 4
- },
- "https://openai.com/index/investing-in-san-francisco-housing": {
-  "title": "Investing in San Francisco",
-  "source": "OpenAI News",
-  "ts": 1796914800.0,
-  "desc": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": {
-  "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-  "source": "TechCrunch AI",
-  "ts": 1796914682.0,
-  "desc": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-  "ord": 7
- },
- "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": {
-  "title": "I wore Google’s trendy new AI glasses for a week",
-  "source": "The Verge AI",
-  "ts": 1796911200.0,
-  "desc": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top",
-  "ord": 5
- },
- "https://www.wired.com/story/flora-ai-ivy-agent/": {
-  "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-  "source": "WIRED AI",
-  "ts": 1796911200.0,
-  "desc": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-  "ord": 4
- },
- "https://openai.com/index/honoring-human-rights-defenders": {
-  "title": "Honoring human rights defenders",
-  "source": "OpenAI News",
-  "ts": 1796911200.0,
-  "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-  "ord": 1
- },
- "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
-  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-  "source": "Google DeepMind",
-  "ts": 1796911165.0,
-  "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html": {
-  "title": "今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？",
-  "source": "雷峰网",
-  "ts": 1796910840.0,
-  "desc": "今年前11个月，车市已投放1130款新车，平均每天3.4款。作者 | 王瑞昊编辑 | 张   贤据雷峰网对懂车帝App新车上市日历的统计，今年7月至11月，国内共有500款车型上市，涵盖全新车型、改款、换代及新增版本，平均每月100款，其中，11月上新136款。加上上半年的630款，前11个月累计投放新车1130款，相当于平均每天约3.4款。但在市场端，却是另外一番景象。据乘联分会初步统计，今年前11个月，全国乘用车市场累计零售1667.1万辆，同比下降22%。新车密集上市，消费者却没有以同样的速度走进展厅。对车企而言，产品供给的增加，正在面对需求收缩的考验。收入预期影响大额消费，持续降价和快",
-  "ord": 1
- },
- "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html": {
-  "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
-  "source": "雷峰网",
-  "ts": 1796910660.0,
-  "desc": "理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。雷峰网独家获悉，理想正考虑将AI眼镜业务拆分独立，由范皓宇担任负责人，或将于2027年初启动融资。这一调整的基础，是第一代Livis已经取得的市场进展。目前，理想第一代AI眼镜Livis累计出货量超过10万套，已完成产品从0到1的验证。接下来，该业务将面向理想车主之外更广泛的用户群体，提供产品和服务。雷峰网也了解到，第二代AI眼镜Livis正在筹备中，预计将在2027年底推出。新产品拥有显示功能，将搭载全新芯片。从汽车公司的智能附件，到面向大众用户的独立业务，AI眼镜Livis的产品定位与组织形态正在一起变化。而主导它完成内部孵化的范",
-  "ord": 2
- },
- "https://www.producthunt.com/products/qwen4-max-preview": {
-  "title": "Qwen-SVG",
-  "source": "Product Hunt",
-  "ts": 1796907929.0,
-  "desc": "",
-  "ord": 2
- },
- "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/": {
-  "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-  "source": "TechCrunch AI",
-  "ts": 1796907600.0,
-  "desc": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-  "ord": 8
- },
- "https://openai.com/policies/au-privacy-information": {
-  "title": "Additional privacy information for Australian users",
-  "source": "OpenAI News",
-  "ts": 1796904000.0,
-  "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-  "ord": 2
- },
- "https://github.com/features/ai": {
-  "title": "Build with Copilot",
-  "source": "GitHub Trending",
-  "ts": 1796901856.946958,
-  "desc": "",
-  "ord": 7
- },
- "https://github.com/trending": {
-  "title": "Trending repos",
-  "source": "GitHub Trending",
-  "ts": 1796901856.946958,
-  "desc": "",
-  "ord": 8
- },
- "https://github.com/open-source/sponsors": {
-  "title": "GitHub Sponsors",
-  "source": "GitHub Trending",
-  "ts": 1796901856.946958,
-  "desc": "",
-  "ord": 9
  }
 }
