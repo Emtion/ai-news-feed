@@ -1,4 +1,130 @@
 {
+ "https://artificialanalysis.ai/articles/optima-cli": {
+  "title": "Introducing the Optima CLI: build and run evals from your terminal or coding agentDecember 17, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 1
+ },
+ "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano": {
+  "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside ChinaDecember 17, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 2
+ },
+ "https://github.com/resources": {
+  "title": "Resource center",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 19
+ },
+ "https://github.com/resources/events": {
+  "title": "Events & webinars",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 20
+ },
+ "https://github.com/orgs/community/discussions": {
+  "title": "Community Forum",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 21
+ },
+ "https://github.com/sponsors/explore": {
+  "title": "GitHub Sponsors",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 22
+ },
+ "https://github.com/trending?spoken_language_code=bh": {
+  "title": "Bihari languages",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 23
+ },
+ "https://github.com/trending?spoken_language_code=ca": {
+  "title": "Catalan, Valencian",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 24
+ },
+ "https://github.com/trending?spoken_language_code=ny": {
+  "title": "Chichewa, Chewa, Nyanja",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 25
+ },
+ "https://github.com/trending?spoken_language_code=dv": {
+  "title": "Divehi, Dhivehi, Maldivian",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 26
+ },
+ "https://github.com/trending?spoken_language_code=nl": {
+  "title": "Dutch, Flemish",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 27
+ },
+ "https://github.com/trending?spoken_language_code=ht": {
+  "title": "Haitian, Haitian Creole",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 28
+ },
+ "https://github.com/trending?spoken_language_code=ia": {
+  "title": "Interlingua (International Auxil...",
+  "source": "GitHub Trending",
+  "ts": 1797554011.1072857,
+  "desc": "",
+  "ord": 29
+ },
+ "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "source": "Hugging Face 博客",
+  "ts": 1797547863.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://lukstei.com/dsh-plugins/": {
+  "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+  "source": "Hacker News 头版",
+  "ts": 1797546617.0,
+  "desc": "Article URL: https://lukstei.com/dsh-plugins/\nComments URL: https://news.ycombinator.com/item?id=50943885\nPoints: 22\n# Comments: 1",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "source": "TechCrunch AI",
+  "ts": 1797545796.0,
+  "desc": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+  "ord": 0
+ },
+ "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
+  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "source": "The Verge AI",
+  "ts": 1797544583.0,
+  "desc": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of t",
+  "ord": 0
+ },
+ "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/": {
+  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+  "source": "WIRED AI",
+  "ts": 1797542382.0,
+  "desc": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+  "ord": 0
+ },
  "https://www.cloudquell.com/dpa/": {
   "title": "GDPRDPA with SCCs",
   "source": "CloudQuell 发布日志",
@@ -18,21 +144,21 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 1
+  "ord": 3
  },
  "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters": {
   "title": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parametersDecember 9, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 9
+  "ord": 11
  },
  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview Updated about 5 hours ago • 571",
   "source": "Hugging Face Trending",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 22
+  "ord": 20
  },
  "https://www.workatastartup.com/jobs/131519": {
   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -94,7 +220,7 @@
   "title": "Mistral 5 Nano and Flash",
   "source": "Hacker News 头版",
   "ts": 1797532437.0,
-  "desc": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 463\n# Comments: 167",
+  "desc": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 878\n# Comments: 238",
   "ord": 1
  },
  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": {
@@ -160,13 +286,6 @@
   "desc": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 337\n# Comments: 185",
   "ord": 0
  },
- "https://tasklet.ai/careers/customer-success-engineer": {
-  "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-  "source": "Hacker News 头版",
-  "ts": 1797526814.0,
-  "desc": "Article URL: https://tasklet.ai/careers/customer-success-engineer\nComments URL: https://news.ycombinator.com/item?id=50938786\nPoints: 0\n# Comments: 0",
-  "ord": 3
- },
  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": {
   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
   "source": "TechCrunch AI",
@@ -207,7 +326,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 2
+  "ord": 4
  },
  "https://www.iimedia.cn/c1061/111224.html": {
   "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
@@ -248,8 +367,8 @@
   "title": "Goodbye Electron: Native desktop and web on Rune",
   "source": "Hacker News 头版",
   "ts": 1797519666.0,
-  "desc": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 677\n# Comments: 377",
-  "ord": 5
+  "desc": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 783\n# Comments: 449",
+  "ord": 3
  },
  "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -543,7 +662,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797474191.9802005,
   "desc": "",
-  "ord": 10
+  "ord": 12
  },
  "https://artificialanalysis.ai/articles/ai-agents-office-work-browser": {
   "title": "Browser-based office work for AI agents is solvedDecember 8, 2026",
@@ -1075,7 +1194,7 @@
   "source": "艾媒网",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
   "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
@@ -1103,7 +1222,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -1299,7 +1418,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 3
+  "ord": 5
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
@@ -1705,7 +1824,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 4
+  "ord": 6
  },
  "https://www.iimedia.cn/c1088/121676.html": {
   "title": "艾媒一周热评382期 | 营收、净利润连续同比下降 小米如何讲好“新生态”故事；大厂扎堆推出“小字辈”AI助手，个人智能时代来了吗？",
@@ -2265,7 +2384,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797183498.1113026,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
   "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -3007,14 +3126,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 5
+  "ord": 7
  },
  "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 6
+  "ord": 8
  },
  "https://www.iimedia.cn/c400/121180.html": {
   "title": "艾媒咨询 | 2026-2027年中国机器人行业发展白皮书",
@@ -3427,7 +3546,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": {
   "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
@@ -3567,14 +3686,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796959531.0971124,
   "desc": "",
-  "ord": 7
+  "ord": 9
  },
  "https://artificialanalysis.ai/articles/aa-calendarbench": {
   "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1December 10, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1796959531.0971124,
   "desc": "",
-  "ord": 8
+  "ord": 10
  },
  "https://www.iimedia.cn/c1088/121536.html": {
   "title": "12月11日AI新产品讯息：千问办公餐饮版上线、谷歌推出Gemini “Minis”虚拟同事、网易发布国内首个基于DSH的AI办公产品",
@@ -4079,124 +4198,5 @@
   "ts": 1796901856.946958,
   "desc": "",
   "ord": 9
- },
- "https://github.com/resources/articles": {
-  "title": "Developer articles",
-  "source": "GitHub Trending",
-  "ts": 1796901856.946958,
-  "desc": "",
-  "ord": 10
- },
- "https://github.com/solutions/industry/financial-services": {
-  "title": "Financial services",
-  "source": "GitHub Trending",
-  "ts": 1796901856.946958,
-  "desc": "",
-  "ord": 12
- },
- "https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html": {
-  "title": "鸿蒙终端破亿，独立开发者和大厂都在寻找新机会",
-  "source": "雷峰网",
-  "ts": 1796899500.0,
-  "desc": "从小团队到大厂，再到更多合作伙伴，不同力量共同推动鸿蒙生态生长。     作者：王   亮    编辑：马广宇                                                                                                       12月5日，深圳湾“春茧”体育中心外，沿着滨海大道竖起的道旗和广场上的巨屏上出现了一个个手机里常见的App图标，这是鸿蒙应用的标识。当晚，由中央广播电视总台与广东省人民政府联合主办的大型晚会2026《鸿蒙星光盛典》在“春茧”举办。主题是\"在一起，向未来\"。盛典的背后是鸿蒙终端破亿的临",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/516410.html": {
-  "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-  "source": "量子位",
-  "ts": 1796899150.0,
-  "desc": "激辩Agent时代",
-  "ord": 0
- },
- "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
-  "title": "November 2026 releases, in depth",
-  "source": "CloudQuell 发布日志",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 1
- },
- "https://artificialanalysis.ai/articles/artificial-analysis-safety-index": {
-  "title": "Toward a safer future: the Artificial Analysis Safety IndexDecember 1, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 12
- },
- "https://artificialanalysis.ai/articles/inkling-2-mini": {
-  "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformerNovember 20, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 12
- },
- "https://www.anthropic.com/news/ipo-close": {
-  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-  "source": "Anthropic Newsroom",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 14
- },
- "https://huggingface.co/baidu/Unlimited-SVG": {
-  "title": "baidu/Unlimited-SVG Image-Text-to-Text • 3B • Updated 9 days ago • 33.2k • 3.02k",
-  "source": "Hugging Face Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 25
- },
- "https://huggingface.co/Nanbeige/Nanbeige4.3-3B": {
-  "title": "Nanbeige/Nanbeige4.3-3B Text Generation • 4B • Updated about 3 hours ago • 8 • 528",
-  "source": "Hugging Face Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 28
- },
- "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
-  "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated about 15 hours ago • 106 • 420",
-  "source": "Hugging Face Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 24
- },
- "https://github.com/solutions/industry": {
-  "title": "See all industries",
-  "source": "GitHub Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 13
- },
- "https://github.com/customer-stories": {
-  "title": "Customer Stories",
-  "source": "GitHub Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 14
- },
- "https://github.com/solutions/executive-insights": {
-  "title": "Business insights",
-  "source": "GitHub Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 15
- },
- "https://github.com/security/advanced-security": {
-  "title": "GitHub Advanced SecurityEnterprise-grade code security",
-  "source": "GitHub Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 16
- },
- "https://github.com/features/copilot/copilot-business": {
-  "title": "Copilot for businessEnterprise-grade AI features",
-  "source": "GitHub Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 17
- },
- "https://github.com/enterprise/premium-support": {
-  "title": "Premium SupportEnterprise-grade 24/7 support",
-  "source": "GitHub Trending",
-  "ts": 1796895289.639548,
-  "desc": "",
-  "ord": 18
  }
 }
