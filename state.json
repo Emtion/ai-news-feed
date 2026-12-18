@@ -1,17 +1,66 @@
 {
+ "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5": {
+  "title": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parametersDecember 18, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797633973.6185527,
+  "desc": "",
+  "ord": 1
+ },
+ "https://artificialanalysis.ai/articles/tinkerbench-aa": {
+  "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasksDecember 18, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797633973.6185527,
+  "desc": "",
+  "ord": 2
+ },
+ "https://huggingface.co/apple/FLiTo": {
+  "title": "apple/FLiTo Image-to-3D • Updated 1 day ago • 403",
+  "source": "Hugging Face Trending",
+  "ts": 1797633973.6185527,
+  "desc": "",
+  "ord": 28
+ },
+ "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "source": "TechCrunch AI",
+  "ts": 1797632384.0,
+  "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+  "ord": 0
+ },
+ "https://dev.meta.ai/models/muse-glimmer": {
+  "title": "Muse Glimmer 30B",
+  "source": "Hacker News 头版",
+  "ts": 1797629094.0,
+  "desc": "Article URL: https://dev.meta.ai/models/muse-glimmer\nComments URL: https://news.ycombinator.com/item?id=50957517\nPoints: 110\n# Comments: 29",
+  "ord": 0
+ },
+ "https://research.meta.ai/blog/muse-glimmer-1-5": {
+  "title": "Muse Glimmer 1.5",
+  "source": "Hacker News 头版",
+  "ts": 1797628891.0,
+  "desc": "Article URL: https://research.meta.ai/blog/muse-glimmer-1-5\nComments URL: https://news.ycombinator.com/item?id=50957468\nPoints: 18\n# Comments: 2",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": {
+  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "source": "TechCrunch AI",
+  "ts": 1797626906.0,
+  "desc": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+  "ord": 1
+ },
  "https://artificialanalysis.ai/articles/gemini-helium": {
   "title": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per TaskDecember 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797619991.3422208,
   "desc": "",
-  "ord": 1
+  "ord": 3
  },
  "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1": {
   "title": "Announcing Artificial Analysis Intelligence Index v5.1December 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797619991.3422208,
   "desc": "",
-  "ord": 2
+  "ord": 4
  },
  "https://news.ycombinator.com/item?id=50954030": {
   "title": "Ask HN: What is the point of LICENCE in AI age?",
@@ -62,6 +111,13 @@
   "desc": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
   "ord": 0
  },
+ "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "source": "Google AI 博客",
+  "ts": 1797609600.0,
+  "desc": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+  "ord": 0
+ },
  "https://www.qbitai.com/2026/12/517984.html": {
   "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
   "source": "量子位",
@@ -95,6 +151,13 @@
   "source": "WIRED AI",
   "ts": 1797595200.0,
   "desc": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+  "ord": 0
+ },
+ "https://openai.com/index/human-oversight-of-ai-research": {
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "source": "OpenAI News",
+  "ts": 1797593400.0,
+  "desc": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
   "ord": 0
  },
  "https://www.wired.com/story/the-20-most-wired-books-of-all-time/": {
@@ -200,7 +263,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797575623.7958193,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://github.com/features/ai": {
   "title": "Build with Copilot",
@@ -375,14 +438,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797554011.1072857,
   "desc": "",
-  "ord": 3
+  "ord": 5
  },
  "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano": {
   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside ChinaDecember 17, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797554011.1072857,
   "desc": "",
-  "ord": 4
+  "ord": 6
  },
  "https://github.com/resources": {
   "title": "Resource center",
@@ -529,7 +592,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 5
+  "ord": 7
  },
  "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters": {
   "title": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parametersDecember 9, 2026",
@@ -543,7 +606,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://www.workatastartup.com/jobs/131519": {
   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -704,7 +767,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 6
+  "ord": 8
  },
  "https://www.iimedia.cn/c1061/111224.html": {
   "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
@@ -1796,7 +1859,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 7
+  "ord": 9
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
@@ -2202,7 +2265,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 8
+  "ord": 10
  },
  "https://www.iimedia.cn/c1088/121676.html": {
   "title": "艾媒一周热评382期 | 营收、净利润连续同比下降 小米如何讲好“新生态”故事；大厂扎堆推出“小字辈”AI助手，个人智能时代来了吗？",
@@ -2811,7 +2874,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797156475.9396214,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://www.qbitai.com/2026/12/516849.html": {
   "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
@@ -2944,7 +3007,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://daily.ai225.com/daily/2026-12-13": {
   "title": "2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破",
@@ -3504,14 +3567,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 9
+  "ord": 11
  },
  "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797022286.4229429,
   "desc": "",
-  "ord": 10
+  "ord": 12
  },
  "https://www.iimedia.cn/c400/121180.html": {
   "title": "艾媒咨询 | 2026-2027年中国机器人行业发展白皮书",
@@ -3924,7 +3987,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": {
   "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
@@ -4135,68 +4198,5 @@
   "ts": 1796959531.0971124,
   "desc": "",
   "ord": 5
- },
- "https://github.com/security/advanced-security/secret-protection": {
-  "title": "Secret ProtectionSecret scanning and leak prevention",
-  "source": "GitHub Trending",
-  "ts": 1796959531.0971124,
-  "desc": "",
-  "ord": 6
- },
- "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html": {
-  "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
-  "source": "雷峰网",
-  "ts": 1796959080.0,
-  "desc": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。作者丨黄艳冰编辑丨董子博GAIR第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文”，即可报名参会。雷峰网·鲸犀独家获悉，AI 服装设计平台 CREABRA 已获奇绩创坛独家首轮投资。目前公司已启动新一轮融资，拟募资 1500 万元人民币或等值美金，投后估值 1 亿元。CREABRA 成立于 2026 年，目前主要通过利用 AI 辅助服装设计与产品开发，并结",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/JaGWXr3JJSXiC0rM.html": {
-  "title": "出口大涨！阿里国际站面向中小商家推出海三重利好",
-  "source": "雷峰网",
-  "ts": 1796958960.0,
-  "desc": "B2B外贸好消息频传！记者获悉，阿里国际站面向中小商家出海推三重利好：商机保效翻倍、1688商家一盘货做内外贸、AI搜工厂更精准。 而据海关总署最新消息，2026年前11个月，我国货物贸易出口增长18.1%，11月份更是增长23.4%。乘势而上，今年以来，阿里国际站GMV持续保持双位数增长，已成为欧美B2B买家的首选采购入口。 第一重利好：新手全年保效商机翻倍，从360条增至600条 AI时代，出海门槛大幅降低，“有货就能做外贸”成为一种共识。但是难熬的新手期，客从何处来？ 阿里国际站升级“AI保效计划”，在消费行业先行先试，保效商机数量直接翻倍：前2-3个月保障新手商家获得的商机数量，从50",
-  "ord": 7
- },
- "https://www.leiphone.com/category/industrynews/pQSTekcsiCpnzg01.html": {
-  "title": "“千问大小姐”上线引版权关注，千问官方已确认购买版权",
-  "source": "雷峰网",
-  "ts": 1796958660.0,
-  "desc": "12月11日，由社区创作者和用户共同塑造的IP形象“千问大小姐”正式上线千问APP，其版权问题也受到网友关注。 对此，千问APP在评论区回复，此前围绕“千问大小姐”开展相关二创时，已与创作者进行沟通并取得授权；此次在千问APP内上线角色专属主题，也进一步与相关创作者达成了授权合作。   据了解，“千问大小姐”诞生于社区创作，相关二创作品多次登上视频平台热门。此次入驻千问APP，并不改变其社区共创属性，千问大小姐仍然归属于社区创作者和用户。",
-  "ord": 8
- },
- "https://www.qbitai.com/2026/12/516515.html": {
-  "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-  "source": "量子位",
-  "ts": 1796957422.0,
-  "desc": "接入1.5万插件",
-  "ord": 6
- },
- "https://twitter.com/franzbruckhoff/status/2130839147124519241": {
-  "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-  "source": "Hacker News 头版",
-  "ts": 1796956794.0,
-  "desc": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 33\n# Comments: 7",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/516501.html": {
-  "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-  "source": "量子位",
-  "ts": 1796956521.0,
-  "desc": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-  "ord": 7
- },
- "https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html": {
-  "title": "独家丨华工博士团队创业，瞄准仿生机器人「造脸」",
-  "source": "雷峰网",
-  "ts": 1796955960.0,
-  "desc": "实验室多项成果，曾被 ACL、AAAI、NeurIPS、CHI 等国际重要学术会议接收。作者丨黄艳冰编辑丨姚单雷峰网·鲸犀独家获悉，华南理工大学未来技术学院博士团队已于今年 10 月创立广州类颜智能科技有限公司（下称“类颜科技”），主攻仿生人脸表情控制与情感交互技术。类颜科技创始人佘东，为华南理工大学未来技术学院博士生。目前其项目孵化于学院旗下 HAI 实验室，并获得早期支持。实验室团队多项研究成果曾被 ACL、AAAI、NeurIPS、CHI 等国际重要学术会议接收。团队优先瞄准 B 端市场，应用方向包括影视拍摄、文旅展陈与 IP 角色展示，例如历史人物复原、场馆讲解接待，以及动漫 IP 与",
-  "ord": 9
- },
- "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained": {
-  "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-  "source": "Hacker News 头版",
-  "ts": 1796954315.0,
-  "desc": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 20\n# Comments: 23",
-  "ord": 1
  }
 }
