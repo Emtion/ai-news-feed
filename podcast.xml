@@ -8,6 +8,52 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月19日速递：Updating the alignment and AI R&amp;D risk a</title>
+    <description>今日要点：Updating the alignment and AI ；GitHubRepository hosting, code；Muse Video 2；2026-12-19 AI 日报 · 前沿模型竞逐全双工与多；a16z star Martin Casado on why
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 19 日，星期六，我们挑几条今天最值得聊的新闻。
+女：先说说今天最大的那条吧，我听说 Anthropic 又更新了他们的风险报告？
+男：对，Anthropic 发布了八月风险报告的两项更新，专门讲失准带来的灾难性风险和自动化 AI 研发风险。
+女：这听起来挺重的，为什么现在要更新，是发现什么新情况了吗？
+男：他们的意思是这两类风险变化太快，需要持续重新评估，不是一次报告就完事。
+女：所以这更像是一种常态化的安全体检，而不是出了事才补的作业。
+男：没错，而且他们特意把自动化研发单独拎出来，说明这条线他们盯得很紧。
+女：那接着聊模型，今天是不是有好几个实时多模态的东西冒出来？
+男：是的，OpenAI 推了 GPT-Live-1.2，原生支持全双工实时视频，能边看边聊。
+女：全双工这个词最近老出现，说白了就是不用等对方说完就能接话，对吧？
+男：对，Thinking Machines Lab 也放出了实时多模态模型 Inkling Interaction 的预览。
+女：再加上 Google 的 Gemini Helium 主打轻量高效，感觉大家都在抢实时交互这块。
+男：还有一条跟它配套的，ChatGPT 的 Skydive 语音控制这周先上了 macOS，今天扩展到 Windows。
+女：语音控制电脑，这算是把对话式操作从手机搬到桌面了。
+男：说到模型，Meta 的 Muse Video 2 今天在 Hacker News 头版，讨论度不小。
+女：视频生成这条线竞争也很激烈，Meta 这次是想证明自己没掉队吧。
+男：另外有个榜单挺有意思，Muse Glimmer 1.5 成了 40B 参数以下最强的开源权重模型。
+女：小模型还能打，这对成本敏感的开发者是好消息。
+男：接下来这条比较硬核，美国政府在考虑给 AI 芯片装远程熔断开关。
+女：就是芯片一旦流到黑名单地区就直接变砖？这听着像科幻片。
+男：安全专家和英伟达都强烈反对，担心供应链和信任被彻底打乱。
+女：而且这种开关本身也可能被滥用，安全措施反而变成新的攻击面。
+男：再聊个反方向的，a16z 的明星投资人 Martin Casado 说他不怕 AI 安全末日。
+女：他的意思是网络安全这块没那么吓人，还是说别的风险更值得担心？
+男：他说自己有一长串担心的事，但网络安全不在最前面，算是给恐慌降降温。
+女：那监管这边呢，今天好像也有动作？
+男：FTC 和司法部表态，反向收购式的人才吸纳交易也要过反垄断审查。
+女：就是大公司把创业公司的人和技术的都买走，这种操作以后不能绕开审查了。
+男：还有欧盟对字节的 TikTok 罚了 137 亿元，TikTok 说这是政治决定要上诉。
+女：这条先记着，后续肯定还有拉扯。
+男：剩下几条快速带过，EFF 呼吁 Google 让人一键关掉搜索里的 AI，还出了个去 AI 摘要的插件。
+女：多邻国搞 AI 优先，结果一些老用户气得卸载，这挺值得琢磨。
+男：还有 OpenAI 发了一篇讲怎么测量人类对 AI 研究代理的监督，Codex 做实验决策时人能不能看出来。
+女：以及豆包换了图标，字节说高性能算力几乎全给大语言模型了。
+男：好，今天就到这儿，整体看下来，实时交互在抢跑，安全监管也在同步收紧。
+女：一句话总结，模型越跑越快，但谁来踩刹车、怎么踩，今天新闻里反复出现的就是这个问题，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261219</guid>
+    <pubDate>Sat, 19 Dec 2026 10:27:10 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261219.mp3" length="1599156" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月18日速递：Meta’s massive AI data center is putting</title>
     <description>今日要点：Meta’s massive AI data center ；Thinking Machines launches its；2026-12-18 AI 日报 · Mistral、Met；Fine-Tuning NVIDIA Nemotron 3.；Show HN: My DeepSeek Harness P
 
@@ -1168,44 +1214,6 @@
     <guid isPermaLink="false">ep-20261120</guid>
     <pubDate>Fri, 20 Nov 2026 12:09:01 +0800</pubDate>
     <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261120.mp3" length="1159281" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>11月19日速递：范式下场做基模了！国产算力全链路训练，双模型同步亮相</title>
-    <description>今日要点：范式下场做基模了！国产算力全链路训练，双模型同步亮相；2026年中国车载实体AI机器人品牌10强；AI Will Not Make You Rich (202；2026-11-19 AI 日报 · Gemini 4 Ne；英伟达临时CEO称将不再向中国出货H200芯片；一天之内17
-
-【本期文字稿】
-男：欢迎收听 AI 行业速递，今天是 2026 年 11 月 19 日，我是老张，咱们先聊今天最炸的一条。
-女：是不是谷歌那个 Gemini 4 Neon？我朋友圈已经被刷屏了，说名字开始背元素周期表了。
-男：对，谷歌 DeepMind 发了 Gemini 4 Neon，多端同步开放，还给 AI Ultra 订阅用户推了世界模型 Genie 4。
-女：世界模型这块我得追问一句，Genie 4 到底是能玩还是能用？
-男：简单说就是从生成视频往可交互环境走，能模拟物理和场景，离真正干活还有距离，但方向很明确。
-女：那国内这边呢，腾讯财报里资本开支涨了 52%，这数字听着挺吓人。
-男：腾讯 Q3 营收 2073 亿，资本开支同比大增 52%，说明大厂还在猛砸算力，没打算收手。
-女：说到算力，英伟达那边有个更劲爆的，临时 CEO 说不再向中国出货 H200 了。
-男：对，Colette Kress 接了这个摊子，一边安抚市场说一切尽在掌握，一边确认 H200 对华停供，外交部也回应了。
-女：这事影响挺大吧，国产算力是不是得赶紧顶上？
-男：巧了，范式今天下场做基模，国产算力全链路训练，双模型同步亮相，语言模型单张 3090 卡就能跑。
-女：单张 3090 就能跑，这个门槛低得有点意思，是给中小玩家开的门。
-男：对，等于把基模训练从大厂专属拉到了小团队也能碰的范围，国产链路这一步走得挺关键。
-女：资本市场那边也有大新闻，Anthropic 的 IPO 定价出来了。
-男：每股 83 美元，代码 ANT，今天登陆纳斯达克，这是大模型公司第一次真正接受公开市场的检验。
-女：那微软呢，我听说纳德拉让六万员工自愿离职？
-男：对，他解释说是给选择权而不是再来一轮大裁员，同时他还说很多关键基础设施根本没法打补丁。
-女：这话听着有点无奈，AI 带来的安全挑战确实越来越现实了。
-男：国内应用侧也有亮点，豆包工作上线三个月，日活破 800 万，企业 ARR 破了 20 亿。
-女：三个月这个速度可以啊，生产力场景看来是真有人买单。
-男：还有一条挺浪漫的，一个初中毕业的烘焙师，一个人用国产 AI 工具搓出千万播放的科幻剧。
-女：一个人就是一个剧组，这话以前是口号，现在真有人做到了。
-男：剩下几条一句话带过，英特尔又被曝裁员波及全球 IT，大疆两款云台相机涨价最高 560 元。
-女：还有纽约洛杉矶芝加哥的学区在考虑弃用谷歌搜索，因为不选 AI 功能就被断服务。
-男：权志龙母公司要推机器人女团，和宇树合作的 K-pop 演唱会 12 月首演，美团无人机外卖在迪拜首飞。
-女：今天从芯片到模型到应用，主线就一个字，卷，而且卷得越来越往落地走。
-男：总结一下，算力受限倒逼国产链路，资本开始给大模型定价，应用侧已经跑出真需求。
-女：好，今天就聊到这儿，AI 行业速递，咱们下期见。</description>
-    <link>https://emtion.github.io/ai-news-feed/</link>
-    <guid isPermaLink="false">ep-20261119</guid>
-    <pubDate>Thu, 19 Nov 2026 12:21:37 +0800</pubDate>
-    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261119.mp3" length="1377228" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>

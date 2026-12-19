@@ -5,27 +5,27 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 19 Dec 2026 02:08:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 02:26:14 +0000</lastBuildDate>
+  <item>
+    <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</title>
+    <link>https://www.anthropic.com/news/risk-report-updates</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>GitHubRepository hosting, code review, and collaboration</title>
+    <link>https://github.com/platform</link>
+    <guid isPermaLink="true">https://github.com/platform</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
   <item>
     <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
     <link>https://www.iimedia.cn/c400/120520.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
     <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
-    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Secret ProtectionSecret scanning and leak prevention</title>
-    <link>https://github.com/security/advanced-security/secret-protection</link>
-    <guid isPermaLink="true">https://github.com/security/advanced-security/secret-protection</guid>
-    <pubDate>Sat, 19 Dec 2026 02:08:16 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Muse Video 2</title>
@@ -35,8 +35,8 @@
     <source>Hacker News 头版</source>
     <description>Article URL: https://dev.meta.ai/models/muse-video
 Comments URL: https://news.ycombinator.com/item?id=50960160
-Points: 11
-# Comments: 6</description>
+Points: 35
+# Comments: 18</description>
   </item>
   <item>
     <title>2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革</title>
@@ -159,25 +159,25 @@ Points: 11
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
+    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
+    <link>https://github.com/features/copilot</link>
+    <guid isPermaLink="true">https://github.com/features/copilot</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
     <link>https://www.iimedia.cn/c400/121180.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</title>
-    <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-    <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-    <pubDate>Wed, 16 Dec 2026 01:09:52 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Build with Copilot</title>
-    <link>https://github.com/features/ai</link>
-    <guid isPermaLink="true">https://github.com/features/ai</guid>
-    <pubDate>Fri, 18 Dec 2026 06:33:43 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Three bugs in Anthropic's verified Rattle parser</title>
@@ -311,25 +311,25 @@ Points: 225
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</title>
+    <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+    <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+    <pubDate>Wed, 16 Dec 2026 01:09:52 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>ActionsCI/CD and automation</title>
+    <link>https://github.com/features/actions</link>
+    <guid isPermaLink="true">https://github.com/features/actions</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好</title>
     <link>https://www.iimedia.cn/c1061/121798.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
     <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
-    <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
-    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Trending repos</title>
-    <link>https://github.com/trending</link>
-    <guid isPermaLink="true">https://github.com/trending</guid>
-    <pubDate>Fri, 18 Dec 2026 06:33:43 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Ask HN: What is the point of LICENCE in AI age?</title>
@@ -461,25 +461,25 @@ Comments URL: https://news.ycombinat</description>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
+    <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+    <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
+    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>Code QualityQuality analysis, fixes, and enforcement</title>
+    <link>https://github.com/features/code-quality</link>
+    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
     <link>https://www.iimedia.cn/c1061/111224.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
     <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
-    <link>https://www.anthropic.com/claude-haiku-5-5</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
-    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>GitHub Sponsors</title>
-    <link>https://github.com/open-source/sponsors</link>
-    <guid isPermaLink="true">https://github.com/open-source/sponsors</guid>
-    <pubDate>Fri, 18 Dec 2026 06:33:43 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Gemini Helium</title>
@@ -613,25 +613,25 @@ Points: 296
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
+    <link>https://www.anthropic.com/claude-haiku-5-5</link>
+    <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
+    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>CodespacesCloud development environments</title>
+    <link>https://github.com/features/codespaces</link>
+    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
     <link>https://www.iimedia.cn/c400/110974.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
     <pubDate>Thu, 17 Dec 2026 03:23:26 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Introducing Claude Opus 5.5Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.</title>
-    <link>https://www.anthropic.com/claude-opus-5-5</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-5</guid>
-    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Developer articles</title>
-    <link>https://github.com/resources/articles</link>
-    <guid isPermaLink="true">https://github.com/resources/articles</guid>
-    <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
-    <source>GitHub Trending</source>
   </item>
   <item>
     <title>Gemini Helium</title>

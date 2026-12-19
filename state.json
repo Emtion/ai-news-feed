@@ -1,4 +1,53 @@
 {
+ "https://www.anthropic.com/news/risk-report-updates": {
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797647142.4434996,
+  "desc": "",
+  "ord": 1
+ },
+ "https://github.com/platform": {
+  "title": "GitHubRepository hosting, code review, and collaboration",
+  "source": "GitHub Trending",
+  "ts": 1797647142.4434996,
+  "desc": "",
+  "ord": 0
+ },
+ "https://github.com/features/copilot": {
+  "title": "CopilotAI coding agent for tasks, projects, and automated work",
+  "source": "GitHub Trending",
+  "ts": 1797647142.4434996,
+  "desc": "",
+  "ord": 1
+ },
+ "https://github.com/features/actions": {
+  "title": "ActionsCI/CD and automation",
+  "source": "GitHub Trending",
+  "ts": 1797647142.4434996,
+  "desc": "",
+  "ord": 2
+ },
+ "https://github.com/features/code-quality": {
+  "title": "Code QualityQuality analysis, fixes, and enforcement",
+  "source": "GitHub Trending",
+  "ts": 1797647142.4434996,
+  "desc": "",
+  "ord": 3
+ },
+ "https://github.com/features/codespaces": {
+  "title": "CodespacesCloud development environments",
+  "source": "GitHub Trending",
+  "ts": 1797647142.4434996,
+  "desc": "",
+  "ord": 4
+ },
+ "https://github.com/security/advanced-security/code-security": {
+  "title": "Code SecurityVulnerability detection and remediation",
+  "source": "GitHub Trending",
+  "ts": 1797647142.4434996,
+  "desc": "",
+  "ord": 5
+ },
  "https://www.iimedia.cn/c1088/121926.html": {
   "title": "12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台",
   "source": "艾媒网",
@@ -24,8 +73,8 @@
   "title": "Muse Video 2",
   "source": "Hacker News 头版",
   "ts": 1797643393.0,
-  "desc": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 11\n# Comments: 6",
-  "ord": 0
+  "desc": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 35\n# Comments: 18",
+  "ord": 1
  },
  "https://daily.ai225.com/daily/2026-12-19": {
   "title": "2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革",
@@ -4149,54 +4198,5 @@
   "ts": 1796973840.0,
   "desc": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头",
   "ord": 2
- },
- "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": {
-  "title": "How to Make Real Pixel Art Games with AI",
-  "source": "Hacker News 头版",
-  "ts": 1796969966.0,
-  "desc": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai\nComments URL: https://news.ycombinator.com/item?id=50849320\nPoints: 165\n# Comments: 81",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html": {
-  "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
-  "source": "雷峰网",
-  "ts": 1796968080.0,
-  "desc": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动作。孔令鹏以团队研究为例，在扩散语言模型Dream 7B 的基础上，训练出具备视觉能力的 Dream-VL，再用约 97 万条机器人操作轨迹继续训练，即可得到动作模型Dream-VLA。测试显示，Dream-VL 在未经机器人数据预训练、仅用仿真任务数据微调的情况下，LIBERO-Long 长程任务成功率比同规模自回归模型高出 25 个百分点。据介绍，扩散智",
-  "ord": 3
- },
- "https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html": {
-  "title": "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机",
-  "source": "雷峰网",
-  "ts": 1796967720.0,
-  "desc": "这个项目或拿到了 3 家 VC 和一家 CVC 投资，对标另一家大疆系企业。作者丨姚单编辑丨董子博雷峰网·鲸犀独家获悉，大疆、影石背景团队创业，成立织境创新（深圳）科技有限公司，瞄准消费级纺织机赛道。消息人士透露，这个项目目前在一级市场比较抢手，据称拿到了 3 家 VC 和一家 CVC 投资。部分资方下注的逻辑之一，是这个项目一定程度上对标另一家大疆系企业——浪爪智能 CLAWLAB。据了解，浪爪是国内较早做消费级纺织机的品牌，过去两年累计营收接近 1 亿元，先后拿下红杉、顺为、元璟和米哈游等多个头部投资方的投资。浪爪在一级市场的火热，原本就给这个方向带来了不少热度；近期，桌面刺绣机 Halo",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/516523.html": {
-  "title": "刚刚，OpenAI被曝解散了数学团队",
-  "source": "量子位",
-  "ts": 1796966988.0,
-  "desc": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-  "ord": 5
- },
- "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html": {
-  "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
-  "source": "雷峰网",
-  "ts": 1796966880.0,
-  "desc": "2026 年秋天，AI 教育硬件的高速增长踩下了一脚急刹，根据洛图科技统计，第三季度学习平板全渠道销量同比下滑 30.8%。连“暑假 + 开学季”的传统旺季，也没能托住这条下滑的曲线。孩子们的提问场景，正快速流向豆包爱学、小猿 AI 这类可以对话追问的免费应用。无论是几千块的专用硬件，还是手机里的免费 App，本质都只是更聪明的“答案机”。这些“工具派”产品擅长输出标准答案与解题思路，却很难判断学生是否真正听懂，更触碰不到学习动力这类深层问题。前大厂 AI 商业化负责人李牧青认为，要打破这一僵局，就要将 AI 从“学生手里的外挂”，变成“长在真实教育里的 AI”。这就是他所说的三元课堂派。它跳",
-  "ord": 5
- },
- "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": {
-  "title": "Is your son an open source AI hacker?",
-  "source": "Hacker News 头版",
-  "ts": 1796965221.0,
-  "desc": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...\n\nComments URL: https://news.ycombinator.com/item?id=50848787\nPoints: 543\n# Comments: 111",
-  "ord": 2
- },
- "https://www.producthunt.com/products/claude-cowork-plugins": {
-  "title": "Claude Duet",
-  "source": "Product Hunt",
-  "ts": 1796960434.0,
-  "desc": "",
-  "ord": 0
  }
 }
