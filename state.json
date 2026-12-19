@@ -1,4 +1,18 @@
 {
+ "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
+  "title": "meta-models/Muse-Glimmer-1.5-30B Image-Text-to-Text • 30B • Updated about 11 hours ago • 3 • 419",
+  "source": "Hugging Face Trending",
+  "ts": 1797666770.570654,
+  "desc": "",
+  "ord": 24
+ },
+ "https://news.ycombinator.com/item?id=50960937": {
+  "title": "Ask HN: How can one help improve open models?",
+  "source": "Hacker News 头版",
+  "ts": 1797649638.0,
+  "desc": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 179\n# Comments: 52",
+  "ord": 0
+ },
  "https://www.anthropic.com/news/risk-report-updates": {
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
   "source": "Anthropic Newsroom",
@@ -48,6 +62,13 @@
   "desc": "",
   "ord": 5
  },
+ "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html": {
+  "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
+  "source": "雷峰网",
+  "ts": 1797646140.0,
+  "desc": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在",
+  "ord": 0
+ },
  "https://www.iimedia.cn/c1088/121926.html": {
   "title": "12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台",
   "source": "艾媒网",
@@ -73,8 +94,8 @@
   "title": "Muse Video 2",
   "source": "Hacker News 头版",
   "ts": 1797643393.0,
-  "desc": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 35\n# Comments: 18",
-  "ord": 1
+  "desc": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 100\n# Comments: 73",
+  "ord": 2
  },
  "https://daily.ai225.com/daily/2026-12-19": {
   "title": "2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革",
@@ -361,7 +382,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797575623.7958193,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://github.com/features/ai": {
   "title": "Build with Copilot",
@@ -900,7 +921,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -1782,7 +1803,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -3126,7 +3147,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797130373.1342008,
   "desc": "",
-  "ord": 25
+  "ord": 28
  },
  "https://daily.ai225.com/daily/2026-12-13": {
   "title": "2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破",
@@ -4106,7 +4127,7 @@
   "source": "Hugging Face Trending",
   "ts": 1796991090.6331847,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": {
   "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
@@ -4177,26 +4198,5 @@
   "ts": 1796977906.0,
   "desc": "攻坚整机推理、端云协同与内生安全三道关",
   "ord": 4
- },
- "https://www.producthunt.com/products/animaker": {
-  "title": "Agent Max by Animaker",
-  "source": "Product Hunt",
-  "ts": 1796976338.0,
-  "desc": "",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": {
-  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-  "source": "TechCrunch AI",
-  "ts": 1796974880.0,
-  "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html": {
-  "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
-  "source": "雷峰网",
-  "ts": 1796973840.0,
-  "desc": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头",
-  "ord": 2
  }
 }

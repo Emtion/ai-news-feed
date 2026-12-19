@@ -5,7 +5,26 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 19 Dec 2026 02:26:14 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:53:29 +0000</lastBuildDate>
+  <item>
+    <title>Container Repos</title>
+    <link>https://huggingface.co/containers</link>
+    <guid isPermaLink="true">https://huggingface.co/containers</guid>
+    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Ask HN: How can one help improve open models?</title>
+    <link>https://news.ycombinator.com/item?id=50960937</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50960937</guid>
+    <pubDate>Sat, 19 Dec 2026 03:07:18 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?
+
+Comments URL: https://news.ycombinator.com/item?id=50960937
+Points: 179
+# Comments: 52</description>
+  </item>
   <item>
     <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</title>
     <link>https://www.anthropic.com/news/risk-report-updates</link>
@@ -21,22 +40,19 @@
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程</title>
+    <link>https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</guid>
+    <pubDate>Sat, 19 Dec 2026 02:09:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在</description>
+  </item>
+  <item>
     <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
     <link>https://www.iimedia.cn/c400/120520.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
     <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Muse Video 2</title>
-    <link>https://dev.meta.ai/models/muse-video</link>
-    <guid isPermaLink="true">https://dev.meta.ai/models/muse-video</guid>
-    <pubDate>Sat, 19 Dec 2026 01:23:13 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://dev.meta.ai/models/muse-video
-Comments URL: https://news.ycombinator.com/item?id=50960160
-Points: 35
-# Comments: 18</description>
   </item>
   <item>
     <title>2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革</title>
@@ -70,13 +86,6 @@ Points: 35
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Container Repos</title>
-    <link>https://huggingface.co/containers</link>
-    <guid isPermaLink="true">https://huggingface.co/containers</guid>
-    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>A Kill Switch for AI Chips Is a Security Nightmare</title>
     <link>https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</link>
     <guid isPermaLink="true">https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</guid>
@@ -107,14 +116,6 @@ Points: 35
     <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
-  </item>
-  <item>
-    <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
-    <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</guid>
-    <pubDate>Fri, 18 Dec 2026 10:48:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>要闻提示1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元4.长安汽车：暂缓阿维塔10%股权转让5.泡泡玛特旗下IP星星人成为春晚官方吉祥物6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列为被告7.中兴终端架构调整：申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌8.传 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认今日头条特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯</description>
   </item>
   <item>
     <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
@@ -159,6 +160,24 @@ Points: 35
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Muse Video 2</title>
+    <link>https://dev.meta.ai/models/muse-video</link>
+    <guid isPermaLink="true">https://dev.meta.ai/models/muse-video</guid>
+    <pubDate>Sat, 19 Dec 2026 01:23:13 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://dev.meta.ai/models/muse-video
+Comments URL: https://news.ycombinator.com/item?id=50960160
+Points: 100
+# Comments: 73</description>
+  </item>
+  <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
     <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
     <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
@@ -173,22 +192,19 @@ Points: 35
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
+    <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</guid>
+    <pubDate>Fri, 18 Dec 2026 10:48:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>要闻提示1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元4.长安汽车：暂缓阿维塔10%股权转让5.泡泡玛特旗下IP星星人成为春晚官方吉祥物6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列为被告7.中兴终端架构调整：申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌8.传 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认今日头条特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯</description>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
     <link>https://www.iimedia.cn/c400/121180.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Three bugs in Anthropic's verified Rattle parser</title>
-    <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-    <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-    <pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
-Comments URL: https://news.ycombinator.com/item?id=50958822
-Points: 225
-# Comments: 56</description>
   </item>
   <item>
     <title>2026-12-18 AI 日报 · Mistral、Meta、腾讯混元发新模型，Anthropic 推语音与生物探索</title>
@@ -222,13 +238,6 @@ Points: 225
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting</title>
     <link>https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</link>
     <guid isPermaLink="true">https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</guid>
@@ -259,14 +268,6 @@ Points: 225
     <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</description>
-  </item>
-  <item>
-    <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
-    <link>https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</guid>
-    <pubDate>Fri, 18 Dec 2026 10:42:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>要闻提示1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛”3.豆包App图标更新！网友：豆包已整容4.海底捞CEO张勇任新职，年薪1000万元5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理财”7.曝黄仁勋承认与更多女性发生关系8.三星大动作：冻结DX部门600余名高管全员2027年年薪今日头条60万保时捷报价13万无人买！网友：这些豪车买得起养不起12月16日消息，据媒体报道，在杭州汽车城，汽车互联网营销从业者小宋在视频中介绍，一辆当初</description>
   </item>
   <item>
     <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
@@ -311,6 +312,24 @@ Points: 225
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Three bugs in Anthropic's verified Rattle parser</title>
+    <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
+    <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
+    <pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+Comments URL: https://news.ycombinator.com/item?id=50958822
+Points: 225
+# Comments: 56</description>
+  </item>
+  <item>
     <title>Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</title>
     <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
     <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
@@ -325,21 +344,19 @@ Points: 225
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
+    <link>https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</guid>
+    <pubDate>Fri, 18 Dec 2026 10:42:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>要闻提示1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛”3.豆包App图标更新！网友：豆包已整容4.海底捞CEO张勇任新职，年薪1000万元5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理财”7.曝黄仁勋承认与更多女性发生关系8.三星大动作：冻结DX部门600余名高管全员2027年年薪今日头条60万保时捷报价13万无人买！网友：这些豪车买得起养不起12月16日消息，据媒体报道，在杭州汽车城，汽车互联网营销从业者小宋在视频中介绍，一辆当初</description>
+  </item>
+  <item>
     <title>2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好</title>
     <link>https://www.iimedia.cn/c1061/121798.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
     <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Ask HN: What is the point of LICENCE in AI age?</title>
-    <link>https://news.ycombinator.com/item?id=50954030</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50954030</guid>
-    <pubDate>Fri, 18 Dec 2026 16:59:32 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society and legal standpoint, why should anyone respect any licence any more?
-
-Comments URL: https://news.ycombinat</description>
   </item>
   <item>
     <title>2026-12-17 AI 日报 · 谷歌发布安全与全双工模型并遭FTC重罚，多州起诉中美AI巨头</title>
@@ -373,13 +390,6 @@ Comments URL: https://news.ycombinat</description>
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
     <link>https://www.wired.com/story/the-20-most-wired-books-of-all-time/</link>
     <guid isPermaLink="true">https://www.wired.com/story/the-20-most-wired-books-of-all-time/</guid>
@@ -409,14 +419,6 @@ Comments URL: https://news.ycombinat</description>
     <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</description>
-  </item>
-  <item>
-    <title>云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人</title>
-    <link>https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html</guid>
-    <pubDate>Fri, 18 Dec 2026 09:38:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。    作者丨李秋悦    编辑丨吴   彤                                                                                                       地图行业，早已越过了创业的黄金时代。谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选择了一条反常规的路径：不再依</description>
   </item>
   <item>
     <title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
@@ -461,6 +463,23 @@ Comments URL: https://news.ycombinat</description>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Ask HN: What is the point of LICENCE in AI age?</title>
+    <link>https://news.ycombinator.com/item?id=50954030</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50954030</guid>
+    <pubDate>Fri, 18 Dec 2026 16:59:32 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society and legal standpoint, why should anyone respect any licence any more?
+
+Comments URL: https://news.ycombinat</description>
+  </item>
+  <item>
     <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
     <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
     <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
@@ -475,22 +494,19 @@ Comments URL: https://news.ycombinat</description>
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人</title>
+    <link>https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:38:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。    作者丨李秋悦    编辑丨吴   彤                                                                                                       地图行业，早已越过了创业的黄金时代。谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选择了一条反常规的路径：不再依</description>
+  </item>
+  <item>
     <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
     <link>https://www.iimedia.cn/c1061/111224.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
     <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Gemini Helium</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
-    <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
-Comments URL: https://news.ycombinator.com/item?id=50953587
-Points: 296
-# Comments: 252</description>
   </item>
   <item>
     <title>2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成</title>
@@ -524,13 +540,6 @@ Points: 296
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say</title>
     <link>https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/</link>
     <guid isPermaLink="true">https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/</guid>
@@ -561,14 +570,6 @@ Points: 296
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</description>
-  </item>
-  <item>
-    <title>从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会</title>
-    <link>https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html</guid>
-    <pubDate>Fri, 18 Dec 2026 09:23:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。本次大会上，Seedance 展示了高动态画面、长镜头一致性、指令遵循、参考素材理解、视频编辑与延长等能力进展。它与 Seedream、Seed Audio、Seed3D、Seed-World 共同组成 GenMedia 多模态模型矩阵，覆盖图像、声音、</description>
   </item>
   <item>
     <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
@@ -613,6 +614,24 @@ Points: 296
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Gemini Helium</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
+    <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+Comments URL: https://news.ycombinator.com/item?id=50953587
+Points: 296
+# Comments: 252</description>
+  </item>
+  <item>
     <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
     <link>https://www.anthropic.com/claude-haiku-5-5</link>
     <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
@@ -627,22 +646,19 @@ Points: 296
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会</title>
+    <link>https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:23:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。本次大会上，Seedance 展示了高动态画面、长镜头一致性、指令遵循、参考素材理解、视频编辑与延长等能力进展。它与 Seedream、Seed Audio、Seed3D、Seed-World 共同组成 GenMedia 多模态模型矩阵，覆盖图像、声音、</description>
+  </item>
+  <item>
     <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
     <link>https://www.iimedia.cn/c400/110974.html</link>
     <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
     <pubDate>Thu, 17 Dec 2026 03:23:26 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Gemini Helium</title>
-    <link>https://docs.cloud.google.com/gemini/platform/models/gemini/helium</link>
-    <guid isPermaLink="true">https://docs.cloud.google.com/gemini/platform/models/gemini/helium</guid>
-    <pubDate>Fri, 18 Dec 2026 16:24:46 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium
-Comments URL: https://news.ycombinator.com/item?id=50953462
-Points: 47
-# Comments: 7</description>
   </item>
   <item>
     <title>2026-12-15 AI 日报 · OpenAI与Google发力AI智能体，DeepSeek联合昇腾更新模型</title>
@@ -676,13 +692,6 @@ Points: 47
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
     <title>Why Do Feds Care About AI Researchers’ Sex Lives?</title>
     <link>https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/</link>
     <guid isPermaLink="true">https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/</guid>
@@ -713,14 +722,6 @@ Points: 47
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <source>OpenAI News</source>
     <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</description>
-  </item>
-  <item>
-    <title>金山世游《鹅鸭杀》入选2026年度精选移动游戏案例</title>
-    <link>https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html</guid>
-    <pubDate>Fri, 18 Dec 2026 08:28:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12月16日至20日，2026年度中国游戏产业年会在上海举行。作为本届年会的重要组成部分，2026年度游戏行业精选案例征集活动受到行业广泛关注。金山世游旗下社交推理手游《鹅鸭杀》成功入选“2026年度精选移动游戏”案例。中国游戏产业年会由国家新闻出版署主管，中国音像与数字出版协会、上海市徐汇区人民政府主办，是国内游戏产业具有重要影响力的年度盛会。年度游戏行业精选案例征集活动面向全行业开展，通过公众投票、专家推荐、评议及复核等环节，遴选具有代表性的游戏企业及产品案例。此次入选，是对《鹅鸭杀》产品品质、市场表现及品牌建设成果的行业认可。2026年1月7日，《鹅鸭杀》手游正式开启公测，目前，累计注册</description>
   </item>
   <item>
     <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
