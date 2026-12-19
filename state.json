@@ -1,10 +1,45 @@
 {
+ "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
+  "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+  "source": "Hacker News 头版",
+  "ts": 1797702093.0,
+  "desc": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 4\n# Comments: 0",
+  "ord": 0
+ },
+ "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": {
+  "title": "Google releases an open-source tool that reduces coding agent token usage",
+  "source": "Hacker News 头版",
+  "ts": 1797699496.0,
+  "desc": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner\nComments URL: https://news.ycombinator.com/item?id=50967147\nPoints: 32\n# Comments: 10",
+  "ord": 1
+ },
+ "https://github.com/the-shop/mitnc": {
+  "title": "Mitnc – MIT for everyone except Anthropic license",
+  "source": "Hacker News 头版",
+  "ts": 1797696891.0,
+  "desc": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 591\n# Comments: 187",
+  "ord": 2
+ },
+ "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
+  "title": "The year AI got better, and the backlash got worse",
+  "source": "The Verge AI",
+  "ts": 1797692400.0,
+  "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+  "ord": 0
+ },
  "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF": {
   "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF Image-Text-to-Text • 748B • Updated 5 days ago • 1.47M • 459",
   "source": "Hugging Face Trending",
   "ts": 1797689335.79923,
   "desc": "",
   "ord": 28
+ },
+ "https://twitter.com/mark_k/status/2134189805395120497": {
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "source": "Hacker News 头版",
+  "ts": 1797689184.0,
+  "desc": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 950\n# Comments: 371",
+  "ord": 3
  },
  "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": {
   "title": "Of course AI can’t make GTA VI",
@@ -18,6 +53,13 @@
   "source": "Hacker News 头版",
   "ts": 1797687562.0,
   "desc": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 5\n# Comments: 2",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html": {
+  "title": "基座模型时代，地平线筑起技术底座",
+  "source": "雷峰网",
+  "ts": 1797687180.0,
+  "desc": "近两年，智能驾驶是国内汽车市场的一大增长点。2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向模型能力，如何在无需驾驶员接管的情况下行驶更长的距离，成为新的竞争点。但模型能力不断提升，行业也面临新的挑战，如何提高训练效率、突破车端计算瓶颈，并在控制成本的前提下实现规模化应用？12月18日至19日，地平线在深圳举办“2026技术生态大会“",
   "ord": 0
  },
  "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
@@ -46,14 +88,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797666770.570654,
   "desc": "",
-  "ord": 20
- },
- "https://mlnews.fyi/": {
-  "title": "Show HN: ML News – Hacker News for machine learning related content",
-  "source": "Hacker News 头版",
-  "ts": 1797665136.0,
-  "desc": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and po",
-  "ord": 1
+  "ord": 19
  },
  "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html": {
   "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
@@ -68,13 +103,6 @@
   "ts": 1797662220.0,
   "desc": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。舱驾同芯开启“中央计算”时代，地平线星",
   "ord": 1
- },
- "https://news.ycombinator.com/item?id=50960937": {
-  "title": "Ask HN: How can one help improve open models?",
-  "source": "Hacker News 头版",
-  "ts": 1797649638.0,
-  "desc": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 312\n# Comments: 107",
-  "ord": 2
  },
  "https://www.anthropic.com/news/risk-report-updates": {
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
@@ -200,7 +228,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -438,7 +466,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797575623.7958193,
   "desc": "",
-  "ord": 23
+  "ord": 21
  },
  "https://github.com/features/ai": {
   "title": "Build with Copilot",
@@ -977,7 +1005,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -2090,7 +2118,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B": {
   "title": "SteelmanLabs/Dexter-1-0.8B Robotics • Updated 4 days ago • 1.57k • 452",
@@ -3035,7 +3063,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797183498.1113026,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
   "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -3644,7 +3672,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -4170,33 +4198,5 @@
   "ts": 1796991090.6331847,
   "desc": "",
   "ord": 14
- },
- "https://huggingface.co/settings/hardware": {
-  "title": "Add your hardware",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 15
- },
- "https://huggingface.co/Amazon-FMR/Ergo": {
-  "title": "Amazon-FMR/Ergo Text Generation • 1.1T • Updated 7 days ago • 43.1k • • 3k",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 28
- },
- "https://huggingface.co/Lightricks/LTX-2.5": {
-  "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 15 days ago • 3.15M • 15.2k",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 27
- },
- "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy": {
-  "title": "ideogram-ai/Ideogram-4.6-dev-Comfy Image-to-Image • Updated 1 day ago • 116k • 496",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 29
  }
 }

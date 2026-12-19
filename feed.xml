@@ -5,7 +5,26 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 19 Dec 2026 14:09:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 18:24:43 +0000</lastBuildDate>
+  <item>
+    <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
+    <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+    <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
+    <pubDate>Sat, 19 Dec 2026 17:41:33 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy
+Comments URL: https://news.ycombinator.com/item?id=50967788
+Points: 4
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>The year AI got better, and the backlash got worse</title>
+    <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+    <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</description>
+  </item>
   <item>
     <title>Container Repos</title>
     <link>https://huggingface.co/containers</link>
@@ -14,23 +33,12 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Of course AI can’t make GTA VI</title>
-    <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
-    <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
-    <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i</description>
-  </item>
-  <item>
-    <title>Former employees say OpenAI and Anthropic prioritized winning over safety</title>
-    <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
-    <guid isPermaLink="true">https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</guid>
-    <pubDate>Sat, 19 Dec 2026 13:39:22 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
-Comments URL: https://news.ycombinator.com/item?id=50964854
-Points: 5
-# Comments: 2</description>
+    <title>基座模型时代，地平线筑起技术底座</title>
+    <link>https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html</guid>
+    <pubDate>Sat, 19 Dec 2026 13:33:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>近两年，智能驾驶是国内汽车市场的一大增长点。2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向模型能力，如何在无需驾驶员接管的情况下行驶更长的距离，成为新的竞争点。但模型能力不断提升，行业也面临新的挑战，如何提高训练效率、突破车端计算瓶颈，并在控制成本的前提下实现规模化应用？12月18日至19日，地平线在深圳举办“2026技术生态大会“</description>
   </item>
   <item>
     <title>Celebrities Aren’t the Worst Part of the Border Control Data Exposures</title>
@@ -39,14 +47,6 @@ Points: 5
     <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.</description>
-  </item>
-  <item>
-    <title>地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程</title>
-    <link>https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</guid>
-    <pubDate>Sat, 19 Dec 2026 06:45:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在</description>
   </item>
   <item>
     <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</title>
@@ -159,6 +159,25 @@ Points: 5
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Google releases an open-source tool that reduces coding agent token usage</title>
+    <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
+    <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
+    <pubDate>Sat, 19 Dec 2026 16:58:16 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
+Comments URL: https://news.ycombinator.com/item?id=50967147
+Points: 32
+# Comments: 10</description>
+  </item>
+  <item>
+    <title>Of course AI can’t make GTA VI</title>
+    <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
+    <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
+    <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i</description>
+  </item>
+  <item>
     <title>Team &amp; Enterprise</title>
     <link>https://huggingface.co/enterprise</link>
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
@@ -166,20 +185,12 @@ Points: 5
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Our favorite Installer things of 2026</title>
-    <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
-    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone </description>
-  </item>
-  <item>
-    <title>Show HN: ML News – Hacker News for machine learning related content</title>
-    <link>https://mlnews.fyi/</link>
-    <guid isPermaLink="true">https://mlnews.fyi/</guid>
-    <pubDate>Sat, 19 Dec 2026 07:25:36 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>I'm learning ML at the moment + having fun creating "news" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and po</description>
+    <title>地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程</title>
+    <link>https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:45:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在</description>
   </item>
   <item>
     <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
@@ -188,14 +199,6 @@ Points: 5
     <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
-  </item>
-  <item>
-    <title>地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭</title>
-    <link>https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</guid>
-    <pubDate>Sat, 19 Dec 2026 06:37:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。舱驾同芯开启“中央计算”时代，地平线星</description>
   </item>
   <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
@@ -308,6 +311,25 @@ Points: 5
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Mitnc – MIT for everyone except Anthropic license</title>
+    <link>https://github.com/the-shop/mitnc</link>
+    <guid isPermaLink="true">https://github.com/the-shop/mitnc</guid>
+    <pubDate>Sat, 19 Dec 2026 16:14:51 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/the-shop/mitnc
+Comments URL: https://news.ycombinator.com/item?id=50966598
+Points: 591
+# Comments: 187</description>
+  </item>
+  <item>
+    <title>Our favorite Installer things of 2026</title>
+    <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
+    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone </description>
+  </item>
+  <item>
     <title>Hugging Face PRO</title>
     <link>https://huggingface.co/pro</link>
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
@@ -315,24 +337,12 @@ Points: 5
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>ChatGPT’s Skydive voice control is now on Windows</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
-    <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi</description>
-  </item>
-  <item>
-    <title>Ask HN: How can one help improve open models?</title>
-    <link>https://news.ycombinator.com/item?id=50960937</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50960937</guid>
-    <pubDate>Sat, 19 Dec 2026 03:07:18 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?
-
-Comments URL: https://news.ycombinator.com/item?id=50960937
-Points: 312
-# Comments: 107</description>
+    <title>地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭</title>
+    <link>https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:37:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。舱驾同芯开启“中央计算”时代，地平线星</description>
   </item>
   <item>
     <title>A Kill Switch for AI Chips Is a Security Nightmare</title>
@@ -341,14 +351,6 @@ Points: 312
     <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.</description>
-  </item>
-  <item>
-    <title>地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程</title>
-    <link>https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</guid>
-    <pubDate>Sat, 19 Dec 2026 02:09:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在</description>
   </item>
   <item>
     <title>Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</title>
@@ -460,6 +462,25 @@ Points: 312
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
+    <link>https://twitter.com/mark_k/status/2134189805395120497</link>
+    <guid isPermaLink="true">https://twitter.com/mark_k/status/2134189805395120497</guid>
+    <pubDate>Sat, 19 Dec 2026 14:06:24 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/mark_k/status/2134189805395120497
+Comments URL: https://news.ycombinator.com/item?id=50965083
+Points: 950
+# Comments: 371</description>
+  </item>
+  <item>
+    <title>ChatGPT’s Skydive voice control is now on Windows</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
+    <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi</description>
+  </item>
+  <item>
     <title>Enterprise Support</title>
     <link>https://huggingface.co/support</link>
     <guid isPermaLink="true">https://huggingface.co/support</guid>
@@ -467,23 +488,12 @@ Points: 312
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
-    <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</guid>
-    <pubDate>Fri, 18 Dec 2026 22:37:33 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" say</description>
-  </item>
-  <item>
-    <title>Three bugs in Anthropic's verified Rattle parser</title>
-    <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-    <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-    <pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
-Comments URL: https://news.ycombinator.com/item?id=50958822
-Points: 225
-# Comments: 56</description>
+    <title>地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程</title>
+    <link>https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</guid>
+    <pubDate>Sat, 19 Dec 2026 02:09:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在</description>
   </item>
   <item>
     <title>Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting</title>
@@ -492,14 +502,6 @@ Points: 225
     <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.</description>
-  </item>
-  <item>
-    <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
-    <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</guid>
-    <pubDate>Fri, 18 Dec 2026 10:48:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>要闻提示1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元4.长安汽车：暂缓阿维塔10%股权转让5.泡泡玛特旗下IP星星人成为春晚官方吉祥物6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列为被告7.中兴终端架构调整：申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌8.传 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认今日头条特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯</description>
   </item>
   <item>
     <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
@@ -612,6 +614,25 @@ Points: 225
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Former employees say OpenAI and Anthropic prioritized winning over safety</title>
+    <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
+    <guid isPermaLink="true">https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</guid>
+    <pubDate>Sat, 19 Dec 2026 13:39:22 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
+Comments URL: https://news.ycombinator.com/item?id=50964854
+Points: 5
+# Comments: 2</description>
+  </item>
+  <item>
+    <title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
+    <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
+    <guid isPermaLink="true">https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</guid>
+    <pubDate>Fri, 18 Dec 2026 22:37:33 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" say</description>
+  </item>
+  <item>
     <title>Inference Providers</title>
     <link>https://huggingface.co/inference/models</link>
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
@@ -619,22 +640,12 @@ Points: 225
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
-    <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post publi</description>
-  </item>
-  <item>
-    <title>Ask HN: What is the point of LICENCE in AI age?</title>
-    <link>https://news.ycombinator.com/item?id=50954030</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50954030</guid>
-    <pubDate>Fri, 18 Dec 2026 16:59:32 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society and legal standpoint, why should anyone respect any licence any more?
-
-Comments URL: https://news.ycombinat</description>
+    <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
+    <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</guid>
+    <pubDate>Fri, 18 Dec 2026 10:48:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>要闻提示1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元4.长安汽车：暂缓阿维塔10%股权转让5.泡泡玛特旗下IP星星人成为春晚官方吉祥物6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列为被告7.中兴终端架构调整：申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌8.传 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认今日头条特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯</description>
   </item>
   <item>
     <title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
@@ -643,14 +654,6 @@ Comments URL: https://news.ycombinat</description>
     <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
-  </item>
-  <item>
-    <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
-    <link>https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</guid>
-    <pubDate>Fri, 18 Dec 2026 10:42:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>要闻提示1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛”3.豆包App图标更新！网友：豆包已整容4.海底捞CEO张勇任新职，年薪1000万元5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理财”7.曝黄仁勋承认与更多女性发生关系8.三星大动作：冻结DX部门600余名高管全员2027年年薪今日头条60万保时捷报价13万无人买！网友：这些豪车买得起养不起12月16日消息，据媒体报道，在杭州汽车城，汽车互联网营销从业者小宋在视频中介绍，一辆当初</description>
   </item>
   <item>
     <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
