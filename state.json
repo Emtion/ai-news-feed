@@ -1,4 +1,53 @@
 {
+ "https://huggingface.co/settings/hardware": {
+  "title": "Add your hardware",
+  "source": "Hugging Face Trending",
+  "ts": 1797718021.2980893,
+  "desc": "",
+  "ord": 15
+ },
+ "https://huggingface.co/Lightricks/LTX-2.5": {
+  "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 23 days ago • 3.41M • 16.3k",
+  "source": "Hugging Face Trending",
+  "ts": 1797718021.2980893,
+  "desc": "",
+  "ord": 27
+ },
+ "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
+  "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
+  "source": "Hugging Face Trending",
+  "ts": 1797718021.2980893,
+  "desc": "",
+  "ord": 29
+ },
+ "https://dumpclaude.com/": {
+  "title": "You can't stop us all",
+  "source": "Hacker News 头版",
+  "ts": 1797715761.0,
+  "desc": "Article URL: https://dumpclaude.com/\nComments URL: https://news.ycombinator.com/item?id=50970379\nPoints: 9\n# Comments: 1",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "source": "TechCrunch AI",
+  "ts": 1797713008.0,
+  "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "source": "TechCrunch AI",
+  "ts": 1797710757.0,
+  "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
+  "ord": 1
+ },
+ "https://news.ycombinator.com/item?id=50968353": {
+  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "source": "Hacker News 头版",
+  "ts": 1797704970.0,
+  "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
+  "ord": 1
+ },
  "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
   "source": "Hacker News 头版",
@@ -19,6 +68,27 @@
   "ts": 1797696891.0,
   "desc": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 591\n# Comments: 187",
   "ord": 2
+ },
+ "https://www.youtube.com/watch?v=YGoV73qx12c": {
+  "title": "Linux in the Land of LLMs [video]",
+  "source": "Hacker News 头版",
+  "ts": 1797696512.0,
+  "desc": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c\nComments URL: https://news.ycombinator.com/item?id=50966500\nPoints: 30\n# Comments: 3",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/518011.html": {
+  "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+  "source": "量子位",
+  "ts": 1797695948.0,
+  "desc": "想成为死前发财的游戏界梵高。",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/518009.html": {
+  "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+  "source": "量子位",
+  "ts": 1797695804.0,
+  "desc": "没拍到的东西，也能被AI猜出来了！",
+  "ord": 1
  },
  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
   "title": "The year AI got better, and the backlash got worse",
@@ -89,6 +159,13 @@
   "ts": 1797666770.570654,
   "desc": "",
   "ord": 19
+ },
+ "https://www.qbitai.com/2026/12/517999.html": {
+  "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+  "source": "量子位",
+  "ts": 1797665999.0,
+  "desc": "",
+  "ord": 2
  },
  "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html": {
   "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
@@ -188,6 +265,27 @@
   "desc": "当日 AI 领域迎来多项前沿模型与平台技术重大突破。Google 发布主打轻量高效的 Gemini Helium 替代 Hydrogen；OpenAI 推出原生支持全双工实时视频的 GPT-Live-1.2 并将 Skydive 扩展至 Windows；Thinking Machines Lab 则公开预览了其实时多模态模型 Inkling Interaction。在算力与安全架构层面，OpenAI 联手 Etched 实现了 28 小时内模型自动编写优化芯片算子，地平线发布征程 7P 智驾平台，微软因应 AI 威胁将后量子加密目标提前至 2027 年底。同时，美英两地监管机构围绕反垄断审查与",
   "ord": 0
  },
+ "https://www.qbitai.com/2026/12/517993.html": {
+  "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+  "source": "量子位",
+  "ts": 1797641304.0,
+  "desc": "从预测结构到设计功能，生命科学迎来关键跃迁",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/517995.html": {
+  "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+  "source": "量子位",
+  "ts": 1797641088.0,
+  "desc": "未来数学论文的价值更多体现在叙事上",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/517989.html": {
+  "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+  "source": "量子位",
+  "ts": 1797640735.0,
+  "desc": "编程成本暴降30%",
+  "ord": 5
+ },
  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": {
   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
   "source": "TechCrunch AI",
@@ -228,7 +326,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -1894,7 +1992,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -4100,103 +4198,5 @@
   "ts": 1796991090.6331847,
   "desc": "",
   "ord": 8
- },
- "https://api-docs.deepseek.com/news/news250929/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 9
- },
- "https://api-docs.deepseek.com/news/news250120/": {
-  "title": "DeepSeek-R1 Release",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 10
- },
- "https://api-docs.deepseek.com/news/news1226/": {
-  "title": "introducing DeepSeek-V3",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 11
- },
- "https://api-docs.deepseek.com/news/news0802/": {
-  "title": "Context Caching is Available 2024/08/02",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 12
- },
- "https://api-docs.deepseek.com/news/news0725/": {
-  "title": "New API Features 2024/07/25",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 13
- },
- "https://huggingface.co/storage": {
-  "title": "Storage Buckets",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 6
- },
- "https://huggingface.co/models?pipeline_tag=text-generation": {
-  "title": "Text Generation",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 7
- },
- "https://huggingface.co/models?pipeline_tag=image-text-to-text": {
-  "title": "Image-Text-to-Text",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 8
- },
- "https://huggingface.co/models?pipeline_tag=image-to-image": {
-  "title": "Image-to-Image",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 9
- },
- "https://huggingface.co/models?pipeline_tag=text-to-speech": {
-  "title": "Text-to-Speech",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 10
- },
- "https://huggingface.co/models?library=tf": {
-  "title": ".cls-1 { fill: none; } .cls-2 { clip-path: url(#clip-path); } .cls-3 { fill: url(#linear-gradient); } .cls-4 { clip-path: url(#clip-path-2); } .cls-5 { fill: url(#linear-gradient-2); } google-tensorflow TensorFlow",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 11
- },
- "https://huggingface.co/models?library=jax": {
-  "title": ".J { stroke: #dce0df; } .K { stroke-linejoin: round; } JAX",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 12
- },
- "https://huggingface.co/models?library=transformers.js": {
-  "title": "Transformers.js",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 13
- },
- "https://huggingface.co/models?inference_provider=featherless-ai": {
-  "title": "Featherless AI",
-  "source": "Hugging Face Trending",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 14
  }
 }
