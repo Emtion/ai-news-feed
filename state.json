@@ -1,17 +1,80 @@
 {
+ "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF": {
+  "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF Image-Text-to-Text • 748B • Updated 5 days ago • 1.47M • 459",
+  "source": "Hugging Face Trending",
+  "ts": 1797689335.79923,
+  "desc": "",
+  "ord": 28
+ },
+ "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": {
+  "title": "Of course AI can’t make GTA VI",
+  "source": "The Verge AI",
+  "ts": 1797688800.0,
+  "desc": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
+  "ord": 0
+ },
+ "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": {
+  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "source": "Hacker News 头版",
+  "ts": 1797687562.0,
+  "desc": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 5\n# Comments: 2",
+  "ord": 0
+ },
+ "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
+  "title": "Our favorite Installer things of 2026",
+  "source": "The Verge AI",
+  "ts": 1797685200.0,
+  "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
+  "ord": 1
+ },
+ "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/": {
+  "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+  "source": "WIRED AI",
+  "ts": 1797685200.0,
+  "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/dune-ai-weapons-warfare/": {
+  "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+  "source": "WIRED AI",
+  "ts": 1797678000.0,
+  "desc": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+  "ord": 1
+ },
  "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
   "title": "meta-models/Muse-Glimmer-1.5-30B Image-Text-to-Text • 30B • Updated about 11 hours ago • 3 • 419",
   "source": "Hugging Face Trending",
   "ts": 1797666770.570654,
   "desc": "",
-  "ord": 24
+  "ord": 20
+ },
+ "https://mlnews.fyi/": {
+  "title": "Show HN: ML News – Hacker News for machine learning related content",
+  "source": "Hacker News 头版",
+  "ts": 1797665136.0,
+  "desc": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and po",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html": {
+  "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+  "source": "雷峰网",
+  "ts": 1797662700.0,
+  "desc": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html": {
+  "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+  "source": "雷峰网",
+  "ts": 1797662220.0,
+  "desc": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。舱驾同芯开启“中央计算”时代，地平线星",
+  "ord": 1
  },
  "https://news.ycombinator.com/item?id=50960937": {
   "title": "Ask HN: How can one help improve open models?",
   "source": "Hacker News 头版",
   "ts": 1797649638.0,
-  "desc": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 179\n# Comments: 52",
-  "ord": 0
+  "desc": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 312\n# Comments: 107",
+  "ord": 2
  },
  "https://www.anthropic.com/news/risk-report-updates": {
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
@@ -74,7 +137,7 @@
   "source": "艾媒网",
   "ts": 1797646096.5307717,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
   "title": "Expanding our safeguards on AI research",
@@ -89,13 +152,6 @@
   "ts": 1797646096.5307717,
   "desc": "",
   "ord": 6
- },
- "https://dev.meta.ai/models/muse-video": {
-  "title": "Muse Video 2",
-  "source": "Hacker News 头版",
-  "ts": 1797643393.0,
-  "desc": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 100\n# Comments: 73",
-  "ord": 2
  },
  "https://daily.ai225.com/daily/2026-12-19": {
   "title": "2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革",
@@ -249,7 +305,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 3
+  "ord": 2
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -382,7 +438,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797575623.7958193,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://github.com/features/ai": {
   "title": "Build with Copilot",
@@ -1490,6 +1546,13 @@
   "desc": "",
   "ord": 1
  },
+ "https://www.producthunt.com/products/agentrail-2": {
+  "title": "Agentrail",
+  "source": "Product Hunt",
+  "ts": 1797430036.0,
+  "desc": "",
+  "ord": 1
+ },
  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": {
   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
   "source": "TechCrunch AI",
@@ -1775,7 +1838,7 @@
   "source": "艾媒网",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 4
+  "ord": 3
  },
  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
   "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
@@ -1803,7 +1866,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -2027,7 +2090,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 20
+  "ord": 22
  },
  "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B": {
   "title": "SteelmanLabs/Dexter-1-0.8B Robotics • Updated 4 days ago • 1.57k • 452",
@@ -2686,6 +2749,13 @@
   "ts": 1797260400.0,
   "desc": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormou",
   "ord": 6
+ },
+ "https://www.producthunt.com/products/deepseek": {
+  "title": "DeepSeek-V4.1-Flash-1214",
+  "source": "Product Hunt",
+  "ts": 1797251652.0,
+  "desc": "",
+  "ord": 0
  },
  "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": {
   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
@@ -4128,75 +4198,5 @@
   "ts": 1796991090.6331847,
   "desc": "",
   "ord": 29
- },
- "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": {
-  "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
-  "source": "雷峰网",
-  "ts": 1796988540.0,
-  "desc": "12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。小米与蚂蚁集团围绕虹膜核身场景展开深度合作。用户在主动开通并授权后，可使用支持虹膜核验的“看一下支付”功能。在商家发起支付后，用户通过眼镜查看商家收款码、浏览商户与付款信息，并进行按键确认，系统完成虹膜核验后即可完成付款。技术层面，蚂蚁集团提供泛终端虹膜AI核身解决方案，依托虹膜的唯一性、稳定性和防伪性，构建面向 AI 眼镜支付场景的安全核身能力。AI伴游也是时下文旅场景的流行功能。小米AI眼镜Pro联合蚂蚁灵影和支付宝共同打造了“城市伴游”功能，共同探索AI出行伴游新体验：用户佩戴以后，开启城市伴游服务，即",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/516558.html": {
-  "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-  "source": "量子位",
-  "ts": 1796986779.0,
-  "desc": "“部分前沿研究能力超出预期”",
-  "ord": 2
- },
- "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html": {
-  "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
-  "source": "雷峰网",
-  "ts": 1796985720.0,
-  "desc": "RSI 的关键，在于找到模型与 Harness 最优配对    作者丨高允毅    编辑丨岑   峰                                                                                                       大家都在追求更强的模型，更强的 Harness，但当两者各自迭代升级却不匹配，这正是 Agent 进化史上的最大“内耗”。比如，模型习惯调用工具时，输出 XML 格式，但进化后的 Harness 却只接受 JSON 格式，那会导致任务失败；或者 Harness 新增了“上下文管理工具”，大模型",
-  "ord": 4
- },
- "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html": {
-  "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
-  "source": "雷峰网",
-  "ts": 1796985480.0,
-  "desc": "中国开源模型强到让对手警惕了么？    作者丨高允毅    编辑丨岑   峰                                                                                                       开源 AI 圈 “自由下载”的时代，可能要在美国画上句号了。12月9日，美国国会提出一份议案《TRACE 法案》，以后在 Hugging Face、GitHub 这类平台下载“某些”开源 AI 模型，都要搞“实名制”了，如果违规，个人最高罚一万美元；平台把关不严，单次最高罚五万美元。在这份题案里，“受中国政府支持的黑",
-  "ord": 5
- },
- "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": {
-  "title": "After outcry, Chamberlain decides it doesn’t own your data",
-  "source": "The Verge AI",
-  "ts": 1796980033.0,
-  "desc": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company",
-  "ord": 0
- },
- "https://www.producthunt.com/products/agentcall-3": {
-  "title": "Agentcall",
-  "source": "Product Hunt",
-  "ts": 1796979576.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html": {
-  "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
-  "source": "雷峰网",
-  "ts": 1796979360.0,
-  "desc": "当通用大模型的参数竞赛还在以\"万亿\"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型，再次把\"参数规模≠专业能力\"这一命题摆到了台面上。一场\"以小博大\"的同题评测本次评测采用CTA五科（税法一、税法二、涉税服务相关法律、财务与会计、涉税服务实务）模拟试卷同题测试，五科总分700分。结果显示，百望TAX Mind以647.25分位列第一，领先第二名Qwen4-Max（638.25分",
-  "ord": 0
- },
- "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html": {
-  "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
-  "source": "雷峰网",
-  "ts": 1796978640.0,
-  "desc": "一个装有72颗GPU的英伟达GB300 NVL72机柜，整柜功耗可达约140kW。这是什么概念？相当于在不到1平方米的空间里，70台2000W家用电磁炉同时开到最大功率。而AI机柜往往还需要24小时不间断运行。面对如此惊人的功率密度，液冷已经成为新一代高密度AI服务器的基础配置之一。但用上液冷，只是解决了第一道难题。随着GPU功耗持续攀升，芯片局部热点越来越难以控制，冷板越做越重，服务器内部的液冷管路也愈发复杂。能否用更轻的冷板，实现更高效的散热？这不仅关系到GPU的性能与运行可靠性，也关系到AI数据中心生产Token的成本。方寸之间，散热技术向效率要空间“现在GPU局部热点的热流密度，已经和",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/516554.html": {
-  "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-  "source": "量子位",
-  "ts": 1796978214.0,
-  "desc": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/516549.html": {
-  "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-  "source": "量子位",
-  "ts": 1796977906.0,
-  "desc": "攻坚整机推理、端云协同与内生安全三道关",
-  "ord": 4
  }
 }
