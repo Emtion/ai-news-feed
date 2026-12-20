@@ -1,4 +1,95 @@
 {
+ "https://www.anthropic.com/news/public-benefit-fund": {
+  "title": "Investing in the public benefit",
+  "source": "Anthropic Newsroom",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 24
+ },
+ "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
+  "title": "An update on independent evaluators",
+  "source": "Anthropic Newsroom",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 25
+ },
+ "https://www.anthropic.com/news/2026-us-midterms": {
+  "title": "Preparing for the 2026 US midterms",
+  "source": "Anthropic Newsroom",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 26
+ },
+ "https://www.anthropic.com/news/singapore-office-opening": {
+  "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+  "source": "Anthropic Newsroom",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 27
+ },
+ "https://www.anthropic.com/news/distillation-defenses": {
+  "title": "Strengthening our defenses against distillation attacks",
+  "source": "Anthropic Newsroom",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 28
+ },
+ "https://www.anthropic.com/news/anthropic-cyber-mission": {
+  "title": "Introducing the Anthropic Cyber Mission",
+  "source": "Anthropic Newsroom",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 29
+ },
+ "https://api-docs.deepseek.com/": {
+  "title": "DeepSeek API Docs",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 1
+ },
+ "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": {
+  "title": "ACE-Music/ACE-Music-V1-Flash Text-to-Audio • Updated 9 days ago • 11.7k • 1.26k",
+  "source": "Hugging Face Trending",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 25
+ },
+ "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
+  "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B Text Generation • 32B • Updated 2 days ago • 4.87k • 402",
+  "source": "Hugging Face Trending",
+  "ts": 1797805338.8627625,
+  "desc": "",
+  "ord": 28
+ },
+ "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
+  "title": "‘Dune’ director says ‘there’s no AI in the film’",
+  "source": "TechCrunch AI",
+  "ts": 1797803322.0,
+  "desc": "\"If it replaces human creativity, then there's a problem.\"",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": {
+  "title": "US Senate passes new chip export controls",
+  "source": "TechCrunch AI",
+  "ts": 1797800706.0,
+  "desc": "The House could take up the bill on Monday.",
+  "ord": 1
+ },
+ "https://paul.koeck.dev/writeups/gemini-chat-titles": {
+  "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+  "source": "Hacker News 头版",
+  "ts": 1797796325.0,
+  "desc": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 122\n# Comments: 33",
+  "ord": 0
+ },
+ "https://github.com/deepseek-ai/3fs": {
+  "title": "3FS: High Performance Distributed Filesystem",
+  "source": "Hacker News 头版",
+  "ts": 1797790976.0,
+  "desc": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 203\n# Comments: 43",
+  "ord": 1
+ },
  "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
   "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
   "source": "CloudQuell 发布日志",
@@ -82,6 +173,13 @@
   "ts": 1797783000.0,
   "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
   "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/518200.html": {
+  "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+  "source": "量子位",
+  "ts": 1797772875.0,
+  "desc": "模型与硬件的协同边界，正在被重新定义",
+  "ord": 0
  },
  "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/": {
   "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
@@ -167,6 +265,27 @@
   "desc": "",
   "ord": 5
  },
+ "https://www.qbitai.com/2026/12/518186.html": {
+  "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+  "source": "量子位",
+  "ts": 1797772209.0,
+  "desc": "从算得更少转向硬件代价最小",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/518072.html": {
+  "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+  "source": "量子位",
+  "ts": 1797771221.0,
+  "desc": "俄罗斯方块专治顶级AI",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/518024.html": {
+  "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+  "source": "量子位",
+  "ts": 1797770862.0,
+  "desc": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+  "ord": 3
+ },
  "https://github.com/LEXUGE/robotic": {
   "title": "Block Anthropic traffic from your websites",
   "source": "Hacker News 头版",
@@ -202,6 +321,20 @@
   "desc": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
   "ord": 0
  },
+ "https://www.qbitai.com/2026/12/518027.html": {
+  "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+  "source": "量子位",
+  "ts": 1797758638.0,
+  "desc": "科学大模型正在突破人类感知极限",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/518025.html": {
+  "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+  "source": "量子位",
+  "ts": 1797758399.0,
+  "desc": "一方客厅养一方机器人，专治买完吃灰",
+  "ord": 5
+ },
  "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/": {
   "title": "Can Archives Remain Open in the Age of AI?",
   "source": "Hacker News 头版",
@@ -215,6 +348,27 @@
   "ts": 1797751800.0,
   "desc": "陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻。所以今天我想跟大家聊一个正在发生、且正在重塑行业的话题，就是中国智能驾驶出海。我们可以看看现状。第一页有两个基本判断：第一，中国已成为智驾的创新策源地。除了大家都知道的特斯拉确实很强外，大量创新其实都发生在中国。看数据，L2 辅助驾驶普及率已从 2023 年的 30% 提升到今年的 70%，中国进入大规模普及阶段；高阶辅助驾驶去年从 9% 直接涨到",
   "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/518022.html": {
+  "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+  "source": "量子位",
+  "ts": 1797750706.0,
+  "desc": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+  "ord": 6
+ },
+ "https://www.qbitai.com/2026/12/518015.html": {
+  "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+  "source": "量子位",
+  "ts": 1797750265.0,
+  "desc": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+  "ord": 7
+ },
+ "https://www.qbitai.com/2026/12/518018.html": {
+  "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+  "source": "量子位",
+  "ts": 1797750156.0,
+  "desc": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+  "ord": 8
  },
  "https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html": {
   "title": "地平线余凯：闭幕致辞",
@@ -377,13 +531,6 @@
   "desc": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\nComments URL: https://news.ycombinator.com/item?id=50972351\nPoints: 40\n# Comments: 11",
   "ord": 0
  },
- "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": {
-  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-  "source": "Hacker News 头版",
-  "ts": 1797728355.0,
-  "desc": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 350\n# Comments: 267",
-  "ord": 4
- },
  "https://daily.ai225.com/daily/2026-12-20": {
   "title": "2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究",
   "source": "AI 日报 · AI225",
@@ -543,7 +690,7 @@
   "source": "Hacker News 头版",
   "ts": 1797704970.0,
   "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-  "ord": 5
+  "ord": 3
  },
  "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -1600,7 +1747,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 25
+  "ord": 23
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -4051,152 +4198,5 @@
   "ts": 1797073460.6109118,
   "desc": "",
   "ord": 21
- },
- "https://artificialanalysis.ai/leaderboards/models": {
-  "title": "LLM Leaderboard",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 13
- },
- "https://artificialanalysis.ai/models/recommend": {
-  "title": "Model Recommender",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 14
- },
- "https://artificialanalysis.ai/data-playground": {
-  "title": "Data Playground",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 15
- },
- "https://www.iimedia.cn/c400/120840.html": {
-  "title": "艾媒咨询 | 做精小众 跨界融合 拥抱AI——2026年素质教育及其细分行业消费趋势研究报告",
-  "source": "艾媒网",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 1
- },
- "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
-  "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 4
- },
- "https://www.anthropic.com/claude-haiku-5-5": {
-  "title": "Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 4
- },
- "https://www.anthropic.com/claude-opus-5-5": {
-  "title": "Introducing Claude Opus 5.5Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 5
- },
- "https://www.anthropic.com/research/early-progress-drug-development": {
-  "title": "Early progress on accelerating drug development with ClaudeWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 5
- },
- "https://www.anthropic.com/features/ebola-response": {
-  "title": "The Situation Report",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 5
- },
- "https://www.anthropic.com/institute/econ-scenarios": {
-  "title": "Scenarios for our economic future",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 6
- },
- "https://www.anthropic.com/features/making-of-claude-code": {
-  "title": "The making of Claude Code",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 7
- },
- "https://www.anthropic.com/features/project-deal": {
-  "title": "Project Deal: our Claude-run marketplace experiment",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 8
- },
- "https://www.anthropic.com/features/claude-on-mars": {
-  "title": "The first AI-planned drive on Mars",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 9
- },
- "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 14
- },
- "https://www.anthropic.com/news/roadshow-launch": {
-  "title": "Anthropic launches roadshow for proposed initial public offering",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 17
- },
- "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
-  "title": "AI for Science expands to foundations and research institutions",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 18
- },
- "https://www.anthropic.com/news/expanding-partnership-gsa": {
-  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 19
- },
- "https://www.anthropic.com/news/s1-sec": {
-  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 20
- },
- "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
-  "title": "Donating Agent Skills to the Agentic AI Foundation",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 21
- },
- "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
-  "title": "Open call for guest investigators in the life sciences",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 22
- },
- "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
-  "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 23
  }
 }
