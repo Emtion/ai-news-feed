@@ -5,7 +5,14 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 20 Dec 2026 06:18:02 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 13:20:12 +0000</lastBuildDate>
+  <item>
+    <title>How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects</title>
+    <link>https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
   <item>
     <title>Container Repos</title>
     <link>https://huggingface.co/containers</link>
@@ -14,23 +21,39 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分工</title>
-    <link>https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html</guid>
-    <pubDate>Sun, 20 Dec 2026 04:11:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>陶吉：各位同仁上午好。非常感谢地平线的邀请，来到这个生态大会。今天想和大家分享长安与地平线在自主研发“天枢领航”上的实践，共同探讨我们的产业分工与未来。我也了解到今年是第 2 届大会。其实去年也邀请过我，当时没好意思过来，因为我们还在全力的研发过程中。今年，我们带着产品“天枢领航”来到了地平线的大会。基于地平线的 J6P 和 J6M，我们今年量产落地了两款产品：天枢领航 Ultra 和天枢领航 Pro。其中 Ultra 基于J6P，实现了全场景、全功能覆盖，包括车位到车位、交互式领航等，将能力上限推至天花板。而天枢领航 Pro 基于 J6M，主打高性价比与普惠，已下沉至 10 万级车型；它同样</description>
+    <title>Block Anthropic traffic from your websites</title>
+    <link>https://github.com/LEXUGE/robotic</link>
+    <guid isPermaLink="true">https://github.com/LEXUGE/robotic</guid>
+    <pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/LEXUGE/robotic
+Comments URL: https://news.ycombinator.com/item?id=50976255
+Points: 92
+# Comments: 31</description>
   </item>
   <item>
-    <title>Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</title>
-    <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
-    <guid isPermaLink="true">https://compute.cheap/models/deepseek-v4-1-flash</guid>
-    <pubDate>Sun, 20 Dec 2026 02:44:21 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://compute.cheap/models/deepseek-v4-1-flash
-Comments URL: https://news.ycombinator.com/item?id=50972876
-Points: 189
-# Comments: 76</description>
+    <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
+    <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati</description>
+  </item>
+  <item>
+    <title>北京市首个人工智能安全产业园在朝阳开园</title>
+    <link>https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html</guid>
+    <pubDate>Sun, 20 Dec 2026 11:12:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。北京市人民政府副秘书长舒毕磊，北京市经济和信息化局局长姜广智，朝阳区委书记吴小杰，北京电控党委副书记、总经理李前，朝阳区委常委、统战部部长韩雪，朝阳区副区长娄毅翔，360集团创始人、董事长周鸿祎，360集团副总裁、数字安全集团总裁胡振泉，电子城高科党委书记、董事长齐战勇等出席开园仪式。姜广智在</description>
+  </item>
+  <item>
+    <title>I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up</title>
+    <link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</guid>
+    <pubDate>Sun, 20 Dec 2026 10:30:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.</description>
   </item>
   <item>
     <title>Click for details</title>
@@ -62,22 +85,6 @@ Points: 189
     <pubDate>Sat, 19 Dec 2026 15:59:08 +0000</pubDate>
     <source>量子位</source>
     <description>想成为死前发财的游戏界梵高。</description>
-  </item>
-  <item>
-    <title>The year AI got better, and the backlash got worse</title>
-    <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
-    <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
-    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</description>
-  </item>
-  <item>
-    <title>Celebrities Aren’t the Worst Part of the Border Control Data Exposures</title>
-    <link>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</guid>
-    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.</description>
   </item>
   <item>
     <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</title>
@@ -145,13 +152,6 @@ Points: 189
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>Introducing Muse Spark 1.1</title>
-    <link>https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</link>
-    <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Meta AI 博客</source>
-  </item>
-  <item>
     <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
     <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
@@ -159,30 +159,53 @@ Points: 189
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Storage Buckets</title>
-    <link>https://huggingface.co/storage</link>
-    <guid isPermaLink="true">https://huggingface.co/storage</guid>
-    <pubDate>Sun, 20 Dec 2026 00:56:17 +0000</pubDate>
+    <title>Introducing Muse Image and Muse Video</title>
+    <link>https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>neueHCT厉飚：以通用智能移动底座，连接全球每一程美好出行</title>
-    <link>https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html</guid>
-    <pubDate>Sun, 20 Dec 2026 03:54:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>厉飚：各位来宾、各位行业伙伴们，大家好，我是来自智驾新程neueHCT的厉飚。很高兴今天能来到2026地平线技术生态大会，跟大家分享过去这段时间我们对于移动出行，以及智驾全球化的一些思考，还有我们所取得的一些阶段性成果。今天我想围绕的主题是：以通用移动智能为底座，连接全球每一程美好出行。HCT定位是一家服务全球移动出行行业的科技公司。我们始终面向全球市场，向客户提供领先的智能辅助驾驶产品，帮助和支持我们的Tier 1以及OEM客户在全球范围内实现量产落地。我们的使命是实现智能驾驶平权，让全球每一个人的出行更安全、更便捷。但要实现 AI 技术在物理世界落地的目标，光有好的算法和软件是不够的，这是</description>
+    <title>Can Archives Remain Open in the Age of AI?</title>
+    <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
+    <guid isPermaLink="true">https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</guid>
+    <pubDate>Sun, 20 Dec 2026 07:51:46 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/
+Comments URL: https://news.ycombinator.com/item?id=50974465
+Points: 14
+# Comments: 3</description>
   </item>
   <item>
-    <title>Claudnt: A chatbot that refuses every request</title>
-    <link>https://www.daniellitt.com/research-preview/</link>
-    <guid isPermaLink="true">https://www.daniellitt.com/research-preview/</guid>
-    <pubDate>Sun, 20 Dec 2026 02:16:33 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.daniellitt.com/research-preview/
-Comments URL: https://news.ycombinator.com/item?id=50972693
-Points: 223
-# Comments: 42</description>
+    <title>The year AI got better, and the backlash got worse</title>
+    <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+    <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</description>
+  </item>
+  <item>
+    <title>博世陈大宇：全球视眼，将中国智驾带向更广阔的市场</title>
+    <link>https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html</guid>
+    <pubDate>Sun, 20 Dec 2026 07:30:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻。所以今天我想跟大家聊一个正在发生、且正在重塑行业的话题，就是中国智能驾驶出海。我们可以看看现状。第一页有两个基本判断：第一，中国已成为智驾的创新策源地。除了大家都知道的特斯拉确实很强外，大量创新其实都发生在中国。看数据，L2 辅助驾驶普及率已从 2023 年的 30% 提升到今年的 70%，中国进入大规模普及阶段；高阶辅助驾驶去年从 9% 直接涨到</description>
+  </item>
+  <item>
+    <title>Celebrities Aren’t the Worst Part of the Border Control Data Exposures</title>
+    <link>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</guid>
+    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.</description>
   </item>
   <item>
     <title>DeepSeek API Docs</title>
@@ -216,22 +239,6 @@ Points: 223
     <description>没拍到的东西，也能被AI猜出来了！</description>
   </item>
   <item>
-    <title>Of course AI can’t make GTA VI</title>
-    <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
-    <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
-    <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i</description>
-  </item>
-  <item>
-    <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
-    <link>https://www.wired.com/story/dune-ai-weapons-warfare/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/dune-ai-weapons-warfare/</guid>
-    <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
-  </item>
-  <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
     <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
     <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
@@ -246,10 +253,10 @@ Points: 223
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好</title>
-    <link>https://www.iimedia.cn/c1061/121798.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
-    <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
+    <title>12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台</title>
+    <link>https://www.iimedia.cn/c1088/121926.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121926.html</guid>
+    <pubDate>Sat, 19 Dec 2026 02:08:16 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -297,13 +304,6 @@ Points: 223
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics</title>
-    <link>https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</link>
-    <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>Meta AI 博客</source>
-  </item>
-  <item>
     <title>Advancing frontier cyber defense with Gemini Titanium</title>
     <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
@@ -311,36 +311,59 @@ Points: 223
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Text Generation</title>
-    <link>https://huggingface.co/models?pipeline_tag=text-generation</link>
-    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=text-generation</guid>
-    <pubDate>Sun, 20 Dec 2026 00:56:17 +0000</pubDate>
+    <title>From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery</title>
+    <link>https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>地平线黄畅：In China for China——酷睿程的智驾交付之路</title>
-    <link>https://www.leiphone.com/category/industrynews/gLHJenBtja5VEKog.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/gLHJenBtja5VEKog.html</guid>
-    <pubDate>Sun, 20 Dec 2026 03:52:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>黄畅：各位尊敬的嘉宾，可爱的观众们，大家下午好，我是黄畅，如主持人所介绍的，我有两个身份，一个是地平线联合创始人，2015年和余凯一起创立了地平线这家公司，在大多数时间里我都醉心于核心技术，包括软件和硬件领域的研发与创新。另一个身份是酷睿程CTO，在过去的一段时间里面，我的重心变成了如何和大众集团一起，去打造一个全新形态的交付型研发组织，既高效又克制，同时能够满足市场竞争的需求与客户的殷切期待，在这个过程中有许多收获和心得，也是借这个机会、这个场合和大家一起分享。接下来我先简单介绍一下酷睿程成立的背景。酷睿程是一家比较特殊的公司，成立之初，大家往往带着一种特殊的眼光看待。在2023年这样一个特</description>
-  </item>
-  <item>
-    <title>OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ</title>
-    <link>https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</link>
-    <guid isPermaLink="true">https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</guid>
-    <pubDate>Sun, 20 Dec 2026 01:22:26 +0000</pubDate>
+    <title>Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</title>
+    <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
+    <guid isPermaLink="true">https://compute.cheap/models/deepseek-v4-1-flash</guid>
+    <pubDate>Sun, 20 Dec 2026 02:44:21 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026
-Comments URL: https://news.ycombinator.com/item?id=50972351
-Points: 40
-# Comments: 11</description>
+    <description>Article URL: https://compute.cheap/models/deepseek-v4-1-flash
+Comments URL: https://news.ycombinator.com/item?id=50972876
+Points: 189
+# Comments: 76</description>
   </item>
   <item>
-    <title>Click here to view the guide</title>
-    <link>https://api-docs.deepseek.com/guides/build_a_chatbot/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/guides/build_a_chatbot/</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <title>Of course AI can’t make GTA VI</title>
+    <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
+    <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
+    <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i</description>
+  </item>
+  <item>
+    <title>地平线余凯：闭幕致辞</title>
+    <link>https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:56:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>感谢大家来参加生态大会。这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我相信我们每年在这边的汇聚，其实都能感受到这样一个时代前进的脉搏。同样，面对科技如此飞速变化的时代，每天早上我们一醒来，只要一看新闻、一刷资讯，就能看到新的科技突破。我觉得这既带来了兴奋，同样也会带来焦虑。我们会思考：在这样一个时代变化的大潮里，</description>
+  </item>
+  <item>
+    <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
+    <link>https://www.wired.com/story/dune-ai-weapons-warfare/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/dune-ai-weapons-warfare/</guid>
+    <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
+  </item>
+  <item>
+    <title>official documentation</title>
+    <link>https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</guid>
+    <pubDate>Sun, 20 Dec 2026 02:04:37 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
@@ -367,22 +390,6 @@ Points: 40
     <source>量子位</source>
   </item>
   <item>
-    <title>Our favorite Installer things of 2026</title>
-    <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
-    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone </description>
-  </item>
-  <item>
-    <title>A Kill Switch for AI Chips Is a Security Nightmare</title>
-    <link>https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</guid>
-    <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.</description>
-  </item>
-  <item>
     <title>Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</title>
     <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
     <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
@@ -397,10 +404,10 @@ Points: 40
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
-    <link>https://www.iimedia.cn/c1061/111224.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
-    <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
+    <title>2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好</title>
+    <link>https://www.iimedia.cn/c1061/121798.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
+    <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -448,13 +455,6 @@ Points: 40
     <source>Product Hunt</source>
   </item>
   <item>
-    <title>Media Generation</title>
-    <link>https://ai.meta.com/media-generation/</link>
-    <guid isPermaLink="true">https://ai.meta.com/media-generation/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:23:11 +0000</pubDate>
-    <source>Meta AI 博客</source>
-  </item>
-  <item>
     <title>Lyria 4: Evolving music generation into co-production</title>
     <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
@@ -462,37 +462,59 @@ Points: 40
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Image-Text-to-Text</title>
-    <link>https://huggingface.co/models?pipeline_tag=image-text-to-text</link>
-    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=image-text-to-text</guid>
-    <pubDate>Sun, 20 Dec 2026 00:56:17 +0000</pubDate>
+    <title>Media Generation</title>
+    <link>https://ai.meta.com/media-generation/</link>
+    <guid isPermaLink="true">https://ai.meta.com/media-generation/</guid>
+    <pubDate>Thu, 17 Dec 2026 02:23:11 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>奇瑞汽车胡伟龙：技术向新，聚力致远</title>
-    <link>https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html</guid>
-    <pubDate>Sun, 20 Dec 2026 03:50:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description> 胡伟龙：各位来宾、各位朋友，大家好。很荣幸受邀参加“新征程 共远征”——2026地平线技术生态大会，我是来自奇瑞的胡伟龙。接下来围绕“技术向新，聚力致远”这一主题，我将从奇瑞全球化的发展、Chery AWE大模型、猎鹰辅助驾驶以及我们与地平线的协同实践，和大家一起展开交流。奇瑞的智能化发展，首先是扎根于全球市场和全球用户。目前我们的产品已经覆盖了全球130多个国家和地区，获得了超过2000万车主的信赖。这组数字的背后，不仅仅是销售规模的增长，更重要的是奇瑞已经在不同国家的道路环境、用户习惯以及不同的法规体系下，都接受了长期的检验。要服务好全球用户，首先我们需要尊重不同区域真实的出行需求。中东</description>
-  </item>
-  <item>
-    <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</title>
-    <link>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</link>
-    <guid isPermaLink="true">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</guid>
-    <pubDate>Sun, 20 Dec 2026 00:59:15 +0000</pubDate>
+    <title>Claudnt: A chatbot that refuses every request</title>
+    <link>https://www.daniellitt.com/research-preview/</link>
+    <guid isPermaLink="true">https://www.daniellitt.com/research-preview/</guid>
+    <pubDate>Sun, 20 Dec 2026 02:16:33 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>https://github.com/openai/math/tree/82134501e62799757b9ca899...
-
-Comments URL: https://news.ycombinator.com/item?id=50972208
-Points: 185
-# Comments: 148</description>
+    <description>Article URL: https://www.daniellitt.com/research-preview/
+Comments URL: https://news.ycombinator.com/item?id=50972693
+Points: 223
+# Comments: 42</description>
   </item>
   <item>
-    <title>Models &amp; Pricing</title>
-    <link>https://api-docs.deepseek.com/quick_start/pricing/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/pricing/</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <title>Our favorite Installer things of 2026</title>
+    <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
+    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone </description>
+  </item>
+  <item>
+    <title>共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办</title>
+    <link>https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:53:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，集中呈现了智电时代下，软硬协同的技术成果与生态共创的量产实践。从智驾普惠到具身落地：物理AI迈入发展新周期过去几年，智能驾驶的命题是“从高端选配走向全民普及”。当规模化阶段到来，智驾沉淀的感知、决策与计算能力正向机器人、无人车、工业智能等场</description>
+  </item>
+  <item>
+    <title>A Kill Switch for AI Chips Is a Security Nightmare</title>
+    <link>https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</guid>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.</description>
+  </item>
+  <item>
+    <title>this documentation</title>
+    <link>https://api-docs.deepseek.com/news/news260813/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260813/</guid>
+    <pubDate>Sun, 20 Dec 2026 02:04:37 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
@@ -520,22 +542,6 @@ Points: 185
     <description>从预测结构到设计功能，生命科学迎来关键跃迁</description>
   </item>
   <item>
-    <title>ChatGPT’s Skydive voice control is now on Windows</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
-    <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi</description>
-  </item>
-  <item>
-    <title>Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting</title>
-    <link>https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</guid>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.</description>
-  </item>
-  <item>
     <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</title>
     <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
     <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
@@ -550,10 +556,10 @@ Points: 185
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
-    <link>https://www.iimedia.cn/c400/110974.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
-    <pubDate>Thu, 17 Dec 2026 03:23:26 +0000</pubDate>
+    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
+    <link>https://www.iimedia.cn/c1061/111224.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
+    <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -608,36 +614,59 @@ Points: 185
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Image-to-Image</title>
-    <link>https://huggingface.co/models?pipeline_tag=image-to-image</link>
-    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=image-to-image</guid>
-    <pubDate>Sun, 20 Dec 2026 00:56:17 +0000</pubDate>
+    <title>AI agents explained</title>
+    <link>https://ai.meta.com/muse/what-are-ai-agents/</link>
+    <guid isPermaLink="true">https://ai.meta.com/muse/what-are-ai-agents/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>上汽大众傅强：站在科技与品质的交汇口</title>
-    <link>https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html</guid>
-    <pubDate>Sun, 20 Dec 2026 03:48:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>傅强：尊敬的余总、各位媒体朋友们，大家好。首先感谢余总邀请我参加本次地平线技术生态大会。今天我想分享的主题是：站在科技与品质的交汇口。拿到议程时，我内心其实非常忐忑。因为今天来做分享的基本上都是技术专家，而大家从我的头衔也能看出，我来自营销领域，算是个“门外汉”，所以非常紧张。其实，这种面对新领域的不确定感，对上汽大众而言也并不陌生。差不多在6年前，第一代ID.系列产品就开始进入中国新能源市场，我们先后推出了ID.4 X、ID.6 X以及ID.3。那时我们就开始在探索，怎样才能让合资品牌快速跟上中国新能源市场的变化。今天，我想借这个机会和大家聊一聊：上汽大众是从ID.系列开始如何实现智能化转型</description>
+    <title>OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ</title>
+    <link>https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</link>
+    <guid isPermaLink="true">https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</guid>
+    <pubDate>Sun, 20 Dec 2026 01:22:26 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026
+Comments URL: https://news.ycombinator.com/item?id=50972351
+Points: 40
+# Comments: 11</description>
   </item>
   <item>
-    <title>Don't pay Claude API rates</title>
-    <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-    <guid isPermaLink="true">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
-    <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
-Comments URL: https://news.ycombinator.com/item?id=50971112
-Points: 287
-# Comments: 148</description>
+    <title>ChatGPT’s Skydive voice control is now on Windows</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
+    <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi</description>
+  </item>
+  <item>
+    <title>圆桌论坛：链接全球生态，激活智能驾驶出海新动能</title>
+    <link>https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:46:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>主持人：今天的第2场圆桌，我们聊的话题是全球化。其实今天好多嘉宾已经聊到这个话题了。的的确确，随着中国智能驾驶行业不断积累技术和量产经验，越来越多的中国智驾产品已经走上了国际舞台。接下来我们就展开讨论一下全球化这个话题。第2场圆桌的主题是“链接全球生态，激活智能驾驶出海新动能”。这场圆桌我们特别邀请到了同济大学汽车与能源学院教授朱西产教授担任主持人。朱教授长期深耕汽车领域，在汽车行业市场、智能汽车测试评价及新能源汽车安全等方面拥有深厚的研究积累和丰富的行业经验。共同参与讨论的嘉宾还有：上汽国际副总经理王瑞先生，iCAR研究院副院长蒋浩然先生，福瑞泰克董事长兼CEO张林博士，麦格纳电子中国区副总</description>
+  </item>
+  <item>
+    <title>Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting</title>
+    <link>https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.</description>
   </item>
   <item>
     <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news260910/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260910/</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
+    <link>https://api-docs.deepseek.com/news/news260424/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260424/</guid>
+    <pubDate>Sun, 20 Dec 2026 02:04:37 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
@@ -665,22 +694,6 @@ Points: 287
     <description>未来数学论文的价值更多体现在叙事上</description>
   </item>
   <item>
-    <title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
-    <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</guid>
-    <pubDate>Fri, 18 Dec 2026 22:37:33 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" say</description>
-  </item>
-  <item>
-    <title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
-    <link>https://www.wired.com/story/the-20-most-wired-books-of-all-time/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/the-20-most-wired-books-of-all-time/</guid>
-    <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
-  </item>
-  <item>
     <title>Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</title>
     <link>https://www.anthropic.com/claude-haiku-5-5</link>
     <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
@@ -695,10 +708,10 @@ Points: 287
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Sun, 13 Dec 2026 17:38:18 +0000</pubDate>
+    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
+    <link>https://www.iimedia.cn/c400/110974.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
+    <pubDate>Thu, 17 Dec 2026 03:23:26 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -751,21 +764,6 @@ Points: 287
     <guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</guid>
     <pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
     <source>Google DeepMind</source>
-  </item>
-  <item>
-    <title>Text-to-Speech</title>
-    <link>https://huggingface.co/models?pipeline_tag=text-to-speech</link>
-    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=text-to-speech</guid>
-    <pubDate>Sun, 20 Dec 2026 00:56:17 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就</title>
-    <link>https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html</guid>
-    <pubDate>Sun, 20 Dec 2026 03:42:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。年终岁尾，大家聚在一起，既是回顾共同走过的这一年，也是一起眺望远方，共话下一程的方向。我们今天大会的主题是“新征程，共远征”，其实自动驾驶发展到今天早已不是一个企业要攻克的技术难题，而是一场供应链、产业链共同的远征。它既需要仰望星空的理想，也需要脚踏实地的坚守，更需要产业链伙伴在漫长岁月中彼此信任、彼此成就。我们希望地平线能够成为这场远征中最值得信赖的伙伴。11年前，我们只有一间办公室和一支初创团队，那个时候很少有人相信，一家中国初创公司能够把车规级芯片做出来，还能够真正量产上车。今</description>
   </item>
 </channel>
 </rss>
