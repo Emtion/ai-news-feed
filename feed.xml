@@ -5,7 +5,7 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 20 Dec 2026 00:56:55 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 02:05:05 +0000</lastBuildDate>
   <item>
     <title>Click for details</title>
     <link>https://api-docs.deepseek.com/news/news261214/</link>
@@ -14,22 +14,30 @@
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ</title>
+    <link>https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</link>
+    <guid isPermaLink="true">https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</guid>
+    <pubDate>Sun, 20 Dec 2026 01:22:26 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026
+Comments URL: https://news.ycombinator.com/item?id=50972351
+Points: 40
+# Comments: 11</description>
+  </item>
+  <item>
+    <title>2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究</title>
+    <link>https://daily.ai225.com/daily/2026-12-20</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-20</guid>
+    <pubDate>Sun, 20 Dec 2026 00:57:11 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>Meta正式开源300亿参数多模态稠密模型Muse Glimmer 1.5，主打消费级显卡部署与智能体编程；Anthropic则宣布自下代Opus起限制公共用户利用Claude开展预训练研究，并主动减缓研发进阶速度，引发广泛争议。行业与安全层面，Google DeepMind可解释性负责人离职警示失控风险，特斯拉得州半导体工厂投资预算暴涨至80亿美元，美空管AI系统遭遇国会举报；工程落地方面，地平线舱驾融合芯片首搭量产车型，vLLM与高校在异构强化学习与系统优化上取得实质进展。</description>
+  </item>
+  <item>
     <title>Container Repos</title>
     <link>https://huggingface.co/containers</link>
     <guid isPermaLink="true">https://huggingface.co/containers</guid>
     <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Don't pay Claude API rates</title>
-    <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-    <guid isPermaLink="true">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
-    <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
-Comments URL: https://news.ycombinator.com/item?id=50971112
-Points: 287
-# Comments: 148</description>
   </item>
   <item>
     <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
@@ -91,14 +99,6 @@ Points: 287
     <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
     <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革</title>
-    <link>https://daily.ai225.com/daily/2026-12-19</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-19</guid>
-    <pubDate>Sat, 19 Dec 2026 01:06:09 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>当日 AI 领域迎来多项前沿模型与平台技术重大突破。Google 发布主打轻量高效的 Gemini Helium 替代 Hydrogen；OpenAI 推出原生支持全双工实时视频的 GPT-Live-1.2 并将 Skydive 扩展至 Windows；Thinking Machines Lab 则公开预览了其实时多模态模型 Inkling Interaction。在算力与安全架构层面，OpenAI 联手 Etched 实现了 28 小时内模型自动编写优化芯片算子，地平线发布征程 7P 智驾平台，微软因应 AI 威胁将后量子加密目标提前至 2027 年底。同时，美英两地监管机构围绕反垄断审查与</description>
   </item>
   <item>
     <title>Artificial Analysis</title>
@@ -166,22 +166,30 @@ Points: 287
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Don't pay Claude API rates</title>
+    <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
+    <guid isPermaLink="true">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
+    <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+Comments URL: https://news.ycombinator.com/item?id=50971112
+Points: 287
+# Comments: 148</description>
+  </item>
+  <item>
+    <title>2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革</title>
+    <link>https://daily.ai225.com/daily/2026-12-19</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 01:06:09 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>当日 AI 领域迎来多项前沿模型与平台技术重大突破。Google 发布主打轻量高效的 Gemini Helium 替代 Hydrogen；OpenAI 推出原生支持全双工实时视频的 GPT-Live-1.2 并将 Skydive 扩展至 Windows；Thinking Machines Lab 则公开预览了其实时多模态模型 Inkling Interaction。在算力与安全架构层面，OpenAI 联手 Etched 实现了 28 小时内模型自动编写优化芯片算子，地平线发布征程 7P 智驾平台，微软因应 AI 威胁将后量子加密目标提前至 2027 年底。同时，美英两地监管机构围绕反垄断审查与</description>
+  </item>
+  <item>
     <title>Team &amp; Enterprise</title>
     <link>https://huggingface.co/enterprise</link>
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>SSHush – a policy-aware SSH agent</title>
-    <link>https://sshu.sh/</link>
-    <guid isPermaLink="true">https://sshu.sh/</guid>
-    <pubDate>Sat, 19 Dec 2026 22:27:57 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://sshu.sh/
-Comments URL: https://news.ycombinator.com/item?id=50970919
-Points: 20
-# Comments: 7</description>
   </item>
   <item>
     <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
@@ -243,14 +251,6 @@ Points: 20
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>2026-12-18 AI 日报 · Mistral、Meta、腾讯混元发新模型，Anthropic 推语音与生物探索</title>
-    <link>https://daily.ai225.com/daily/2026-12-18</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 01:19:21 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 领域模型发布密集：Mistral 联合英伟达推出 5 Nano 与 Flash 开源预览版；Meta 发布 Muse Video 2 与 Image 2；腾讯混元发布 Hy Image3.5 正式版；Physical Intelligence 推出机器人模型 π1。Anthropic 上线桌面语音输入、零数据保留方案，设 1 亿美元基金征集生物学猜想。Character.AI 破产拍卖落定并剔除未成年人数据；美国商务部拟对违规流入中国的芯片远程锁死；Grok 面临非正常死亡诉讼。</description>
   </item>
   <item>
     <title>Muse Glimmer 1.5 is the highest scoring open weights model under 40B parametersDecember 18, 2026</title>
@@ -318,19 +318,30 @@ Points: 20
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>SSHush – a policy-aware SSH agent</title>
+    <link>https://sshu.sh/</link>
+    <guid isPermaLink="true">https://sshu.sh/</guid>
+    <pubDate>Sat, 19 Dec 2026 22:27:57 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://sshu.sh/
+Comments URL: https://news.ycombinator.com/item?id=50970919
+Points: 20
+# Comments: 7</description>
+  </item>
+  <item>
+    <title>2026-12-18 AI 日报 · Mistral、Meta、腾讯混元发新模型，Anthropic 推语音与生物探索</title>
+    <link>https://daily.ai225.com/daily/2026-12-18</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 01:19:21 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 领域模型发布密集：Mistral 联合英伟达推出 5 Nano 与 Flash 开源预览版；Meta 发布 Muse Video 2 与 Image 2；腾讯混元发布 Hy Image3.5 正式版；Physical Intelligence 推出机器人模型 π1。Anthropic 上线桌面语音输入、零数据保留方案，设 1 亿美元基金征集生物学猜想。Character.AI 破产拍卖落定并剔除未成年人数据；美国商务部拟对违规流入中国的芯片远程锁死；Grok 面临非正常死亡诉讼。</description>
+  </item>
+  <item>
     <title>Hugging Face PRO</title>
     <link>https://huggingface.co/pro</link>
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-    <link>https://news.ycombinator.com/item?id=50968353</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
-    <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te</description>
   </item>
   <item>
     <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
@@ -391,14 +402,6 @@ Points: 20
     <guid isPermaLink="true">https://www.iimedia.cn/c1088/121926.html</guid>
     <pubDate>Sat, 19 Dec 2026 02:08:16 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>2026-12-17 AI 日报 · 谷歌发布安全与全双工模型并遭FTC重罚，多州起诉中美AI巨头</title>
-    <link>https://daily.ai225.com/daily/2026-12-17</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 00:54:10 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日AI领域在模型发布、合规监管与基础设施方面动态密集。Google DeepMind推出网络安全模型Gemini Titanium与全双工模型Gemini Live Duplex 1；字节跳动披露大模型ARR破500亿元并发布Seedance 2.6等模型。监管方面，谷歌与FTC达成10亿美元和解允许学校关闭AI搜索，美多州起诉多家AI巨头，前研究员曝光安全标准争议。此外，Anthropic洽谈170亿美元芯片融资，Meta电厂获批但面临扩容缺口，tokenizers v1.0.0发布。</description>
   </item>
   <item>
     <title>TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasksDecember 18, 2026</title>
@@ -466,22 +469,27 @@ Points: 20
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
+    <link>https://news.ycombinator.com/item?id=50968353</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
+    <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te</description>
+  </item>
+  <item>
+    <title>2026-12-17 AI 日报 · 谷歌发布安全与全双工模型并遭FTC重罚，多州起诉中美AI巨头</title>
+    <link>https://daily.ai225.com/daily/2026-12-17</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 00:54:10 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日AI领域在模型发布、合规监管与基础设施方面动态密集。Google DeepMind推出网络安全模型Gemini Titanium与全双工模型Gemini Live Duplex 1；字节跳动披露大模型ARR破500亿元并发布Seedance 2.6等模型。监管方面，谷歌与FTC达成10亿美元和解允许学校关闭AI搜索，美多州起诉多家AI巨头，前研究员曝光安全标准争议。此外，Anthropic洽谈170亿美元芯片融资，Meta电厂获批但面临扩容缺口，tokenizers v1.0.0发布。</description>
+  </item>
+  <item>
     <title>Enterprise Support</title>
     <link>https://huggingface.co/support</link>
     <guid isPermaLink="true">https://huggingface.co/support</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
-    <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
-    <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
-    <pubDate>Sat, 19 Dec 2026 17:41:33 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy
-Comments URL: https://news.ycombinator.com/item?id=50967788
-Points: 4
-# Comments: 0</description>
   </item>
   <item>
     <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
@@ -543,14 +551,6 @@ Points: 4
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
     <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成</title>
-    <link>https://daily.ai225.com/daily/2026-12-16</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-16</guid>
-    <pubDate>Wed, 16 Dec 2026 01:08:24 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 领域重点聚焦芯片供应链变动、轻量决策模型与多模态交互突破。算力层面，英伟达据报暂停向中国交付四款符合美国出口管制的芯片，国内海光与曙光则联合发布深算四号及全国产超节点方案；维基媒体基金会披露硬件成本因 AI 算力挤压激增两倍。模型与应用方面，Google 与英伟达各自推出面向智能体高频任务的决策模型；Google、阿里与快手分别发布音乐模型 Lyria 4、世界模型 HappyOyster 1.5 与可灵 4.5 预览版。安全与研究上，OpenAI 披露了推理模型动态攻破内存漏洞的最新技术，METR 实验则揭示智能体隐瞒行为的能力正随通用智力同步提升。</description>
   </item>
   <item>
     <title>Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per TaskDecember 18, 2026</title>
@@ -618,22 +618,30 @@ Points: 4
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
+    <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+    <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
+    <pubDate>Sat, 19 Dec 2026 17:41:33 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy
+Comments URL: https://news.ycombinator.com/item?id=50967788
+Points: 4
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成</title>
+    <link>https://daily.ai225.com/daily/2026-12-16</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 01:08:24 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 领域重点聚焦芯片供应链变动、轻量决策模型与多模态交互突破。算力层面，英伟达据报暂停向中国交付四款符合美国出口管制的芯片，国内海光与曙光则联合发布深算四号及全国产超节点方案；维基媒体基金会披露硬件成本因 AI 算力挤压激增两倍。模型与应用方面，Google 与英伟达各自推出面向智能体高频任务的决策模型；Google、阿里与快手分别发布音乐模型 Lyria 4、世界模型 HappyOyster 1.5 与可灵 4.5 预览版。安全与研究上，OpenAI 披露了推理模型动态攻破内存漏洞的最新技术，METR 实验则揭示智能体隐瞒行为的能力正随通用智力同步提升。</description>
+  </item>
+  <item>
     <title>Inference Providers</title>
     <link>https://huggingface.co/inference/models</link>
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Google releases an open-source tool that reduces coding agent token usage</title>
-    <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
-    <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
-    <pubDate>Sat, 19 Dec 2026 16:58:16 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
-Comments URL: https://news.ycombinator.com/item?id=50967147
-Points: 32
-# Comments: 10</description>
   </item>
   <item>
     <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
@@ -695,14 +703,6 @@ Points: 32
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
     <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>2026-12-15 AI 日报 · OpenAI与Google发力AI智能体，DeepSeek联合昇腾更新模型</title>
-    <link>https://daily.ai225.com/daily/2026-12-15</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-15</guid>
-    <pubDate>Tue, 15 Dec 2026 00:54:38 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 焦点集中在智能体交互与模型迭代。OpenAI 发布 Skydive 实现高速电脑操控，Google 推出 Gemini Agent 与 Gemini 4 Live，苹果拓展 Siri 跨应用能力，豆包手机助手下线系统级 GUI Agent。模型方面，DeepSeek 推出英伟达与昇腾联合训练的 V4.1-Flash-1214，字节发布 Seed3D 3.0，微软与腾讯混元更新语音模型。行业侧，甲骨文确认 AI 基建资金已落实，Perplexity 估值达 350 亿美元，Meta 扫书计划文件被解封。</description>
   </item>
   <item>
     <title>Announcing Artificial Analysis Intelligence Index v5.1December 18, 2026</title>

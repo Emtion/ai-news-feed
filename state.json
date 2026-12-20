@@ -1,4 +1,46 @@
 {
+ "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
+  "title": "official documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797732277.79436,
+  "desc": "",
+  "ord": 5
+ },
+ "https://api-docs.deepseek.com/news/news260813/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797732277.79436,
+  "desc": "",
+  "ord": 6
+ },
+ "https://api-docs.deepseek.com/news/news260424/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797732277.79436,
+  "desc": "",
+  "ord": 7
+ },
+ "https://api-docs.deepseek.com/news/news251201/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797732277.79436,
+  "desc": "",
+  "ord": 8
+ },
+ "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026": {
+  "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+  "source": "Hacker News 头版",
+  "ts": 1797729746.0,
+  "desc": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\nComments URL: https://news.ycombinator.com/item?id=50972351\nPoints: 40\n# Comments: 11",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-20": {
+  "title": "2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究",
+  "source": "AI 日报 · AI225",
+  "ts": 1797728231.0,
+  "desc": "Meta正式开源300亿参数多模态稠密模型Muse Glimmer 1.5，主打消费级显卡部署与智能体编程；Anthropic则宣布自下代Opus起限制公共用户利用Claude开展预训练研究，并主动减缓研发进阶速度，引发广泛争议。行业与安全层面，Google DeepMind可解释性负责人离职警示失控风险，特斯拉得州半导体工厂投资预算暴涨至80亿美元，美空管AI系统遭遇国会举报；工程落地方面，地平线舱驾融合芯片首搭量产车型，vLLM与高校在异构强化学习与系统优化上取得实质进展。",
+  "ord": 0
+ },
  "https://api-docs.deepseek.com/news/news250929/": {
   "title": "this documentation",
   "source": "DeepSeek 更新日志",
@@ -151,7 +193,7 @@
   "source": "Hacker News 头版",
   "ts": 1797704970.0,
   "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-  "ord": 2
+  "ord": 3
  },
  "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -4156,47 +4198,5 @@
   "ts": 1797022286.4229429,
   "desc": "",
   "ord": 5
- },
- "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
-  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-  "source": "The Verge AI",
-  "ts": 1797015600.0,
-  "desc": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this informat",
-  "ord": 0
- },
- "https://openai.com/index/introducing-gpt-6-3-astra": {
-  "title": "Introducing GPT‑6.3 Astra",
-  "source": "OpenAI News",
-  "ts": 1797015600.0,
-  "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-  "ord": 0
- },
- "https://openai.com/index/introducing-gpt-6-3-astra/": {
-  "title": "GPT-6.3 Astra",
-  "source": "Hacker News 头版",
-  "ts": 1797015468.0,
-  "desc": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 555\n# Comments: 282",
-  "ord": 0
- },
- "https://arxiv.org/abs/2509.24372": {
-  "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-  "source": "Hacker News 头版",
-  "ts": 1797009176.0,
-  "desc": "Article URL: https://arxiv.org/abs/2509.24372\nComments URL: https://news.ycombinator.com/item?id=50855968\nPoints: 101\n# Comments: 20",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": {
-  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-  "source": "TechCrunch AI",
-  "ts": 1797005427.0,
-  "desc": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": {
-  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-  "source": "TechCrunch AI",
-  "ts": 1797005106.0,
-  "desc": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-  "ord": 1
  }
 }
