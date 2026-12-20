@@ -1,4 +1,88 @@
 {
+ "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
+  "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 13
+ },
+ "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint": {
+  "title": "Evaluating a Beam 2.0 Pre-RL CheckpointDecember 11, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 11
+ },
+ "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+  "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 12
+ },
+ "https://api-docs.deepseek.com/guides/build_a_chatbot/": {
+  "title": "Build a Chatbot",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 2
+ },
+ "https://api-docs.deepseek.com/quick_start/pricing/": {
+  "title": "Models & Pricing",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 3
+ },
+ "https://api-docs.deepseek.com/news/news260910/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 4
+ },
+ "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": {
+  "title": "Introducing Muse Spark 1.1",
+  "source": "Meta AI 博客",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 0
+ },
+ "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/": {
+  "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+  "source": "Meta AI 博客",
+  "ts": 1797790820.8752098,
+  "desc": "",
+  "ord": 1
+ },
+ "https://twitter.com/IndieGameJoe/status/2134655237818294442": {
+  "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+  "source": "Hacker News 头版",
+  "ts": 1797788158.0,
+  "desc": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442\nComments URL: https://news.ycombinator.com/item?id=50979301\nPoints: 27\n# Comments: 11",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": {
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "source": "TechCrunch AI",
+  "ts": 1797787594.0,
+  "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+  "ord": 0
+ },
+ "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide": {
+  "title": "Moral Deskilling: How AI Weakens the People Who Decide",
+  "source": "Hacker News 头版",
+  "ts": 1797786812.0,
+  "desc": "Article URL: https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide\nComments URL: https://news.ycombinator.com/item?id=50979008\nPoints: 11\n# Comments: 2",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": {
+  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "source": "TechCrunch AI",
+  "ts": 1797783000.0,
+  "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+  "ord": 1
+ },
  "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/": {
   "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
   "source": "Meta AI 博客",
@@ -97,6 +181,13 @@
   "desc": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
   "ord": 0
  },
+ "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html": {
+  "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+  "source": "雷峰网",
+  "ts": 1797766680.0,
+  "desc": "十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模型训练，背后是一整套人工智能基础设施（AI Infra）。白宇利过去十年的职业生涯，几乎都在这个不大为外界所熟悉的领域度过。2016年5月，曹旭东、夏炎离开商汤筹备Momenta，白宇利以远程顾问的身份参与其中，并于同年9月正式加入公司。彼时，自动驾驶的数据采集还要靠行车记录仪和司机手动换卡。团队从这里起步，逐步打通数据采集、回传、处理和训练的链路。此后，Momenta的业务扩展至高精地图、L4、前",
+  "ord": 0
+ },
  "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html": {
   "title": "北京市首个人工智能安全产业园在朝阳开园",
   "source": "雷峰网",
@@ -158,7 +249,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797747460.9634776,
   "desc": "",
-  "ord": 28
+  "ord": 26
  },
  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": {
   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
@@ -290,8 +381,8 @@
   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
   "source": "Hacker News 头版",
   "ts": 1797728355.0,
-  "desc": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 296\n# Comments: 236",
-  "ord": 2
+  "desc": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 350\n# Comments: 267",
+  "ord": 4
  },
  "https://daily.ai225.com/daily/2026-12-20": {
   "title": "2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究",
@@ -424,7 +515,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -452,7 +543,7 @@
   "source": "Hacker News 头版",
   "ts": 1797704970.0,
   "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-  "ord": 4
+  "ord": 5
  },
  "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -732,7 +823,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 24
+  "ord": 21
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -2398,7 +2489,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -2622,7 +2713,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B": {
   "title": "SteelmanLabs/Dexter-1-0.8B Robotics • Updated 4 days ago • 1.57k • 452",
@@ -3567,7 +3658,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797183498.1113026,
   "desc": "",
-  "ord": 22
+  "ord": 24
  },
  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
   "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -4107,96 +4198,5 @@
   "ts": 1797073460.6109118,
   "desc": "",
   "ord": 23
- },
- "https://www.anthropic.com/news/public-benefit-fund": {
-  "title": "Investing in the public benefit",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 24
- },
- "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
-  "title": "An update on independent evaluators",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 25
- },
- "https://www.anthropic.com/news/2026-us-midterms": {
-  "title": "Preparing for the 2026 US midterms",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 26
- },
- "https://www.anthropic.com/news/singapore-office-opening": {
-  "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 27
- },
- "https://www.anthropic.com/news/distillation-defenses": {
-  "title": "Strengthening our defenses against distillation attacks",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 28
- },
- "https://www.anthropic.com/news/anthropic-cyber-mission": {
-  "title": "Introducing the Anthropic Cyber Mission",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 29
- },
- "https://www.anthropic.com/news/2026-usage-policy-update": {
-  "title": "2026 Usage Policy update",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 29
- },
- "https://www.anthropic.com/news/genesis-mission-commitment": {
-  "title": "Building on our commitment to American scientific discovery",
-  "source": "Anthropic Newsroom",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 29
- },
- "https://api-docs.deepseek.com/": {
-  "title": "DeepSeek API Docs",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 1
- },
- "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": {
-  "title": "ACE-Music/ACE-Music-V1-Flash Text-to-Audio • Updated about 2 hours ago • 35 • 300",
-  "source": "Hugging Face Trending",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 21
- },
- "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
-  "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-  "source": "WIRED AI",
-  "ts": 1797071400.0,
-  "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html": {
-  "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
-  "source": "雷峰网",
-  "ts": 1797071100.0,
-  "desc": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。 开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙",
-  "ord": 1
- },
- "https://news.ycombinator.com/item?id=50864361": {
-  "title": "One-shot fifteen minute game creation as an AI benchmark",
-  "source": "Hacker News 头版",
-  "ts": 1797070740.0,
-  "desc": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b",
-  "ord": 0
  }
 }
