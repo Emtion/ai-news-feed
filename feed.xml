@@ -5,7 +5,14 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 19 Dec 2026 22:07:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 00:56:55 +0000</lastBuildDate>
+  <item>
+    <title>Click for details</title>
+    <link>https://api-docs.deepseek.com/news/news261214/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news261214/</guid>
+    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
+  </item>
   <item>
     <title>Container Repos</title>
     <link>https://huggingface.co/containers</link>
@@ -14,15 +21,15 @@
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>You can't stop us all</title>
-    <link>https://dumpclaude.com/</link>
-    <guid isPermaLink="true">https://dumpclaude.com/</guid>
-    <pubDate>Sat, 19 Dec 2026 21:29:21 +0000</pubDate>
+    <title>Don't pay Claude API rates</title>
+    <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
+    <guid isPermaLink="true">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
+    <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://dumpclaude.com/
-Comments URL: https://news.ycombinator.com/item?id=50970379
-Points: 9
-# Comments: 1</description>
+    <description>Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+Comments URL: https://news.ycombinator.com/item?id=50971112
+Points: 287
+# Comments: 148</description>
   </item>
   <item>
     <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
@@ -152,10 +159,10 @@ Points: 9
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Click for details</title>
-    <link>https://api-docs.deepseek.com/news/news261214/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news261214/</guid>
-    <pubDate>Tue, 15 Dec 2026 05:04:42 +0000</pubDate>
+    <title>DeepSeek API Docs</title>
+    <link>https://api-docs.deepseek.com/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/</guid>
+    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
@@ -166,12 +173,15 @@ Points: 9
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code</title>
-    <link>https://news.ycombinator.com/item?id=50968353</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
-    <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
+    <title>SSHush – a policy-aware SSH agent</title>
+    <link>https://sshu.sh/</link>
+    <guid isPermaLink="true">https://sshu.sh/</guid>
+    <pubDate>Sat, 19 Dec 2026 22:27:57 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te</description>
+    <description>Article URL: https://sshu.sh/
+Comments URL: https://news.ycombinator.com/item?id=50970919
+Points: 20
+# Comments: 7</description>
   </item>
   <item>
     <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
@@ -301,10 +311,10 @@ Points: 9
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>DeepSeek API Docs</title>
-    <link>https://api-docs.deepseek.com/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/</guid>
-    <pubDate>Sat, 12 Dec 2026 11:04:20 +0000</pubDate>
+    <title>Click here to view the guide</title>
+    <link>https://api-docs.deepseek.com/guides/build_a_chatbot/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/guides/build_a_chatbot/</guid>
+    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
@@ -315,15 +325,12 @@ Points: 9
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
-    <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
-    <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
-    <pubDate>Sat, 19 Dec 2026 17:41:33 +0000</pubDate>
+    <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
+    <link>https://news.ycombinator.com/item?id=50968353</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
+    <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy
-Comments URL: https://news.ycombinator.com/item?id=50967788
-Points: 4
-# Comments: 0</description>
+    <description>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te</description>
   </item>
   <item>
     <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
@@ -452,9 +459,9 @@ Points: 4
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Click here to view the guide</title>
-    <link>https://api-docs.deepseek.com/guides/build_a_chatbot/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/guides/build_a_chatbot/</guid>
+    <title>Models &amp; Pricing</title>
+    <link>https://api-docs.deepseek.com/quick_start/pricing/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/pricing/</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
@@ -466,15 +473,15 @@ Points: 4
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Google releases an open-source tool that reduces coding agent token usage</title>
-    <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
-    <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
-    <pubDate>Sat, 19 Dec 2026 16:58:16 +0000</pubDate>
+    <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
+    <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+    <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
+    <pubDate>Sat, 19 Dec 2026 17:41:33 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
-Comments URL: https://news.ycombinator.com/item?id=50967147
-Points: 32
-# Comments: 10</description>
+    <description>Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy
+Comments URL: https://news.ycombinator.com/item?id=50967788
+Points: 4
+# Comments: 0</description>
   </item>
   <item>
     <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
@@ -604,9 +611,9 @@ Points: 32
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Models &amp; Pricing</title>
-    <link>https://api-docs.deepseek.com/quick_start/pricing/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/pricing/</guid>
+    <title>this documentation</title>
+    <link>https://api-docs.deepseek.com/news/news260910/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260910/</guid>
     <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
     <source>DeepSeek 更新日志</source>
   </item>
@@ -618,15 +625,15 @@ Points: 32
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Mitnc – MIT for everyone except Anthropic license</title>
-    <link>https://github.com/the-shop/mitnc</link>
-    <guid isPermaLink="true">https://github.com/the-shop/mitnc</guid>
-    <pubDate>Sat, 19 Dec 2026 16:14:51 +0000</pubDate>
+    <title>Google releases an open-source tool that reduces coding agent token usage</title>
+    <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
+    <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
+    <pubDate>Sat, 19 Dec 2026 16:58:16 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/the-shop/mitnc
-Comments URL: https://news.ycombinator.com/item?id=50966598
-Points: 591
-# Comments: 187</description>
+    <description>Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
+Comments URL: https://news.ycombinator.com/item?id=50967147
+Points: 32
+# Comments: 10</description>
   </item>
   <item>
     <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
@@ -754,13 +761,6 @@ Points: 591
     <guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</guid>
     <pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
     <source>Google DeepMind</source>
-  </item>
-  <item>
-    <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news260910/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260910/</guid>
-    <pubDate>Fri, 11 Dec 2026 20:51:26 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
   </item>
 </channel>
 </rss>

@@ -1,4 +1,116 @@
 {
+ "https://api-docs.deepseek.com/news/news250929/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 9
+ },
+ "https://api-docs.deepseek.com/news/news250120/": {
+  "title": "DeepSeek-R1 Release",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 10
+ },
+ "https://api-docs.deepseek.com/news/news1226/": {
+  "title": "introducing DeepSeek-V3",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 11
+ },
+ "https://api-docs.deepseek.com/news/news0802/": {
+  "title": "Context Caching is Available 2024/08/02",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 12
+ },
+ "https://api-docs.deepseek.com/news/news0725/": {
+  "title": "New API Features 2024/07/25",
+  "source": "DeepSeek 更新日志",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 13
+ },
+ "https://huggingface.co/storage": {
+  "title": "Storage Buckets",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 6
+ },
+ "https://huggingface.co/models?pipeline_tag=text-generation": {
+  "title": "Text Generation",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 7
+ },
+ "https://huggingface.co/models?pipeline_tag=image-text-to-text": {
+  "title": "Image-Text-to-Text",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 8
+ },
+ "https://huggingface.co/models?pipeline_tag=image-to-image": {
+  "title": "Image-to-Image",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 9
+ },
+ "https://huggingface.co/models?pipeline_tag=text-to-speech": {
+  "title": "Text-to-Speech",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 10
+ },
+ "https://huggingface.co/models?library=tf": {
+  "title": ".cls-1 { fill: none; } .cls-2 { clip-path: url(#clip-path); } .cls-3 { fill: url(#linear-gradient); } .cls-4 { clip-path: url(#clip-path-2); } .cls-5 { fill: url(#linear-gradient-2); } google-tensorflow TensorFlow",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 11
+ },
+ "https://huggingface.co/models?library=jax": {
+  "title": ".J { stroke: #dce0df; } .K { stroke-linejoin: round; } JAX",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 12
+ },
+ "https://huggingface.co/models?library=transformers.js": {
+  "title": "Transformers.js",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 13
+ },
+ "https://huggingface.co/models?inference_provider=featherless-ai": {
+  "title": "Featherless AI",
+  "source": "Hugging Face Trending",
+  "ts": 1797728177.2871466,
+  "desc": "",
+  "ord": 14
+ },
+ "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
+  "title": "Don't pay Claude API rates",
+  "source": "Hacker News 头版",
+  "ts": 1797720427.0,
+  "desc": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 287\n# Comments: 148",
+  "ord": 0
+ },
+ "https://sshu.sh/": {
+  "title": "SSHush – a policy-aware SSH agent",
+  "source": "Hacker News 头版",
+  "ts": 1797719277.0,
+  "desc": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 20\n# Comments: 7",
+  "ord": 1
+ },
  "https://huggingface.co/settings/hardware": {
   "title": "Add your hardware",
   "source": "Hugging Face Trending",
@@ -20,13 +132,6 @@
   "desc": "",
   "ord": 29
  },
- "https://dumpclaude.com/": {
-  "title": "You can't stop us all",
-  "source": "Hacker News 头版",
-  "ts": 1797715761.0,
-  "desc": "Article URL: https://dumpclaude.com/\nComments URL: https://news.ycombinator.com/item?id=50970379\nPoints: 9\n# Comments: 1",
-  "ord": 0
- },
  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
   "source": "TechCrunch AI",
@@ -42,11 +147,11 @@
   "ord": 1
  },
  "https://news.ycombinator.com/item?id=50968353": {
-  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
   "source": "Hacker News 头版",
   "ts": 1797704970.0,
   "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-  "ord": 1
+  "ord": 2
  },
  "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -564,7 +669,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797575623.7958193,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://github.com/features/ai": {
   "title": "Build with Copilot",
@@ -1103,7 +1208,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -1992,7 +2097,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://daily.ai225.com/daily/2026-12-16": {
   "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
@@ -3770,7 +3875,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797073460.6109118,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": {
   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -4093,110 +4198,5 @@
   "ts": 1797005106.0,
   "desc": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
   "ord": 1
- },
- "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": {
-  "title": "Jensen Huang had another bad day in Congress",
-  "source": "TechCrunch AI",
-  "ts": 1797004767.0,
-  "desc": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-  "ord": 2
- },
- "https://news.ycombinator.com/item?id=50854831": {
-  "title": "Ask HN: Technical books for learning AI?",
-  "source": "Hacker News 头版",
-  "ts": 1797004635.0,
-  "desc": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 229\n# Comments: 107",
-  "ord": 7
- },
- "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": {
-  "title": "The minimalist phones are starting to figure it out",
-  "source": "The Verge AI",
-  "ts": 1797001200.0,
-  "desc": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-  "ord": 1
- },
- "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
-  "title": "Easing power grid congestion",
-  "source": "Google DeepMind",
-  "ts": 1797001174.0,
-  "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/516661.html": {
-  "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-  "source": "量子位",
-  "ts": 1796998367.0,
-  "desc": "两款语音模型，一并放送",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/516571.html": {
-  "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-  "source": "量子位",
-  "ts": 1796997228.0,
-  "desc": "SenseNova Realita",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/dEwYMUs9gWDZEPry.html": {
-  "title": "羊年贺岁装帧册首次线上发行，支付宝上可预约",
-  "source": "雷峰网",
-  "ts": 1796995140.0,
-  "desc": "想收藏2027年贺岁纪念币、纪念钞的朋友，今年可以在支付宝上预约购买了！2027年贺岁普通纪念币纪念钞装帧册将于12月22日开启线上预约。用户打开支付宝，搜索「中钞货币文化」或「贺岁装帧册」，进入中钞货币文化小程序，即可参与。支付宝可预约总量100万册，为此次可预约数量最多的官方渠道。即日起，用户还可订阅活动提醒，及时获取预约开启通知。（先订阅，12月22日起可上支付宝预约羊年贺岁装帧册）据了解，每册羊年贺岁装帧册由一枚羊年纪念币和一张羊年纪念钞组成，采用原厂装帧，定价68元。作为第三轮生肖贺岁普通纪念币的开篇之作，羊年纪念币在工艺上迎来多项升级：首次采用复合铜合金材质，也是中国首枚彩色贺岁普",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/GpfobgykqeaIZg7R.html": {
-  "title": "美团民宿报告：约48万家民宿开在非遗美食200米生活圈内",
-  "source": "雷峰网",
-  "ts": 1796994420.0,
-  "desc": "12月11日，美团发布《2026民宿年度洞察报告》：住宿用户人均年出游4.6次，成都、重庆、昆明登顶民宿入住热榜，“特色民宿”搜索量同比增长33%；暑期连住7天及以上的订单量同比增长近三成。全国约48万家民宿开在非遗美食商户200米生活圈内，成都超40万异地游客在住民宿同时体验非遗美食。雷峰网 雷峰网",
-  "ord": 1
- },
- "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": {
-  "title": "Meta’s Muse Charm is a little too cute",
-  "source": "The Verge AI",
-  "ts": 1796994000.0,
-  "desc": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-  "ord": 2
- },
- "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": {
-  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-  "source": "The Verge AI",
-  "ts": 1796994000.0,
-  "desc": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warr",
-  "ord": 3
- },
- "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html": {
-  "title": "中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统",
-  "source": "雷峰网",
-  "ts": 1796991720.0,
-  "desc": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。全新「萤火光引擎 2.0」将全彩光机体积压缩至 0.15 cm³，成为全球最小量产全彩 MicroLED 光引擎；配套的「蓝湖光波导 DUV」则将半导体制造中的深紫外光刻与干法刻蚀工艺引入光波导制造，在显示效果与镜片通透性方面实现进一步突破。第四代彩色光学系统由此在核心器件微型化、光学工艺创新与精密制造等环节实现系统性升级。首发搭载第四代彩色光学系统的雷鸟 iO+ 同步亮相。黑稿与此同时，雷鸟创新围绕 iO 系列推出一系列重磅软件更新，涵盖专用 AI 大模型、导航、AI 办公",
-  "ord": 2
- },
- "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
-  "title": "official documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 5
- },
- "https://api-docs.deepseek.com/news/news260813/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 6
- },
- "https://api-docs.deepseek.com/news/news260424/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 7
- },
- "https://api-docs.deepseek.com/news/news251201/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1796991090.6331847,
-  "desc": "",
-  "ord": 8
  }
 }
