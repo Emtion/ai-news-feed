@@ -1,4 +1,256 @@
 {
+ "https://www.iimedia.cn/c400/111060.html": {
+  "title": "艾媒咨询 | 2025年中国机器人租赁产业市场状况及标杆企业经营数据分析报告",
+  "source": "艾媒网",
+  "ts": 1797879340.724836,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.anthropic.com/news/updating-claudes-constitution": {
+  "title": "Updating Claude’s constitution",
+  "source": "Anthropic Newsroom",
+  "ts": 1797879340.724836,
+  "desc": "",
+  "ord": 10
+ },
+ "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+  "title": "Qwen/Qwen4-35B-A3B Image-Text-to-Text • 57B • Updated 14 days ago • 456k • • 11k",
+  "source": "Hugging Face Trending",
+  "ts": 1797879340.724836,
+  "desc": "",
+  "ord": 19
+ },
+ "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
+  "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
+  "source": "Hugging Face Trending",
+  "ts": 1797879340.724836,
+  "desc": "",
+  "ord": 26
+ },
+ "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
+  "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF Image-Text-to-Text • 28B • Updated about 5 hours ago • 1.34M • 644",
+  "source": "Hugging Face Trending",
+  "ts": 1797879340.724836,
+  "desc": "",
+  "ord": 29
+ },
+ "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+  "title": "Another AI employee leaves Google over frontier pacing concerns",
+  "source": "TechCrunch AI",
+  "ts": 1797876817.0,
+  "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "source": "Hugging Face 博客",
+  "ts": 1797876759.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "source": "TechCrunch AI",
+  "ts": 1797876335.0,
+  "desc": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+  "title": "Proton takes on Google Translate with a privacy-focused translation service",
+  "source": "TechCrunch AI",
+  "ts": 1797874949.0,
+  "desc": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+  "ord": 2
+ },
+ "https://news.ycombinator.com/item?id=50993690": {
+  "title": "Ask HN: So, where is all the improvement?",
+  "source": "Hacker News 头版",
+  "ts": 1797874046.0,
+  "desc": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.So ",
+  "ord": 0
+ },
+ "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "source": "Hugging Face 博客",
+  "ts": 1797872929.0,
+  "desc": "",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": {
+  "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+  "source": "TechCrunch AI",
+  "ts": 1797872400.0,
+  "desc": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+  "ord": 3
+ },
+ "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds": {
+  "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+  "source": "Hacker News 头版",
+  "ts": 1797871761.0,
+  "desc": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds\nComments URL: https://news.ycombinator.com/item?id=50993159\nPoints: 51\n# Comments: 53",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": {
+  "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+  "source": "TechCrunch AI",
+  "ts": 1797871331.0,
+  "desc": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+  "ord": 4
+ },
+ "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/": {
+  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "source": "Hacker News 头版",
+  "ts": 1797868202.0,
+  "desc": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\nComments URL: https://news.ycombinator.com/item?id=50992330\nPoints: 159\n# Comments: 54",
+  "ord": 2
+ },
+ "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic": {
+  "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+  "source": "The Verge AI",
+  "ts": 1797865200.0,
+  "desc": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our gues",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/": {
+  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "source": "TechCrunch AI",
+  "ts": 1797864756.0,
+  "desc": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+  "ord": 5
+ },
+ "https://simmsreeve.com/blog/lucky/": {
+  "title": "I hope Anthropic don’t bring an end to our luck",
+  "source": "Hacker News 头版",
+  "ts": 1797864465.0,
+  "desc": "Article URL: https://simmsreeve.com/blog/lucky/\nComments URL: https://news.ycombinator.com/item?id=50991352\nPoints: 769\n# Comments: 377",
+  "ord": 3
+ },
+ "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": {
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+  "source": "TechCrunch AI",
+  "ts": 1797863650.0,
+  "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "ord": 6
+ },
+ "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": {
+  "title": "Instinct is the first AI agent given access to Amazon listings",
+  "source": "The Verge AI",
+  "ts": 1797861600.0,
+  "desc": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platf",
+  "ord": 1
+ },
+ "https://openai.com/index/voyager": {
+  "title": "Introducing OpenAI Voyager",
+  "source": "OpenAI News",
+  "ts": 1797861600.0,
+  "desc": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+  "ord": 0
+ },
+ "https://openai.com/index/voyager/": {
+  "title": "OpenAI Voyager",
+  "source": "Hacker News 头版",
+  "ts": 1797861481.0,
+  "desc": "Article URL: https://openai.com/index/voyager/\nComments URL: https://news.ycombinator.com/item?id=50990681\nPoints: 412\n# Comments: 309",
+  "ord": 4
+ },
+ "https://openai.com/index/gpt-ada-physics/": {
+  "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+  "source": "Hacker News 头版",
+  "ts": 1797861381.0,
+  "desc": "Article URL: https://openai.com/index/gpt-ada-physics/\nComments URL: https://news.ycombinator.com/item?id=50990663\nPoints: 250\n# Comments: 73",
+  "ord": 5
+ },
+ "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/": {
+  "title": "I am not afraid for the future of mathematics",
+  "source": "Hacker News 头版",
+  "ts": 1797855903.0,
+  "desc": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/\nComments URL: https://news.ycombinator.com/item?id=50989626\nPoints: 121\n# Comments: 103",
+  "ord": 6
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": {
+  "title": "When we look at AI all we see is ourselves",
+  "source": "The Verge AI",
+  "ts": 1797854400.0,
+  "desc": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang ",
+  "ord": 2
+ },
+ "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/": {
+  "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+  "source": "WIRED AI",
+  "ts": 1797854400.0,
+  "desc": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html": {
+  "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+  "source": "雷峰网",
+  "ts": 1797851700.0,
+  "desc": "要闻提示1.特朗普：芯片是中国制造的，不卖中国很荒唐2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器3.再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣”4.辞任岚图汽车董事长仅一周！卢放新职务曝光：出任东风本田董事长5.苹果：正研发新一代AI智能体6.Anthropic：将限制下一代Opus模型参与大模型预训练研究今日头条特朗普：芯片是中国制造的，不卖中国很荒唐12 月 20 日消息，据媒体报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说，“我们在讨",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html": {
+  "title": "九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”",
+  "source": "雷峰网",
+  "ts": 1797851460.0,
+  "desc": "12月19日，雷峰网在深圳举行的第九届全球人工智能与机器人大会（GAIR 2026）上揭晓AIR 50强榜单。九章云极DataCanvas获评“最佳基础设施奖”类别下的“年度AI Infra计算优化突破奖”。GAIR 2026大会现场，九章云极获颁“年度AI Infra计算优化突破奖”自2016年创立以来，GAIR汇聚了图灵奖和诺贝尔奖得主、院士、人工智能国际顶会主席及众多科技企业领袖，持续关注人工智能的前沿突破与产业实践。雷峰网在“最佳基础设施奖”的评选说明中写道：“每一次模型能力的跃升，每一次AI应用的大规模普及，背后都离不开基础设施的持续演进。”榜单关注的算力平台、软硬件协同与AI系统工",
+  "ord": 1
+ },
+ "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/": {
+  "title": "2026 Was the Year of ‘Too Big to Fire’",
+  "source": "WIRED AI",
+  "ts": 1797850800.0,
+  "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+  "ord": 1
+ },
+ "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/": {
+  "title": "Why People Hate Data Centers This Time Around",
+  "source": "WIRED AI",
+  "ts": 1797850800.0,
+  "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html": {
+  "title": "零下40℃见真章，启境双智能旗舰驰骋漠河",
+  "source": "雷峰网",
+  "ts": 1797850260.0,
+  "desc": "低温启动、积雪遮线、冰雪打滑、弱信号和车内采暖，直接关系冬季出行的安全与舒适。启境汽车冰雪狂欢季围绕这些真实需求，检验双智能旗舰在极寒环境下的综合实力。12月19日，在冬测最佳考场漠河，启境GT7、启境GX7双智能旗舰在零下40℃环境中，通过设置封闭场地冰雪驾控挑战、漠河至哈尔滨约1300公里跨城长测、荒野露营等体验环节，检验低附着路面操控、辅助驾驶、远途通信、续航能力等方面表现，真实全面地展示在用户面前。以技术实力筑牢冬季出行底气，让每一程都更安心、更舒适、更从容。稳得住，也玩得开，双车实力挑战冰雪驾控冰上漂雪上漂，驾趣无限。在零下40℃的封闭专业冰面场地，新一代智能猎装启境GT7完成68k",
+  "ord": 2
+ },
+ "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/": {
+  "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+  "source": "WIRED AI",
+  "ts": 1797849900.0,
+  "desc": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+  "ord": 3
+ },
+ "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html": {
+  "title": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
+  "source": "雷峰网",
+  "ts": 1797844800.0,
+  "desc": "谁掌握算力，谁就掌握谷歌 AI？    作者丨刘昱    编辑丨岑峰                                                                                                       今年早些时候的一个周六上午，谷歌联合创始人谢尔盖·布林（Sergey Brin）召集了公司几位 AI 业务高管开了一场会议。他们要讨论的是一个相当敏感的问题，算力。据英国《金融时报》 12 月 17 日报道，多位知情人士透露，当时 Gemini 的三位技术负责人 Jeff Dean、Noam Shazeer 和 Oriol ",
+  "ord": 3
+ },
+ "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html": {
+  "title": "智驾再不收费，这个行业就快撑不住了",
+  "source": "雷峰网",
+  "ts": 1797844620.0,
+  "desc": "特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。作者 | 倪萍、王瑞昊编辑 | 王瑞昊北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。据报道，这家公司近日宣布停工待产。数百名员工9月、10月的工资尚未发放，社保、公积金断缴，部分员工的差旅费也没能报销。另一家智驾公司也在裁员。据雷峰网了解，某智驾公司从11月底开始拟定裁员名单，部分业务组的裁员比例在三成左右。一个120人左右的感知团队，裁掉了约30人。留给部分员工的交接时间，只有三四天。十年前，国内第一批智驾公司相继成立。彼时，困扰这批创业者的一个问题是，自动驾驶到底什么时候才能量产？十年后，国内车企已经把高阶智驾",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html": {
+  "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
+  "source": "雷峰网",
+  "ts": 1797844140.0,
+  "desc": "同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。12月17日，全新智己LS9 2.0正式上市，起售价31.98万元，较一周前公布的预售权益价低了2万元。雷峰网了解到，在这款大六座增程SUV上，全线控底盘、三颗激光雷达、英伟达Thor辅助驾驶芯片和高通骁龙SA8797座舱芯片，从入门版开始就全部配齐。从理想L9、问界M9，到领克900、极氪9X、蔚来ES9和智己LS9，过去几年，中国车企不约而同地把一辆大尺寸SUV放到了各自产品序列的顶端。大六座的走红，给做智驾的工程师出了一道难题。车",
+  "ord": 5
+ },
+ "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html": {
+  "title": "GPT-6.3 Astra，快被网友玩成「物理外挂」了",
+  "source": "雷峰网",
+  "ts": 1797844080.0,
+  "desc": "能破微信聊天马赛克？用 Ultra 试了一次成功一次失败。    作者丨刘昱    编辑丨岑峰                                                                                                       GPT-6.3 Astra 最近让网友有点忙。如果把一段钢琴演奏视频丢给 AI，你希望它做什么？有网友把一段 Jimi Hendrix（吉米・亨德里克斯）的现场演奏视频交给 6.3 Astra，然后拿到一份“跟着视频走”的吉他教学：画面里有演奏标注，旁边有同步变化的指板和吉他谱，连滑音、推弦等演奏细",
+  "ord": 6
+ },
  "https://www.cloudquell.com/blog/new-ai-models-october-2026/": {
   "title": "October 2026 releases, in depth",
   "source": "CloudQuell 发布日志",
@@ -62,12 +314,68 @@
   "desc": "",
   "ord": 10
  },
+ "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html": {
+  "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+  "source": "雷峰网",
+  "ts": 1797842400.0,
+  "desc": "12月21日消息，AI产品榜（AICPB）发布2026年11月桌面榜，百度搭子月活达到1229.79万，环比增长50.18%，位列国内AI办公智能体增速榜第一。月活规模方面，腾讯WorkBuddy以1779.66万位列第一，百度搭子位列第二。在企业级AI市场，百度搭子已覆盖70余个行业、7000余家企业。近期，百度搭子中标华润员工智能助手采购项目，并在招商局集团企业级智能体平台采购项目中位列第一中标候选人。此前，百度搭子已在恒丰银行、光大永明人寿、中信建投等五个采购项目中位列第一候选人。﻿作为百度布局智能组织的核心产品，百度搭子定位为“支持组织进化的智能体”，面向企业打造以任务为中心的统一工作",
+  "ord": 7
+ },
+ "https://www.leiphone.com/category/transportation/3RRStmRslgLzsm0m.html": {
+  "title": "极氪首次卖到139.9万元，要把「光辉」做成自己的迈巴赫",
+  "source": "雷峰网",
+  "ts": 1797840660.0,
+  "desc": "极氪终于将一款量产车的价格推到了百万元以上。12月17日，焕新极氪009光辉正式上市，共推出光辉、光辉典藏版和光辉敦煌限定版三个版本，售价分别为79.9万元、89.9万元和139.9万元，新车将于2027年1月陆续开启交付。其中，极氪与敦煌官方合作打造的敦煌限定版，是极氪品牌成立五年来首款售价突破百万元的车型，全球限量发售99台，中国内地市场分配到的名额为66台。为了给这款旗舰车型造势，极氪还邀请了张国立、孙杨、何超莲等多位极氪车主来到发布会现场。其中，张国立以极氪品质推荐官的身份登台，为新车站台。不过，相较于一款售价接近140万元的限定版车型，这场发布会上更值得关注的一个信号是，极氪正式为「",
+  "ord": 8
+ },
+ "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html": {
+  "title": "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率",
+  "source": "雷峰网",
+  "ts": 1797839580.0,
+  "desc": "今日，北京智源人工智能研究院正式发布新一代全原子生物分子生成模型 OpenComplex 2.5（OC2.5）。同期，众智FlagOS社区正式发布OC2.5昇腾适配代码及推理镜像，实现前沿AI制药模型发布首日（Day-0）即在国产算力上获得高性能训练与推理支持。OC2.5能够为蛋白质、核酸和小分子生成多种可能的三维构象，刻画生物分子在不同状态下的空间结构变化。作为智源开源药物设计引擎 OCDDE v0.1 的核心采样模型，OC2.5为成药口袋发现、候选靶点排序、结合姿态验证等关键环节提供支撑。在模型团队开展的PoseBusters v2评测中，307个复合物里有86.0%的预测结果同时满足结构",
+  "ord": 9
+ },
+ "https://www.leiphone.com/category/industrynews/4D6dVflBITyJNboh.html": {
+  "title": "三季报里的华帝，利润承压、家底却在变厚",
+  "source": "雷峰网",
+  "ts": 1797839160.0,
+  "desc": "10月28日晚，华帝股份披露2026年第三季度报告。前三季度，公司实现营业收入36.80亿元，同比下降11.49%；归母净利润2.15亿元，同比下降39.47%。第三季度单季，公司营业收入12.19亿元，收入降幅由二季度的17.22%收窄至10.22%；单季归母净利润4220.18万元，同比下降49.59%。整体总额呈现收缩态势，但细分科目下的变动实则暗藏门道。将费用列支、架构调整、研发投入等维度逐一拆解梳理，远比单一的总额数据更能清晰展现这家企业当下的战略抉择。营收承压，降幅与大盘一同收窄行业总体上看，据奥维云网（AVC）推总数据，2026年前9个月，中国家电大盘（不含3C）零售额录得604",
+  "ord": 10
+ },
+ "https://www.leiphone.com/category/industrynews/9Pipd1fMME3bOoSq.html": {
+  "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布",
+  "source": "雷峰网",
+  "ts": 1797836520.0,
+  "desc": "稀土掘金公布了 2026 JueJinXLab 年度大会议程。本届大会将于 12 月 26 日（周六）在深圳大中华希尔顿酒店举行。围绕「AI 带来的新生意」，上午主论坛从产业变化谈起，下午四个分会场则聚焦更具体的问题：智能体怎样参与日常工作，开发者如何找到第一个用户，产品又如何打开国内外市场。观众还可到展区体验作品，或参加贯穿上下午的四场播客开放麦。线下观众可免费报名。上午主论坛：产业、编程语言与空间计算上午主论坛由字节跳动开发者社区产品运营负责人宋蕴真代表主办方致辞。随后，深圳市龙华数据有限公司党委副书记、总经理张治强将结合产业实践，谈 AI 正在催生哪些新的商业机会。另外两场演讲，一场关注",
+  "ord": 11
+ },
+ "https://www.leiphone.com/category/transportation/qtmOU9Eru12UgPBW.html": {
+  "title": "BBA的「56E」危险了？",
+  "source": "雷峰网",
+  "ts": 1797836340.0,
+  "desc": "李斌放话，三年内，30万级轿车市场最主要的产品形态会是智能电动旅行车。作者 | 王瑞昊编辑 | 张   贤在蔚来2026年三季度财报电话会上，李斌曾对两款即将换代的车型寄予厚望。他预计，全新ES6和ET5T有望改写各自市场格局，月销量达到1万辆甚至1.5万辆。半个多月后，蔚来打出了第一张牌——全新ET5T。12月19日晚，在武汉举办的2026 NIO Day上，蔚来跳过预售环节，直接公布了全新ET5T的最终售价。新车共推出长续航豪华版、高性能签名版、等高线特别版三个版本，售价分别为27.88万元、29.88万元和31.88万元。采用BaaS电池租用方案，售价分别为17.08万元、19.08万元",
+  "ord": 12
+ },
  "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html": {
   "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
   "source": "雷峰网",
   "ts": 1797833880.0,
   "desc": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？问题未必只在模型。任务是否被准确描述、本体差异是否被充分考虑、训练数据是否覆盖关键操作，以及现场反馈能否持续回流，都会影响物理AI的最终表现。对行业而言，数据短缺之外，另一个同样突出的挑战是：如何定义真正有用的数据。「雷峰网消息」12月18日，恺望数据AI数据商店在北京亦庄正式启用。作为全球首个建成并面向物理AI（Physical AI）市场开放交易的实体数据商店，这里不只可以提供来自真实场景、满足供需流通的数据产品，还呈现了“数据”作为未来重要的基础设施，如何以场",
   "ord": 0
+ },
+ "https://openai.com/index/gpt-ada-physics": {
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "source": "OpenAI News",
+  "ts": 1797832800.0,
+  "desc": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "ord": 1
+ },
+ "https://openai.com/index/next-generation-game-development": {
+  "title": "The next generation of game development",
+  "source": "OpenAI News",
+  "ts": 1797831840.0,
+  "desc": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "ord": 2
  },
  "https://www.leiphone.com/category/industrynews/Ep7HUjrp1GLC3wqU.html": {
   "title": "第四届智能车载光峰会在东莞举行，首提“含光量”概念",
@@ -270,56 +578,56 @@
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 14
+  "ord": 15
  },
  "https://www.anthropic.com/news/roadshow-launch": {
   "title": "Anthropic launches roadshow for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
   "title": "AI for Science expands to foundations and research institutions",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://www.anthropic.com/news/expanding-partnership-gsa": {
   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://www.anthropic.com/news/s1-sec": {
   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
   "title": "Donating Agent Skills to the Agentic AI Foundation",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
   "title": "Open call for guest investigators in the life sciences",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://words.filippo.io/yubikey-agent-pqc/": {
   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
@@ -391,47 +699,40 @@
   "desc": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 15\n# Comments: 11",
   "ord": 3
  },
- "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/": {
-  "title": "Unexpected goal drift during use of an internal model",
-  "source": "Hacker News 头版",
-  "ts": 1797807607.0,
-  "desc": "https://www.reuters.com/business/openai-halts-ai-experiment-...\n\nComments URL: https://news.ycombinator.com/item?id=50982847\nPoints: 258\n# Comments: 217",
-  "ord": 5
- },
  "https://www.anthropic.com/news/public-benefit-fund": {
   "title": "Investing in the public benefit",
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
   "title": "An update on independent evaluators",
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://www.anthropic.com/news/2026-us-midterms": {
   "title": "Preparing for the 2026 US midterms",
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://www.anthropic.com/news/singapore-office-opening": {
   "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://www.anthropic.com/news/distillation-defenses": {
   "title": "Strengthening our defenses against distillation attacks",
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.anthropic.com/news/anthropic-cyber-mission": {
   "title": "Introducing the Anthropic Cyber Mission",
@@ -452,14 +753,14 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B Text Generation • 32B • Updated 2 days ago • 4.87k • 402",
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 23
+  "ord": 21
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -802,7 +1103,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797747460.9634776,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": {
   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
@@ -1061,7 +1362,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -1285,14 +1586,14 @@
   "source": "艾媒网",
   "ts": 1797646096.5307717,
   "desc": "",
-  "ord": 0
+  "ord": 2
  },
  "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
   "title": "Expanding our safeguards on AI research",
   "source": "Anthropic Newsroom",
   "ts": 1797646096.5307717,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://github.com/security/advanced-security/secret-protection": {
   "title": "Secret ProtectionSecret scanning and leak prevention",
@@ -1369,7 +1670,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -1474,7 +1775,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -1677,7 +1978,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797561209.505576,
   "desc": "",
-  "ord": 15
+  "ord": 16
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
   "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated 8 days ago • 9.18k • 1.36k",
@@ -2146,7 +2447,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -2559,7 +2860,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797457369.9559395,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": {
   "title": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -3021,14 +3322,14 @@
   "source": "Anthropic Newsroom",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 12
+  "ord": 13
  },
  "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
   "source": "Anthropic Newsroom",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 13
+  "ord": 14
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF Image-Text-to-Text • 20B • Updated about 5 hours ago • 4.77M • 2.27k",
@@ -3252,14 +3553,14 @@
   "source": "Anthropic Newsroom",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Image-Text-to-Text • 26.8M • Updated about 23 hours ago • 12.1M • 3.77k",
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B": {
   "title": "SteelmanLabs/Dexter-1-0.8B Robotics • Updated 4 days ago • 1.57k • 452",
@@ -3897,306 +4198,5 @@
   "ts": 1797267600.0,
   "desc": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI ",
   "ord": 4
- },
- "https://www.producthunt.com/products/viewtower-ai": {
-  "title": "viewtower.ai",
-  "source": "Product Hunt",
-  "ts": 1797264816.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning": {
-  "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-  "source": "The Verge AI",
-  "ts": 1797262024.0,
-  "desc": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits aga",
-  "ord": 5
- },
- "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex": {
-  "title": "Stack Overflow’s boss insists it isn’t dying",
-  "source": "The Verge AI",
-  "ts": 1797260400.0,
-  "desc": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormou",
-  "ord": 6
- },
- "https://www.producthunt.com/products/deepseek": {
-  "title": "DeepSeek-V4.1-Flash-1214",
-  "source": "Product Hunt",
-  "ts": 1797251652.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": {
-  "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-  "source": "WIRED AI",
-  "ts": 1797249600.0,
-  "desc": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-  "ord": 1
- },
- "https://openai.com/index/preserving-human-understanding": {
-  "title": "Preserving human understanding in the age of superintelligence",
-  "source": "OpenAI News",
-  "ts": 1797249600.0,
-  "desc": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-  "ord": 2
- },
- "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/": {
-  "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-  "source": "WIRED AI",
-  "ts": 1797247800.0,
-  "desc": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-  "ord": 2
- },
- "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/": {
-  "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-  "source": "WIRED AI",
-  "ts": 1797246000.0,
-  "desc": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-  "ord": 3
- },
- "https://artificialanalysis.ai/articles/aa-robotics-sim": {
-  "title": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1November 25, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797245653.4083004,
-  "desc": "",
-  "ord": 12
- },
- "https://www.qbitai.com/2026/12/517230.html": {
-  "title": "2万+大学生涌入CANN开源社区搞开发",
-  "source": "量子位",
-  "ts": 1797236965.0,
-  "desc": "调库侠的尽头是手搓算子",
-  "ord": 0
- },
- "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html": {
-  "title": "物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目",
-  "source": "雷峰网",
-  "ts": 1797235920.0,
-  "desc": "绿色转型浪潮正深刻改写全球产业版图，零碳产业园成为承载新工业体系、重塑区域竞争力的重要引擎。12月10日，以“共创零碳产业新城”为主题的2026沧州零碳产业大会在河北省沧州市举办。本届大会由全联新能源商会主办，远景科技集团承办。会上，400余位政产学研界嘉宾汇聚一堂，共探“人工智能+能源”背景下的零碳产业高质量发展之路。大会现场举行“链聚锂电动能，共创零碳新城”启动仪式，沧州市委副书记、市长刘勇，远景科技集团执行董事、远景动力全球首席执行官万飚，以及10家核心供应链企业代表共同参与见证。河北省政府常务副秘书长黄志民表示，沧州这些年充分发挥区位优势，主动抢占绿色低碳新赛道，大力推动零碳园区建设，",
-  "ord": 0
- },
- "https://www.cloudquell.com/blog/new-ai-models-december-2026/": {
-  "title": "December 2026 releases so far, in depth",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797234712.357562,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/google/magenta-realtime-3": {
-  "title": "google/magenta-realtime-3 Audio-to-Audio • Updated 7 days ago • 15k • 462",
-  "source": "Hugging Face Trending",
-  "ts": 1797234712.357562,
-  "desc": "",
-  "ord": 27
- },
- "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF": {
-  "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF Image-Text-to-Text • 56B • Updated 3 days ago • 864k • 494",
-  "source": "Hugging Face Trending",
-  "ts": 1797234712.357562,
-  "desc": "",
-  "ord": 29
- },
- "https://www.qbitai.com/2026/12/517224.html": {
-  "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-  "source": "量子位",
-  "ts": 1797233900.0,
-  "desc": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/517194.html": {
-  "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-  "source": "量子位",
-  "ts": 1797233309.0,
-  "desc": "“智效比”是模型落地的关键",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517193.html": {
-  "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-  "source": "量子位",
-  "ts": 1797233270.0,
-  "desc": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/517161.html": {
-  "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-  "source": "量子位",
-  "ts": 1797232858.0,
-  "desc": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/517135.html": {
-  "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
-  "source": "量子位",
-  "ts": 1797232212.0,
-  "desc": "Infra要从GPU Maxxing转向Token Maxxing",
-  "ord": 5
- },
- "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html": {
-  "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
-  "source": "雷峰网",
-  "ts": 1797230460.0,
-  "desc": "要闻提示1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习2.较42万指导价降价近16万！奥迪A6L价格低至26万3.曝腾讯员工晋升将无需答辩4.拼多多创始人黄峥拟套现5.81亿元5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰”6.90后女子每天仅花3到4小时做AI视频，月入10万元，副业远超主业7.业内人士称魅族手机用 Flyme 系统一直需要交钱8.苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号今日头条三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习12月13日消息，近日，三星电子会长李在镕的长女李元珠（音译，英文名 Madis",
-  "ord": 1
- },
- "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html": {
-  "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
-  "source": "雷峰网",
-  "ts": 1797230460.0,
-  "desc": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向数据源头。行业急需来自真实环境且可直接用于训练的高质量数据，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。围绕这一需求，光鉴科技正式发布Nova 第一人称具身数据系统。不同于以采集数据为主的常规Ego 设备，Nova 从机器人本体的数据需求出发，在光学参数、轨迹精度、复杂场景识别及多传感器扩展等方面形成系统优势，让训练数据从采集源头对齐本体。 Nova 采用头环、双腕环与随身背包组成的可穿戴形态，整机配置 10 路相机：头环 6 颗相机记录第一人称视角画面与周围环境；",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517110.html": {
-  "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
-  "source": "量子位",
-  "ts": 1797230407.0,
-  "desc": "告别Session牢笼",
-  "ord": 6
- },
- "https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html": {
-  "title": "港中文MMLab群英传之李怡康：技术人做投资，懂技术既是优势，也是盲区",
-  "source": "雷峰网",
-  "ts": 1797229380.0,
-  "desc": "“每个行业都是草台班子，但我依然保持敬畏。”作者：李秋悦编辑：吴彤如果当初学了金融，李怡康过往人生或许全然不同。本科他修读经济学双学位，曾计划出国攻读金融，直到2014年汤晓鸥一通招生电话，加上王晓刚后续沟通，最终留在港中文MMLab读博。他半开玩笑感慨，整个博士阶段与汤晓鸥交流总时长，或许不及当年那通电话。此后十年，李怡康几乎踩中每一轮AI热潮。大三因签证受阻，经汤晓鸥推荐进入微软亚洲研究院，初探视觉与传统机器学习；2015年在商汤闫俊杰团队优化检测算法；博士阶段转向多模态，成为段楠组内首位开展视觉与语言融合研究的研究者；2018年赴Facebook Reality Labs钻研图像生成。三",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/517059.html": {
-  "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
-  "source": "量子位",
-  "ts": 1797228651.0,
-  "desc": "新车国内直接挂“尊界”标",
-  "ord": 7
- },
- "https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html": {
-  "title": "对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配",
-  "source": "雷峰网",
-  "ts": 1797225660.0,
-  "desc": "过去几年，中国新能源汽车市场有一个颇为有趣的现象，越来越多的车企开始把自己最好的技术，装进一辆以“9”命名的SUV里。从理想L9、问界M9，到后来的领克900、极氪9X、智己LS9、蔚来ES9，曾经属于少数车企的旗舰SUV市场，如今已经成为中国汽车品牌集中展示技术实力、争夺高端用户的主战场。在12月10日全新智己LS9 2.0预售发布会后的一场沟通会上，有人做了个粗略统计，过去两年，中国汽车市场已经出现了超过20款各式各样的“9系”车型。“今年的9系市场确实比较卷，所有友商都把最好的技术放在9系上，这个市场也从蓝海变成了红海。”智己汽车副总经理徐崟在接受包括雷峰网在内的受访时表示。一个随之而来",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/517036.html": {
-  "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
-  "source": "量子位",
-  "ts": 1797223909.0,
-  "desc": "让Agent主动适应人的习惯",
-  "ord": 8
- },
- "https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html": {
-  "title": "速卖通在厦门启动“欧美新主场”招商：低成本开辟第二增长曲线",
-  "source": "雷峰网",
-  "ts": 1797223260.0,
-  "desc": "阿里速卖通宣布启动2027年第一轮大规模招商，计划2个月内在国内外举办近百场招商会，国内覆盖福建、广东、浙江、湖北、河南等核心跨境产业带，海外重点布局欧洲和美国。12月16日，速卖通“欧美新主场”招商会将在厦门举行，解读欧美市场趋势，公布最新招商政策，帮助中国商家低成本开辟第二增长曲线。公开信息显示，亚马逊全球开店跨境峰会也将于12月15日至17日在厦门举行。 欧洲和美国是中国商家出海的两大核心区域，市场规模大、消费力强、客单价高。2025年，欧洲面向消费者的电商交易额达9110亿欧元，美国零售电商销售额约1.23万亿美元，两地都是万亿美元量级的线上消费市场。刚过去的海外双11，速卖通在这两个",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/517024.html": {
-  "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
-  "source": "量子位",
-  "ts": 1797222992.0,
-  "desc": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
-  "ord": 9
- },
- "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html": {
-  "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
-  "source": "雷峰网",
-  "ts": 1797222900.0,
-  "desc": "AI科技评论独家获悉，近日材料物理智能引擎公司元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资。本轮资金将用于跨尺度材料基础模型迭代、研发平台建设及产业试点。元材新界致力于构建面向真实物理世界的材料智能引擎，通过融合跨尺度材料基础模型、科学计算与仿真、实验验证及产业数据，打通从材料设计、工艺开发到工业制造的研发链路。公司的长期愿景是构建跨尺度材料模型，让AI对材料物理行为的理解转化为可验证、可制造的工程解决",
-  "ord": 2
- },
- "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html": {
-  "title": "物理AI从加速走向兑现，  德勤的关键词是\"可复制性\"",
-  "source": "雷峰网",
-  "ts": 1797221040.0,
-  "desc": "物理AI从加速走向兑现，德勤的关键词是\"可复制性\"12月4日，德勤管理论坛·物理AI峰会在深圳举行。德勤亚太物理人工智能卓越中心主管合伙人孙晓臻在会上给出一组反差明显的数字：目前只有5%的企业认为物理AI正在改变自身组织，这一比例预计三年内升至41%；而真正完成物理AI整合的企业仅占3%，两年内有望升至18%。他们明明已经意识到了问题，却还没来得及采取行动解决。而这，正是今年德勤物理AI峰会的主题：物理AI如何从技术加速走向价值兑现？在德勤的框架里，物理AI指嵌入物理系统、能感知环境、实时决策并执行动作的人工智能，它能够在真实世界里完成\"感知—决策—行动\"的闭环。孙晓臻将其描述为连续的技术演进",
-  "ord": 3
- },
- "https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html": {
-  "title": "16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场",
-  "source": "雷峰网",
-  "ts": 1797216000.0,
-  "desc": "雷峰网消息，12月9日，在吉利银河300万之夜暨银河M8全球上市发布会上，吉利银河旗下首款长续航旗舰大五座SUV——银河M8正式上市。新车共推出230两驱激光版、360两驱激光版、360两驱旗舰版、330三电机四驱旗舰+版四款车型，官方指导价为17.98万-22.58万元，上市限时先享价分别为16.98万元、17.98万元、18.98万元和21.58万元。相比11月24日公布的19.98万-23.58万元的预售价，银河M8的起售价下探了3万元。其中，原本预售价为19.98万元的360两驱激光版，上市限时先享价下调了2万元。与此同时，吉利银河新增了一款纯电续航230公里的入门车型，进一步将价格门",
-  "ord": 4
- },
- "https://www.leiphone.com/category/chips/3Bd7lmv9Qjo9VLby.html": {
-  "title": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦",
-  "source": "雷峰网",
-  "ts": 1797213540.0,
-  "desc": "12月7日至11日，第46届 GITEX GLOBAL 在迪拜举行。九章云极 DataCanvas 参展，围绕主权 AI 与 AI 工厂两条主线，展示一套可在本地部署、可由本地伙伴运营、按实际用量结算的智算云能力。本届展会首次将展览迁至迪拜博览城的迪拜展览中心，官方主题定为“The Global Reset 2027 – Through a New Lens”，同时新设 GITEX Super Data Centre 展区，专供 AI 算力与数据中心基础设施展示。  九章云极将主题中的“重置”理解为需求结构的一次调整。全球每天产生的 Token 已远超人类直接输入的量，绝大部分发生在机器与机器",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html": {
-  "title": "为什么这家新成立具身智能公司能连获产业方投资？",
-  "source": "雷峰网",
-  "ts": 1797212760.0,
-  "desc": "近日，慧启动元获多家产业方数千万元新一轮投资，上海某头部具身智能公司等多个产投方参与。放在当前具身智能融资环境里，这条消息真正值得看的，不是“又一家公司拿了钱”，而是产业方为什么愿意在早期阶段连续下注。先给结论：产业方押注的不是又一个机器人本体Demo，而是具身智能规模化应用的基础设施。慧启动元切的是一个更“脏活累活”的问题——机器人从单机能力走向真实作业的系统问题。用一句话说，就是让机器人不仅完成一个动作，而是完成一项工作。切口不是单点能力，而是“作业系统”。具身智能行业不缺会抓取、会行走、会巡检单点的演示，缺的是把感知、决策、设备能力组织进可执行、可反馈的作业流程。慧启动元的核心产品由具身",
-  "ord": 6
- },
- "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/": {
-  "title": "Young viewers are losing interest in AI-made content",
-  "source": "Hacker News 头版",
-  "ts": 1797212248.0,
-  "desc": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\nComments URL: https://news.ycombinator.com/item?id=50883914\nPoints: 434\n# Comments: 498",
-  "ord": 0
- },
- "https://daily.ai225.com/daily/2026-12-14": {
-  "title": "2026-12-14 AI 日报 · OpenAI公开12篇数学手稿，AI芯片融资今年达2320亿美元",
-  "source": "AI 日报 · AI225",
-  "ts": 1797209595.0,
-  "desc": "今日AI领域聚焦数学推理突破、算力基建与智能体工程实践。OpenAI在GitHub公开12篇数学手稿及Lean形式化证明代码，宣称证明扩展黎曼猜想等难题并获MIT学者部分核验。基建方面，年内AI芯片担保融资规模已达2320亿美元，微软Azure存储因主机代理内存损坏波及多地，内置向量检索的Azure HorizonDB亦上线。生态层面，Anthropic近50万人调研凸显用户对安全与独立思考的担忧，英伟达开源代码精简工具Nanolize，OpenAI披露Codex持续模式细节。",
-  "ord": 0
- },
- "https://openai.com/business/customer-stories/mixi-codex": {
-  "title": "How teams across MIXI build software with Codex",
-  "source": "OpenAI News",
-  "ts": 1797206400.0,
-  "desc": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-  "ord": 4
- },
- "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
-  "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-  "source": "OpenAI News",
-  "ts": 1797206400.0,
-  "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-  "ord": 5
- },
- "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
-  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-  "source": "OpenAI News",
-  "ts": 1797206400.0,
-  "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-  "ord": 6
- },
- "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": {
-  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-  "source": "TechCrunch AI",
-  "ts": 1797198665.0,
-  "desc": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-  "ord": 0
- },
- "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036": {
-  "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-  "source": "Hacker News 头版",
-  "ts": 1797195631.0,
-  "desc": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036\nComments URL: https://news.ycombinator.com/item?id=50881178\nPoints: 0\n# Comments: 0",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": {
-  "title": "Claude users’ biggest request is AI safety",
-  "source": "TechCrunch AI",
-  "ts": 1797190397.0,
-  "desc": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-  "ord": 1
- },
- "https://www.sid.ai/research/llm-output-vs-human-text": {
-  "title": "AI is writing the equivalent of the public internet every 15 days",
-  "source": "Hacker News 头版",
-  "ts": 1797188766.0,
-  "desc": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text\nComments URL: https://news.ycombinator.com/item?id=50879862\nPoints: 415\n# Comments: 262",
-  "ord": 0
- },
- "https://www.iimedia.cn/c400/111150.html": {
-  "title": "艾媒咨询 | 2026年中国AI智能营销白皮书",
-  "source": "艾媒网",
-  "ts": 1797183498.1113026,
-  "desc": "",
-  "ord": 1
  }
 }
