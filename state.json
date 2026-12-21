@@ -1,4 +1,123 @@
 {
+ "https://www.cloudquell.com/finops-mcp-server/": {
+  "title": "FinOps MCP server",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 15
+ },
+ "https://www.cloudquell.com/cloud-cost-optimization/": {
+  "title": "Cloud cost optimization",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 16
+ },
+ "https://www.cloudquell.com/multi-cloud-cost-management/": {
+  "title": "Multi-cloud cost management",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 17
+ },
+ "https://www.cloudquell.com/cloud-cost-allocation/": {
+  "title": "Cloud cost allocation",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 18
+ },
+ "https://www.cloudquell.com/aws-cost-anomaly-detection/": {
+  "title": "AWS cost anomaly detection",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 19
+ },
+ "https://www.cloudquell.com/effective-coverage/": {
+  "title": "Effective Coverage %",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 20
+ },
+ "https://www.cloudquell.com/managed-finops/": {
+  "title": "Managed FinOps",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 21
+ },
+ "https://www.cloudquell.com/integrations/aws/": {
+  "title": "AWS integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 23
+ },
+ "https://www.cloudquell.com/integrations/bedrock/": {
+  "title": "Bedrock cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 24
+ },
+ "https://www.cloudquell.com/integrations/azure/": {
+  "title": "Azure integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 25
+ },
+ "https://www.cloudquell.com/integrations/azure-openai/": {
+  "title": "Azure OpenAI cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 26
+ },
+ "https://www.cloudquell.com/integrations/gcp/": {
+  "title": "GCP integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 27
+ },
+ "https://www.cloudquell.com/integrations/vertex-ai/": {
+  "title": "Vertex AI cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 28
+ },
+ "https://www.cloudquell.com/integrations/openai/": {
+  "title": "OpenAI integration",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 29
+ },
+ "https://artificialanalysis.ai/": {
+  "title": "Artificial Analysis",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 0
+ },
+ "https://github.com/team": {
+  "title": "Small and medium teams",
+  "source": "GitHub Trending",
+  "ts": 1797819926.0400724,
+  "desc": "",
+  "ord": 11
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "source": "The Verge AI",
+  "ts": 1797818584.0,
+  "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/leaderboards/models": {
   "title": "LLM Leaderboard",
   "source": "Artificial Analysis 智力指数榜",
@@ -117,6 +236,13 @@
   "ts": 1797818495.164545,
   "desc": "",
   "ord": 23
+ },
+ "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/": {
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "source": "Hacker News 头版",
+  "ts": 1797817519.0,
+  "desc": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 14\n# Comments: 6",
+  "ord": 0
  },
  "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
   "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -248,8 +374,8 @@
   "title": "3FS: High Performance Distributed Filesystem",
   "source": "Hacker News 头版",
   "ts": 1797790976.0,
-  "desc": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 254\n# Comments: 54",
-  "ord": 5
+  "desc": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 255\n# Comments: 54",
+  "ord": 6
  },
  "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
   "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
@@ -691,13 +817,6 @@
   "ts": 1797729746.0,
   "desc": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\nComments URL: https://news.ycombinator.com/item?id=50972351\nPoints: 40\n# Comments: 11",
   "ord": 0
- },
- "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": {
-  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-  "source": "Hacker News 头版",
-  "ts": 1797728355.0,
-  "desc": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 377\n# Comments: 280",
-  "ord": 7
  },
  "https://daily.ai225.com/daily/2026-12-20": {
   "title": "2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究",
@@ -1236,7 +1355,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 0
+  "ord": 2
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -1901,7 +2020,7 @@
   "source": "艾媒网",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://huggingface.co/LoyalAI/loyal-6gb": {
   "title": "LoyalAI/loyal-6gb Text Generation • 27B • Updated 1 day ago • 90.2k • 354",
@@ -4079,124 +4198,5 @@
   "ts": 1797133926.0,
   "desc": "奥特曼：OpenAI彻底回来了",
   "ord": 6
- },
- "https://www.cloudquell.com/blog/new-ai-models-october-2026/": {
-  "title": "October 2026 releases, in depth",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 2
- },
- "https://www.cloudquell.com/blog/new-ai-models-september-2026/": {
-  "title": "September 2026 releases, in depth",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 3
- },
- "https://www.cloudquell.com/blog/llm-api-pricing-comparison/": {
-  "title": "LLM API pricing comparison (all providers)",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 4
- },
- "https://www.cloudquell.com/blog/cheapest-llm-api/": {
-  "title": "The cheapest LLM API per million tokens",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 5
- },
- "https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/": {
-  "title": "OpenAI vs Anthropic API pricing",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 6
- },
- "https://www.cloudquell.com/ai-cost-management/": {
-  "title": "AI cost management: track AI spend next to your cloud bill",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 7
- },
- "https://www.cloudquell.com/blog/ai-spend-budget-alerts/": {
-  "title": "Set a budget on your AI spend before the invoice does",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 8
- },
- "https://www.cloudquell.com/blog/anthropic-api-cost-tracking/": {
-  "title": "Anthropic API cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 9
- },
- "https://www.cloudquell.com/blog/track-openai-api-costs/": {
-  "title": "How to track OpenAI API costs",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 10
- },
- "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B": {
-  "title": "ukisai/Swift-Qwen4-35B-A3B Image-Text-to-Text • 57B • Updated 1 day ago • 829 • 314",
-  "source": "Hugging Face Trending",
-  "ts": 1797130373.1342008,
-  "desc": "",
-  "ord": 28
- },
- "https://daily.ai225.com/daily/2026-12-13": {
-  "title": "2026-12-13 AI 日报 · 英国发布前沿AI安全指南，OpenAI营收放缓延期硬件，开源3D与数学模型迎突破",
-  "source": "AI 日报 · AI225",
-  "ts": 1797123382.0,
-  "desc": "今日AI领域聚焦安全监管、商业化挑战与开源前沿进展。政策与安全方面，英国AISI发布首批前沿模型安全技术指南，前顶级实验室安全人员转向立法推动外部监管；产业层面，OpenAI被曝11月企业营收不及预期并推迟消费级硬件至2027年，Google暂停与Mercor合作，德州电网亦披露近七成拟建AI数据中心未落实客户。技术与开源生态亮点频现，AI2发布3D空间模型Molmo 3，全开源32B模型FM-Pochi达IMO铜牌水准，雷鸟创新发布第四代全彩光学系统，软硬件协同演进持续加速。",
-  "ord": 0
- },
- "https://math.mit.edu/~drew/erh/": {
-  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-  "source": "Hacker News 头版",
-  "ts": 1797115726.0,
-  "desc": "Article URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 184\n# Comments: 103",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": {
-  "title": "Google may have paused its work with data labeling startup Mercor",
-  "source": "TechCrunch AI",
-  "ts": 1797108656.0,
-  "desc": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-  "ord": 0
- },
- "https://www.producthunt.com/products/aglit-ai": {
-  "title": "Aglit AI",
-  "source": "Product Hunt",
-  "ts": 1797103630.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
-  "title": "Researchers derailed AI cyberattacks with video games",
-  "source": "The Verge AI",
-  "ts": 1797102782.0,
-  "desc": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": {
-  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-  "source": "TechCrunch AI",
-  "ts": 1797098400.0,
-  "desc": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
-  "title": "OpenAI reportedly sees major revenue slowdown",
-  "source": "TechCrunch AI",
-  "ts": 1797096475.0,
-  "desc": "OpenAI reportedly missed most of its revenue targets in November.",
-  "ord": 2
  }
 }
