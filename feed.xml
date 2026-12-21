@@ -5,13 +5,21 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 21 Dec 2026 02:26:31 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 08:52:35 +0000</lastBuildDate>
   <item>
     <title>December 2026 releases so far, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-december-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-december-2026/</guid>
     <pubDate>Mon, 14 Dec 2026 07:51:52 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
+  </item>
+  <item>
+    <title>全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业</title>
+    <link>https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:18:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？问题未必只在模型。任务是否被准确描述、本体差异是否被充分考虑、训练数据是否覆盖关键操作，以及现场反馈能否持续回流，都会影响物理AI的最终表现。对行业而言，数据短缺之外，另一个同样突出的挑战是：如何定义真正有用的数据。「雷峰网消息」12月18日，恺望数据AI数据商店在北京亦庄正式启用。作为全球首个建成并面向物理AI（Physical AI）市场开放交易的实体数据商店，这里不只可以提供来自真实场景、满足供需流通的数据产品，还呈现了“数据”作为未来重要的基础设施，如何以场</description>
   </item>
   <item>
     <title>Artificial Analysis</title>
@@ -43,15 +51,15 @@
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
-    <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
-    <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:45:19 +0000</pubDate>
+    <title>Yubikey-Agent, Now with Post-Quantum SSH Keys</title>
+    <link>https://words.filippo.io/yubikey-agent-pqc/</link>
+    <guid isPermaLink="true">https://words.filippo.io/yubikey-agent-pqc/</guid>
+    <pubDate>Mon, 21 Dec 2026 01:59:29 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
-Comments URL: https://news.ycombinator.com/item?id=50984133
-Points: 14
-# Comments: 6</description>
+    <description>Article URL: https://words.filippo.io/yubikey-agent-pqc/
+Comments URL: https://news.ycombinator.com/item?id=50984249
+Points: 56
+# Comments: 3</description>
   </item>
   <item>
     <title>2026-12-21 AI 日报 · OpenAI 宣称证明 BSD 猜想弱形式，美参院通过芯片出口管制新规</title>
@@ -84,6 +92,13 @@ Points: 14
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>Raycast Agents</title>
+    <link>https://www.producthunt.com/products/raycast</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/raycast</guid>
+    <pubDate>Sun, 20 Dec 2026 18:44:55 +0000</pubDate>
+    <source>Product Hunt</source>
+  </item>
+  <item>
     <title>Introducing Muse Spark 1.1</title>
     <link>https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</guid>
@@ -99,14 +114,6 @@ Points: 14
     <description>模型与硬件的协同边界，正在被重新定义</description>
   </item>
   <item>
-    <title>对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人</title>
-    <link>https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html</guid>
-    <pubDate>Sun, 20 Dec 2026 11:38:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模型训练，背后是一整套人工智能基础设施（AI Infra）。白宇利过去十年的职业生涯，几乎都在这个不大为外界所熟悉的领域度过。2016年5月，曹旭东、夏炎离开商汤筹备Momenta，白宇利以远程顾问的身份参与其中，并于同年9月正式加入公司。彼时，自动驾驶的数据采集还要靠行车记录仪和司机手动换卡。团队从这里起步，逐步打通数据采集、回传、处理和训练的链路。此后，Momenta的业务扩展至高精地图、L4、前</description>
-  </item>
-  <item>
     <title>I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up</title>
     <link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</link>
     <guid isPermaLink="true">https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</guid>
@@ -115,10 +122,10 @@ Points: 14
     <description>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.</description>
   </item>
   <item>
-    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
-    <link>https://www.iimedia.cn/c1061/111224.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
-    <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
+    <title>12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台</title>
+    <link>https://www.iimedia.cn/c1088/121926.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121926.html</guid>
+    <pubDate>Sat, 19 Dec 2026 02:08:16 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -145,13 +152,6 @@ Points: 14
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Inflow AI</title>
-    <link>https://www.producthunt.com/products/meridian-16</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/meridian-16</guid>
-    <pubDate>Thu, 17 Dec 2026 13:48:13 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
     <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
@@ -164,6 +164,14 @@ Points: 14
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
     <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
+  </item>
+  <item>
+    <title>第四届智能车载光峰会在东莞举行，首提“含光量”概念</title>
+    <link>https://www.leiphone.com/category/industrynews/Ep7HUjrp1GLC3wqU.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/Ep7HUjrp1GLC3wqU.html</guid>
+    <pubDate>Mon, 21 Dec 2026 03:25:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>12月18日，由中关村中汽智能网联汽车产业创新联盟主办、引望智能技术有限公司承办的2026第四届智能车载光峰会在东莞举行。本届峰会以“光筑安途 智领新程”为主题，汇聚车载光领域龙头企业、科研院所与行业专家，围绕产业发展现状、技术标准、场景创新及未来趋势展开探讨。会上，引望公司智能车载光领域总经理陈双宝在主题分享中提出“含光量”概念。他表示，车载光产业经历了三次价值跃迁：从过去部件级定位的单点硬件，升级到当前系统级定位的整车协同，未来还将向生态级的车路云协同演进，成为自动驾驶时代智能汽车安全能力的重要组成部分。陈双宝指出，随着高阶自动驾驶时代临近，产业竞争焦点正在从“怎么更好开”转向“不仅好开，</description>
   </item>
   <item>
     <title>Muse Glimmer 1.5 is the highest scoring open weights model under 40B parametersDecember 18, 2026</title>
@@ -195,15 +203,15 @@ Points: 14
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Anthropic to block Claude from being used to pretrain new AI models</title>
-    <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
-    <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
-    <pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
+    <title>EY study finds AI value is lost where work hasn’t been redesigned</title>
+    <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
+    <guid isPermaLink="true">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
+    <pubDate>Mon, 21 Dec 2026 01:58:31 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
-Comments URL: https://news.ycombinator.com/item?id=50984048
-Points: 9
-# Comments: 0</description>
+    <description>Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+Comments URL: https://news.ycombinator.com/item?id=50984235
+Points: 253
+# Comments: 125</description>
   </item>
   <item>
     <title>2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究</title>
@@ -236,6 +244,13 @@ Points: 9
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>AgentWeb</title>
+    <link>https://www.producthunt.com/products/agentweb-3</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/agentweb-3</guid>
+    <pubDate>Sat, 19 Dec 2026 14:15:11 +0000</pubDate>
+    <source>Product Hunt</source>
+  </item>
+  <item>
     <title>Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics</title>
     <link>https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
@@ -251,14 +266,6 @@ Points: 9
     <description>从算得更少转向硬件代价最小</description>
   </item>
   <item>
-    <title>北京市首个人工智能安全产业园在朝阳开园</title>
-    <link>https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html</guid>
-    <pubDate>Sun, 20 Dec 2026 11:12:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。北京市人民政府副秘书长舒毕磊，北京市经济和信息化局局长姜广智，朝阳区委书记吴小杰，北京电控党委副书记、总经理李前，朝阳区委常委、统战部部长韩雪，朝阳区副区长娄毅翔，360集团创始人、董事长周鸿祎，360集团副总裁、数字安全集团总裁胡振泉，电子城高科党委书记、董事长齐战勇等出席开园仪式。姜广智在</description>
-  </item>
-  <item>
     <title>Celebrities Aren’t the Worst Part of the Border Control Data Exposures</title>
     <link>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</link>
     <guid isPermaLink="true">https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</guid>
@@ -267,10 +274,10 @@ Points: 9
     <description>Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.</description>
   </item>
   <item>
-    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
-    <link>https://www.iimedia.cn/c400/120520.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
-    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
+    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
+    <link>https://www.iimedia.cn/c1061/111224.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
+    <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -297,13 +304,6 @@ Points: 9
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Gemini Live 1 &amp; Gemini Live Duplex 1</title>
-    <link>https://www.producthunt.com/products/google</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
-    <pubDate>Thu, 17 Dec 2026 07:15:33 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>Advancing frontier cyber defense with Gemini Titanium</title>
     <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
@@ -311,11 +311,19 @@ Points: 9
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>How to Plan Your 2027 Cloud and AI Budget</title>
-    <link>https://www.cloudquell.com/blog/cloud-ai-budget-2027/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/cloud-ai-budget-2027/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:46:48 +0000</pubDate>
+    <title>October 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
+  </item>
+  <item>
+    <title>解读丨从数字世界到物理世界，手机AI还差多远？</title>
+    <link>https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html</guid>
+    <pubDate>Mon, 21 Dec 2026 02:21:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>寻找AI走向物理世界的路径，成为手机厂商的下一步方向。作者 | 王   亮编辑 | 马广宇过去一年，手机行业围绕AI的竞争，正在从让手机变得更“聪明”，转向让AI真正替用户完成任务。在这一段时间内，苹果、华为、vivo、荣耀等手机厂商纷纷加码AI助手，试图重新定义人与手机的交互方式。反过来看，这场竞争背后，是手机厂商对下一代智能终端的不同想象：AI究竟应该成为一个能操作手机的助手，还是一个理解用户、调度服务，甚至能够介入现实世界的智能体？此前，英伟达创始人兼CEO黄仁勋曾在2025年CES主题演讲中提出，AI正在从感知AI、生成式AI进入物理 AI时代。手机恰好是最有机会成功的那一个。从手机行</description>
   </item>
   <item>
     <title>TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasksDecember 18, 2026</title>
@@ -347,15 +355,15 @@ Points: 9
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Anthropic's developer backlash has officially broken a GitHub record</title>
-    <link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
-    <guid isPermaLink="true">https://twitter.com/hanoverr56/status/2134663585133412667</guid>
-    <pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
+    <title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
+    <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
+    <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
+    <pubDate>Mon, 21 Dec 2026 01:45:19 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://twitter.com/hanoverr56/status/2134663585133412667
-Comments URL: https://news.ycombinator.com/item?id=50983734
-Points: 78
-# Comments: 39</description>
+    <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
+Comments URL: https://news.ycombinator.com/item?id=50984133
+Points: 14
+# Comments: 6</description>
   </item>
   <item>
     <title>2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革</title>
@@ -388,6 +396,13 @@ Points: 78
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>Inflow AI</title>
+    <link>https://www.producthunt.com/products/meridian-16</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/meridian-16</guid>
+    <pubDate>Thu, 17 Dec 2026 13:48:13 +0000</pubDate>
+    <source>Product Hunt</source>
+  </item>
+  <item>
     <title>How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects</title>
     <link>https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
@@ -403,14 +418,6 @@ Points: 78
     <description>俄罗斯方块专治顶级AI</description>
   </item>
   <item>
-    <title>博世陈大宇：全球视眼，将中国智驾带向更广阔的市场</title>
-    <link>https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html</guid>
-    <pubDate>Sun, 20 Dec 2026 07:30:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻。所以今天我想跟大家聊一个正在发生、且正在重塑行业的话题，就是中国智能驾驶出海。我们可以看看现状。第一页有两个基本判断：第一，中国已成为智驾的创新策源地。除了大家都知道的特斯拉确实很强外，大量创新其实都发生在中国。看数据，L2 辅助驾驶普及率已从 2023 年的 30% 提升到今年的 70%，中国进入大规模普及阶段；高阶辅助驾驶去年从 9% 直接涨到</description>
-  </item>
-  <item>
     <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
     <link>https://www.wired.com/story/dune-ai-weapons-warfare/</link>
     <guid isPermaLink="true">https://www.wired.com/story/dune-ai-weapons-warfare/</guid>
@@ -419,10 +426,10 @@ Points: 78
     <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
   </item>
   <item>
-    <title>12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台</title>
-    <link>https://www.iimedia.cn/c1088/121926.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121926.html</guid>
-    <pubDate>Sat, 19 Dec 2026 02:08:16 +0000</pubDate>
+    <title>艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告</title>
+    <link>https://www.iimedia.cn/c400/120520.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/120520.html</guid>
+    <pubDate>Tue, 15 Dec 2026 16:55:07 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -449,13 +456,6 @@ Points: 78
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Clueso AI</title>
-    <link>https://www.producthunt.com/products/clueso</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/clueso</guid>
-    <pubDate>Wed, 16 Dec 2026 14:23:43 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>Lyria 4: Evolving music generation into co-production</title>
     <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
@@ -463,11 +463,19 @@ Points: 78
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Claude Code Pricing: What It Costs on a Subscription and on the API</title>
-    <link>https://www.cloudquell.com/blog/claude-code-pricing/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/claude-code-pricing/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:23:11 +0000</pubDate>
+    <title>September 2026 releases, in depth</title>
+    <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
+  </item>
+  <item>
+    <title>溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期</title>
+    <link>https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html</guid>
+    <pubDate>Mon, 21 Dec 2026 01:41:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>2026年12月21日，溪砾科技（ReviR Therapeutics）宣布，公司自主研发的口服小分子1类创新药RTX-117已顺利完成中国Ⅰ期临床试验。这是国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获批临床的CMT 1类创新药。初步研究结果显示，RTX-117在已评估剂量范围内表现出良好的安全性、耐受性及药代动力学特征。基于积极的I期临床数据，公司计划于2027年上半年启动RTX-117治疗腓骨肌萎缩症（CMT）的Ⅱ期临床研究。此外，白质消融性白质脑病（VWM）、阿尔兹海默症（AD）及特发性肺纤维化（IPF）等多种器官纤维化相关疾病的研究同步推进中，该分子具备显著的“一</description>
   </item>
   <item>
     <title>Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per TaskDecember 18, 2026</title>
@@ -499,15 +507,15 @@ Points: 78
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
-    <link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
-    <guid isPermaLink="true">https://danclark.org/blog/anthropic-verified-ai-guardrails</guid>
-    <pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
+    <title>Anthropic to block Claude from being used to pretrain new AI models</title>
+    <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+    <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
+    <pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails
-Comments URL: https://news.ycombinator.com/item?id=50983657
-Points: 5
-# Comments: 3</description>
+    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+Comments URL: https://news.ycombinator.com/item?id=50984048
+Points: 9
+# Comments: 0</description>
   </item>
   <item>
     <title>2026-12-18 AI 日报 · Mistral、Meta、腾讯混元发新模型，Anthropic 推语音与生物探索</title>
@@ -540,6 +548,13 @@ Points: 5
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>Gemini Live 1 &amp; Gemini Live Duplex 1</title>
+    <link>https://www.producthunt.com/products/google</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
+    <pubDate>Thu, 17 Dec 2026 07:15:33 +0000</pubDate>
+    <source>Product Hunt</source>
+  </item>
+  <item>
     <title>Introducing Muse Image and Muse Video</title>
     <link>https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
@@ -555,14 +570,6 @@ Points: 5
     <description>按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</description>
   </item>
   <item>
-    <title>地平线余凯：闭幕致辞</title>
-    <link>https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</guid>
-    <pubDate>Sun, 20 Dec 2026 06:56:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>感谢大家来参加生态大会。这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我相信我们每年在这边的汇聚，其实都能感受到这样一个时代前进的脉搏。同样，面对科技如此飞速变化的时代，每天早上我们一醒来，只要一看新闻、一刷资讯，就能看到新的科技突破。我觉得这既带来了兴奋，同样也会带来焦虑。我们会思考：在这样一个时代变化的大潮里，</description>
-  </item>
-  <item>
     <title>A Kill Switch for AI Chips Is a Security Nightmare</title>
     <link>https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</link>
     <guid isPermaLink="true">https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</guid>
@@ -571,10 +578,10 @@ Points: 5
     <description>The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.</description>
   </item>
   <item>
-    <title>2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好</title>
-    <link>https://www.iimedia.cn/c1061/121798.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
-    <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
+    <title>全景拆解AI生态，读懂中美长期博弈主线</title>
+    <link>https://www.iimedia.cn/c1087/121876.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1087/121876.html</guid>
+    <pubDate>Fri, 18 Dec 2026 13:51:12 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -601,13 +608,6 @@ Points: 5
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Agentrail</title>
-    <link>https://www.producthunt.com/products/agentrail-2</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/agentrail-2</guid>
-    <pubDate>Wed, 16 Dec 2026 14:07:16 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>How Gemini 4 is helping scientists accelerate their research</title>
     <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
@@ -615,11 +615,19 @@ Points: 5
     <source>Google DeepMind</source>
   </item>
   <item>
-    <title>Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match</title>
-    <link>https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/</guid>
-    <pubDate>Sun, 20 Dec 2026 18:20:20 +0000</pubDate>
+    <title>LLM API pricing comparison (all providers)</title>
+    <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
+  </item>
+  <item>
+    <title>对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人</title>
+    <link>https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html</guid>
+    <pubDate>Sun, 20 Dec 2026 11:38:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模型训练，背后是一整套人工智能基础设施（AI Infra）。白宇利过去十年的职业生涯，几乎都在这个不大为外界所熟悉的领域度过。2016年5月，曹旭东、夏炎离开商汤筹备Momenta，白宇利以远程顾问的身份参与其中，并于同年9月正式加入公司。彼时，自动驾驶的数据采集还要靠行车记录仪和司机手动换卡。团队从这里起步，逐步打通数据采集、回传、处理和训练的链路。此后，Momenta的业务扩展至高精地图、L4、前</description>
   </item>
   <item>
     <title>Announcing Artificial Analysis Intelligence Index v5.1December 18, 2026</title>
@@ -651,15 +659,15 @@ Points: 5
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Goodbye, Anthropic</title>
-    <link>https://verne.sh/goodbye-anthropic/</link>
-    <guid isPermaLink="true">https://verne.sh/goodbye-anthropic/</guid>
-    <pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
+    <title>Anthropic's developer backlash has officially broken a GitHub record</title>
+    <link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
+    <guid isPermaLink="true">https://twitter.com/hanoverr56/status/2134663585133412667</guid>
+    <pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://verne.sh/goodbye-anthropic/
-Comments URL: https://news.ycombinator.com/item?id=50983207
-Points: 15
-# Comments: 11</description>
+    <description>Article URL: https://twitter.com/hanoverr56/status/2134663585133412667
+Comments URL: https://news.ycombinator.com/item?id=50983734
+Points: 78
+# Comments: 39</description>
   </item>
   <item>
     <title>2026-12-17 AI 日报 · 谷歌发布安全与全双工模型并遭FTC重罚，多州起诉中美AI巨头</title>
@@ -692,6 +700,13 @@ Points: 15
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>Clueso AI</title>
+    <link>https://www.producthunt.com/products/clueso</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/clueso</guid>
+    <pubDate>Wed, 16 Dec 2026 14:23:43 +0000</pubDate>
+    <source>Product Hunt</source>
+  </item>
+  <item>
     <title>From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery</title>
     <link>https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</guid>
@@ -707,14 +722,6 @@ Points: 15
     <description>科学大模型正在突破人类感知极限</description>
   </item>
   <item>
-    <title>共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办</title>
-    <link>https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</guid>
-    <pubDate>Sun, 20 Dec 2026 06:53:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，集中呈现了智电时代下，软硬协同的技术成果与生态共创的量产实践。从智驾普惠到具身落地：物理AI迈入发展新周期过去几年，智能驾驶的命题是“从高端选配走向全民普及”。当规模化阶段到来，智驾沉淀的感知、决策与计算能力正向机器人、无人车、工业智能等场</description>
-  </item>
-  <item>
     <title>Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting</title>
     <link>https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</link>
     <guid isPermaLink="true">https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/</guid>
@@ -723,10 +730,10 @@ Points: 15
     <description>The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.</description>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年全球AI漫剧行业投融资数据分析简报</title>
-    <link>https://www.iimedia.cn/c400/110974.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/110974.html</guid>
-    <pubDate>Thu, 17 Dec 2026 03:23:26 +0000</pubDate>
+    <title>2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好</title>
+    <link>https://www.iimedia.cn/c1061/121798.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
+    <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -751,13 +758,6 @@ Points: 15
     <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
     <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
     <source>Hugging Face 博客</source>
-  </item>
-  <item>
-    <title>Gemini Decision 2</title>
-    <link>https://www.producthunt.com/products/gemini-decision-2</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/gemini-decision-2</guid>
-    <pubDate>Wed, 16 Dec 2026 12:45:34 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>Gemini Decision 2: A frontier decision model</title>

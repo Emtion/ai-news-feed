@@ -1,4 +1,81 @@
 {
+ "https://www.cloudquell.com/blog/new-ai-models-october-2026/": {
+  "title": "October 2026 releases, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.cloudquell.com/blog/new-ai-models-september-2026/": {
+  "title": "September 2026 releases, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 3
+ },
+ "https://www.cloudquell.com/blog/llm-api-pricing-comparison/": {
+  "title": "LLM API pricing comparison (all providers)",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 4
+ },
+ "https://www.cloudquell.com/blog/cheapest-llm-api/": {
+  "title": "The cheapest LLM API per million tokens",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 5
+ },
+ "https://www.cloudquell.com/blog/openai-vs-anthropic-api-pricing/": {
+  "title": "OpenAI vs Anthropic API pricing",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 6
+ },
+ "https://www.cloudquell.com/ai-cost-management/": {
+  "title": "AI cost management: track AI spend next to your cloud bill",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 7
+ },
+ "https://www.cloudquell.com/blog/ai-spend-budget-alerts/": {
+  "title": "Set a budget on your AI spend before the invoice does",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 8
+ },
+ "https://www.cloudquell.com/blog/anthropic-api-cost-tracking/": {
+  "title": "Anthropic API cost tracking",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 9
+ },
+ "https://www.cloudquell.com/blog/track-openai-api-costs/": {
+  "title": "How to track OpenAI API costs",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797843102.2630086,
+  "desc": "",
+  "ord": 10
+ },
+ "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html": {
+  "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+  "source": "雷峰网",
+  "ts": 1797833880.0,
+  "desc": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？问题未必只在模型。任务是否被准确描述、本体差异是否被充分考虑、训练数据是否覆盖关键操作，以及现场反馈能否持续回流，都会影响物理AI的最终表现。对行业而言，数据短缺之外，另一个同样突出的挑战是：如何定义真正有用的数据。「雷峰网消息」12月18日，恺望数据AI数据商店在北京亦庄正式启用。作为全球首个建成并面向物理AI（Physical AI）市场开放交易的实体数据商店，这里不只可以提供来自真实场景、满足供需流通的数据产品，还呈现了“数据”作为未来重要的基础设施，如何以场",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/Ep7HUjrp1GLC3wqU.html": {
+  "title": "第四届智能车载光峰会在东莞举行，首提“含光量”概念",
+  "source": "雷峰网",
+  "ts": 1797823500.0,
+  "desc": "12月18日，由中关村中汽智能网联汽车产业创新联盟主办、引望智能技术有限公司承办的2026第四届智能车载光峰会在东莞举行。本届峰会以“光筑安途 智领新程”为主题，汇聚车载光领域龙头企业、科研院所与行业专家，围绕产业发展现状、技术标准、场景创新及未来趋势展开探讨。会上，引望公司智能车载光领域总经理陈双宝在主题分享中提出“含光量”概念。他表示，车载光产业经历了三次价值跃迁：从过去部件级定位的单点硬件，升级到当前系统级定位的整车协同，未来还将向生态级的车路云协同演进，成为自动驾驶时代智能汽车安全能力的重要组成部分。陈双宝指出，随着高阶自动驾驶时代临近，产业竞争焦点正在从“怎么更好开”转向“不仅好开，",
+  "ord": 1
+ },
  "https://www.cloudquell.com/finops-mcp-server/": {
   "title": "FinOps MCP server",
   "source": "CloudQuell 发布日志",
@@ -110,6 +187,13 @@
   "ts": 1797819926.0400724,
   "desc": "",
   "ord": 11
+ },
+ "https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html": {
+  "title": "解读丨从数字世界到物理世界，手机AI还差多远？",
+  "source": "雷峰网",
+  "ts": 1797819660.0,
+  "desc": "寻找AI走向物理世界的路径，成为手机厂商的下一步方向。作者 | 王   亮编辑 | 马广宇过去一年，手机行业围绕AI的竞争，正在从让手机变得更“聪明”，转向让AI真正替用户完成任务。在这一段时间内，苹果、华为、vivo、荣耀等手机厂商纷纷加码AI助手，试图重新定义人与手机的交互方式。反过来看，这场竞争背后，是手机厂商对下一代智能终端的不同想象：AI究竟应该成为一个能操作手机的助手，还是一个理解用户、调度服务，甚至能够介入现实世界的智能体？此前，英伟达创始人兼CEO黄仁勋曾在2025年CES主题演讲中提出，AI正在从感知AI、生成式AI进入物理 AI时代。手机恰好是最有机会成功的那一个。从手机行",
+  "ord": 2
  },
  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -237,12 +321,33 @@
   "desc": "",
   "ord": 23
  },
+ "https://words.filippo.io/yubikey-agent-pqc/": {
+  "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+  "source": "Hacker News 头版",
+  "ts": 1797818369.0,
+  "desc": "Article URL: https://words.filippo.io/yubikey-agent-pqc/\nComments URL: https://news.ycombinator.com/item?id=50984249\nPoints: 56\n# Comments: 3",
+  "ord": 0
+ },
+ "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
+  "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "source": "Hacker News 头版",
+  "ts": 1797818311.0,
+  "desc": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 253\n# Comments: 125",
+  "ord": 1
+ },
  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/": {
   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
   "source": "Hacker News 头版",
   "ts": 1797817519.0,
   "desc": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 14\n# Comments: 6",
   "ord": 0
+ },
+ "https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html": {
+  "title": "溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期",
+  "source": "雷峰网",
+  "ts": 1797817260.0,
+  "desc": "2026年12月21日，溪砾科技（ReviR Therapeutics）宣布，公司自主研发的口服小分子1类创新药RTX-117已顺利完成中国Ⅰ期临床试验。这是国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获批临床的CMT 1类创新药。初步研究结果显示，RTX-117在已评估剂量范围内表现出良好的安全性、耐受性及药代动力学特征。基于积极的I期临床数据，公司计划于2027年上半年启动RTX-117治疗腓骨肌萎缩症（CMT）的Ⅱ期临床研究。此外，白质消融性白质脑病（VWM）、阿尔兹海默症（AD）及特发性肺纤维化（IPF）等多种器官纤维化相关疾病的研究同步推进中，该分子具备显著的“一",
+  "ord": 3
  },
  "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
   "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -285,6 +390,13 @@
   "ts": 1797810636.0,
   "desc": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 15\n# Comments: 11",
   "ord": 3
+ },
+ "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/": {
+  "title": "Unexpected goal drift during use of an internal model",
+  "source": "Hacker News 头版",
+  "ts": 1797807607.0,
+  "desc": "https://www.reuters.com/business/openai-halts-ai-experiment-...\n\nComments URL: https://news.ycombinator.com/item?id=50982847\nPoints: 258\n# Comments: 217",
+  "ord": 5
  },
  "https://www.anthropic.com/news/public-benefit-fund": {
   "title": "Investing in the public benefit",
@@ -340,14 +452,14 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 25
+  "ord": 27
  },
  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B Text Generation • 32B • Updated 2 days ago • 4.87k • 402",
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 27
+  "ord": 23
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -370,12 +482,12 @@
   "desc": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 122\n# Comments: 33",
   "ord": 0
  },
- "https://github.com/deepseek-ai/3fs": {
-  "title": "3FS: High Performance Distributed Filesystem",
-  "source": "Hacker News 头版",
-  "ts": 1797790976.0,
-  "desc": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 255\n# Comments: 54",
-  "ord": 6
+ "https://www.producthunt.com/products/raycast": {
+  "title": "Raycast Agents",
+  "source": "Product Hunt",
+  "ts": 1797792295.0,
+  "desc": "",
+  "ord": 1
  },
  "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
   "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
@@ -690,7 +802,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797747460.9634776,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": {
   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
@@ -1021,6 +1133,13 @@
   "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
   "ord": 0
  },
+ "https://www.producthunt.com/products/agentweb-3": {
+  "title": "AgentWeb",
+  "source": "Product Hunt",
+  "ts": 1797689711.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF": {
   "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF Image-Text-to-Text • 748B • Updated 5 days ago • 1.47M • 459",
   "source": "Hugging Face Trending",
@@ -1082,7 +1201,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797666770.570654,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://www.qbitai.com/2026/12/517999.html": {
   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
@@ -1166,7 +1285,7 @@
   "source": "艾媒网",
   "ts": 1797646096.5307717,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
   "title": "Expanding our safeguards on AI research",
@@ -1355,7 +1474,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -3140,7 +3259,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B": {
   "title": "SteelmanLabs/Dexter-1-0.8B Robotics • Updated 4 days ago • 1.57k • 452",
@@ -4079,124 +4198,5 @@
   "ts": 1797183498.1113026,
   "desc": "",
   "ord": 1
- },
- "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 4 days ago • 28.5M • 3.69k",
-  "source": "Hugging Face Trending",
-  "ts": 1797183498.1113026,
-  "desc": "",
-  "ord": 24
- },
- "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
-  "title": "There’s more to the AI viking slop that’s circulating the internet",
-  "source": "TechCrunch AI",
-  "ts": 1797177600.0,
-  "desc": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/": {
-  "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-  "source": "TechCrunch AI",
-  "ts": 1797177600.0,
-  "desc": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-  "ord": 8
- },
- "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": {
-  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-  "source": "TechCrunch AI",
-  "ts": 1797174000.0,
-  "desc": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/516918.html": {
-  "title": "2026年度AI十大趋势发布｜量子位智库",
-  "source": "量子位",
-  "ts": 1797172854.0,
-  "desc": "如何组织智能成为关键命题",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/516805.html": {
-  "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-  "source": "量子位",
-  "ts": 1797172532.0,
-  "desc": "量子计算将以“双指数规律”增长",
-  "ord": 1
- },
- "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/": {
-  "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-  "source": "WIRED AI",
-  "ts": 1797161400.0,
-  "desc": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-  "ord": 0
- },
- "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "title": "Qwen/Qwen4-35B-A3B Image-Text-to-Text • 57B • Updated 5 days ago • 269k • • 9.03k",
-  "source": "Hugging Face Trending",
-  "ts": 1797156475.9396214,
-  "desc": "",
-  "ord": 18
- },
- "https://www.qbitai.com/2026/12/516849.html": {
-  "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-  "source": "量子位",
-  "ts": 1797144773.0,
-  "desc": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/516837.html": {
-  "title": "OpenAI证明π与e代数独立，只用21页",
-  "source": "量子位",
-  "ts": 1797143406.0,
-  "desc": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html": {
-  "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
-  "source": "雷峰网",
-  "ts": 1797142920.0,
-  "desc": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。针对欧洲家庭普遍存在的长毛地毯深度清洁、复杂门槛越障等实际痛点，追觅扫地机围绕高速数字马达、仿生机械臂技术及仿生机械足越障等核心技术持续迭代，将前沿创新转化为贴合当地生活的实用体验，旗下产品也屡次斩获德国iF设计奖、德国红点设计大奖等国际权威奖项。围绕高速数字马达、智能算法和仿生机械结构等核心技术，追觅扫地机持续推动技术研发与产品应用结合，并在全球市场拓展业务。",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html": {
-  "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
-  "source": "雷峰网",
-  "ts": 1797142860.0,
-  "desc": "近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。近年来，追觅扫地机围绕高速数字马达、智能算法及仿生机械结构等核心技术持续创新，先后推出仿生机械臂、仿生机械足、蒸汽清洁等创新技术，不断提升产品在复杂家庭环境下的综合清洁能力。从核心技术突破到产品体验升级，追觅扫地机持续巩固在欧洲高端市场的竞争优势。此次出货量与销售额份额双双位居欧洲第一，也进一步体现了追觅扫地机技术创新与产品价值获得",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html": {
-  "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
-  "source": "雷峰网",
-  "ts": 1797142860.0,
-  "desc": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追觅扫地机通过持续的技术创新，逐步扩大欧洲市场份额，并在高端价格段建立优势。从率先推出仿生机械臂技术，解决扫地机沿边清洁难题，到引入180°C蒸汽清洁技术，拓展家庭深度清洁场景，追觅扫地机不断以技术创新带动产品迭代，推动市场份额持续提升。相较于单个季度的市场表现，前三季度的出货量与销售",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html": {
-  "title": "追觅扫地机欧洲市场双第一，筑牢增长基本盘",
-  "source": "雷峰网",
-  "ts": 1797142860.0,
-  "desc": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。当地消费者对产品性能、品质及售后服务有着较高要求，企业能否在这一市场长期保持领先，很大程度上体现了其综合竞争实力。自进入欧洲市场以来，追觅扫地机始终坚持核心技术创新，逐步扩大欧洲市场份额，并在高端价格段建立起领先优势。2023年，追觅推出行业内第一个搭载仿生机械臂技术的L20 Ultra扫地机，解决了长期",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/516815.html": {
-  "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-  "source": "量子位",
-  "ts": 1797134417.0,
-  "desc": "“AI时代的奈飞正在冉冉升起”",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/516751.html": {
-  "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-  "source": "量子位",
-  "ts": 1797134066.0,
-  "desc": "数学家已验证",
-  "ord": 5
- },
- "https://www.qbitai.com/2026/12/516739.html": {
-  "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-  "source": "量子位",
-  "ts": 1797133926.0,
-  "desc": "奥特曼：OpenAI彻底回来了",
-  "ord": 6
  }
 }
