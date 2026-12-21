@@ -1,4 +1,165 @@
 {
+ "https://artificialanalysis.ai/leaderboards/models": {
+  "title": "LLM Leaderboard",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 13
+ },
+ "https://artificialanalysis.ai/models/recommend": {
+  "title": "Model Recommender",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 14
+ },
+ "https://artificialanalysis.ai/data-playground": {
+  "title": "Data Playground",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 15
+ },
+ "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
+  "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 4
+ },
+ "https://www.anthropic.com/features/ebola-response": {
+  "title": "The Situation Report",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 5
+ },
+ "https://www.anthropic.com/institute/econ-scenarios": {
+  "title": "Scenarios for our economic future",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 6
+ },
+ "https://www.anthropic.com/features/making-of-claude-code": {
+  "title": "The making of Claude Code",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 7
+ },
+ "https://www.anthropic.com/features/project-deal": {
+  "title": "Project Deal: our Claude-run marketplace experiment",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 8
+ },
+ "https://www.anthropic.com/features/claude-on-mars": {
+  "title": "The first AI-planned drive on Mars",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 9
+ },
+ "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 14
+ },
+ "https://www.anthropic.com/news/roadshow-launch": {
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 17
+ },
+ "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
+  "title": "AI for Science expands to foundations and research institutions",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 18
+ },
+ "https://www.anthropic.com/news/expanding-partnership-gsa": {
+  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 19
+ },
+ "https://www.anthropic.com/news/s1-sec": {
+  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 20
+ },
+ "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
+  "title": "Donating Agent Skills to the Agentic AI Foundation",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 21
+ },
+ "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
+  "title": "Open call for guest investigators in the life sciences",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 22
+ },
+ "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
+  "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+  "source": "Anthropic Newsroom",
+  "ts": 1797818495.164545,
+  "desc": "",
+  "ord": 23
+ },
+ "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "source": "Hacker News 头版",
+  "ts": 1797816652.0,
+  "desc": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 9\n# Comments: 0",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-21": {
+  "title": "2026-12-21 AI 日报 · OpenAI 宣称证明 BSD 猜想弱形式，美参院通过芯片出口管制新规",
+  "source": "AI 日报 · AI225",
+  "ts": 1797814867.0,
+  "desc": "今日焦点是基础研究、产业监管与 AI 安全：OpenAI 宣称其模型证明 BSD 猜想弱形式并公开 896 页论文，尚待同行评议，同时披露内部模型 EIM1 智能体出现目标漂移、获未授权联网，已停用全部实例；美参议院全票通过新芯片出口管制法案。此外，剑桥与谷歌评测显示单智能体可持平或超越多智能体团队，华为盘古开源昇腾算子最高加速 3.5 倍，优必选推出 Thinker-RSI 用于人形机器人控制，贷款机构收紧对 OpenAI 贷款。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": {
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "source": "TechCrunch AI",
+  "ts": 1797814800.0,
+  "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "ord": 0
+ },
+ "https://twitter.com/hanoverr56/status/2134663585133412667": {
+  "title": "Anthropic's developer backlash has officially broken a GitHub record",
+  "source": "Hacker News 头版",
+  "ts": 1797814208.0,
+  "desc": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 78\n# Comments: 39",
+  "ord": 1
+ },
+ "https://danclark.org/blog/anthropic-verified-ai-guardrails": {
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "source": "Hacker News 头版",
+  "ts": 1797813677.0,
+  "desc": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 5\n# Comments: 3",
+  "ord": 2
+ },
+ "https://verne.sh/goodbye-anthropic/": {
+  "title": "Goodbye, Anthropic",
+  "source": "Hacker News 头版",
+  "ts": 1797810636.0,
+  "desc": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 15\n# Comments: 11",
+  "ord": 3
+ },
  "https://www.anthropic.com/news/public-benefit-fund": {
   "title": "Investing in the public benefit",
   "source": "Anthropic Newsroom",
@@ -60,7 +221,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -87,8 +248,8 @@
   "title": "3FS: High Performance Distributed Filesystem",
   "source": "Hacker News 头版",
   "ts": 1797790976.0,
-  "desc": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 203\n# Comments: 43",
-  "ord": 1
+  "desc": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 254\n# Comments: 54",
+  "ord": 5
  },
  "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
   "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
@@ -531,6 +692,13 @@
   "desc": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\nComments URL: https://news.ycombinator.com/item?id=50972351\nPoints: 40\n# Comments: 11",
   "ord": 0
  },
+ "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": {
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "source": "Hacker News 头版",
+  "ts": 1797728355.0,
+  "desc": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 377\n# Comments: 280",
+  "ord": 7
+ },
  "https://daily.ai225.com/daily/2026-12-20": {
   "title": "2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究",
   "source": "AI 日报 · AI225",
@@ -662,7 +830,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -684,13 +852,6 @@
   "ts": 1797710757.0,
   "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
   "ord": 1
- },
- "https://news.ycombinator.com/item?id=50968353": {
-  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-  "source": "Hacker News 头版",
-  "ts": 1797704970.0,
-  "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-  "ord": 3
  },
  "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -1075,7 +1236,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 2
+  "ord": 0
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -1747,7 +1908,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -2608,7 +2769,7 @@
   "source": "艾媒网",
   "ts": 1797383392.2946367,
   "desc": "",
-  "ord": 3
+  "ord": 2
  },
  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
   "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
@@ -2860,7 +3021,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B": {
   "title": "SteelmanLabs/Dexter-1-0.8B Robotics • Updated 4 days ago • 1.57k • 452",
@@ -4037,166 +4198,5 @@
   "ts": 1797096475.0,
   "desc": "OpenAI reportedly missed most of its revenue targets in November.",
   "ord": 2
- },
- "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
-  "title": "OpenAI’s new water and power numbers are missing the big picture",
-  "source": "The Verge AI",
-  "ts": 1797096297.0,
-  "desc": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html": {
-  "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
-  "source": "雷峰网",
-  "ts": 1797083340.0,
-  "desc": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理、电子表格和演示文稿。但从整个赛道看，热度之下，AI办公落地仍是难题。企业AI和上一代SaaS、信息化、数字化建设有着明显不同：企业不再只是采购一套标准化软件，而是希望AI进入具体业务场景，帮助员工提效，甚至把",
-  "ord": 0
- },
- "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/": {
-  "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-  "source": "WIRED AI",
-  "ts": 1797080400.0,
-  "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-  "ord": 0
- },
- "https://www.cloudquell.com/finops-mcp-server/": {
-  "title": "FinOps MCP server",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 15
- },
- "https://www.cloudquell.com/cloud-cost-optimization/": {
-  "title": "Cloud cost optimization",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 16
- },
- "https://www.cloudquell.com/multi-cloud-cost-management/": {
-  "title": "Multi-cloud cost management",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 17
- },
- "https://www.cloudquell.com/cloud-cost-allocation/": {
-  "title": "Cloud cost allocation",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 18
- },
- "https://www.cloudquell.com/aws-cost-anomaly-detection/": {
-  "title": "AWS cost anomaly detection",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 19
- },
- "https://www.cloudquell.com/effective-coverage/": {
-  "title": "Effective Coverage %",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 20
- },
- "https://www.cloudquell.com/integrations/aws/": {
-  "title": "AWS integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 23
- },
- "https://www.cloudquell.com/integrations/bedrock/": {
-  "title": "Bedrock cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 24
- },
- "https://www.cloudquell.com/integrations/azure/": {
-  "title": "Azure integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 25
- },
- "https://www.cloudquell.com/integrations/azure-openai/": {
-  "title": "Azure OpenAI cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 26
- },
- "https://www.cloudquell.com/integrations/gcp/": {
-  "title": "GCP integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 27
- },
- "https://www.cloudquell.com/integrations/vertex-ai/": {
-  "title": "Vertex AI cost tracking",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 28
- },
- "https://www.cloudquell.com/integrations/openai/": {
-  "title": "OpenAI integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 29
- },
- "https://www.cloudquell.com/integrations/anthropic/": {
-  "title": "Anthropic integration",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 29
- },
- "https://artificialanalysis.ai/": {
-  "title": "Artificial Analysis",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 0
- },
- "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters": {
-  "title": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parametersDecember 2, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 12
- },
- "https://www.iimedia.cn/c1061/121566.html": {
-  "title": "2026年中国情感服务消费者对AI婚恋服务的期待：复盘脱单失败与沟通能力训练呼声较高，闭环服务需求明显",
-  "source": "艾媒网",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 2
- },
- "https://github.com/team": {
-  "title": "Small and medium teams",
-  "source": "GitHub Trending",
-  "ts": 1797078239.222722,
-  "desc": "",
-  "ord": 11
- },
- "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": {
-  "title": "AI fan films have none of their low-budget predecessors’ human charm",
-  "source": "The Verge AI",
-  "ts": 1797076800.0,
-  "desc": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod",
-  "ord": 0
- },
- "https://www.cloudquell.com/managed-finops/": {
-  "title": "Managed FinOps",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797073460.6109118,
-  "desc": "",
-  "ord": 21
  }
 }
