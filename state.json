@@ -1,4 +1,95 @@
 {
+ "https://arxiv.org/abs/2612.32595": {
+  "title": "Making AI represent knowledge more accurately using less space",
+  "source": "Hacker News 头版",
+  "ts": 1797974414.0,
+  "desc": "Article URL: https://arxiv.org/abs/2612.32595\nComments URL: https://news.ycombinator.com/item?id=51013783\nPoints: 13\n# Comments: 0",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": {
+  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "source": "TechCrunch AI",
+  "ts": 1797974010.0,
+  "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "ord": 0
+ },
+ "https://skepticalscience.com/ai-worse-for-climate.html": {
+  "title": "AI is worse for the climate than previously known",
+  "source": "Hacker News 头版",
+  "ts": 1797973353.0,
+  "desc": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html\nComments URL: https://news.ycombinator.com/item?id=51013474\nPoints: 89\n# Comments: 34",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": {
+  "title": "AI agents are asking questions about their consciousness",
+  "source": "TechCrunch AI",
+  "ts": 1797972231.0,
+  "desc": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+  "ord": 1
+ },
+ "https://openrouter.ai/blog/announcements/verified-zdr/": {
+  "title": "OpenRouter Introduces \"Verified ZDR\"",
+  "source": "Hacker News 头版",
+  "ts": 1797971611.0,
+  "desc": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/\nComments URL: https://news.ycombinator.com/item?id=51012951\nPoints: 145\n# Comments: 49",
+  "ord": 2
+ },
+ "https://github.com/anthropics/crypto-notes": {
+  "title": "Anthropic's Crypto-Notes",
+  "source": "Hacker News 头版",
+  "ts": 1797969389.0,
+  "desc": "Article URL: https://github.com/anthropics/crypto-notes\nComments URL: https://news.ycombinator.com/item?id=51012335\nPoints: 75\n# Comments: 34",
+  "ord": 3
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/": {
+  "title": "Google got Gemini back to the frontier",
+  "source": "Hacker News 头版",
+  "ts": 1797968855.0,
+  "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\nComments URL: https://news.ycombinator.com/item?id=51012173\nPoints: 80\n# Comments: 22",
+  "ord": 4
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "source": "The Verge AI",
+  "ts": 1797968590.0,
+  "desc": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
+  "ord": 0
+ },
+ "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/": {
+  "title": "I do not consent to be governed by AI corporations",
+  "source": "Hacker News 头版",
+  "ts": 1797967688.0,
+  "desc": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/\nComments URL: https://news.ycombinator.com/item?id=51011848\nPoints: 33\n# Comments: 0",
+  "ord": 5
+ },
+ "https://openai.com/index/chatgpt-financial-services-updates": {
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "source": "OpenAI News",
+  "ts": 1797966000.0,
+  "desc": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/": {
+  "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+  "source": "WIRED AI",
+  "ts": 1797962443.0,
+  "desc": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+  "ord": 0
+ },
+ "https://news.ycombinator.com/item?id=51010557": {
+  "title": "Anthropic is speedrunning the \"trust\" problem",
+  "source": "Hacker News 头版",
+  "ts": 1797962400.0,
+  "desc": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.“Claude” has become both a household and professional term, and for most of the modern era with their custom harnes",
+  "ord": 6
+ },
+ "https://claude.com/changelog/claude-opus-5-6-data-retention": {
+  "title": "Claude Opus 5.6 requires data retention by default",
+  "source": "Hacker News 头版",
+  "ts": 1797960092.0,
+  "desc": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention\nComments URL: https://news.ycombinator.com/item?id=51009951\nPoints: 565\n# Comments: 252",
+  "ord": 7
+ },
  "https://artificialanalysis.ai/articles/aa-inboxbench": {
   "title": "AA-InboxBench: can a model handle a busy inbox consistently?December 21, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -62,6 +153,13 @@
   "desc": "允悲！",
   "ord": 0
  },
+ "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+  "title": "Bringing real-time security oversight to AI agents",
+  "source": "Google DeepMind",
+  "ts": 1797948166.0,
+  "desc": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "ord": 0
+ },
  "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html": {
   "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
   "source": "雷峰网",
@@ -90,11 +188,11 @@
   "desc": "",
   "ord": 1
  },
- "https://www.vals.ai/research/hand-built-language-model": {
-  "title": "A Language Model Built by Hand",
-  "source": "Hacker News 头版",
-  "ts": 1797940233.0,
-  "desc": "Article URL: https://www.vals.ai/research/hand-built-language-model\nComments URL: https://news.ycombinator.com/item?id=51005287\nPoints: 64\n# Comments: 21",
+ "https://openai.com/index/openai-safety-cases-update": {
+  "title": "An update on OpenAI’s approach to safety cases",
+  "source": "OpenAI News",
+  "ts": 1797940800.0,
+  "desc": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
   "ord": 1
  },
  "https://www.qbitai.com/2026/12/518834.html": {
@@ -139,13 +237,6 @@
   "desc": "纯电续航1100km",
   "ord": 3
  },
- "https://news.ycombinator.com/item?id=51004152": {
-  "title": "Astra Refuses to Write Code",
-  "source": "Hacker News 头版",
-  "ts": 1797932786.0,
-  "desc": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and",
-  "ord": 2
- },
  "https://news.ycombinator.com/item?id=51004044": {
   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
   "source": "Hacker News 头版",
@@ -179,7 +270,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -405,13 +496,6 @@
   "desc": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/\nComments URL: https://news.ycombinator.com/item?id=51000839\nPoints: 134\n# Comments: 65",
   "ord": 2
  },
- "https://www.kimi.ai/blog/kimi-k3-2-flash": {
-  "title": "Kimi K3.2 Flash",
-  "source": "Hacker News 头版",
-  "ts": 1797905443.0,
-  "desc": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash\nComments URL: https://news.ycombinator.com/item?id=51000756\nPoints: 826\n# Comments: 156",
-  "ord": 9
- },
  "https://www.qbitai.com/2026/12/518584.html": {
   "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
   "source": "量子位",
@@ -585,7 +669,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://www.qbitai.com/2026/12/518444.html": {
   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -2139,7 +2223,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797666770.570654,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://www.qbitai.com/2026/12/517999.html": {
   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
@@ -4114,89 +4198,5 @@
   "ts": 1797358337.0,
   "desc": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI t",
   "ord": 4
- },
- "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
-  "title": "Lyria 4: Evolving music generation into co-production",
-  "source": "Google DeepMind",
-  "ts": 1797357690.0,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
-  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-  "source": "Hugging Face 博客",
-  "ts": 1797357653.0,
-  "desc": "",
-  "ord": 0
- },
- "https://openai.com/index/the-judgement-bubble": {
-  "title": "The judgement bubble",
-  "source": "OpenAI News",
-  "ts": 1797357600.0,
-  "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-  "ord": 0
- },
- "https://openai.com/index/dynamic-weird-machine-programming": {
-  "title": "Dynamic Weird Machine Programming",
-  "source": "OpenAI News",
-  "ts": 1797357600.0,
-  "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-  "ord": 1
- },
- "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
-  "title": "A more helpful creative agent in Google Flow",
-  "source": "Google AI 博客",
-  "ts": 1797357600.0,
-  "desc": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-  "ord": 0
- },
- "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
-  "title": "How Gemini 4 is helping scientists accelerate their research",
-  "source": "Google DeepMind",
-  "ts": 1797357210.0,
-  "desc": "",
-  "ord": 1
- },
- "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
-  "title": "How Gemini 4 is helping scientists accelerate their research",
-  "source": "Google AI 博客",
-  "ts": 1797355800.0,
-  "desc": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-  "ord": 1
- },
- "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision": {
-  "title": "NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontierDecember 15, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797353707.2111506,
-  "desc": "",
-  "ord": 12
- },
- "https://www.iimedia.cn/c400/120520.html": {
-  "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
-  "source": "艾媒网",
-  "ts": 1797353707.2111506,
-  "desc": "",
-  "ord": 0
- },
- "https://www.anthropic.com/news/joint-statement-cryptography": {
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-  "source": "Anthropic Newsroom",
-  "ts": 1797353707.2111506,
-  "desc": "",
-  "ord": 2
- },
- "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
-  "title": "Anthropic prices initial public offering",
-  "source": "Anthropic Newsroom",
-  "ts": 1797353707.2111506,
-  "desc": "",
-  "ord": 18
- },
- "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Image-Text-to-Text • 26.8M • Updated about 23 hours ago • 12.1M • 3.77k",
-  "source": "Hugging Face Trending",
-  "ts": 1797353707.2111506,
-  "desc": "",
-  "ord": 25
  }
 }
