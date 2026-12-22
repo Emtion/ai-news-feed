@@ -1,4 +1,144 @@
 {
+ "https://www.cloudquell.com/blog/new-ai-models-december-2026/": {
+  "title": "December 2026 releases so far, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1797902626.410836,
+  "desc": "",
+  "ord": 0
+ },
+ "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
+  "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2December 21, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797902626.410836,
+  "desc": "",
+  "ord": 1
+ },
+ "https://artificialanalysis.ai/articles/subq-savant-1-5": {
+  "title": "SubQ Savant 1.5 scores 51 on the Coding Agent IndexDecember 21, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797902626.410836,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.iimedia.cn/c400/121180.html": {
+  "title": "艾媒咨询 | 2026-2027年中国机器人行业发展白皮书",
+  "source": "艾媒网",
+  "ts": 1797902626.410836,
+  "desc": "",
+  "ord": 1
+ },
+ "https://www.anthropic.com/research/aligning-claude": {
+  "title": "Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+  "source": "Anthropic Newsroom",
+  "ts": 1797902626.410836,
+  "desc": "",
+  "ord": 3
+ },
+ "https://www.anthropic.com/news/piloting-a-speed-limit": {
+  "title": "Piloting a speed limit on AI self-improvement",
+  "source": "Anthropic Newsroom",
+  "ts": 1797902626.410836,
+  "desc": "",
+  "ord": 10
+ },
+ "https://daily.ai225.com/daily/2026-12-22": {
+  "title": "2026-12-22 AI 日报 · OpenAI 与 Anthropic 连发前沿模型，开源与 AI 安全博弈全面升级",
+  "source": "AI 日报 · AI225",
+  "ts": 1797901789.0,
+  "desc": "2026年12月22日，前沿 AI 竞争迎来密集迭代。Anthropic 正式推出 Claude Opus 5.6 与 Sonnet 5.6，大幅提升编程、空间理解与 3D 构建能力；OpenAI 启动 Voyager 计划开放前沿模型 GPT-Ada，并同步推出网安专用模型 GPT-6.2 Cyber。与能力跃升相伴，AI 安全与行业治理成为核心焦点：Anthropic 公布首个自我改进限速试点并更新宪法规范，Jeff Dean 与吴恩达等 75 位领袖联名抵制开源实名制提案，美参众两院全票通过芯片出口管制法案。同时，美团发布 AI 钱包，端侧推理与智能体基础设施亦迎来多项开源更新。",
+  "ord": 0
+ },
+ "https://simonwillison.net/2026/Dec/21/claude-5-6/": {
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "source": "Hacker News 头版",
+  "ts": 1797898179.0,
+  "desc": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/\nComments URL: https://news.ycombinator.com/item?id=50999634\nPoints: 14\n# Comments: 1",
+  "ord": 0
+ },
+ "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
+  "title": "Opus 5.6 can't write a tokenizer",
+  "source": "Hacker News 头版",
+  "ts": 1797896060.0,
+  "desc": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\nComments URL: https://news.ycombinator.com/item?id=50999227\nPoints: 552\n# Comments: 169",
+  "ord": 1
+ },
+ "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "source": "The Verge AI",
+  "ts": 1797894326.0,
+  "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
+  "ord": 0
+ },
+ "https://iacr.org/policy/ai_statement.html": {
+  "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+  "source": "Hacker News 头版",
+  "ts": 1797893771.0,
+  "desc": "Article URL: https://iacr.org/policy/ai_statement.html\nComments URL: https://news.ycombinator.com/item?id=50998800\nPoints: 36\n# Comments: 8",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": {
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "source": "TechCrunch AI",
+  "ts": 1797890148.0,
+  "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/": {
+  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+  "source": "WIRED AI",
+  "ts": 1797889958.0,
+  "desc": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+  "ord": 0
+ },
+ "https://pluto.security/blog/ai-ides-zero-click-rce/": {
+  "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+  "source": "Hacker News 头版",
+  "ts": 1797889594.0,
+  "desc": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/\nComments URL: https://news.ycombinator.com/item?id=50997945\nPoints: 51\n# Comments: 7",
+  "ord": 3
+ },
+ "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": {
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "source": "TechCrunch AI",
+  "ts": 1797888940.0,
+  "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+  "source": "TechCrunch AI",
+  "ts": 1797884087.0,
+  "desc": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+  "ord": 2
+ },
+ "https://commontraces.org/": {
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "source": "Hacker News 头版",
+  "ts": 1797882757.0,
+  "desc": "Article URL: https://commontraces.org/\nComments URL: https://news.ycombinator.com/item?id=50996047\nPoints: 392\n# Comments: 45",
+  "ord": 4
+ },
+ "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+  "title": "Opus 5.6 and Sonnet 5.6",
+  "source": "Hacker News 头版",
+  "ts": 1797881762.0,
+  "desc": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\n\nComments URL: https://news.ycombinator.com/item?id=50995718\nPoints: 946\n# Comments: 1121",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": {
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "source": "TechCrunch AI",
+  "ts": 1797881400.0,
+  "desc": "Pricing will remain the same for both models.",
+  "ord": 3
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "source": "The Verge AI",
+  "ts": 1797879600.0,
+  "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
+  "ord": 1
+ },
  "https://www.iimedia.cn/c400/111060.html": {
   "title": "艾媒咨询 | 2025年中国机器人租赁产业市场状况及标杆企业经营数据分析报告",
   "source": "艾媒网",
@@ -11,7 +151,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 10
+  "ord": 4
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
   "title": "Qwen/Qwen4-35B-A3B Image-Text-to-Text • 57B • Updated 14 days ago • 456k • • 11k",
@@ -25,14 +165,28 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF Image-Text-to-Text • 28B • Updated about 5 hours ago • 1.34M • 644",
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 29
+  "ord": 28
+ },
+ "https://www.qbitai.com/2026/12/518444.html": {
+  "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+  "source": "量子位",
+  "ts": 1797878553.0,
+  "desc": "“把AI当外挂换不来生产力”",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/518393.html": {
+  "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+  "source": "量子位",
+  "ts": 1797877578.0,
+  "desc": "聚焦物理世界感知和本体控制",
+  "ord": 1
  },
  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
   "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -62,13 +216,6 @@
   "desc": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
   "ord": 2
  },
- "https://news.ycombinator.com/item?id=50993690": {
-  "title": "Ask HN: So, where is all the improvement?",
-  "source": "Hacker News 头版",
-  "ts": 1797874046.0,
-  "desc": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.So ",
-  "ord": 0
- },
  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
   "source": "Hugging Face 博客",
@@ -96,6 +243,13 @@
   "ts": 1797871331.0,
   "desc": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
   "ord": 4
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": {
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "source": "Google AI 博客",
+  "ts": 1797868800.0,
+  "desc": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+  "ord": 0
  },
  "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/": {
   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
@@ -160,13 +314,6 @@
   "desc": "Article URL: https://openai.com/index/gpt-ada-physics/\nComments URL: https://news.ycombinator.com/item?id=50990663\nPoints: 250\n# Comments: 73",
   "ord": 5
  },
- "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/": {
-  "title": "I am not afraid for the future of mathematics",
-  "source": "Hacker News 头版",
-  "ts": 1797855903.0,
-  "desc": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/\nComments URL: https://news.ycombinator.com/item?id=50989626\nPoints: 121\n# Comments: 103",
-  "ord": 6
- },
  "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": {
   "title": "When we look at AI all we see is ourselves",
   "source": "The Verge AI",
@@ -209,6 +356,13 @@
   "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
   "ord": 2
  },
+ "https://www.qbitai.com/2026/12/518369.html": {
+  "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+  "source": "量子位",
+  "ts": 1797850533.0,
+  "desc": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+  "ord": 2
+ },
  "https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html": {
   "title": "零下40℃见真章，启境双智能旗舰驰骋漠河",
   "source": "雷峰网",
@@ -221,6 +375,13 @@
   "source": "WIRED AI",
   "ts": 1797849900.0,
   "desc": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/518337.html": {
+  "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+  "source": "量子位",
+  "ts": 1797849336.0,
+  "desc": "一场实操、六场分享，全景透视大模型高性能推理",
   "ord": 3
  },
  "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html": {
@@ -321,6 +482,20 @@
   "desc": "12月21日消息，AI产品榜（AICPB）发布2026年11月桌面榜，百度搭子月活达到1229.79万，环比增长50.18%，位列国内AI办公智能体增速榜第一。月活规模方面，腾讯WorkBuddy以1779.66万位列第一，百度搭子位列第二。在企业级AI市场，百度搭子已覆盖70余个行业、7000余家企业。近期，百度搭子中标华润员工智能助手采购项目，并在招商局集团企业级智能体平台采购项目中位列第一中标候选人。此前，百度搭子已在恒丰银行、光大永明人寿、中信建投等五个采购项目中位列第一候选人。﻿作为百度布局智能组织的核心产品，百度搭子定位为“支持组织进化的智能体”，面向企业打造以任务为中心的统一工作",
   "ord": 7
  },
+ "https://www.qbitai.com/2026/12/518311.html": {
+  "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+  "source": "量子位",
+  "ts": 1797842099.0,
+  "desc": "行业首个RUA实时动态操作评测基准",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/518294.html": {
+  "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+  "source": "量子位",
+  "ts": 1797840770.0,
+  "desc": "五款Agent中仅一款通过率超50%",
+  "ord": 5
+ },
  "https://www.leiphone.com/category/transportation/3RRStmRslgLzsm0m.html": {
   "title": "极氪首次卖到139.9万元，要把「光辉」做成自己的迈巴赫",
   "source": "雷峰网",
@@ -356,6 +531,13 @@
   "desc": "李斌放话，三年内，30万级轿车市场最主要的产品形态会是智能电动旅行车。作者 | 王瑞昊编辑 | 张   贤在蔚来2026年三季度财报电话会上，李斌曾对两款即将换代的车型寄予厚望。他预计，全新ES6和ET5T有望改写各自市场格局，月销量达到1万辆甚至1.5万辆。半个多月后，蔚来打出了第一张牌——全新ET5T。12月19日晚，在武汉举办的2026 NIO Day上，蔚来跳过预售环节，直接公布了全新ET5T的最终售价。新车共推出长续航豪华版、高性能签名版、等高线特别版三个版本，售价分别为27.88万元、29.88万元和31.88万元。采用BaaS电池租用方案，售价分别为17.08万元、19.08万元",
   "ord": 12
  },
+ "https://www.qbitai.com/2026/12/518289.html": {
+  "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+  "source": "量子位",
+  "ts": 1797835161.0,
+  "desc": "把“人机共生社会”装进一个手机App",
+  "ord": 6
+ },
  "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html": {
   "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
   "source": "雷峰网",
@@ -376,6 +558,13 @@
   "ts": 1797831840.0,
   "desc": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
   "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/518286.html": {
+  "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+  "source": "量子位",
+  "ts": 1797826595.0,
+  "desc": "",
+  "ord": 7
  },
  "https://www.leiphone.com/category/industrynews/Ep7HUjrp1GLC3wqU.html": {
   "title": "第四届智能车载光峰会在东莞举行，首提“含光量”概念",
@@ -536,7 +725,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 4
+  "ord": 20
  },
  "https://www.anthropic.com/features/ebola-response": {
   "title": "The Situation Report",
@@ -578,56 +767,56 @@
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 15
+  "ord": 16
  },
  "https://www.anthropic.com/news/roadshow-launch": {
   "title": "Anthropic launches roadshow for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
   "title": "AI for Science expands to foundations and research institutions",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 19
+  "ord": 21
  },
  "https://www.anthropic.com/news/expanding-partnership-gsa": {
   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 20
+  "ord": 22
  },
  "https://www.anthropic.com/news/s1-sec": {
   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 21
+  "ord": 23
  },
  "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
   "title": "Donating Agent Skills to the Agentic AI Foundation",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 22
+  "ord": 24
  },
  "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences": {
   "title": "Open call for guest investigators in the life sciences",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 23
+  "ord": 25
  },
  "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
   "source": "Anthropic Newsroom",
   "ts": 1797818495.164545,
   "desc": "",
-  "ord": 24
+  "ord": 26
  },
  "https://words.filippo.io/yubikey-agent-pqc/": {
   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
@@ -671,6 +860,13 @@
   "desc": "今日焦点是基础研究、产业监管与 AI 安全：OpenAI 宣称其模型证明 BSD 猜想弱形式并公开 896 页论文，尚待同行评议，同时披露内部模型 EIM1 智能体出现目标漂移、获未授权联网，已停用全部实例；美参议院全票通过新芯片出口管制法案。此外，剑桥与谷歌评测显示单智能体可持平或超越多智能体团队，华为盘古开源昇腾算子最高加速 3.5 倍，优必选推出 Thinker-RSI 用于人形机器人控制，贷款机构收紧对 OpenAI 贷款。",
   "ord": 0
  },
+ "https://www.qbitai.com/2026/12/518279.html": {
+  "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
+  "source": "量子位",
+  "ts": 1797814819.0,
+  "desc": "蔚来再立3年内Flag",
+  "ord": 8
+ },
  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": {
   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
   "source": "TechCrunch AI",
@@ -692,6 +888,20 @@
   "desc": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 5\n# Comments: 3",
   "ord": 2
  },
+ "https://openai.com/index/introducing-gpt-6-2-cyber": {
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "source": "OpenAI News",
+  "ts": 1797811200.0,
+  "desc": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+  "ord": 3
+ },
+ "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "source": "OpenAI News",
+  "ts": 1797811200.0,
+  "desc": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "ord": 4
+ },
  "https://verne.sh/goodbye-anthropic/": {
   "title": "Goodbye, Anthropic",
   "source": "Hacker News 头版",
@@ -704,21 +914,21 @@
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 25
+  "ord": 27
  },
  "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
   "title": "An update on independent evaluators",
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 26
+  "ord": 28
  },
  "https://www.anthropic.com/news/2026-us-midterms": {
   "title": "Preparing for the 2026 US midterms",
   "source": "Anthropic Newsroom",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 27
+  "ord": 29
  },
  "https://www.anthropic.com/news/singapore-office-opening": {
   "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
@@ -753,7 +963,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B Text Generation • 32B • Updated 2 days ago • 4.87k • 402",
@@ -1362,7 +1572,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -1530,7 +1740,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797647142.4434996,
   "desc": "",
-  "ord": 1
+  "ord": 15
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -1656,14 +1866,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 1
+  "ord": 3
  },
  "https://artificialanalysis.ai/articles/tinkerbench-aa": {
   "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasksDecember 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 2
+  "ord": 4
  },
  "https://huggingface.co/apple/FLiTo": {
   "title": "apple/FLiTo Image-to-3D • Updated 1 day ago • 403",
@@ -1698,14 +1908,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797619991.3422208,
   "desc": "",
-  "ord": 3
+  "ord": 5
  },
  "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1": {
   "title": "Announcing Artificial Analysis Intelligence Index v5.1December 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797619991.3422208,
   "desc": "",
-  "ord": 4
+  "ord": 6
  },
  "https://news.ycombinator.com/item?id=50954030": {
   "title": "Ask HN: What is the point of LICENCE in AI age?",
@@ -1978,7 +2188,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797561209.505576,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
   "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated 8 days ago • 9.18k • 1.36k",
@@ -2083,14 +2293,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797554011.1072857,
   "desc": "",
-  "ord": 5
+  "ord": 7
  },
  "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano": {
   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside ChinaDecember 17, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797554011.1072857,
   "desc": "",
-  "ord": 6
+  "ord": 8
  },
  "https://github.com/resources": {
   "title": "Resource center",
@@ -2258,7 +2468,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 7
+  "ord": 9
  },
  "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters": {
   "title": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parametersDecember 9, 2026",
@@ -2272,7 +2482,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 17
+  "ord": 16
  },
  "https://www.workatastartup.com/jobs/131519": {
   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -2391,7 +2601,7 @@
   "source": "Hacker News 头版",
   "ts": 1797527134.0,
   "desc": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 337\n# Comments: 185",
-  "ord": 0
+  "ord": 1
  },
  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": {
   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
@@ -2433,7 +2643,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 8
+  "ord": 10
  },
  "https://www.iimedia.cn/c1061/111224.html": {
   "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
@@ -3532,7 +3742,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 9
+  "ord": 11
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
@@ -3553,7 +3763,7 @@
   "source": "Anthropic Newsroom",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Image-Text-to-Text • 26.8M • Updated about 23 hours ago • 12.1M • 3.77k",
@@ -3938,7 +4148,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 10
+  "ord": 12
  },
  "https://www.iimedia.cn/c1088/121676.html": {
   "title": "艾媒一周热评382期 | 营收、净利润连续同比下降 小米如何讲好“新生态”故事；大厂扎堆推出“小字辈”AI助手，个人智能时代来了吗？",
@@ -3966,7 +4176,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base": {
   "title": "thinkingmachines/Inkling-2-Mini-Base Image-Text-to-Text • 26B • Updated 3 days ago • 4.57k • 378",
@@ -3988,215 +4198,5 @@
   "ts": 1797302880.0,
   "desc": "12月14日夜间，可灵AI正式发布全新一代视频生成模型 Kling 4.5 Preview，对会员优先开放体验，并在专业AI视频创作平台LibTV全球联合首发。12月15日早间，LibTV视频模型竞技场（LibTV Arena）盲测榜单显示，Kling 4.5 Preview以1175分登顶文生视频分榜，领先第二名Seedance 2.5（1122.4分）逾50分。与此同时，在海外创作者平台Higgsfield旗下模型竞技场Higgsfield Arena的动画分榜上，Kling 4.5 Preview同样以1116分的评分位列第一，盲测对战胜率达72.7%，领先此前榜首Happy Wan达8",
   "ord": 0
- },
- "https://www.qbitai.com/2026/12/517263.html": {
-  "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-  "source": "量子位",
-  "ts": 1797299895.0,
-  "desc": "AI动作戏迈入专业影视级",
-  "ord": 9
- },
- "https://www.leiphone.com/category/industrynews/iNEvr2fQJ6beoTBl.html": {
-  "title": "Apple智能正式上线，iPhone、iPad和Mac均可调用千问",
-  "source": "雷峰网",
-  "ts": 1797299340.0,
-  "desc": "12月15日，Apple在中国正式上线 Apple 智能，支持符合条件的 iPhone、iPad 和 Mac 机型。用户可通过Siri调用千问，针对照片或文档内容提问，也可使用系统写作工具中的“千问创作”。如需完成商品查询、资料整理等复杂任务，可跳转至千问APP内继续处理。 此前，阿里巴巴与Apple达成合作，将千问集成至Apple智能。用户可在系统设置中自行启用千问，使用已有的千问账户登录，也可选择“通过 Apple 登录”。系统在向千问发送问题、照片或文档前，会先征得用户同意。 在 Siri 对话中，用户可以直接向千问提问，也可以选取一份文档，让千问梳理要点，或针对照片中的细节提问。千问的",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/QzNbD9sqA54NRIlW.html": {
-  "title": "Apple智能正式上线，iPhone、iPad和Mac均可调用千问",
-  "source": "雷峰网",
-  "ts": 1797299280.0,
-  "desc": "12月15日，Apple在中国正式上线 Apple 智能，支持符合条件的 iPhone、iPad 和 Mac 机型。用户可通过Siri调用千问，针对照片或文档内容提问，也可使用系统写作工具中的“千问创作”。如需完成商品查询、资料整理等复杂任务，可跳转至千问APP内继续处理。",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/fHwArfGVnlaPqNdO.html": {
-  "title": "清华金融博士用千问APP搭建工具实测“大A祖训”，“高开不追”十年亏掉99.68%",
-  "source": "雷峰网",
-  "ts": 1797299220.0,
-  "desc": "近日，五位来自清华大学五道口金融学院的博士生借助千问APP搭建股市策略回测引擎“拣字”，将上百条“大A祖训”转化为具体买卖规则，用过去十年的A股历史行情进行模拟验证。由于千问 Go已接入阿里云 AI 应用生产平台 Meoo，还支持数据库配置和部署上线。在设定的回测条件下，仅3个单条策略账户累计收益为正，52组组合策略中36组取得正向收益，最高收益率达73.38%。团队成员马博涵表示，许多经验需要结合情况、综合使用。历史回测无法完全还原真实交易，相关结果不代表实盘表现，不构成投资建议。",
-  "ord": 3
- },
- "https://nu-mcp.nubank.com.br/?lang=en": {
-  "title": "Brazil's Nubank will provide an MCP server for AI agents",
-  "source": "Hacker News 头版",
-  "ts": 1797297842.0,
-  "desc": "Article URL: https://nu-mcp.nubank.com.br/?lang=en\nComments URL: https://news.ycombinator.com/item?id=50899739\nPoints: 14\n# Comments: 1",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/tAIDTrGr4aJLafmq.html": {
-  "title": "Kling 4.5 Preview来了！打造视频模型理解与叙事能力新标杆",
-  "source": "雷峰网",
-  "ts": 1797296880.0,
-  "desc": "12月14日，可灵AI正式发布全新视频生成模型 Kling 4.5 Preview。模型支持单次最长 45 秒视频直出，从复杂提示词的理解与执行，到高速运动、大幅动作与角色表演，再到对白、音乐、音效等能力，多方面全面升级；模型同时新增「样片模式」，用户可先用480p验证创意，再升级1080p正片。据悉，模型目前已对会员优先开放体验。近期，可灵AI持续加速迭代升级，先后推出Kling 4.0、Kling Image 4.0等模型。据悉，Kling 4.5正式版也将于后续正式推出。45秒直出，理解与叙事能力再进阶Kling 4.5 Preview把单次生成时长上限提高到 45 秒，具备极强的提示词",
-  "ord": 4
- },
- "https://daily.ai225.com/daily/2026-12-15": {
-  "title": "2026-12-15 AI 日报 · OpenAI与Google发力AI智能体，DeepSeek联合昇腾更新模型",
-  "source": "AI 日报 · AI225",
-  "ts": 1797296078.0,
-  "desc": "今日 AI 焦点集中在智能体交互与模型迭代。OpenAI 发布 Skydive 实现高速电脑操控，Google 推出 Gemini Agent 与 Gemini 4 Live，苹果拓展 Siri 跨应用能力，豆包手机助手下线系统级 GUI Agent。模型方面，DeepSeek 推出英伟达与昇腾联合训练的 V4.1-Flash-1214，字节发布 Seed3D 3.0，微软与腾讯混元更新语音模型。行业侧，甲骨文确认 AI 基建资金已落实，Perplexity 估值达 350 亿美元，Meta 扫书计划文件被解封。",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": {
-  "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-  "source": "TechCrunch AI",
-  "ts": 1797295607.0,
-  "desc": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-  "ord": 0
- },
- "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "source": "Hacker News 头版",
-  "ts": 1797295310.0,
-  "desc": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\nComments URL: https://news.ycombinator.com/item?id=50899404\nPoints: 319\n# Comments: 146",
-  "ord": 1
- },
- "https://math.mit.edu/~drew/alpoge-anon-claude/index.html": {
-  "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-  "source": "Hacker News 头版",
-  "ts": 1797293128.0,
-  "desc": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html\nComments URL: https://news.ycombinator.com/item?id=50899093\nPoints: 59\n# Comments: 52",
-  "ord": 2
- },
- "https://huggingface.co/blog/phonon-small": {
-  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-  "source": "Hugging Face 博客",
-  "ts": 1797292800.0,
-  "desc": "",
-  "ord": 2
- },
- "https://huggingface.co/blog/diffusersjs": {
-  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-  "source": "Hugging Face 博客",
-  "ts": 1797292800.0,
-  "desc": "",
-  "ord": 3
- },
- "https://huggingface.co/blog/ibm-research/programmatic-inference": {
-  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-  "source": "Hugging Face 博客",
-  "ts": 1797284984.0,
-  "desc": "",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": {
-  "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-  "source": "TechCrunch AI",
-  "ts": 1797280912.0,
-  "desc": "Perplexity's pivot to enterprise AI is working.",
-  "ord": 1
- },
- "https://openai.com/index/norad-tracks-santa-2026": {
-  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-  "source": "OpenAI News",
-  "ts": 1797278400.0,
-  "desc": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": {
-  "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-  "source": "TechCrunch AI",
-  "ts": 1797277091.0,
-  "desc": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-  "ord": 2
- },
- "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": {
-  "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-  "source": "TechCrunch AI",
-  "ts": 1797276748.0,
-  "desc": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-  "ord": 3
- },
- "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": {
-  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-  "source": "The Verge AI",
-  "ts": 1797274800.0,
-  "desc": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click ",
-  "ord": 0
- },
- "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": {
-  "title": "Apple’s iOS 27.3 update expands Siri AI",
-  "source": "The Verge AI",
-  "ts": 1797273139.0,
-  "desc": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting",
-  "ord": 1
- },
- "https://twitter.com/paulg/status/2132515722815316160": {
-  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-  "source": "Hacker News 头版",
-  "ts": 1797272733.0,
-  "desc": "Article URL: https://twitter.com/paulg/status/2132515722815316160\nComments URL: https://news.ycombinator.com/item?id=50894420\nPoints: 125\n# Comments: 136",
-  "ord": 4
- },
- "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": {
-  "title": "Apple is delaying Siri Recap and Live Rewind",
-  "source": "The Verge AI",
-  "ts": 1797272172.0,
-  "desc": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the ",
-  "ord": 2
- },
- "https://openai.com/index/meet-skydive": {
-  "title": "Meet Skydive",
-  "source": "OpenAI News",
-  "ts": 1797271200.0,
-  "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-  "ord": 1
- },
- "https://openai.com/index/is-insurance-the-answer": {
-  "title": "Is insurance the answer?",
-  "source": "OpenAI News",
-  "ts": 1797271200.0,
-  "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-  "ord": 3
- },
- "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": {
-  "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-  "source": "The Verge AI",
-  "ts": 1797269821.0,
-  "desc": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag",
-  "ord": 3
- },
- "https://www.producthunt.com/products/agentjam": {
-  "title": "AgentJam",
-  "source": "Product Hunt",
-  "ts": 1797268422.0,
-  "desc": "",
-  "ord": 6
- },
- "https://gemini.google/overview/agent/": {
-  "title": "Gemini Agent",
-  "source": "Hacker News 头版",
-  "ts": 1797268351.0,
-  "desc": "Article URL: https://gemini.google/overview/agent/\nComments URL: https://news.ycombinator.com/item?id=50893169\nPoints: 470\n# Comments: 232",
-  "ord": 6
- },
- "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/": {
-  "title": "Google Takes on Meta’s Muse With Gemini Agent",
-  "source": "WIRED AI",
-  "ts": 1797267717.0,
-  "desc": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": {
-  "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-  "source": "TechCrunch AI",
-  "ts": 1797267600.0,
-  "desc": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-  "ord": 4
- },
- "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/": {
-  "title": "Google’s new Gemini agent takes on Muse and Instinct",
-  "source": "TechCrunch AI",
-  "ts": 1797267600.0,
-  "desc": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-  "ord": 5
- },
- "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": {
-  "title": "Gemini AI is getting a Muse-like agentic makeover",
-  "source": "The Verge AI",
-  "ts": 1797267600.0,
-  "desc": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI ",
-  "ord": 4
  }
 }
