@@ -1,4 +1,39 @@
 {
+ "https://artificialanalysis.ai/articles/kimi-k3-2-flash": {
+  "title": "Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge workDecember 21, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1797912086.84527,
+  "desc": "",
+  "ord": 3
+ },
+ "https://github.com/day50-dev/unrefuse": {
+  "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+  "source": "Hacker News 头版",
+  "ts": 1797910765.0,
+  "desc": "Article URL: https://github.com/day50-dev/unrefuse\nComments URL: https://news.ycombinator.com/item?id=51001491\nPoints: 3\n# Comments: 0",
+  "ord": 0
+ },
+ "https://news.ycombinator.com/item?id=51000903": {
+  "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "source": "Hacker News 头版",
+  "ts": 1797906342.0,
+  "desc": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\"\n\nComments URL: https://news.ycombinator.com/item?id=51000903\nPoints: 24\n# Comments: 3",
+  "ord": 1
+ },
+ "https://mutable.cc/blog/deepseek-is-crushing-anthropic/": {
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "source": "Hacker News 头版",
+  "ts": 1797905896.0,
+  "desc": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/\nComments URL: https://news.ycombinator.com/item?id=51000839\nPoints: 134\n# Comments: 65",
+  "ord": 2
+ },
+ "https://www.kimi.ai/blog/kimi-k3-2-flash": {
+  "title": "Kimi K3.2 Flash",
+  "source": "Hacker News 头版",
+  "ts": 1797905443.0,
+  "desc": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash\nComments URL: https://news.ycombinator.com/item?id=51000756\nPoints: 213\n# Comments: 64",
+  "ord": 3
+ },
  "https://www.cloudquell.com/blog/new-ai-models-december-2026/": {
   "title": "December 2026 releases so far, in depth",
   "source": "CloudQuell 发布日志",
@@ -25,7 +60,7 @@
   "source": "艾媒网",
   "ts": 1797902626.410836,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://www.anthropic.com/research/aligning-claude": {
   "title": "Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
@@ -59,8 +94,8 @@
   "title": "Opus 5.6 can't write a tokenizer",
   "source": "Hacker News 头版",
   "ts": 1797896060.0,
-  "desc": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\nComments URL: https://news.ycombinator.com/item?id=50999227\nPoints: 552\n# Comments: 169",
-  "ord": 1
+  "desc": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\nComments URL: https://news.ycombinator.com/item?id=50999227\nPoints: 1124\n# Comments: 349",
+  "ord": 5
  },
  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
   "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -90,13 +125,6 @@
   "desc": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
   "ord": 0
  },
- "https://pluto.security/blog/ai-ides-zero-click-rce/": {
-  "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-  "source": "Hacker News 头版",
-  "ts": 1797889594.0,
-  "desc": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/\nComments URL: https://news.ycombinator.com/item?id=50997945\nPoints: 51\n# Comments: 7",
-  "ord": 3
- },
  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": {
   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
   "source": "TechCrunch AI",
@@ -122,7 +150,7 @@
   "title": "Opus 5.6 and Sonnet 5.6",
   "source": "Hacker News 头版",
   "ts": 1797881762.0,
-  "desc": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\n\nComments URL: https://news.ycombinator.com/item?id=50995718\nPoints: 946\n# Comments: 1121",
+  "desc": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\n\nComments URL: https://news.ycombinator.com/item?id=50995718\nPoints: 1047\n# Comments: 1203",
   "ord": 0
  },
  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": {
@@ -1796,7 +1824,7 @@
   "source": "艾媒网",
   "ts": 1797646096.5307717,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
   "title": "Expanding our safeguards on AI research",
@@ -1866,14 +1894,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://artificialanalysis.ai/articles/tinkerbench-aa": {
   "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasksDecember 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://huggingface.co/apple/FLiTo": {
   "title": "apple/FLiTo Image-to-3D • Updated 1 day ago • 403",
@@ -1908,14 +1936,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797619991.3422208,
   "desc": "",
-  "ord": 5
+  "ord": 6
  },
  "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1": {
   "title": "Announcing Artificial Analysis Intelligence Index v5.1December 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797619991.3422208,
   "desc": "",
-  "ord": 6
+  "ord": 7
  },
  "https://news.ycombinator.com/item?id=50954030": {
   "title": "Ask HN: What is the point of LICENCE in AI age?",
@@ -1985,7 +2013,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 0
+  "ord": 2
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -2293,14 +2321,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797554011.1072857,
   "desc": "",
-  "ord": 7
+  "ord": 8
  },
  "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano": {
   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside ChinaDecember 17, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797554011.1072857,
   "desc": "",
-  "ord": 8
+  "ord": 9
  },
  "https://github.com/resources": {
   "title": "Resource center",
@@ -2468,7 +2496,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 9
+  "ord": 10
  },
  "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters": {
   "title": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parametersDecember 9, 2026",
@@ -2643,7 +2671,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://www.iimedia.cn/c1061/111224.html": {
   "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
@@ -3742,7 +3770,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797353707.2111506,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://www.iimedia.cn/c400/120520.html": {
   "title": "艾媒咨询 | AI提效 抢占海外增量市场——2026-2027年全球微短剧市场消费观察报告",
@@ -4169,34 +4197,6 @@
   "source": "Hugging Face Trending",
   "ts": 1797311082.6055973,
   "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 Image-Text-to-Text • 763B • Updated about 14 hours ago • • 2.23k",
-  "source": "Hugging Face Trending",
-  "ts": 1797311082.6055973,
-  "desc": "",
-  "ord": 17
- },
- "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base": {
-  "title": "thinkingmachines/Inkling-2-Mini-Base Image-Text-to-Text • 26B • Updated 3 days ago • 4.57k • 378",
-  "source": "Hugging Face Trending",
-  "ts": 1797311082.6055973,
-  "desc": "",
-  "ord": 29
- },
- "https://www.qbitai.com/2026/12/517293.html": {
-  "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-  "source": "量子位",
-  "ts": 1797308221.0,
-  "desc": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
-  "ord": 8
- },
- "https://www.leiphone.com/category/industrynews/WoopzzOnGQLD2eMy.html": {
-  "title": "可灵AI发布Kling 4.5 Preview，登顶LibTV、Higgsfield Arena双榜",
-  "source": "雷峰网",
-  "ts": 1797302880.0,
-  "desc": "12月14日夜间，可灵AI正式发布全新一代视频生成模型 Kling 4.5 Preview，对会员优先开放体验，并在专业AI视频创作平台LibTV全球联合首发。12月15日早间，LibTV视频模型竞技场（LibTV Arena）盲测榜单显示，Kling 4.5 Preview以1175分登顶文生视频分榜，领先第二名Seedance 2.5（1122.4分）逾50分。与此同时，在海外创作者平台Higgsfield旗下模型竞技场Higgsfield Arena的动画分榜上，Kling 4.5 Preview同样以1116分的评分位列第一，盲测对战胜率达72.7%，领先此前榜首Happy Wan达8",
   "ord": 0
  }
 }
