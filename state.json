@@ -1,4 +1,18 @@
 {
+ "https://www.iimedia.cn/c1061/109241.html": {
+  "title": "2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析",
+  "source": "艾媒网",
+  "ts": 1797996507.3846576,
+  "desc": "",
+  "ord": 0
+ },
+ "https://news.ycombinator.com/item?id=51017485": {
+  "title": "Ask HN: AI Labs, are there adults in the room?",
+  "source": "Hacker News 头版",
+  "ts": 1797992766.0,
+  "desc": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing.I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs.Ex:- \"Executives at OpenAI & ",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/vials-aa-v2": {
   "title": "VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluationDecember 22, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -80,7 +94,7 @@
   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
   "source": "Hacker News 头版",
   "ts": 1797976953.0,
-  "desc": "Article URL: https://mistral.ai/pricing/\nComments URL: https://news.ycombinator.com/item?id=51014479\nPoints: 153\n# Comments: 39",
+  "desc": "Article URL: https://mistral.ai/pricing/\nComments URL: https://news.ycombinator.com/item?id=51014479\nPoints: 181\n# Comments: 42",
   "ord": 3
  },
  "https://arxiv.org/abs/2612.32595": {
@@ -115,8 +129,8 @@
   "title": "OpenRouter Introduces \"Verified ZDR\"",
   "source": "Hacker News 头版",
   "ts": 1797971611.0,
-  "desc": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/\nComments URL: https://news.ycombinator.com/item?id=51012951\nPoints: 343\n# Comments: 156",
-  "ord": 5
+  "desc": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/\nComments URL: https://news.ycombinator.com/item?id=51012951\nPoints: 374\n# Comments: 170",
+  "ord": 4
  },
  "https://github.com/anthropics/crypto-notes": {
   "title": "Anthropic's Crypto-Notes",
@@ -2391,7 +2405,7 @@
   "source": "艾媒网",
   "ts": 1797646096.5307717,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
   "title": "Expanding our safeguards on AI research",
@@ -2580,7 +2594,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -4183,20 +4197,6 @@
   "source": "Hugging Face 博客",
   "ts": 1797379200.0,
   "desc": "",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": {
-  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-  "source": "TechCrunch AI",
-  "ts": 1797378521.0,
-  "desc": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": {
-  "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-  "source": "TechCrunch AI",
-  "ts": 1797377700.0,
-  "desc": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
   "ord": 1
  }
 }

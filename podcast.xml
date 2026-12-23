@@ -8,6 +8,43 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月23日速递：2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
+    <description>今日要点：2025 年中国语音智能体用户使用AI大模型主要担心的问题数；Ask HN: AI Labs, are there adu；Introducing Claude Opus 5.6 an；Container Repos；2026-12-23 AI 日报 · Kimi K3.2 F
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 23 日，我们挑几条今天最值得聊的新闻说给你听。
+女：先说说模型吧，今天 Anthropic 一口气发了两个新模型，Claude Opus 5.6 和 Sonnet 5.6，主打编程、分析和视觉工作。
+男：对，官方说 Opus 5.6 在复杂代码和知识工作上更深入，Sonnet 5.6 则把日常报告、代码审查和修 bug 的质量提上来了。
+女：听着像是常规升级，但同一天 Claude Code 之父发了篇长文，说人类只剩想象力，自己已经一年没手写代码了。
+男：这个说法挺重，他等于在说写代码这件事正在被模型接管，人退到提需求和判断的位置上。
+女：那问题就来了，模型越能干，我们怎么知道它干得对不对？今天 Hacker News 头版有个帖子问 AI 实验室里到底有没有成年人在管事。
+男：发帖人说现在越来越难分清什么是真的、什么是炒作和营销，而且各种警报信号一直在闪。
+女：这条其实点出了行业当下的信任焦虑，发布节奏太快，宣传口径太满，外界很难验证。
+男：说到验证，数学家们今天公开喊话 OpenAI，要求把解题过程拿出来看看，别只报结果。
+女：OpenAI 和 Anthropic 都宣称解决了几个大数学问题，但似乎不太愿意遵守这个领域最基本的规矩，就是展示你的工作。
+男：没有过程，结果就没法被同行检验，这跟科学精神是相悖的。
+女：再看一条跟钱有关的，Grammarly 的母公司同意支付三百万到三百五十万美元，和解作者们关于 AI 专家评审功能的诉讼。
+男：起因是这个功能未经许可用了真实专家和记者的名字来给 AI 输出背书，被指误导用户。
+女：金额不算大，但信号很明确，拿真人名义给 AI 内容站台，法律上是要付代价的。
+男：另一条安全相关的，Anthropic 和 OpenAI 罕见地发了联合声明，谈密码学上的新进展。
+女：他们说各自在测试未发布模型时发现了密码学弱点，并支持美国政府尽快转向后量子标准。
+男：两家竞争对手在这件事上站到一起，说明模型能力提升带来的安全风险已经不是单家公司的问题了。
+女：还有一条，Google DeepMind 在给 AI 智能体做实时的安全监督，等于给智能体配了个监工。
+男：智能体开始自己上网、自己干活，监督机制跟不上就是隐患，这个方向值得持续关注。
+女：国内这边，月之暗面发了 Kimi K3.2 Flash，支持一百万上下文，智力指数拿到 43 分。
+男：这个分数被拿来和 GPT-6.3 Astra 在智能体知识工作上对标，说明国产模型在效率路线上追得很紧。
+女：另外 DeepSeek 要首次向普通用户收费了，但不是包月模式，这个定价方式挺有意思。
+男：还有 Claude Code 日志泄露密钥的扫描工具上了 HN，以及马斯克星舰两级火箭首次完整回收。
+女：这些我们一句话带过，重点还是回到今天的主线，模型变强、信任变难、监管和安全在补位。
+男：对，从数学家要过程，到 Grammarly 和解，再到两家公司联合谈密码学，都是同一个主题。
+女：所以今天可以总结成一句，AI 能力在狂奔，但行业正在被迫学会交作业、守规矩、装刹车。
+女：以上就是今天的 AI 行业速递，感谢收听，我们下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261223</guid>
+    <pubDate>Wed, 23 Dec 2026 11:29:33 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261223.mp3" length="1535247" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月22日速递：Artificial Analysis</title>
     <description>今日要点：Artificial Analysis；Show HN: Pi, Claude Code and O；December 2026 releases so far,；2026-2027年中国机器人行业发展白皮书；2026-12-22 AI 日报 · OpenAI 与 An
 
@@ -1216,37 +1253,6 @@
     <guid isPermaLink="false">ep-20261124</guid>
     <pubDate>Tue, 24 Nov 2026 15:01:24 +0800</pubDate>
     <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261124.mp3" length="1236396" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>11月23日速递：Build with Copilot</title>
-    <description>今日要点：Build with Copilot；How Notable Capital, GIC, and ；2026-11-23 AI 日报 · Lean确认Claud；0rwx – A simple model of AI us；We haven’t seen the last of th
-
-【本期文字稿】
-男：欢迎收听 AI 行业速递，今天是 2026 年 11 月 23 日，我是老张，咱们先聊今天最炸的一条。
-女：是不是那个黎曼猜想？我刷到的时候还以为是假新闻。
-男：是真的，Lean 形式化社区确认了 Claude 协作完成的黎曼猜想证明，代码级别验证通过。
-女：这可不是写篇论文，是机器能逐行检查的形式化证明，性质完全不一样。
-男：更狠的是同一位数学家又联合纽约大学学者，甩出了 Navier-Stokes 的爆破证明。
-女：两个千禧难题连着来，还逼出一份写了十二年的九百四十页纯人类手稿，这剧情太离谱了。
-男：所以今天第一条主线就是 AI 数学推理，从辅助工具变成了能出成果的合作者。
-女：那第二条呢，我看可灵那边动静也不小。
-男：可灵完成约一百九十八亿元增资，变成快手仍控股的独立经营主体，投后估值接近一百八十亿美元。
-女：等于把一块最赚钱的业务单独拎出来跑，既融资又保留控制权，这操作挺聪明。
-男：再看资本那头，Notable Capital、GIC、Baillie Gifford 几家在 Anthropic 上市前就重仓押注。
-女：他们赌的不是某个模型，是这家公司在安全叙事上的长期位置。
-男：说到安全，OpenAI 首席科学家在谈怎么给 AI 发展设限速，微软也表态支持并披露了 MAI-2 的数据。
-女：限速的前提是大家得先同意怎么计量速度，这事儿比喊口号难多了。
-男：还有一条挺现实，美国多家大银行开始禁止第三方 AI 代理登录用户账户。
-女：而且明确说，机器人操作出错的钱算你自己的，这锅甩得干干净净。
-男：游戏圈也有意思，以撒的结合新版本因为用了 AI 音乐，被玩家在 Steam 上刷差评，开发者只好撤掉。
-女：玩家用脚投票，说明 AI 内容进商业作品，接受度还是有门槛的。
-男：剩下几条一句话带过：GitHub 上 Copilot 和本地编码代理继续升温，英伟达 Blackwell 对华销售有了条件，DeepSeek 千亿融资落地，还有用电刺激迷走神经给大鼠控糖的研究上了 Nature。
-女：好，今天从数学证明到银行禁令，AI 一边在突破上限，一边在被划边界。
-男：下期见。</description>
-    <link>https://emtion.github.io/ai-news-feed/</link>
-    <guid isPermaLink="false">ep-20261123</guid>
-    <pubDate>Mon, 23 Nov 2026 11:53:01 +0800</pubDate>
-    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261123.mp3" length="1012545" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>

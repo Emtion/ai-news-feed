@@ -5,7 +5,22 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:19:01 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 03:28:47 +0000</lastBuildDate>
+  <item>
+    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109241.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
+    <pubDate>Wed, 23 Dec 2026 03:28:27 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Ask HN: AI Labs, are there adults in the room?</title>
+    <link>https://news.ycombinator.com/item?id=51017485</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51017485</guid>
+    <pubDate>Wed, 23 Dec 2026 02:26:06 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing.I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs.Ex:- "Executives at OpenAI &amp; </description>
+  </item>
   <item>
     <title>Artificial Analysis</title>
     <link>https://artificialanalysis.ai/</link>
@@ -26,17 +41,6 @@
     <guid isPermaLink="true">https://huggingface.co/containers</guid>
     <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs</title>
-    <link>https://tools.imuxuan.com/agent-leak-scan/</link>
-    <guid isPermaLink="true">https://tools.imuxuan.com/agent-leak-scan/</guid>
-    <pubDate>Wed, 23 Dec 2026 01:30:46 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://tools.imuxuan.com/agent-leak-scan/
-Comments URL: https://news.ycombinator.com/item?id=51016998
-Points: 5
-# Comments: 0</description>
   </item>
   <item>
     <title>2026-12-23 AI 日报 · Kimi K3.2 Flash 发布，AI 安全、智能体协同与算力基建迎新进展</title>
@@ -124,13 +128,6 @@ Points: 5
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
-    <link>https://www.iimedia.cn/c400/121180.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
-    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
     <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
     <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
@@ -160,6 +157,24 @@ Points: 5
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
+    <link>https://www.iimedia.cn/c400/121180.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
+    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs</title>
+    <link>https://tools.imuxuan.com/agent-leak-scan/</link>
+    <guid isPermaLink="true">https://tools.imuxuan.com/agent-leak-scan/</guid>
+    <pubDate>Wed, 23 Dec 2026 01:30:46 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://tools.imuxuan.com/agent-leak-scan/
+Comments URL: https://news.ycombinator.com/item?id=51016998
+Points: 5
+# Comments: 0</description>
+  </item>
+  <item>
     <title>VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluationDecember 22, 2026</title>
     <link>https://artificialanalysis.ai/articles/vials-aa-v2</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/vials-aa-v2</guid>
@@ -179,14 +194,6 @@ Points: 5
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-    <link>https://news.ycombinator.com/item?id=51016411</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51016411</guid>
-    <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>On December 8, the page said:&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sent</description>
   </item>
   <item>
     <title>2026-12-22 AI 日报 · OpenAI 与 Anthropic 连发前沿模型，开源与 AI 安全博弈全面升级</title>
@@ -273,13 +280,6 @@ Points: 5
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台</title>
-    <link>https://www.iimedia.cn/c1088/121926.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121926.html</guid>
-    <pubDate>Sat, 19 Dec 2026 02:08:16 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
     <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
     <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
@@ -309,6 +309,21 @@ Points: 5
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
+    <link>https://www.iimedia.cn/c1061/111224.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
+    <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+    <link>https://news.ycombinator.com/item?id=51016411</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51016411</guid>
+    <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>On December 8, the page said:&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sent</description>
+  </item>
+  <item>
     <title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2December 21, 2026</title>
     <link>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</guid>
@@ -328,17 +343,6 @@ Points: 5
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>An update on OpenAI's approach to safety cases</title>
-    <link>https://openai.com/index/openai-safety-cases-update/</link>
-    <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update/</guid>
-    <pubDate>Tue, 22 Dec 2026 22:40:46 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://openai.com/index/openai-safety-cases-update/
-Comments URL: https://news.ycombinator.com/item?id=51015090
-Points: 50
-# Comments: 11</description>
   </item>
   <item>
     <title>2026-12-21 AI 日报 · OpenAI 宣称证明 BSD 猜想弱形式，美参院通过芯片出口管制新规</title>
@@ -425,13 +429,6 @@ Points: 50
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%</title>
-    <link>https://www.iimedia.cn/c1061/111224.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/111224.html</guid>
-    <pubDate>Thu, 17 Dec 2026 16:32:55 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
     <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
     <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
@@ -461,6 +458,24 @@ Points: 50
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>艾媒咨询 | 2025年中国机器人租赁产业市场状况及标杆企业经营数据分析报告</title>
+    <link>https://www.iimedia.cn/c400/111060.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111060.html</guid>
+    <pubDate>Mon, 21 Dec 2026 18:55:40 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>An update on OpenAI's approach to safety cases</title>
+    <link>https://openai.com/index/openai-safety-cases-update/</link>
+    <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update/</guid>
+    <pubDate>Tue, 22 Dec 2026 22:40:46 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://openai.com/index/openai-safety-cases-update/
+Comments URL: https://news.ycombinator.com/item?id=51015090
+Points: 50
+# Comments: 11</description>
+  </item>
+  <item>
     <title>SubQ Savant 1.5 scores 51 on the Coding Agent IndexDecember 21, 2026</title>
     <link>https://artificialanalysis.ai/articles/subq-savant-1-5</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/subq-savant-1-5</guid>
@@ -480,17 +495,6 @@ Points: 50
     <guid isPermaLink="true">https://huggingface.co/support</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
-    <link>https://mistral.ai/pricing/</link>
-    <guid isPermaLink="true">https://mistral.ai/pricing/</guid>
-    <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://mistral.ai/pricing/
-Comments URL: https://news.ycombinator.com/item?id=51014479
-Points: 153
-# Comments: 39</description>
   </item>
   <item>
     <title>2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究</title>
@@ -569,13 +573,6 @@ Points: 153
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2025年中国机器人租赁产业市场状况及标杆企业经营数据分析报告</title>
-    <link>https://www.iimedia.cn/c400/111060.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111060.html</guid>
-    <pubDate>Mon, 21 Dec 2026 18:55:40 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
     <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
     <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
@@ -605,6 +602,24 @@ Points: 153
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台</title>
+    <link>https://www.iimedia.cn/c1088/121926.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1088/121926.html</guid>
+    <pubDate>Sat, 19 Dec 2026 02:08:16 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
+    <link>https://mistral.ai/pricing/</link>
+    <guid isPermaLink="true">https://mistral.ai/pricing/</guid>
+    <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://mistral.ai/pricing/
+Comments URL: https://news.ycombinator.com/item?id=51014479
+Points: 181
+# Comments: 42</description>
+  </item>
+  <item>
     <title>Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge workDecember 21, 2026</title>
     <link>https://artificialanalysis.ai/articles/kimi-k3-2-flash</link>
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/kimi-k3-2-flash</guid>
@@ -624,17 +639,6 @@ Points: 153
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Making AI represent knowledge more accurately using less space</title>
-    <link>https://arxiv.org/abs/2612.32595</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.32595</guid>
-    <pubDate>Tue, 22 Dec 2026 21:20:14 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://arxiv.org/abs/2612.32595
-Comments URL: https://news.ycombinator.com/item?id=51013783
-Points: 13
-# Comments: 0</description>
   </item>
   <item>
     <title>2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革</title>
@@ -714,13 +718,6 @@ Points: 13
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>全景拆解AI生态，读懂中美长期博弈主线</title>
-    <link>https://www.iimedia.cn/c1087/121876.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1087/121876.html</guid>
-    <pubDate>Fri, 18 Dec 2026 13:51:12 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
     <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
     <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
@@ -750,18 +747,22 @@ Points: 13
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>AA-InboxBench: can a model handle a busy inbox consistently?December 21, 2026</title>
-    <link>https://artificialanalysis.ai/articles/aa-inboxbench</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-inboxbench</guid>
-    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
+    <title>2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好</title>
+    <link>https://www.iimedia.cn/c1061/121798.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/121798.html</guid>
+    <pubDate>Fri, 18 Dec 2026 02:33:29 +0000</pubDate>
+    <source>艾媒网</source>
   </item>
   <item>
-    <title>The Situation Report</title>
-    <link>https://www.anthropic.com/features/ebola-response</link>
-    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
-    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
+    <title>Making AI represent knowledge more accurately using less space</title>
+    <link>https://arxiv.org/abs/2612.32595</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.32595</guid>
+    <pubDate>Tue, 22 Dec 2026 21:20:14 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://arxiv.org/abs/2612.32595
+Comments URL: https://news.ycombinator.com/item?id=51013783
+Points: 13
+# Comments: 0</description>
   </item>
 </channel>
 </rss>
