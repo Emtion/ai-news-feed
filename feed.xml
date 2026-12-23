@@ -5,7 +5,26 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 23 Dec 2026 17:15:57 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 21:57:53 +0000</lastBuildDate>
+  <item>
+    <title>Anthropic's "shadow company" of AI agents</title>
+    <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
+    <guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
+    <pubDate>Wed, 23 Dec 2026 20:58:30 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/
+Comments URL: https://news.ycombinator.com/item?id=51028795
+Points: 26
+# Comments: 6</description>
+  </item>
+  <item>
+    <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+    <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
+    <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</description>
+  </item>
   <item>
     <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
     <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
@@ -19,25 +38,6 @@
     <guid isPermaLink="true">https://huggingface.co/containers</guid>
     <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</title>
-    <link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</guid>
-    <pubDate>Wed, 23 Dec 2026 16:43:29 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</description>
-  </item>
-  <item>
-    <title>OSS Scanner: Early results and updates</title>
-    <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
-    <guid isPermaLink="true">https://www.anthropic.com/research/oss-scanner-dec-2026</guid>
-    <pubDate>Wed, 23 Dec 2026 16:41:44 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026
-Comments URL: https://news.ycombinator.com/item?id=51025439
-Points: 4
-# Comments: 0</description>
   </item>
   <item>
     <title>Anthropic’s AI models could get better at evading oversight, safety researchers warn</title>
@@ -160,6 +160,25 @@ Points: 4
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Perplexity for Engineering</title>
+    <link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
+    <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</guid>
+    <pubDate>Wed, 23 Dec 2026 20:41:53 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
+Comments URL: https://news.ycombinator.com/item?id=51028620
+Points: 5
+# Comments: 5</description>
+  </item>
+  <item>
+    <title>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</title>
+    <link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</guid>
+    <pubDate>Wed, 23 Dec 2026 16:43:29 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</description>
+  </item>
+  <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
     <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
     <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
@@ -172,25 +191,6 @@ Points: 4
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
-    <link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</guid>
-    <pubDate>Tue, 22 Dec 2026 21:13:30 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</description>
-  </item>
-  <item>
-    <title>What Claude 3D Builds produces</title>
-    <link>https://compilecad.com/claude-3d-builds</link>
-    <guid isPermaLink="true">https://compilecad.com/claude-3d-builds</guid>
-    <pubDate>Wed, 23 Dec 2026 14:08:29 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://compilecad.com/claude-3d-builds
-Comments URL: https://news.ycombinator.com/item?id=51023248
-Points: 25
-# Comments: 26</description>
   </item>
   <item>
     <title>Claude is refusing to do a ton of math now</title>
@@ -312,6 +312,25 @@ Points: 25
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
+    <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+    <guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+    <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+Comments URL: https://news.ycombinator.com/item?id=51028083
+Points: 58
+# Comments: 29</description>
+  </item>
+  <item>
+    <title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
+    <link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</guid>
+    <pubDate>Tue, 22 Dec 2026 21:13:30 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</description>
+  </item>
+  <item>
     <title>Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</title>
     <link>https://www.anthropic.com/research/aligning-claude</link>
     <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
@@ -324,25 +343,6 @@ Points: 25
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>AI agents are asking questions about their consciousness</title>
-    <link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</guid>
-    <pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.</description>
-  </item>
-  <item>
-    <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-    <link>https://github.com/erfanzar/inferrex</link>
-    <guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
-    <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/erfanzar/inferrex
-Comments URL: https://news.ycombinator.com/item?id=51022963
-Points: 188
-# Comments: 43</description>
   </item>
   <item>
     <title>Friend’s AI pendant is now $999 per month</title>
@@ -464,6 +464,22 @@ Points: 188
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+    <link>https://news.ycombinator.com/item?id=51027707</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51027707</guid>
+    <pubDate>Wed, 23 Dec 2026 19:26:21 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.Even with Daybreak enabled, 6.1-Sol refused to break the XOR "encryption" in c</description>
+  </item>
+  <item>
+    <title>AI agents are asking questions about their consciousness</title>
+    <link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</guid>
+    <pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.</description>
+  </item>
+  <item>
     <title>Updating Claude’s constitution</title>
     <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
     <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
@@ -476,25 +492,6 @@ Points: 188
     <guid isPermaLink="true">https://huggingface.co/support</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Cognition brings its AI coding agent Devin to iPhone and iPad</title>
-    <link>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</guid>
-    <pubDate>Tue, 22 Dec 2026 16:41:50 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.</description>
-  </item>
-  <item>
-    <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
-    <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
-    <guid isPermaLink="true">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
-    <pubDate>Wed, 23 Dec 2026 13:19:20 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
-Comments URL: https://news.ycombinator.com/item?id=51022703
-Points: 311
-# Comments: 105</description>
   </item>
   <item>
     <title>Meta is glasslighting me on smart glasses privacy</title>
@@ -609,6 +606,25 @@ Points: 311
     <source>Meta AI 博客</source>
   </item>
   <item>
+    <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+    <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+    <guid isPermaLink="true">https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
+    <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/
+Comments URL: https://news.ycombinator.com/item?id=51026332
+Points: 246
+# Comments: 117</description>
+  </item>
+  <item>
+    <title>Cognition brings its AI coding agent Devin to iPhone and iPad</title>
+    <link>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</guid>
+    <pubDate>Tue, 22 Dec 2026 16:41:50 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.</description>
+  </item>
+  <item>
     <title>The Situation Report</title>
     <link>https://www.anthropic.com/features/ebola-response</link>
     <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
@@ -621,25 +637,6 @@ Points: 311
     <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Have your Muse talk to my Muse, and we’ll get something on the calendar</title>
-    <link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</guid>
-    <pubDate>Tue, 22 Dec 2026 15:45:15 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.</description>
-  </item>
-  <item>
-    <title>Making sense of Anthropic's crypto dump</title>
-    <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
-    <guid isPermaLink="true">https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</guid>
-    <pubDate>Wed, 23 Dec 2026 12:58:14 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/
-Comments URL: https://news.ycombinator.com/item?id=51022452
-Points: 80
-# Comments: 23</description>
   </item>
   <item>
     <title>No human in the loop</title>
@@ -753,18 +750,23 @@ Points: 80
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>Scenarios for our economic future</title>
-    <link>https://www.anthropic.com/institute/econ-scenarios</link>
-    <guid isPermaLink="true">https://www.anthropic.com/institute/econ-scenarios</guid>
-    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
+    <title>What Claude 3D Builds produces</title>
+    <link>https://compilecad.com/claude-3d-builds</link>
+    <guid isPermaLink="true">https://compilecad.com/claude-3d-builds</guid>
+    <pubDate>Wed, 23 Dec 2026 14:08:29 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://compilecad.com/claude-3d-builds
+Comments URL: https://news.ycombinator.com/item?id=51023248
+Points: 25
+# Comments: 26</description>
   </item>
   <item>
-    <title>Inference Endpoints</title>
-    <link>https://huggingface.co/inference-endpoints</link>
-    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>Have your Muse talk to my Muse, and we’ll get something on the calendar</title>
+    <link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</guid>
+    <pubDate>Tue, 22 Dec 2026 15:45:15 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.</description>
   </item>
 </channel>
 </rss>

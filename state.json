@@ -1,4 +1,46 @@
 {
+ "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": {
+  "title": "Anthropic's \"shadow company\" of AI agents",
+  "source": "Hacker News 头版",
+  "ts": 1798059510.0,
+  "desc": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\nComments URL: https://news.ycombinator.com/item?id=51028795\nPoints: 26\n# Comments: 6",
+  "ord": 0
+ },
+ "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering": {
+  "title": "Perplexity for Engineering",
+  "source": "Hacker News 头版",
+  "ts": 1798058513.0,
+  "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 5\n# Comments: 5",
+  "ord": 1
+ },
+ "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "source": "Hacker News 头版",
+  "ts": 1798055785.0,
+  "desc": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 58\n# Comments: 29",
+  "ord": 2
+ },
+ "https://news.ycombinator.com/item?id=51027707": {
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "source": "Hacker News 头版",
+  "ts": 1798053981.0,
+  "desc": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in c",
+  "ord": 3
+ },
+ "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": {
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "source": "TechCrunch AI",
+  "ts": 1798051870.0,
+  "desc": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+  "ord": 0
+ },
+ "https://www.adriankrebs.ch/hn-lab-sentiment/": {
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "source": "Hacker News 头版",
+  "ts": 1798048010.0,
+  "desc": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/\nComments URL: https://news.ycombinator.com/item?id=51026332\nPoints: 246\n# Comments: 117",
+  "ord": 4
+ },
  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
   "source": "Anthropic Newsroom",
@@ -18,20 +60,13 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 29
+  "ord": 24
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
   "source": "TechCrunch AI",
   "ts": 1798044209.0,
   "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-  "ord": 0
- },
- "https://www.anthropic.com/research/oss-scanner-dec-2026": {
-  "title": "OSS Scanner: Early results and updates",
-  "source": "Hacker News 头版",
-  "ts": 1798044104.0,
-  "desc": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026\nComments URL: https://news.ycombinator.com/item?id=51025439\nPoints: 4\n# Comments: 0",
   "ord": 0
  },
  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
@@ -347,7 +382,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797992307.8806078,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://tools.imuxuan.com/agent-leak-scan/": {
   "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
@@ -1061,14 +1096,14 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF Image-Text-to-Text • 28B • Updated about 5 hours ago • 1.34M • 644",
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.qbitai.com/2026/12/518444.html": {
   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -2489,7 +2524,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -3574,7 +3609,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -4163,40 +4198,5 @@
   "ts": 1797426786.0,
   "desc": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid ",
   "ord": 4
- },
- "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on": {
-  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-  "source": "The Verge AI",
-  "ts": 1797426000.0,
-  "desc": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's d",
-  "ord": 5
- },
- "https://www.leiphone.com/category/industrynews/FsI7MgeziPP39xPv.html": {
-  "title": "Ray7 702EMB宁德版上市售13.47万元，13万级华系超级纯电轿车再进阶",
-  "source": "雷峰网",
-  "ts": 1797425520.0,
-  "desc": "新能源车上堆料不难，难的是让用户真正受益。12月16日，埃安超级纯电轿车Ray7推出702后驱EMB宁德版，上市限时价13.47万元，以芯片级驱制融合架构、EMB全电线控制动、DriveONE多合一电驱与iTrack智能扭矩控制系统四项核心技术，把驾控乐趣与安全余量一次给足，进一步拓宽13万级纯电轿车的体验边界。以技术赋能，带来十分尽兴交付以来，Ray7的续航表现经受住了真实场景检验：日常轻松跑出“9字头”电耗，全民挑战赛中最低跑出8.4度；乌鲁木齐至赛里木湖的低温实测中，2℃环境下满电行驶663.3公里，平均百公里电耗仅10.3度，打破“纯电车怕冷”的固有印象，并拿下中汽信科“纯电车型最佳能",
-  "ord": 0
- },
- "https://www.producthunt.com/products/gemini-decision-2": {
-  "title": "Gemini Decision 2",
-  "source": "Product Hunt",
-  "ts": 1797425134.0,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
-  "title": "Hugging Face Memo Series",
-  "source": "Hugging Face 博客",
-  "ts": 1797423644.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism": {
-  "title": "AI shopping is glitchy, messy, and maybe great for business",
-  "source": "The Verge AI",
-  "ts": 1797422400.0,
-  "desc": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries",
-  "ord": 0
  }
 }
