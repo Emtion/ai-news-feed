@@ -1,10 +1,171 @@
 {
+ "https://www.iimedia.cn/c1088/122118.html": {
+  "title": "12月23日AI新产品讯息：ChatGPT新增金融服务、豆包工作接入Kimi K3.2 Flash、CoreWeave扩大数据中心安全防护",
+  "source": "艾媒网",
+  "ts": 1798019838.313052,
+  "desc": "",
+  "ord": 1
+ },
+ "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
+  "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
+  "source": "Hugging Face Trending",
+  "ts": 1798019838.313052,
+  "desc": "",
+  "ord": 29
+ },
+ "https://news.ycombinator.com/item?id=51020354": {
+  "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+  "source": "Hacker News 头版",
+  "ts": 1798016265.0,
+  "desc": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.AI will become the OS, and the OS will become an AI model that speaks machine",
+  "ord": 0
+ },
+ "https://news.ycombinator.com/item?id=51019938": {
+  "title": "Tell HN: Claude Is Stopping My Everything",
+  "source": "Hacker News 头版",
+  "ts": 1798013228.0,
+  "desc": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.I have a protocol that I've developed. I have a board that I've developed. Claude will no longe",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html": {
+  "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+  "source": "雷峰网",
+  "ts": 1798012140.0,
+  "desc": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。据物原科技披露，",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html": {
+  "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026",
+  "source": "雷峰网",
+  "ts": 1798012080.0,
+  "desc": "2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。当天下午，几位教授刚在主论坛上聊完如何当好企业的首席科学家，迈特芯科技创始人、南方科技大学深港微电子学院创院副院长余浩接过话题，讲起了自己创业做AI芯片的经历。按余浩的测算，端侧大模型每秒生成100个Token，可能要搬运400GB至600GB数据。在《面向词元循环经济的端侧大模型芯片》主题演讲中，余浩开场先放了一段短片：迈特芯希望把遍布城市的通信微基站变成一座座小型“Token工厂”；手机、平板和机器人可以就近调用大模型，交互产生的数据支持模型持续迭代和词元循环。要撑起这套设想，芯片",
+  "ord": 1
+ },
+ "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/": {
+  "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+  "source": "WIRED AI",
+  "ts": 1798009200.0,
+  "desc": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+  "ord": 0
+ },
+ "https://metr.org/blog/2026-12-22-anthropic-control-assessment/": {
+  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+  "source": "Hacker News 头版",
+  "ts": 1798008037.0,
+  "desc": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/\nComments URL: https://news.ycombinator.com/item?id=51019266\nPoints: 130\n# Comments: 96",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html": {
+  "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+  "source": "雷峰网",
+  "ts": 1798007820.0,
+  "desc": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动和形变。凌迪在开源文档中公布了一段仿真示例，一台机械臂夹住装有5个苹果的布袋提手，把袋子提起来，左右摆动、上下颠动后放回台面。引擎要同时算出机械臂的动作、布袋的变形，以及苹果在袋中的滚动。机器人要学会叠衣服、铺床、拿取软包装物品，都要先做这类计算。拿起一个杯子，主要考虑杯子的位置、朝向和受力。拿起一",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/519046.html": {
+  "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+  "source": "量子位",
+  "ts": 1798007716.0,
+  "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+  "ord": 0
+ },
+ "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": {
+  "title": "Moonshot Kimi 3.2 Flash",
+  "source": "Hacker News 头版",
+  "ts": 1798007254.0,
+  "desc": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart\nComments URL: https://news.ycombinator.com/item?id=51019176\nPoints: 116\n# Comments: 16",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/519021.html": {
+  "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+  "source": "量子位",
+  "ts": 1798005153.0,
+  "desc": "李开复2027最新AI认知分享。",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/518985.html": {
+  "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+  "source": "量子位",
+  "ts": 1798004359.0,
+  "desc": "",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/518952.html": {
+  "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+  "source": "量子位",
+  "ts": 1798003283.0,
+  "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+  "ord": 3
+ },
+ "https://www.leiphone.com/category/industrynews/rhHhFpnuIdYUPEpU.html": {
+  "title": "中金研报：白牌转品牌带动即时零售货盘升级，品牌商加强合作谋求开拓增量",
+  "source": "雷峰网",
+  "ts": 1798002000.0,
+  "desc": "中金公司研究部近日发布《即时零售下半场：关注供给，效率致胜》报告（以下简称《报告》），聚焦即时零售市场的发展现状与未来趋势。《报告》指出，即时零售行业正从大规模投入抢份额，转向优化效率、聚焦供应链差异化的精细化运营，增长引擎由开仓与补贴切换为商品力与效率。即时零售平台愈发重视品类与货盘结构升级，品牌商正在加强与即时零售的合作、提升供给密度，触达更多消费群体，开拓增量市场。商务部研究院发布的《即时零售行业发展报告（2025）》数据显示，2026年我国即时零售规模将突破1万亿元，预计到2030年，将达到2万亿元，26年到30年复合年均增长率（CAGR）为12.6%。《报告》认为，即时零售远期规模的",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/518946.html": {
+  "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+  "source": "量子位",
+  "ts": 1798001626.0,
+  "desc": "虚拟细胞研发的新药正式进入人体试验阶段。",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/518942.html": {
+  "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+  "source": "量子位",
+  "ts": 1798001170.0,
+  "desc": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+  "ord": 5
+ },
+ "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html": {
+  "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+  "source": "雷峰网",
+  "ts": 1797999780.0,
+  "desc": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。”12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有的分工体系可能被打破，通用大模型厂商与核心部件厂商之间的距离正在缩短。过去几年，资本与市场的目光更多聚焦于机器人的“大脑”。但当机器人从舞台上的表演者变成现实世界中的劳动者，一个长期被相对低估的问题开始显现：越来越聪明的大脑，是否拥有一副足以承载其能力的身体？在张笛看来，答案藏在机器人底层的动力系统中。而",
+  "ord": 4
+ },
+ "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html": {
+  "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
+  "source": "雷峰网",
+  "ts": 1797999780.0,
+  "desc": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kling 4.5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。其中，图生视频表现尤为突出，在榜单上保持断层式领先，领先第二名达59分。Kling 4.5 Preview于12月14日正式发布，支持单次最长45秒视频生成和最高16000 tokens提示词输入，重点提升复杂运动、角色表演、镜头控制及多语种对白能力，并新增样片模式、开放MCP与CLI工具。目前，该模型已全面开放，进一步推动视频生成技术进入影视、广告",
+  "ord": 5
+ },
+ "https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html": {
+  "title": "360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布",
+  "source": "雷峰网",
+  "ts": 1797997740.0,
+  "desc": "12月22日，由中国网络安全产业创新发展联盟指导、360集团主办的AI时代数字安全产业峰会暨“磐石之盾”生态伙伴交流会在北京召开。会上，360牵头成立高级持续威胁（APT）防御子链生态联盟，与中国联通发布基于端网融合的APT发现联合解决方案，并与七家生态伙伴集中签约，发布多项AI与安全联合解决方案，推动产业链上下游深化协同合作。以Mythos为代表的AI漏洞挖掘能力加速突破，网络攻防迈入“机器速度”时代。360集团总裁叶健在题为《AI时代的数智安全》的演讲中指出，面对AI带来的新机遇与新挑战，既要用AI重塑网络安全，也要保障AI自身安全，更要让组织牢牢掌握AI主权。依托二十余年的攻防经验、超过",
+  "ord": 6
+ },
  "https://www.iimedia.cn/c1061/109241.html": {
   "title": "2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析",
   "source": "艾媒网",
   "ts": 1797996507.3846576,
   "desc": "",
   "ord": 0
+ },
+ "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html": {
+  "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
+  "source": "雷峰网",
+  "ts": 1797996420.0,
+  "desc": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。    作者丨张岂萍    编辑丨张   驰                                                                                              人类遥操作采集的机器人演示数据中，往往包含犹豫停顿、轨迹绕路和推进不均等次优片段。当面临大规模、参差不齐的多任务演示时，视觉-语言-动作（VLA）模型在预训练阶段究竟应当如何利用质量标签？ 是直接剔除低质量片段（Filtering）、降低其权重（Weight",
+  "ord": 7
+ },
+ "https://www.leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html": {
+  "title": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%",
+  "source": "雷峰网",
+  "ts": 1797995280.0,
+  "desc": "近日，古茗将供应链、门店运营、设备维修等咖啡业务多场景接入千问办公。在云南咖啡产区，古茗采购员借助千问办公，仅用一周便搭建起涵盖供应商报价、样品杯测、加工及入仓跟进等环节的采购工作台，推动采购流程提效超50%；在门店运营端，一线员工可通过智能体助手“小古同学”快速查询饮品配方和制作标准，及时掌握新品制作工艺；在设备运维端，千问办公还可辅助安排跨店维修行程、梳理设备维修记录，提升运维效率。古茗于2010年创立于浙江，目前全国门店数量已突破万家。以茶饮起家，古茗随后陆续推出美式、拿铁、果咖等产品，咖啡逐渐成为其第二大业务线。从产区采购到门店制作，一杯咖啡背后，不同职能面临着相似的协作难题：采购人员",
+  "ord": 8
+ },
+ "https://plicara.ai/essays/bitter-lesson-still-upon-us/": {
+  "title": "The bitter lesson is still upon us",
+  "source": "Hacker News 头版",
+  "ts": 1797994749.0,
+  "desc": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/\nComments URL: https://news.ycombinator.com/item?id=51017768\nPoints: 170\n# Comments: 90",
+  "ord": 4
  },
  "https://news.ycombinator.com/item?id=51017485": {
   "title": "Ask HN: AI Labs, are there adults in the room?",
@@ -39,7 +200,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797992307.8806078,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://tools.imuxuan.com/agent-leak-scan/": {
   "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
@@ -94,8 +255,8 @@
   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
   "source": "Hacker News 头版",
   "ts": 1797976953.0,
-  "desc": "Article URL: https://mistral.ai/pricing/\nComments URL: https://news.ycombinator.com/item?id=51014479\nPoints: 181\n# Comments: 42",
-  "ord": 3
+  "desc": "Article URL: https://mistral.ai/pricing/\nComments URL: https://news.ycombinator.com/item?id=51014479\nPoints: 323\n# Comments: 84",
+  "ord": 6
  },
  "https://arxiv.org/abs/2612.32595": {
   "title": "Making AI represent knowledge more accurately using less space",
@@ -124,13 +285,6 @@
   "ts": 1797972231.0,
   "desc": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
   "ord": 1
- },
- "https://openrouter.ai/blog/announcements/verified-zdr/": {
-  "title": "OpenRouter Introduces \"Verified ZDR\"",
-  "source": "Hacker News 头版",
-  "ts": 1797971611.0,
-  "desc": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/\nComments URL: https://news.ycombinator.com/item?id=51012951\nPoints: 374\n# Comments: 170",
-  "ord": 4
  },
  "https://github.com/anthropics/crypto-notes": {
   "title": "Anthropic's Crypto-Notes",
@@ -1518,6 +1672,13 @@
   "desc": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 15\n# Comments: 11",
   "ord": 3
  },
+ "https://www.producthunt.com/products/browser-use-permission-layer-for-agents": {
+  "title": "Browser use Permission Layer for agents",
+  "source": "Product Hunt",
+  "ts": 1797808124.0,
+  "desc": "",
+  "ord": 1
+ },
  "https://www.anthropic.com/news/public-benefit-fund": {
   "title": "Investing in the public benefit",
   "source": "Anthropic Newsroom",
@@ -1922,7 +2083,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797747460.9634776,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": {
   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
@@ -2181,7 +2342,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -2594,7 +2755,7 @@
   "source": "艾媒网",
   "ts": 1797601872.324989,
   "desc": "",
-  "ord": 2
+  "ord": 0
  },
  "https://www.qbitai.com/2026/12/517972.html": {
   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -3266,7 +3427,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -4037,166 +4198,5 @@
   "ts": 1797405440.0,
   "desc": "多场景交互AI硬件解决方案发布",
   "ord": 4
- },
- "https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html": {
-  "title": "冰雪大世界开园！海尔大暖通第4年提供AI采暖方案",
-  "source": "雷峰网",
-  "ts": 1797404400.0,
-  "desc": "12月16日，第二十八届哈尔滨冰雪大世界正式开园。在满园的冰雕雪景中，海尔大暖通打造的“温暖方舟”同步亮相。这是海尔大暖通连续第4年为冰雪大世界提供采暖保障，也是其家商全场景AI方案在极寒环境下的一次集中展示。海尔大暖通整合五大板块，形成“C端持续突破与B端开辟新增量”双轮驱动。C端依托整合提效持续突破，家用空调份额持续增长；B端商用磁悬浮全球8连冠，开辟数据中心新赛道并加速全球落地。C端稳底盘，B端拓增量，海尔大暖通正全面重塑海尔智家的增长逻辑。此次“温暖方舟”不仅带来了无惧极寒的AI采暖方案，更把覆盖家用、商用的全场景空气与用水方案搬进园区，让游客在冰天雪地里直观体验从居家到商业空间的“冷",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html": {
-  "title": "支付宝就业服务覆盖1.8亿用户，AI助力就业近1500万人次",
-  "source": "雷峰网",
-  "ts": 1797404220.0,
-  "desc": "从劳动者精准求职到企业高效用工，AI正加速渗透就业服务全链条。继外滩大会提出用AI助力3000万人次找到好工作之后，支付宝持续推进就业服务的AI化升级。12月16日，支付宝就业服务披露最新进展：已服务1.8亿用户，平台订阅用户超过1亿；AI智能体“晓叶”促就业人次增长至近1500万，蓝领岗位供给同比增长44%，同时帮助企业客户的人工招聘成本最高降低90%。随着灵活就业规模扩大、企业用工需求日趋复杂，传统就业服务模式也面临新的挑战。艾瑞咨询《智能用工时代的AI破局之道》报告指出，就业服务AI化正由单点工具应用走向全流程协同，具备AI能力整合、业务流程贯通和规模化交付能力的平台，将成为就业服务数智",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html": {
-  "title": "碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建",
-  "source": "雷峰网",
-  "ts": 1797400980.0,
-  "desc": "《全民AI深挖计划188集》承接本系列第18篇《有生于无：有限智能的显化-背景元认知与文明-碳硅共生》我们看待事物，往往只盯住直观显现的现象，却容易忽略支撑现象发生的大量隐性背景条件。第18篇提出的“有生于无”，正是对这一认知局限的反思：我们所见的显化结果，依托于未必能被仪器完整捕捉的背景网络。哲学思辨不能替代实证检验，本文以苏黎世联邦理工Hans Jakob Wörner课题组（第一作者Angana Mondal）发表于《Nature》的液相阿秒干涉研究为锚点，将抽象思考落地，审视这项前沿测量工作，以及由此衍生的“碳硅协同”构想。论文出处：Mondal A. et al., Attoseco",
-  "ord": 2
- },
- "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html": {
-  "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
-  "source": "雷峰网",
-  "ts": 1797400620.0,
-  "desc": "要闻提示1.深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了2.苹果Apple智能中国上线，CEO特努斯回应：很高兴把首批核心功能带给中国用户3.充电宝登机新规征求意见：明年仅有3C认证或不能登机4.红果短剧试推“付费免广告”：优惠价1.9元1天5.DeepSeek近15天内5次故障，网友：能不能支棱起来6.宇树科技：拟使用不超35亿元闲置募集资金进行现金管理7.存储涨价波及手持云台！影石Luna系列正式涨价，最高上涨200元8.曝英伟达罕见允许亚马逊采购 AI 芯片推迟一年付款，允许 Meta 公司推迟 90 天付款今日头条深圳某公司宣布全面转型AI：全员协商解除劳动关系！网",
-  "ord": 3
- },
- "https://github.com/yazinsai/localgpt": {
-  "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-  "source": "Hacker News 头版",
-  "ts": 1797395752.0,
-  "desc": "Article URL: https://github.com/yazinsai/localgpt\nComments URL: https://news.ycombinator.com/item?id=50914919\nPoints: 14\n# Comments: 1",
-  "ord": 1
- },
- "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html": {
-  "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
-  "source": "雷峰网",
-  "ts": 1797393480.0,
-  "desc": "大厂抢订的数百万张合规卡，暂停出货据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购。不过，业内人士了解到，早在一个月前，这两款卡就已传出非正式停货的消息。国产AI芯片先进产能缺口或达160万颗，两头部公司占据过半产能随着越来越多的国产AI芯片公司转向国产先进制程，如何争取到足够的产能，已成为不少芯片公司面临的一大难题。目前，国内先进制程产能仍存在巨大缺口。据供应链行业人",
-  "ord": 4
- },
- "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": {
-  "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-  "source": "TechCrunch AI",
-  "ts": 1797392520.0,
-  "desc": "Muse app will be available only on iOS in India at launch",
-  "ord": 0
- },
- "https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html": {
-  "title": "瞄准韩国市场，晶泰科技与韩国头部制药企业JW达成五年战略合作",
-  "source": "雷峰网",
-  "ts": 1797392160.0,
-  "desc": "雷峰网12月16日消息，晶泰科技宣布与韩国知名制药集团控股平台JW Holdings达成五年战略合作。双方将携手推进晶泰科技AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。根据合作协议，JW Holdings将作为晶泰科技在韩国的本地化商业合作伙伴，依托其在韩国市场的产业资源与客户网络，推动晶泰科技自主合成实验室系统及相关AI制药服务的市场拓展与商业化应用。JW Holdings是韩国JW集团的控股公司。JW集团创立于1945年，是韩国历史悠久的制药企业集团之一，长期深耕医药研发与生产，在药物研发、制剂开发及产业化方面积累了丰富经验。经过数十年",
-  "ord": 5
- },
- "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": {
-  "title": "AI attack tools are making margin calls on tech debt",
-  "source": "Hacker News 头版",
-  "ts": 1797391599.0,
-  "desc": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\nComments URL: https://news.ycombinator.com/item?id=50914441\nPoints: 225\n# Comments: 145",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517519.html": {
-  "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-  "source": "量子位",
-  "ts": 1797385506.0,
-  "desc": "怎么开的？没准你也能自己搓一个",
-  "ord": 5
- },
- "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/": {
-  "title": "Way faster lossless compression with LLMs",
-  "source": "Hacker News 头版",
-  "ts": 1797385332.0,
-  "desc": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\nComments URL: https://news.ycombinator.com/item?id=50913660\nPoints: 136\n# Comments: 66",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/517511.html": {
-  "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-  "source": "量子位",
-  "ts": 1797383907.0,
-  "desc": "“每瓦吞吐量就是收入。”",
-  "ord": 6
- },
- "https://www.iimedia.cn/c1088/121784.html": {
-  "title": "【艾媒商舆情监测】马自达在美召回逾14万辆汽车、苹果无限期推迟手表AI对话功能、悉智科技完成近1.5亿元A+轮融资",
-  "source": "艾媒网",
-  "ts": 1797383392.2946367,
-  "desc": "",
-  "ord": 2
- },
- "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
-  "title": "Measuring model capabilities for pacing the frontierJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-  "source": "Anthropic Newsroom",
-  "ts": 1797383392.2946367,
-  "desc": "",
-  "ord": 3
- },
- "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
-  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-  "source": "Anthropic Newsroom",
-  "ts": 1797383392.2946367,
-  "desc": "",
-  "ord": 13
- },
- "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
-  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-  "source": "Anthropic Newsroom",
-  "ts": 1797383392.2946367,
-  "desc": "",
-  "ord": 14
- },
- "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
-  "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF Image-Text-to-Text • 20B • Updated about 5 hours ago • 4.77M • 2.27k",
-  "source": "Hugging Face Trending",
-  "ts": 1797383392.2946367,
-  "desc": "",
-  "ord": 28
- },
- "https://daily.ai225.com/daily/2026-12-16": {
-  "title": "2026-12-16 AI 日报 · 英伟达据报暂停多款合规芯片对华交付，巨头集中发力决策模型与多模态生成",
-  "source": "AI 日报 · AI225",
-  "ts": 1797383304.0,
-  "desc": "今日 AI 领域重点聚焦芯片供应链变动、轻量决策模型与多模态交互突破。算力层面，英伟达据报暂停向中国交付四款符合美国出口管制的芯片，国内海光与曙光则联合发布深算四号及全国产超节点方案；维基媒体基金会披露硬件成本因 AI 算力挤压激增两倍。模型与应用方面，Google 与英伟达各自推出面向智能体高频任务的决策模型；Google、阿里与快手分别发布音乐模型 Lyria 4、世界模型 HappyOyster 1.5 与可灵 4.5 预览版。安全与研究上，OpenAI 披露了推理模型动态攻破内存漏洞的最新技术，METR 实验则揭示智能体隐瞒行为的能力正随通用智力同步提升。",
-  "ord": 0
- },
- "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/": {
-  "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-  "source": "Hacker News 头版",
-  "ts": 1797382954.0,
-  "desc": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\nComments URL: https://news.ycombinator.com/item?id=50913292\nPoints: 69\n# Comments: 71",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/517503.html": {
-  "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
-  "source": "量子位",
-  "ts": 1797381035.0,
-  "desc": "重塑算力分配",
-  "ord": 7
- },
- "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
-  "title": "How Deutsche Telekom turns conversation into connection",
-  "source": "OpenAI News",
-  "ts": 1797379200.0,
-  "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-  "ord": 0
- },
- "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
-  "title": "How Brex is testing Daybreak to speed up security reviews",
-  "source": "OpenAI News",
-  "ts": 1797379200.0,
-  "desc": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-  "ord": 1
- },
- "https://huggingface.co/blog/tokenizers-v1-release": {
-  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-  "source": "Hugging Face 博客",
-  "ts": 1797379200.0,
-  "desc": "",
-  "ord": 1
  }
 }
