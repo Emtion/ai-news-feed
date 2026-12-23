@@ -1,10 +1,143 @@
 {
+ "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+  "source": "Anthropic Newsroom",
+  "ts": 1798046135.7746437,
+  "desc": "",
+  "ord": 13
+ },
+ "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "source": "Anthropic Newsroom",
+  "ts": 1798046135.7746437,
+  "desc": "",
+  "ord": 14
+ },
+ "https://huggingface.co/zai-org/GLM-5.4": {
+  "title": "zai-org/GLM-5.4 Text Generation • 754B • Updated about 2 hours ago • 328 • • 324",
+  "source": "Hugging Face Trending",
+  "ts": 1798046135.7746437,
+  "desc": "",
+  "ord": 29
+ },
+ "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "source": "TechCrunch AI",
+  "ts": 1798044209.0,
+  "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+  "ord": 0
+ },
+ "https://www.anthropic.com/research/oss-scanner-dec-2026": {
+  "title": "OSS Scanner: Early results and updates",
+  "source": "Hacker News 头版",
+  "ts": 1798044104.0,
+  "desc": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026\nComments URL: https://news.ycombinator.com/item?id=51025439\nPoints: 4\n# Comments: 0",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+  "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "source": "The Verge AI",
+  "ts": 1798042041.0,
+  "desc": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+  "title": "Claude is refusing to do a ton of math now",
+  "source": "The Verge AI",
+  "ts": 1798038802.0,
+  "desc": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/519073.html": {
+  "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+  "source": "量子位",
+  "ts": 1798035035.0,
+  "desc": "从数据基座到统一训练，让具身模型更快跑起来",
+  "ord": 0
+ },
+ "https://compilecad.com/claude-3d-builds": {
+  "title": "What Claude 3D Builds produces",
+  "source": "Hacker News 头版",
+  "ts": 1798034909.0,
+  "desc": "Article URL: https://compilecad.com/claude-3d-builds\nComments URL: https://news.ycombinator.com/item?id=51023248\nPoints: 25\n# Comments: 26",
+  "ord": 1
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": {
+  "title": "Friend’s AI pendant is now $999 per month",
+  "source": "The Verge AI",
+  "ts": 1798034601.0,
+  "desc": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m",
+  "ord": 2
+ },
+ "https://github.com/erfanzar/inferrex": {
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "source": "Hacker News 头版",
+  "ts": 1798033404.0,
+  "desc": "Article URL: https://github.com/erfanzar/inferrex\nComments URL: https://news.ycombinator.com/item?id=51022963\nPoints: 188\n# Comments: 43",
+  "ord": 2
+ },
+ "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": {
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "source": "Hacker News 头版",
+  "ts": 1798031960.0,
+  "desc": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html\nComments URL: https://news.ycombinator.com/item?id=51022703\nPoints: 311\n# Comments: 105",
+  "ord": 3
+ },
+ "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/": {
+  "title": "Making sense of Anthropic's crypto dump",
+  "source": "Hacker News 头版",
+  "ts": 1798030694.0,
+  "desc": "Article URL: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\nComments URL: https://news.ycombinator.com/item?id=51022452\nPoints: 80\n# Comments: 23",
+  "ord": 4
+ },
+ "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": {
+  "title": "Meta is glasslighting me on smart glasses privacy",
+  "source": "The Verge AI",
+  "ts": 1798029000.0,
+  "desc": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hid",
+  "ord": 3
+ },
+ "https://www.theverge.com/features/1055139/no-human-in-the-loop": {
+  "title": "No human in the loop",
+  "source": "The Verge AI",
+  "ts": 1798027200.0,
+  "desc": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
+  "ord": 4
+ },
+ "https://news.ycombinator.com/item?id=51021542": {
+  "title": "Ask HN: What is your experience with DeepSeek harness?",
+  "source": "Hacker News 头版",
+  "ts": 1798025379.0,
+  "desc": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.\n\nComments URL: https://news.ycombinator.com/item?id=51021542\nPoints: 122\n# Comments: 95",
+  "ord": 5
+ },
+ "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
+  "title": "This $99 phone has a vibe-codable OS",
+  "source": "The Verge AI",
+  "ts": 1798022396.0,
+  "desc": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2026/12/519067.html": {
+  "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+  "source": "量子位",
+  "ts": 1798021955.0,
+  "desc": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+  "ord": 1
+ },
+ "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/": {
+  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+  "source": "WIRED AI",
+  "ts": 1798021800.0,
+  "desc": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+  "ord": 0
+ },
  "https://www.iimedia.cn/c1088/122118.html": {
   "title": "12月23日AI新产品讯息：ChatGPT新增金融服务、豆包工作接入Kimi K3.2 Flash、CoreWeave扩大数据中心安全防护",
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -12,6 +145,34 @@
   "ts": 1798019838.313052,
   "desc": "",
   "ord": 29
+ },
+ "https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html": {
+  "title": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账",
+  "source": "雷峰网",
+  "ts": 1798019760.0,
+  "desc": "这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。为什么要用万亿 Token 来衡量企业 AI 的落地程度？在会后的群访中，火山引擎总裁谭待解释，单看 Token 消耗总量，很难判断增长究竟来自少数几家互联网大厂，还是来自更多行业、更多企业。而万亿 Token 俱乐部成员数量的增长，则能反映出有多少企业真正开始大规模使用 AI。“企业都是非常精明的，他愿意付费而且付这么多，就说明大概率这些Tokens已经对他产生了价值。”但并非所有企业都感受到了这份价值，眼下市场还有另外一",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html": {
+  "title": "雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报",
+  "source": "雷峰网",
+  "ts": 1798018620.0,
+  "desc": "要闻提示1.雪中送炭！京东宣布向追觅注资，俞浩感谢刘强东：不辜负每一份信任2.3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知3.小红书被曝即将上线众筹功能！首期招募科技硬件、独立游戏项目4.微博CEO王高飞：Claude这家公司真是太坏了！5.董明珠透露自己又批评人了：踢脚线取暖器卖断货“你们要负责任”6.英特尔或拿下中国AI芯片大单！字节、阿里、腾讯承诺采购超200万颗7.Anthropic给Claude划7条戒律：不得毁灭人类、不得非法夺权8.三星电子下半年绩效奖金公布：存储器部门拿满月基本工资100%，手机部门只拿25%今日头条雪中送炭！京东宣布向追觅注资，俞浩感谢",
+  "ord": 1
+ },
+ "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html": {
+  "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
+  "source": "雷峰网",
+  "ts": 1798017960.0,
+  "desc": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。 这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂，以及深度求索（DeepSeek）、月之暗面（Kimi）、智谱（GLM）、稀宇科技（MiniMax）等AI原生企业，纷纷推出新模型。从Kimi的万亿级模型架构创新、DeepSeek的长上下文效率优化，到通义千问的原生多模态能力、混元的视觉感知与电脑操作融合，再到文心5.5 Flash Preview在编程、3D建模、知识",
+  "ord": 2
+ },
+ "https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html": {
+  "title": "独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮",
+  "source": "雷峰网",
+  "ts": 1798017540.0,
+  "desc": "MOMEWELL 获李泽湘、松禾投资，首款骨盆带将亮相 CES。作者丨黄艳冰编辑丨姚单雷峰网·鲸犀独家获悉，可穿戴运动康复硬件公司 MOMEWELL 已先后完成天使轮及天使+轮融资，分别由清水湾基金和松禾资本投资。其首款产品即将正式上市，并计划于 2027 年 1 月 CES 期间展出。MOMEWELL 成立于 2026 年 4 月，为深圳科创学院在孵项目。首款产品是面向个人消费者的智能骨盆带，主要面向有腹直肌分离、骨盆前倾、盆底肌训练及下背部疼痛等需求的产后女性，帮助用户在家完成有引导、有反馈的康复训练。与传统可穿戴设备侧重数据采集与监测不同，MOMEWELL 希望推动设备从“身体监测”走向",
+  "ord": 3
  },
  "https://news.ycombinator.com/item?id=51020354": {
   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -68,13 +229,6 @@
   "ts": 1798007716.0,
   "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
   "ord": 0
- },
- "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": {
-  "title": "Moonshot Kimi 3.2 Flash",
-  "source": "Hacker News 头版",
-  "ts": 1798007254.0,
-  "desc": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart\nComments URL: https://news.ycombinator.com/item?id=51019176\nPoints: 116\n# Comments: 16",
-  "ord": 3
  },
  "https://www.qbitai.com/2026/12/519021.html": {
   "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -160,13 +314,6 @@
   "desc": "近日，古茗将供应链、门店运营、设备维修等咖啡业务多场景接入千问办公。在云南咖啡产区，古茗采购员借助千问办公，仅用一周便搭建起涵盖供应商报价、样品杯测、加工及入仓跟进等环节的采购工作台，推动采购流程提效超50%；在门店运营端，一线员工可通过智能体助手“小古同学”快速查询饮品配方和制作标准，及时掌握新品制作工艺；在设备运维端，千问办公还可辅助安排跨店维修行程、梳理设备维修记录，提升运维效率。古茗于2010年创立于浙江，目前全国门店数量已突破万家。以茶饮起家，古茗随后陆续推出美式、拿铁、果咖等产品，咖啡逐渐成为其第二大业务线。从产区采购到门店制作，一杯咖啡背后，不同职能面临着相似的协作难题：采购人员",
   "ord": 8
  },
- "https://plicara.ai/essays/bitter-lesson-still-upon-us/": {
-  "title": "The bitter lesson is still upon us",
-  "source": "Hacker News 头版",
-  "ts": 1797994749.0,
-  "desc": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/\nComments URL: https://news.ycombinator.com/item?id=51017768\nPoints: 170\n# Comments: 90",
-  "ord": 4
- },
  "https://news.ycombinator.com/item?id=51017485": {
   "title": "Ask HN: AI Labs, are there adults in the room?",
   "source": "Hacker News 头版",
@@ -230,6 +377,13 @@
   "desc": "“已经一年没手写代码了”",
   "ord": 0
  },
+ "https://openai.com/index/animating-worlds": {
+  "title": "Animating worlds",
+  "source": "OpenAI News",
+  "ts": 1797984000.0,
+  "desc": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "ord": 0
+ },
  "https://www.qbitai.com/2026/12/518892.html": {
   "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
   "source": "量子位",
@@ -250,13 +404,6 @@
   "ts": 1797979246.0,
   "desc": "Article URL: https://openai.com/index/openai-safety-cases-update/\nComments URL: https://news.ycombinator.com/item?id=51015090\nPoints: 50\n# Comments: 11",
   "ord": 2
- },
- "https://mistral.ai/pricing/": {
-  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-  "source": "Hacker News 头版",
-  "ts": 1797976953.0,
-  "desc": "Article URL: https://mistral.ai/pricing/\nComments URL: https://news.ycombinator.com/item?id=51014479\nPoints: 323\n# Comments: 84",
-  "ord": 6
  },
  "https://arxiv.org/abs/2612.32595": {
   "title": "Making AI represent knowledge more accurately using less space",
@@ -921,7 +1068,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://www.qbitai.com/2026/12/518444.html": {
   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -3427,7 +3574,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -4051,152 +4198,5 @@
   "ts": 1797422400.0,
   "desc": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries",
   "ord": 0
- },
- "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/": {
-  "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-  "source": "WIRED AI",
-  "ts": 1797421500.0,
-  "desc": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html": {
-  "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
-  "source": "雷峰网",
-  "ts": 1797421140.0,
-  "desc": "原生多模态的强大，从 “看到什么”，进化到 “还原发生了什么”。    作者丨高允毅    编辑丨岑   峰                                                                                                       这两天，GPT-6.3 Astra 的各类实测在全网刷屏，其中流量最高的“ AI 还原碎纸机碎片”的实验，有 2420 万播放量。做实验的博主叫 Thijs Simonian，斯坦福计算机系毕业，曾在 OpenAI 机器人部门任职，主导过不少出圈的 AI 物理交互实验，是一个技术流。他",
-  "ord": 1
- },
- "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/": {
-  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-  "source": "Hacker News 头版",
-  "ts": 1797418952.0,
-  "desc": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/\nComments URL: https://news.ycombinator.com/item?id=50917761\nPoints: 160\n# Comments: 96",
-  "ord": 0
- },
- "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/": {
-  "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-  "source": "WIRED AI",
-  "ts": 1797418800.0,
-  "desc": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html": {
-  "title": "AI正在重塑软件行业，深圳这场论坛讨论了什么？",
-  "source": "雷峰网",
-  "ts": 1797418680.0,
-  "desc": "12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。近年来，Agent逐渐成为AI产业的重要发展方向，也为软件行业带来了新的变化和机遇。AI与软件的融合，正从单点工具应用延伸至企业基础设施、软件研发流程和业务协作方式的系统性变革企业如何建设和管理AI算力资源？软件公司该如何调整组织与生产方式？传统企业软件又该如何与Agent融合？围绕这些问题，来自算力基础设施、软件研发和企业服务等领域的嘉宾，在论坛上分享了各自的实践与思考。AI时代，企业需要怎样的算力和资源服务？首先，AI正在推动企业数智化转型，重构企业原有的IT架构。超聚变数字技术股份有限公司算力事业部副总裁、产业发展",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517567.html": {
-  "title": "李连杰，已经在用Seedance 2.6了！",
-  "source": "量子位",
-  "ts": 1797417827.0,
-  "desc": "用上了5年前的芯片",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/517585.html": {
-  "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-  "source": "量子位",
-  "ts": 1797417752.0,
-  "desc": "早4个月的RabbitVis：能拆122层，还省一半钱",
-  "ord": 1
- },
- "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1": {
-  "title": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1December 7, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797416078.5320284,
-  "desc": "",
-  "ord": 12
- },
- "https://huggingface.co/Cloudflare/clef-2": {
-  "title": "Cloudflare/clef-2 Image-Text-to-Text • 57B • Updated 5 days ago • 2.17k • 426",
-  "source": "Hugging Face Trending",
-  "ts": 1797416078.5320284,
-  "desc": "",
-  "ord": 29
- },
- "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html": {
-  "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
-  "source": "雷峰网",
-  "ts": 1797414960.0,
-  "desc": "Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文”，即",
-  "ord": 0
- },
- "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html": {
-  "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
-  "source": "雷峰网",
-  "ts": 1797414840.0,
-  "desc": "开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。然而，一年多过去了，当年支付定金的消费者至今仍未收到过这款机器人，官方也无任何最新进度公布。围绕NEO的交付问题，海外社交平台近期出现了不少质疑声。有消息称，受供应链及产能不足等因素影",
-  "ord": 1
- },
- "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html": {
-  "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
-  "source": "雷峰网",
-  "ts": 1797414780.0,
-  "desc": "从1万小时到100万小时的“数据军备竞赛”，正捧出新的独角兽。【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       机器人数据赛道独角兽名单再添一员。12月9日，海外机器人数据公司Mecka AI宣布完成1.26亿美元C轮融资，估值达14亿美元，由光速创投（Lightspeed Venture Partners）领投，Intel Capital、红杉资本、SBVA、Alphabet旗下投资机",
-  "ord": 2
- },
- "https://www.leiphone.com/category/industrynews/lORzNdBAX1hY3RSX.html": {
-  "title": "美团医药健康服务超8000万家庭，同比增长20%",
-  "source": "雷峰网",
-  "ts": 1797414720.0,
-  "desc": "近日，美团医药健康披露了最新业务进展。截至今年11月底，其建档家庭已突破8000万户，同比增长20%，相当于每六户中国家庭中就有一户在使用美团的医药健康服务。同期，会员产品“家庭健康卡”付费用户破300万；今年4月上线的AI助手“小团健康管家”，在未做推广的情况下月活用户破1500万。从24小时看病买药向家庭健康管理延伸，美团医药健康正加速拓宽业务边界。 ",
-  "ord": 3
- },
- "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html": {
-  "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
-  "source": "雷峰网",
-  "ts": 1797414720.0,
-  "desc": "周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】    作者丨冯典俊    编辑丨岑   峰                                                                                                       01上周最值得关注的消息▎银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控”12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。此前其硬件依赖外部采购及与宇树联合研发，此次补齐意味着本体环节不再受制于人。同步升级",
-  "ord": 4
- },
- "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html": {
-  "title": "「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？",
-  "source": "雷峰网",
-  "ts": 1797414540.0,
-  "desc": "LeCun力推的下一代AI架构，迎来了新的突破？    作者丨冯典俊    编辑丨岑   峰                                                                                                       一位来自浙江大学的博士生，在海外AI圈引发了热议。12月13日晚，浙江大学博士生孙俊涵（Junhan Sun）在X平台上发文称：“我已经彻底解决了JEPA。一个新时代——多模态时代——即将到来。我会将其开源。”短短三句话，迅速引爆海外社区。截至目前，该帖浏览量已达736万，获得2.4万次点赞、超380",
-  "ord": 5
- },
- "https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html": {
-  "title": "24小时抢建东南亚智算中心的人，开始盘算如何停工止损",
-  "source": "雷峰网",
-  "ts": 1797414480.0,
-  "desc": "“时间就是金钱，效率就是生命。”四十多年前的时代标语，曾经是东南亚智算中心建设潮中不少中国人的写照——为了尽早交付算力，施工团队24小时作业是常有的事。如今，抢工期的人反倒开始拖工期。在新加坡从事数据中心机电设计的Ryan了解到，部分已经进入机电施工阶段的项目，原本半年的工期可能会延长至两年。转折源于11月19日生效的一纸新规——美国商务部工业与安全局（BIS）进一步收紧了先进芯片跨境流转及远程算力访问的许可要求。监管收紧早有风声，但忙于在东南亚抢建机房的许多人未曾料到，政策的急刹车会来得如此突然。眼下，业主盘算着如何止损，承包商和供应商担忧着如何回款，而随这场建设热潮出海的人，也开始重新考虑",
-  "ord": 6
- },
- "https://www.leiphone.com/category/ai/XcwVD4Vee2P2OPYh.html": {
-  "title": "量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗 ？",
-  "source": "雷峰网",
-  "ts": 1797414420.0,
-  "desc": "比起解答一道物理题，从未知现象中发现物理定律，对大模型而言是一个更大的挑战。    作者丨冯典俊    编辑丨岑   峰                                                                                                       如果给AI一个从未见过的宇宙，它能否像牛顿、爱因斯坦一样，独立发现这个宇宙的物理定律？科学家们还真做了这样一个实验。12月15日，西蒙斯基金会（Simons Foundation）官网发文，介绍了一项有关大模型科学发现能力的研究。研究人员构建了22个虚拟宇宙，并为其设定不同",
-  "ord": 7
- },
- "https://www.qbitai.com/2026/12/517538.html": {
-  "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-  "source": "量子位",
-  "ts": 1797414208.0,
-  "desc": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-  "ord": 2
- },
- "https://twitter.com/ArtificialAnlys/status/2133008110524805444": {
-  "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-  "source": "Hacker News 头版",
-  "ts": 1797412556.0,
-  "desc": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444\nComments URL: https://news.ycombinator.com/item?id=50916885\nPoints: 10\n# Comments: 6",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/517531.html": {
-  "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-  "source": "量子位",
-  "ts": 1797406407.0,
-  "desc": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/517527.html": {
-  "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-  "source": "量子位",
-  "ts": 1797405440.0,
-  "desc": "多场景交互AI硬件解决方案发布",
-  "ord": 4
  }
 }
