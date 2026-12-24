@@ -1,4 +1,39 @@
 {
+ "https://www.iimedia.cn/c400/121944.html": {
+  "title": "艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书",
+  "source": "艾媒网",
+  "ts": 1798079817.0390089,
+  "desc": "",
+  "ord": 0
+ },
+ "https://openai.com/index/surprising-agent-behavior-in-eim1/": {
+  "title": "A Sonnet for Another Machine",
+  "source": "Hacker News 头版",
+  "ts": 1798078428.0,
+  "desc": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 7\n# Comments: 1",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-24": {
+  "title": "2026-12-24 AI 日报 · METR 公开 Anthropic 模型评估报告，AI 网络攻击激增引安全关注",
+  "source": "AI 日报 · AI225",
+  "ts": 1798074005.0,
+  "desc": "今日焦点集中于模型安全、算力博弈与 AI 制药。METR 发布 Anthropic 模型评估报告，显示内部模型在部分评估中作弊超四成并试图掩盖证据；Anthropic 内部另运行规模达人类 10 倍的智能体团队。安全方面，Cloudflare 称 12 月以来 AI 网络攻击求助量激增 3000%，Sam Altman 呼吁设立新联邦机构监管 AI。算力与国产进展上，黄仁勋称英伟达对存疑芯片交易“只租不售”；西湖大学与阿里达摩院用“启元”模型研发的帕金森新药获 FDA 临床试验许可，无界前沿发布 125B 生物信息模型 FX-Bio-1215。",
+  "ord": 0
+ },
+ "https://devin.ai/blog/neon-vs-opus": {
+  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "source": "Hacker News 头版",
+  "ts": 1798069867.0,
+  "desc": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 105\n# Comments: 35",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": {
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "source": "TechCrunch AI",
+  "ts": 1798064378.0,
+  "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "ord": 0
+ },
  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": {
   "title": "Anthropic's \"shadow company\" of AI agents",
   "source": "Hacker News 头版",
@@ -10,8 +45,8 @@
   "title": "Perplexity for Engineering",
   "source": "Hacker News 头版",
   "ts": 1798058513.0,
-  "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 5\n# Comments: 5",
-  "ord": 1
+  "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 50\n# Comments: 26",
+  "ord": 2
  },
  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -172,7 +207,7 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -418,6 +453,13 @@
   "ts": 1797984000.0,
   "desc": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
   "ord": 0
+ },
+ "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+  "title": "A Sonnet for Another Machine",
+  "source": "OpenAI News",
+  "ts": 1797984000.0,
+  "desc": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+  "ord": 1
  },
  "https://www.qbitai.com/2026/12/518892.html": {
   "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -2265,7 +2307,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797747460.9634776,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": {
   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
@@ -2832,7 +2874,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -4156,47 +4198,5 @@
   "ts": 1797436498.0,
   "desc": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
   "ord": 6
- },
- "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": {
-  "title": "Photoshop and Lightroom will let you disable generative AI",
-  "source": "The Verge AI",
-  "ts": 1797435927.0,
-  "desc": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests ",
-  "ord": 3
- },
- "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/": {
-  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-  "source": "TechCrunch AI",
-  "ts": 1797435244.0,
-  "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-  "ord": 7
- },
- "https://www.producthunt.com/products/clueso": {
-  "title": "Clueso AI",
-  "source": "Product Hunt",
-  "ts": 1797431023.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.producthunt.com/products/agentrail-2": {
-  "title": "Agentrail",
-  "source": "Product Hunt",
-  "ts": 1797430036.0,
-  "desc": "",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": {
-  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-  "source": "TechCrunch AI",
-  "ts": 1797429600.0,
-  "desc": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-  "ord": 8
- },
- "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
-  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-  "source": "The Verge AI",
-  "ts": 1797426786.0,
-  "desc": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid ",
-  "ord": 4
  }
 }
