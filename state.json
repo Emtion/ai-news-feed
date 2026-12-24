@@ -10,7 +10,14 @@
   "title": "A Sonnet for Another Machine",
   "source": "Hacker News 头版",
   "ts": 1798078428.0,
-  "desc": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 7\n# Comments: 1",
+  "desc": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 79\n# Comments: 58",
+  "ord": 0
+ },
+ "https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html": {
+  "title": "某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20-30亿元注资追觅",
+  "source": "雷峰网",
+  "ts": 1798075020.0,
+  "desc": "要闻提示1.某AI公司推“工作禁令”：禁止员工不用AI干活，员工只能干三件事，剩下必须交给AI2.拖欠工资318万元！深圳某游戏代投公司被罚4.5万元3.曝京东拟 20-30 亿元注资追觅：部分可转债、部分可能是货款4.腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言5.前昆仑行机器人CTO郎咸朋，将加盟无人车公司新石器6.小米雷军称中国手机市场“最离谱”，竞争复杂度和难度远超汽车行业7.捷豹路虎再诉比亚迪抄袭被驳回！8.黄仁勋称英伟达已搭建应急继任机制，CEO空缺时将由临时团队维持运营今日头条某AI公司推“工作禁令”：禁止员工不用AI干活，员工只能干三件事，剩下必须交给AI",
   "ord": 0
  },
  "https://daily.ai225.com/daily/2026-12-24": {
@@ -24,7 +31,7 @@
   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
   "source": "Hacker News 头版",
   "ts": 1798069867.0,
-  "desc": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 105\n# Comments: 35",
+  "desc": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 139\n# Comments: 48",
   "ord": 1
  },
  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": {
@@ -45,7 +52,7 @@
   "title": "Perplexity for Engineering",
   "source": "Hacker News 头版",
   "ts": 1798058513.0,
-  "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 50\n# Comments: 26",
+  "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 56\n# Comments: 27",
   "ord": 2
  },
  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
@@ -2566,7 +2573,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -3651,7 +3658,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -4191,12 +4198,5 @@
   "ts": 1797436835.0,
   "desc": "",
   "ord": 1
- },
- "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": {
-  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-  "source": "TechCrunch AI",
-  "ts": 1797436498.0,
-  "desc": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-  "ord": 6
  }
 }

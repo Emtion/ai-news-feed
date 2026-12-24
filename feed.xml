@@ -5,7 +5,7 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:37:24 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 03:34:28 +0000</lastBuildDate>
   <item>
     <title>艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书</title>
     <link>https://www.iimedia.cn/c400/121944.html</link>
@@ -21,8 +21,16 @@
     <source>Hacker News 头版</source>
     <description>Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/
 Comments URL: https://news.ycombinator.com/item?id=51032133
-Points: 7
-# Comments: 1</description>
+Points: 79
+# Comments: 58</description>
+  </item>
+  <item>
+    <title>某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20-30亿元注资追觅</title>
+    <link>https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html</guid>
+    <pubDate>Thu, 24 Dec 2026 01:17:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>要闻提示1.某AI公司推“工作禁令”：禁止员工不用AI干活，员工只能干三件事，剩下必须交给AI2.拖欠工资318万元！深圳某游戏代投公司被罚4.5万元3.曝京东拟 20-30 亿元注资追觅：部分可转债、部分可能是货款4.腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言5.前昆仑行机器人CTO郎咸朋，将加盟无人车公司新石器6.小米雷军称中国手机市场“最离谱”，竞争复杂度和难度远超汽车行业7.捷豹路虎再诉比亚迪抄袭被驳回！8.黄仁勋称英伟达已搭建应急继任机制，CEO空缺时将由临时团队维持运营今日头条某AI公司推“工作禁令”：禁止员工不用AI干活，员工只能干三件事，剩下必须交给AI</description>
   </item>
   <item>
     <title>2026-12-24 AI 日报 · METR 公开 Anthropic 模型评估报告，AI 网络攻击激增引安全关注</title>
@@ -77,14 +85,6 @@ Points: 7
     <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</description>
-  </item>
-  <item>
-    <title>火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账</title>
-    <link>https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html</guid>
-    <pubDate>Wed, 23 Dec 2026 09:56:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。为什么要用万亿 Token 来衡量企业 AI 的落地程度？在会后的群访中，火山引擎总裁谭待解释，单看 Token 消耗总量，很难判断增长究竟来自少数几家互联网大厂，还是来自更多行业、更多企业。而万亿 Token 俱乐部成员数量的增长，则能反映出有多少企业真正开始大规模使用 AI。“企业都是非常精明的，他愿意付费而且付这么多，就说明大概率这些Tokens已经对他产生了价值。”但并非所有企业都感受到了这份价值，眼下市场还有另外一</description>
   </item>
   <item>
     <title>Artificial Analysis</title>
@@ -174,8 +174,16 @@ Points: 7
     <source>Hacker News 头版</source>
     <description>Article URL: https://devin.ai/blog/neon-vs-opus
 Comments URL: https://news.ycombinator.com/item?id=51030851
-Points: 105
-# Comments: 35</description>
+Points: 139
+# Comments: 48</description>
+  </item>
+  <item>
+    <title>火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账</title>
+    <link>https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:56:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。为什么要用万亿 Token 来衡量企业 AI 的落地程度？在会后的群访中，火山引擎总裁谭待解释，单看 Token 消耗总量，很难判断增长究竟来自少数几家互联网大厂，还是来自更多行业、更多企业。而万亿 Token 俱乐部成员数量的增长，则能反映出有多少企业真正开始大规模使用 AI。“企业都是非常精明的，他愿意付费而且付这么多，就说明大概率这些Tokens已经对他产生了价值。”但并非所有企业都感受到了这份价值，眼下市场还有另外一</description>
   </item>
   <item>
     <title>2026-12-23 AI 日报 · Kimi K3.2 Flash 发布，AI 安全、智能体协同与算力基建迎新进展</title>
@@ -230,14 +238,6 @@ Points: 105
     <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</description>
-  </item>
-  <item>
-    <title>雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报</title>
-    <link>https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</guid>
-    <pubDate>Wed, 23 Dec 2026 09:37:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>要闻提示1.雪中送炭！京东宣布向追觅注资，俞浩感谢刘强东：不辜负每一份信任2.3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知3.小红书被曝即将上线众筹功能！首期招募科技硬件、独立游戏项目4.微博CEO王高飞：Claude这家公司真是太坏了！5.董明珠透露自己又批评人了：踢脚线取暖器卖断货“你们要负责任”6.英特尔或拿下中国AI芯片大单！字节、阿里、腾讯承诺采购超200万颗7.Anthropic给Claude划7条戒律：不得毁灭人类、不得非法夺权8.三星电子下半年绩效奖金公布：存储器部门拿满月基本工资100%，手机部门只拿25%今日头条雪中送炭！京东宣布向追觅注资，俞浩感谢</description>
   </item>
   <item>
     <title>VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluationDecember 22, 2026</title>
@@ -330,6 +330,14 @@ Points: 26
 # Comments: 6</description>
   </item>
   <item>
+    <title>雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报</title>
+    <link>https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:37:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>要闻提示1.雪中送炭！京东宣布向追觅注资，俞浩感谢刘强东：不辜负每一份信任2.3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知3.小红书被曝即将上线众筹功能！首期招募科技硬件、独立游戏项目4.微博CEO王高飞：Claude这家公司真是太坏了！5.董明珠透露自己又批评人了：踢脚线取暖器卖断货“你们要负责任”6.英特尔或拿下中国AI芯片大单！字节、阿里、腾讯承诺采购超200万颗7.Anthropic给Claude划7条戒律：不得毁灭人类、不得非法夺权8.三星电子下半年绩效奖金公布：存储器部门拿满月基本工资100%，手机部门只拿25%今日头条雪中送炭！京东宣布向追觅注资，俞浩感谢</description>
+  </item>
+  <item>
     <title>2026-12-22 AI 日报 · OpenAI 与 Anthropic 连发前沿模型，开源与 AI 安全博弈全面升级</title>
     <link>https://daily.ai225.com/daily/2026-12-22</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-22</guid>
@@ -382,14 +390,6 @@ Points: 26
     <pubDate>Tue, 22 Dec 2026 18:00:43 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.</description>
-  </item>
-  <item>
-    <title>盘点2026年国产大模型十大进展：月更迭代 加速创新</title>
-    <link>https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html</guid>
-    <pubDate>Wed, 23 Dec 2026 09:26:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。 这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂，以及深度求索（DeepSeek）、月之暗面（Kimi）、智谱（GLM）、稀宇科技（MiniMax）等AI原生企业，纷纷推出新模型。从Kimi的万亿级模型架构创新、DeepSeek的长上下文效率优化，到通义千问的原生多模态能力、混元的视觉感知与电脑操作融合，再到文心5.5 Flash Preview在编程、3D建模、知识</description>
   </item>
   <item>
     <title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2December 21, 2026</title>
@@ -478,8 +478,16 @@ Points: 26
     <source>Hacker News 头版</source>
     <description>Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
 Comments URL: https://news.ycombinator.com/item?id=51028620
-Points: 50
-# Comments: 26</description>
+Points: 56
+# Comments: 27</description>
+  </item>
+  <item>
+    <title>盘点2026年国产大模型十大进展：月更迭代 加速创新</title>
+    <link>https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:26:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。 这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂，以及深度求索（DeepSeek）、月之暗面（Kimi）、智谱（GLM）、稀宇科技（MiniMax）等AI原生企业，纷纷推出新模型。从Kimi的万亿级模型架构创新、DeepSeek的长上下文效率优化，到通义千问的原生多模态能力、混元的视觉感知与电脑操作融合，再到文心5.5 Flash Preview在编程、3D建模、知识</description>
   </item>
   <item>
     <title>2026-12-21 AI 日报 · OpenAI 宣称证明 BSD 猜想弱形式，美参院通过芯片出口管制新规</title>
@@ -534,14 +542,6 @@ Points: 50
     <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.</description>
-  </item>
-  <item>
-    <title>独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮</title>
-    <link>https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html</guid>
-    <pubDate>Wed, 23 Dec 2026 09:19:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>MOMEWELL 获李泽湘、松禾投资，首款骨盆带将亮相 CES。作者丨黄艳冰编辑丨姚单雷峰网·鲸犀独家获悉，可穿戴运动康复硬件公司 MOMEWELL 已先后完成天使轮及天使+轮融资，分别由清水湾基金和松禾资本投资。其首款产品即将正式上市，并计划于 2027 年 1 月 CES 期间展出。MOMEWELL 成立于 2026 年 4 月，为深圳科创学院在孵项目。首款产品是面向个人消费者的智能骨盆带，主要面向有腹直肌分离、骨盆前倾、盆底肌训练及下背部疼痛等需求的产后女性，帮助用户在家完成有引导、有反馈的康复训练。与传统可穿戴设备侧重数据采集与监测不同，MOMEWELL 希望推动设备从“身体监测”走向</description>
   </item>
   <item>
     <title>SubQ Savant 1.5 scores 51 on the Coding Agent IndexDecember 21, 2026</title>
@@ -627,6 +627,14 @@ Points: 58
 # Comments: 29</description>
   </item>
   <item>
+    <title>独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮</title>
+    <link>https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html</link>
+    <guid isPermaLink="true">https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:19:00 +0000</pubDate>
+    <source>雷峰网</source>
+    <description>MOMEWELL 获李泽湘、松禾投资，首款骨盆带将亮相 CES。作者丨黄艳冰编辑丨姚单雷峰网·鲸犀独家获悉，可穿戴运动康复硬件公司 MOMEWELL 已先后完成天使轮及天使+轮融资，分别由清水湾基金和松禾资本投资。其首款产品即将正式上市，并计划于 2027 年 1 月 CES 期间展出。MOMEWELL 成立于 2026 年 4 月，为深圳科创学院在孵项目。首款产品是面向个人消费者的智能骨盆带，主要面向有腹直肌分离、骨盆前倾、盆底肌训练及下背部疼痛等需求的产后女性，帮助用户在家完成有引导、有反馈的康复训练。与传统可穿戴设备侧重数据采集与监测不同，MOMEWELL 希望推动设备从“身体监测”走向</description>
+  </item>
+  <item>
     <title>2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究</title>
     <link>https://daily.ai225.com/daily/2026-12-20</link>
     <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-20</guid>
@@ -678,14 +686,6 @@ Points: 58
     <pubDate>Mon, 21 Dec 2026 21:52:38 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</description>
-  </item>
-  <item>
-    <title>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代</title>
-    <link>https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html</link>
-    <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html</guid>
-    <pubDate>Wed, 23 Dec 2026 07:49:00 +0000</pubDate>
-    <source>雷峰网</source>
-    <description>12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。据物原科技披露，</description>
   </item>
   <item>
     <title>Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge workDecember 21, 2026</title>
