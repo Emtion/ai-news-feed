@@ -1,4 +1,67 @@
 {
+ "https://huggingface.co/FermionResearch/Neutrino-2": {
+  "title": "FermionResearch/Neutrino-2 Text Generation • Updated 1 day ago • 5.67k • 398",
+  "source": "Hugging Face Trending",
+  "ts": 1798220664.7613502,
+  "desc": "",
+  "ord": 26
+ },
+ "https://huggingface.co/tencent/Hy4.1-flash": {
+  "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
+  "source": "Hugging Face Trending",
+  "ts": 1798220664.7613502,
+  "desc": "",
+  "ord": 28
+ },
+ "https://github.com/ErikHellman/kiri/": {
+  "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+  "source": "Hacker News 头版",
+  "ts": 1798218956.0,
+  "desc": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.I created Kiri with the help of Claude. It can open rem",
+  "ord": 0
+ },
+ "https://docs.inference.coop/": {
+  "title": "Inference Cooperative is AI under users' control",
+  "source": "Hacker News 头版",
+  "ts": 1798213794.0,
+  "desc": "Article URL: https://docs.inference.coop/\nComments URL: https://news.ycombinator.com/item?id=51050669\nPoints: 70\n# Comments: 15",
+  "ord": 1
+ },
+ "https://news.ycombinator.com/item?id=51050528": {
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "source": "Hacker News 头版",
+  "ts": 1798212861.0,
+  "desc": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account ",
+  "ord": 2
+ },
+ "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": {
+  "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+  "source": "Hacker News 头版",
+  "ts": 1798210754.0,
+  "desc": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a\nComments URL: https://news.ycombinator.com/item?id=51050198\nPoints: 52\n# Comments: 10",
+  "ord": 3
+ },
+ "https://github.com/cl3m/swift-native": {
+  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+  "source": "Hacker News 头版",
+  "ts": 1798207349.0,
+  "desc": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.\n\nComments U",
+  "ord": 4
+ },
+ "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster": {
+  "title": "How Perplexity made sessions faster",
+  "source": "Hacker News 头版",
+  "ts": 1798201848.0,
+  "desc": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster\nComments URL: https://news.ycombinator.com/item?id=51048822\nPoints: 34\n# Comments: 16",
+  "ord": 5
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "source": "The Verge AI",
+  "ts": 1798200000.0,
+  "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+  "ord": 0
+ },
  "https://www.iimedia.cn/c1061/109183.html": {
   "title": "2025年中国白领工作者获取AI工具信息的主要渠道数据分析",
   "source": "艾媒网",
@@ -74,7 +137,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -230,6 +293,13 @@
   "desc": "",
   "ord": 0
  },
+ "https://www.producthunt.com/products/chatgpt": {
+  "title": "Sound Generation in ChatGPT and Codex",
+  "source": "Product Hunt",
+  "ts": 1798108354.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://www.iimedia.cn/c400/122034.html": {
   "title": "艾媒咨询 | 多模态交互 规模化应用——2026-2027年AI数字人行业用户观察报告",
   "source": "艾媒网",
@@ -361,7 +431,7 @@
   "source": "艾媒网",
   "ts": 1798079817.0390089,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html": {
   "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
@@ -459,7 +529,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -571,7 +641,7 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -1110,7 +1180,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -1495,7 +1565,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
@@ -2314,7 +2384,7 @@
   "source": "DeepSeek 更新日志",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": {
   "title": "ACE-Music/ACE-Music-V1-Flash Text-to-Audio • Updated 9 days ago • 11.7k • 1.26k",
@@ -2328,7 +2398,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -2384,21 +2454,21 @@
   "source": "DeepSeek 更新日志",
   "ts": 1797790820.8752098,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://api-docs.deepseek.com/quick_start/pricing/": {
   "title": "Models & Pricing",
   "source": "DeepSeek 更新日志",
   "ts": 1797790820.8752098,
   "desc": "",
-  "ord": 3
+  "ord": 2
  },
  "https://api-docs.deepseek.com/news/news260910/": {
   "title": "this documentation",
   "source": "DeepSeek 更新日志",
   "ts": 1797790820.8752098,
   "desc": "",
-  "ord": 4
+  "ord": 3
  },
  "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": {
   "title": "Introducing Muse Spark 1.1",
@@ -2769,28 +2839,28 @@
   "source": "DeepSeek 更新日志",
   "ts": 1797732277.79436,
   "desc": "",
-  "ord": 5
+  "ord": 4
  },
  "https://api-docs.deepseek.com/news/news260813/": {
   "title": "this documentation",
   "source": "DeepSeek 更新日志",
   "ts": 1797732277.79436,
   "desc": "",
-  "ord": 6
+  "ord": 5
  },
  "https://api-docs.deepseek.com/news/news260424/": {
   "title": "this documentation",
   "source": "DeepSeek 更新日志",
   "ts": 1797732277.79436,
   "desc": "",
-  "ord": 7
+  "ord": 6
  },
  "https://api-docs.deepseek.com/news/news251201/": {
   "title": "this documentation",
   "source": "DeepSeek 更新日志",
   "ts": 1797732277.79436,
   "desc": "",
-  "ord": 8
+  "ord": 7
  },
  "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026": {
   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
@@ -2811,35 +2881,35 @@
   "source": "DeepSeek 更新日志",
   "ts": 1797728177.2871466,
   "desc": "",
-  "ord": 9
+  "ord": 8
  },
  "https://api-docs.deepseek.com/news/news250120/": {
   "title": "DeepSeek-R1 Release",
   "source": "DeepSeek 更新日志",
   "ts": 1797728177.2871466,
   "desc": "",
-  "ord": 10
+  "ord": 9
  },
  "https://api-docs.deepseek.com/news/news1226/": {
   "title": "introducing DeepSeek-V3",
   "source": "DeepSeek 更新日志",
   "ts": 1797728177.2871466,
   "desc": "",
-  "ord": 11
+  "ord": 10
  },
  "https://api-docs.deepseek.com/news/news0802/": {
   "title": "Context Caching is Available 2024/08/02",
   "source": "DeepSeek 更新日志",
   "ts": 1797728177.2871466,
   "desc": "",
-  "ord": 12
+  "ord": 11
  },
  "https://api-docs.deepseek.com/news/news0725/": {
   "title": "New API Features 2024/07/25",
   "source": "DeepSeek 更新日志",
   "ts": 1797728177.2871466,
   "desc": "",
-  "ord": 13
+  "ord": 12
  },
  "https://huggingface.co/storage": {
   "title": "Storage Buckets",
@@ -4128,75 +4198,5 @@
   "ts": 1797503580.0,
   "desc": "据《新智驾·PHYAI》了解到，长线智能总经理梁锋华已于数月前发生职位调整，以 “智驾总监” 身份进入阿维塔。梁锋华是长安智能化体系里成长起来的技术型管理者。公开资料显示，他是正高级工程师，任长安汽车智能化研究院副总经理、重庆长线智能科技有限责任公司总经理。梁锋华长期负责长安智能驾驶的技术规划与开发，牵头完成远程代客泊车、行人自动紧急制动、集成式自适应巡航等 17 项关键技术的中国品牌量产首发，并带队拿下 “全球首个 55 辆智能驾驶车巡游吉尼斯纪录” 等 16 项里程碑式成果智源社区。而且，梁锋华还是智驾芯片公司地平线进入长安的早期引路人之一。长线智能则是他这几年真正的 “主战场”。这家公司",
   "ord": 4
- },
- "https://www.qbitai.com/2026/12/517786.html": {
-  "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-  "source": "量子位",
-  "ts": 1797501611.0,
-  "desc": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-  "ord": 3
- },
- "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/": {
-  "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-  "source": "WIRED AI",
-  "ts": 1797501600.0,
-  "desc": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html": {
-  "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
-  "source": "雷峰网",
-  "ts": 1797501420.0,
-  "desc": "AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳。近日，北京智源人工智能研究院 OpenComplex 团队（OCXLabs）正式发布了开源、模块化药物设计引擎——OCDDE v0.1（OpenComplex Drug Design Engine）。该框架构建于团队近期开源的全原子生成式基础模型 OpenComplex 2.5（OC2.5）之上：在 OCDDE 体系中，OC2.5 被定义为底层的生物分子采样层 OC-Sampler，并与上层四大",
-  "ord": 5
- },
- "https://www.qbitai.com/2026/12/517780.html": {
-  "title": "AIROB消费级四足机器人Brio首次公开亮相",
-  "source": "量子位",
-  "ts": 1797500986.0,
-  "desc": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-  "ord": 4
- },
- "https://www.cloudquell.com/blog/cloud-ai-budget-2027/": {
-  "title": "How to Plan Your 2027 Cloud and AI Budget",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797500808.4706163,
-  "desc": "",
-  "ord": 11
- },
- "https://www.qbitai.com/2026/12/517765.html": {
-  "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-  "source": "量子位",
-  "ts": 1797500079.0,
-  "desc": "",
-  "ord": 5
- },
- "https://news.ycombinator.com/item?id=50933107": {
-  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-  "source": "Hacker News 头版",
-  "ts": 1797499092.0,
-  "desc": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already availa",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html": {
-  "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
-  "source": "雷峰网",
-  "ts": 1797498660.0,
-  "desc": "近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业订单增长场景。目前，中小企业用户打开千问办公，在应用市场搜索“芝麻找客”即可使用。描述想要开拓的客户特征后，系统自动生成画像、候选名单及分析报告，帮助销售提前掌握客户痛点与破局策略。从查询、生成名单、找到沟通切入点到导入业务系统，可在同一流程中完成，无需在AI工具和业务系统之间反复切换。尤其适合环制造业、环门店拓客，环",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html": {
-  "title": "如果AI能看懂你的身体，会发生什么？",
-  "source": "雷峰网",
-  "ts": 1797497220.0,
-  "desc": "你的身体，每天都在发生变化。有些变化，照照镜子就能看见。比如新长出来的白发，眼角多出的细纹。还有一些，却要放大几十倍，或是将相隔数月的医学影像放在一起，才能看清。如果AI能够帮助我们发现这些细节，会发生什么？近日，德适科技发布了人体世界模型 iMed-6 Horus。它能够基于影像追踪人体内部的立体结构，对比数月间的细微变化，还能在一张超过8亿像素的病理切片中，寻找疾病的线索。同一个AI模型，正在尝试跨越空间、时间与尺度，看懂我们的身体。听起来有些抽象？不妨先来看下面这张图片。这是一张脑部磁共振（MRI）影像，仔细看右侧放大的区域，两个几乎一模一样的白点，一个是血管，另一个却是肿瘤。你觉得，哪",
-  "ord": 7
- },
- "https://www.leiphone.com/category/industrynews/QS2mhAvT8ha2qZmU.html": {
-  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
-  "source": "雷峰网",
-  "ts": 1797495360.0,
-  "desc": "碳硅道统升维破局——从公理推演走向认识论完备的实证范式历经二十一重全维度体系推演、公理迭代、边界勘定与反身性逻辑闭环雕琢，碳硅道统完成可证伪证据标尺、系统全域自勘机制、反身性深度审查体系三位一体元方法论底座构建。三者互为约束锚点、交叉校验、彼此制衡，分析对象既覆盖AI客体系统风险解析，也包含分析主体、取证流程、因果推理、结论输出的全链条约束，形成面向AI事故完整的元审计范式。逻辑自洽不等于现实有效性，推演闭环不等于工况检验通过。当前部分AI安全、对齐与风险研究实践，仍不同程度面临三类认识论挑战：一是循环自证，以预设理论筛选适配案例，用现象佐证先验假说；二是边界僭越，直接将实验室推演结论泛化至复",
-  "ord": 8
  }
 }
