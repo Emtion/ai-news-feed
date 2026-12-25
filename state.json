@@ -1,4 +1,39 @@
 {
+ "https://www.cloudquell.com/blog/claude-code-pricing/": {
+  "title": "Claude Code Pricing: What It Costs on a Subscription and on the API",
+  "source": "CloudQuell 发布日志",
+  "ts": 1798167901.033539,
+  "desc": "",
+  "ord": 12
+ },
+ "https://www.iimedia.cn/c400/111150.html": {
+  "title": "艾媒咨询 | 2026年中国AI智能营销白皮书",
+  "source": "艾媒网",
+  "ts": 1798167901.033539,
+  "desc": "",
+  "ord": 0
+ },
+ "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF": {
+  "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF Image-Text-to-Text • 28B • Updated 2 days ago • 538k • 438",
+  "source": "Hugging Face Trending",
+  "ts": 1798167901.033539,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.qbitai.com/2026/12/519354.html": {
+  "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+  "source": "量子位",
+  "ts": 1798161195.0,
+  "desc": "17个Agent，自己把婚结了、娃养了",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-25": {
+  "title": "2026-12-25 AI 日报 · 特斯拉交付首辆私人Cybercab，混元、蚂蚁、智谱、商汤开源新模型",
+  "source": "AI 日报 · AI225",
+  "ts": 1798160063.0,
+  "desc": "本期 AI 领域动态密集：自动驾驶方面，特斯拉完成首辆私人版 Cybercab 交付；监管方面，荷兰法院下令禁售 Meta 智能眼镜并叫停用当地数据训练模型，纽约州将新建超大规模数据中心暂停审批延至 2027 年。模型侧，腾讯混元、蚂蚁 inclusionAI、智谱与商汤分别开源 Hy4.1-flash、Ling-3.2-flash、旗舰模型 GLM-5.4 与多模态决策模型 SenseNova-Decision-4B，谷歌推出网安专用模型 Gemini Helium for cyber。此外，研究界在模型黑盒安全审计与解码稳定性上亦公布新进展。",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/deeprsi-v1-1": {
   "title": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizonsDecember 24, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -33,13 +68,6 @@
   "ts": 1798150581.0,
   "desc": "Article URL: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf\nComments URL: https://news.ycombinator.com/item?id=51043481\nPoints: 61\n# Comments: 10",
   "ord": 0
- },
- "https://news.ycombinator.com/item?id=51042923": {
-  "title": "Tell HN: Merry Christmas",
-  "source": "Hacker News 头版",
-  "ts": 1798147313.0,
-  "desc": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it.What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle. ",
-  "ord": 1
  },
  "https://github.com/openai/codex/issues/70477": {
   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -270,7 +298,7 @@
   "source": "艾媒网",
   "ts": 1798079817.0390089,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html": {
   "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
@@ -480,14 +508,14 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
   "source": "Hugging Face Trending",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html": {
   "title": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账",
@@ -1404,7 +1432,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
@@ -2237,7 +2265,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -2979,7 +3007,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797666770.570654,
   "desc": "",
-  "ord": 17
+  "ord": 16
  },
  "https://www.qbitai.com/2026/12/517999.html": {
   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
@@ -3749,7 +3777,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 16
+  "ord": 17
  },
  "https://www.workatastartup.com/jobs/131519": {
   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -3924,7 +3952,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -4170,33 +4198,5 @@
   "ts": 1797485999.0,
   "desc": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
   "ord": 8
- },
- "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": {
-  "title": "How Higgsfield built a fast-growing business around AI video",
-  "source": "TechCrunch AI",
-  "ts": 1797483204.0,
-  "desc": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html": {
-  "title": "阿里速卖通Brand+入选联合国报告",
-  "source": "雷峰网",
-  "ts": 1797478740.0,
-  "desc": "阿里巴巴旗下跨境电商平台速卖通的“Brand+品牌出海计划”，日前入选联合国《2026中国上市公司全球化发展报告》。报告指出，速卖通Brand+的成功实践为中国企业高质量出海提供了重要启示：跨境出海进入品牌化、高质量发展的新阶段，速卖通已经从单纯的销售渠道向品牌成长基础设施跃迁。  （速卖通Brand+被写进联合国报告） 2025年9月，速卖通启动Brand+超级品牌出海计划，提供全链路、一体化解决方案，打造品牌出海全新主场，帮助中国品牌在海外建立品牌认知，实现长期经营。 速卖通Brand+一方面通过站内营销IP、海外达人矩阵、线下营销能力建设，帮助品牌高效触达海外消费者；另一方面，加速在海外",
-  "ord": 3
- },
- "https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html": {
-  "title": "碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵",
-  "source": "雷峰网",
-  "ts": 1797478560.0,
-  "desc": "《全民AI深挖计划188集》承接第20篇《证据分级框架：文明级认知审计元方法论》全域跨篇联动：第17篇铜-硅共晶体系、第19篇盐水阿秒干涉、第12篇心智涌现勘伪、第14篇生物-电子混合六阶审计、跨尺度生命动力学、AI算力深挖体系、具身智能、道统文稿生产规范、公域传播风控、文明分布式备份、人机冲突边界、集体认知共同体前言｜反身原点：从对外证据审计走向标尺自身的压力测试第20篇搭建文明级认知审计元方法论，形成命题诊断、证据分层、权限划分、全域闭环审计的评判标尺，用于评判外部主张。本篇调转这套评判工具，对碳硅道统自身开展完整反身性自勘。许多宏大思想体系走向认知闭合，问题往往并非来自外部批判，而是内部",
-  "ord": 4
- },
- "https://www.leiphone.com/category/industrynews/mngD82KVxiRsDUix.html": {
-  "title": "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论",
-  "source": "雷峰网",
-  "ts": 1797478500.0,
-  "desc": "前言认知失真，大多不源于原始数据出错，而产生于证据流转的缝隙：观测被模型二次解读为绝对推论，文稿自带的限定边界在传播中被剥离，同源内容反复转发被误当作多源印证，共识热度被混淆为证据强度。隐喻实体化、证据等级渗漏、跨层越界推论、群体确认偏误，在各个认知环节悄然滋生。本文不设置简单的黑白对错判据，构建一套可落地、可复核、可迭代、可自我审计的元方法论。这套方法论自身，同样要接受这套标准的审视。六条公理一，命题存在，不等于命题成立。二，命题可检验，不等于证据充分。三，证据充分，不等于推导必然正确。四，结论成立，不等于现实干预获得授权。五，规则有效，不等于规则免于审查。六，审计结果只有阶段性效力，不存在",
-  "ord": 5
  }
 }
