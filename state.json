@@ -1,10 +1,38 @@
 {
+ "https://www.cloudquell.com/blog/cloud-ai-budget-2027/": {
+  "title": "How to Plan Your 2027 Cloud and AI Budget",
+  "source": "CloudQuell 发布日志",
+  "ts": 1798239171.8232856,
+  "desc": "",
+  "ord": 11
+ },
+ "https://www.iimedia.cn/c1061/109559.html": {
+  "title": "2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%",
+  "source": "艾媒网",
+  "ts": 1798239171.8232856,
+  "desc": "",
+  "ord": 0
+ },
+ "https://github.com/ryanseys/zr": {
+  "title": "Show HN: Zr – Ruby compiler written in Ruby",
+  "source": "Hacker News 头版",
+  "ts": 1798233457.0,
+  "desc": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can co",
+  "ord": 0
+ },
+ "https://typesafe.ai/blog/jev-1-16": {
+  "title": "Jev 1.16",
+  "source": "Hacker News 头版",
+  "ts": 1798226102.0,
+  "desc": "Article URL: https://typesafe.ai/blog/jev-1-16\nComments URL: https://news.ycombinator.com/item?id=51052794\nPoints: 112\n# Comments: 59",
+  "ord": 1
+ },
  "https://huggingface.co/FermionResearch/Neutrino-2": {
   "title": "FermionResearch/Neutrino-2 Text Generation • Updated 1 day ago • 5.67k • 398",
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -13,12 +41,12 @@
   "desc": "",
   "ord": 28
  },
- "https://github.com/ErikHellman/kiri/": {
-  "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+ "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
+  "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
   "source": "Hacker News 头版",
-  "ts": 1798218956.0,
-  "desc": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.I created Kiri with the help of Claude. It can open rem",
-  "ord": 0
+  "ts": 1798220119.0,
+  "desc": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 30\n# Comments: 1",
+  "ord": 2
  },
  "https://docs.inference.coop/": {
   "title": "Inference Cooperative is AI under users' control",
@@ -40,20 +68,6 @@
   "ts": 1798210754.0,
   "desc": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a\nComments URL: https://news.ycombinator.com/item?id=51050198\nPoints: 52\n# Comments: 10",
   "ord": 3
- },
- "https://github.com/cl3m/swift-native": {
-  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-  "source": "Hacker News 头版",
-  "ts": 1798207349.0,
-  "desc": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.\n\nComments U",
-  "ord": 4
- },
- "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster": {
-  "title": "How Perplexity made sessions faster",
-  "source": "Hacker News 头版",
-  "ts": 1798201848.0,
-  "desc": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster\nComments URL: https://news.ycombinator.com/item?id=51048822\nPoints: 34\n# Comments: 16",
-  "ord": 5
  },
  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
   "title": "Jensen Huang and the dark side of the founder myth",
@@ -431,7 +445,7 @@
   "source": "艾媒网",
   "ts": 1798079817.0390089,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html": {
   "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
@@ -641,7 +655,7 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -3000,7 +3014,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -4184,19 +4198,5 @@
   "ts": 1797506580.0,
   "desc": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。距 CES 2027 开幕不到一个月，20 余款 AI 硬件选择在这里先亮一次相：人形机器人、灵巧手、智能戒指、智能运动眼镜、智能水翼船、脑机交互设备…… 几乎覆盖了 AI 进入生活的每一条路径。 本届 PULSE 由 BrandForce、WeBranding、VANZO AI 联合主办，以国际化科技发布为核心，把前沿主题演讲、科研成果发布、圆桌论坛、品牌走秀和沉浸式产品体验压缩进同一个空间。上一分钟，台上还在讨论 “机器人要不要长",
   "ord": 3
- },
- "https://www.qbitai.com/2026/12/517805.html": {
-  "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-  "source": "量子位",
-  "ts": 1797504866.0,
-  "desc": "国产算力生态迎来新变量",
-  "ord": 2
- },
- "https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html": {
-  "title": "独家丨梁锋华职位调整：从长线智能总经理到阿维塔智驾总监",
-  "source": "雷峰网",
-  "ts": 1797503580.0,
-  "desc": "据《新智驾·PHYAI》了解到，长线智能总经理梁锋华已于数月前发生职位调整，以 “智驾总监” 身份进入阿维塔。梁锋华是长安智能化体系里成长起来的技术型管理者。公开资料显示，他是正高级工程师，任长安汽车智能化研究院副总经理、重庆长线智能科技有限责任公司总经理。梁锋华长期负责长安智能驾驶的技术规划与开发，牵头完成远程代客泊车、行人自动紧急制动、集成式自适应巡航等 17 项关键技术的中国品牌量产首发，并带队拿下 “全球首个 55 辆智能驾驶车巡游吉尼斯纪录” 等 16 项里程碑式成果智源社区。而且，梁锋华还是智驾芯片公司地平线进入长安的早期引路人之一。长线智能则是他这几年真正的 “主战场”。这家公司",
-  "ord": 4
  }
 }
