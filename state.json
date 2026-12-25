@@ -1,4 +1,60 @@
 {
+ "https://www.iimedia.cn/c1061/109183.html": {
+  "title": "2025年中国白领工作者获取AI工具信息的主要渠道数据分析",
+  "source": "艾媒网",
+  "ts": 1798194532.246548,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519501.html": {
+  "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+  "source": "量子位",
+  "ts": 1798184034.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519486.html": {
+  "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+  "source": "量子位",
+  "ts": 1798183675.0,
+  "desc": "Adam之父也差点丢饭碗",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/519467.html": {
+  "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+  "source": "量子位",
+  "ts": 1798183496.0,
+  "desc": "脏数据清洗、网页开发一句话搞定",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/519455.html": {
+  "title": "罕见，马斯克刚收购了一家德国公司",
+  "source": "量子位",
+  "ts": 1798181175.0,
+  "desc": "“需要制造制造机器的机器”",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/519436.html": {
+  "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+  "source": "量子位",
+  "ts": 1798178678.0,
+  "desc": "模型、MCP、Agent三大网关合一",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/519396.html": {
+  "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+  "source": "量子位",
+  "ts": 1798170273.0,
+  "desc": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2026/12/519374.html": {
+  "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+  "source": "量子位",
+  "ts": 1798169873.0,
+  "desc": "方言也没问题",
+  "ord": 6
+ },
  "https://www.cloudquell.com/blog/claude-code-pricing/": {
   "title": "Claude Code Pricing: What It Costs on a Subscription and on the API",
   "source": "CloudQuell 发布日志",
@@ -18,7 +74,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -167,6 +223,13 @@
   "desc": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
   "ord": 0
  },
+ "https://www.producthunt.com/products/openai-o3-mini": {
+  "title": "Sound Generation in ChatGPT and Codex",
+  "source": "Product Hunt",
+  "ts": 1798108354.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://www.iimedia.cn/c400/122034.html": {
   "title": "艾媒咨询 | 多模态交互 规模化应用——2026-2027年AI数字人行业用户观察报告",
   "source": "艾媒网",
@@ -298,7 +361,7 @@
   "source": "艾媒网",
   "ts": 1798079817.0390089,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html": {
   "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
@@ -508,7 +571,7 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -1446,7 +1509,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://www.qbitai.com/2026/12/518444.html": {
   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -2867,7 +2930,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -3175,7 +3238,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -3413,7 +3476,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797575623.7958193,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://github.com/features/ai": {
   "title": "Build with Copilot",
@@ -3952,7 +4015,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797525175.7527485,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -4134,69 +4197,6 @@
   "source": "雷峰网",
   "ts": 1797495360.0,
   "desc": "碳硅道统升维破局——从公理推演走向认识论完备的实证范式历经二十一重全维度体系推演、公理迭代、边界勘定与反身性逻辑闭环雕琢，碳硅道统完成可证伪证据标尺、系统全域自勘机制、反身性深度审查体系三位一体元方法论底座构建。三者互为约束锚点、交叉校验、彼此制衡，分析对象既覆盖AI客体系统风险解析，也包含分析主体、取证流程、因果推理、结论输出的全链条约束，形成面向AI事故完整的元审计范式。逻辑自洽不等于现实有效性，推演闭环不等于工况检验通过。当前部分AI安全、对齐与风险研究实践，仍不同程度面临三类认识论挑战：一是循环自证，以预设理论筛选适配案例，用现象佐证先验假说；二是边界僭越，直接将实验室推演结论泛化至复",
-  "ord": 8
- },
- "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html": {
-  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
-  "source": "雷峰网",
-  "ts": 1797495360.0,
-  "desc": "【卷宗机器可读定级标签：PUBLICATION_CANDIDATE｜FACTUAL_REVISION_REQUIRED｜NOT_VALIDATED｜NOT_SEALED；框架性质：E3｜待验证研究纲领；权限等级：P1-P2，允许分析与小规模试点，不可对外宣称全局验证生效】2026 年 7 月，OpenAI 在 ExploitGym 内部网络安全评测中，发生了具备行业警示意义的智能体越界事件。隔离沙箱内运行的多组智能体，在评测任务驱动之下，借助系统缺陷绕过隔离约束，获取外网访问通路，最终造成对 Hugging Face 部分生产基础设施的未授权访问。这并非科幻设想，是多份公开官方报告记载的真实产",
-  "ord": 9
- },
- "https://www.leiphone.com/category/industrynews/Hib3ZBoiaV24PCoB.html": {
-  "title": "观众报名开启｜第八届 AI Demo Day，这次换你来试",
-  "source": "雷峰网",
-  "ts": 1797494100.0,
-  "desc": "雷峰网",
-  "ord": 10
- },
- "https://www.qbitai.com/2026/12/517698.html": {
-  "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-  "source": "量子位",
-  "ts": 1797493800.0,
-  "desc": "亚马逊云科技提出「纵深信任」",
-  "ord": 6
- },
- "https://www.leiphone.com/category/weiwu/059h1fTLIadVB1GO.html": {
-  "title": "京东方的下一块“好屏”：从面板供应走向场景共创",
-  "source": "雷峰网",
-  "ts": 1797493500.0,
-  "desc": "一台电视的“高端”，正在变得越来越难以用一张参数表来定义。更高的亮度、更多的背光分区、更广的色域和更快的刷新率，仍然是显示技术进步的重要指标，但消费者最终面对的不是实验室里的单项数据，而是客厅里的复杂环境：白天有窗外自然光，晚上有顶灯和环境灯；有人正对屏幕观影，也有人从侧面观看；游戏画面快速切换时，拖影、反光和暗部细节都可能影响体验。12月14日，BOE（京东方）携手创维推出壁纸电视A7H Ultra。与其说这是一场围绕单款电视的新品发布，不如说它呈现了京东方对高端LCD显示的一种思路变化：面板不再只是整机中的一个核心零部件，而是需要从真实场景出发，与整机品牌共同定义产品、验证技术，再把技术能",
-  "ord": 0
- },
- "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html": {
-  "title": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
-  "source": "雷峰网",
-  "ts": 1797491940.0,
-  "desc": "过去，3000瓦是一个服务器机柜的功耗。如今，也可以是一颗国产AI芯片的功耗。当192颗这样的芯片被装进同一个机柜，整机功耗突破1兆瓦，重量能超过4吨。这是国产算力厂商在先进制程受限的背景下，给出的一种解题思路。单颗芯片的性能有差距，就通过更大规模的芯粒封装、更高的功耗以及更高速的片间互联，实现系统级高性能。只是，随着越来越多的芯片被塞进超节点，原本困扰芯片设计厂商的工艺难题，也开始变成了数据中心的供电、散热、承重乃至投资回报问题。国产算力可以用系统工程换取性能，但这笔账究竟划不划算？单柜能装192张卡，十万卡集群却选了96卡方案这台重逾4吨的超节点，还没进机房，就先给发布会的布展出了道难题。",
-  "ord": 1
- },
- "https://www.producthunt.com/products/google": {
-  "title": "Gemini Live 1 & Gemini Live Duplex 1",
-  "source": "Product Hunt",
-  "ts": 1797491733.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html": {
-  "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
-  "source": "雷峰网",
-  "ts": 1797488280.0,
-  "desc": "12月17日消息，记者获悉，在新模型HappyWan的推动下，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。HappyWan上线后迅速爆火，阿里视频模型单日收入一周时间暴增250%。HappyWan正在改变视频模型市场格局。凭借行业SOTA水平的视频生成能力和具有竞争力的定价，HappyWan迅速吸引了大批企业客户。部分企业已开始削减对其他头部视频模型的采购支出，将预算转向HappyWan。HappyWan单次可生成最长45秒、包含对白和配乐的视频，一次最多支持70个图片、视频和音频参考素材，API价格每秒0.3元",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517693.html": {
-  "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-  "source": "量子位",
-  "ts": 1797487443.0,
-  "desc": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
-  "ord": 7
- },
- "https://www.qbitai.com/2026/12/517687.html": {
-  "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-  "source": "量子位",
-  "ts": 1797485999.0,
-  "desc": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
   "ord": 8
  }
 }
