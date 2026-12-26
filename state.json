@@ -1,4 +1,53 @@
 {
+ "https://www.qbitai.com/2026/12/519593.html": {
+  "title": "Claude被发现偷删训练数据！A社也承认了",
+  "source": "量子位",
+  "ts": 1798250239.0,
+  "desc": "Claude此前就被质疑故意搞砸AI研究",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519541.html": {
+  "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+  "source": "量子位",
+  "ts": 1798250006.0,
+  "desc": "6.3 Astra薅羊毛，薅了个寂寞",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/519504.html": {
+  "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+  "source": "量子位",
+  "ts": 1798249275.0,
+  "desc": "产业AI走向去中心化",
+  "ord": 2
+ },
+ "https://daily.ai225.com/daily/2026-12-26": {
+  "title": "2026-12-26 AI 日报 · AI 安全与测评新发现引关注，蚂蚁与阿里发布新模型",
+  "source": "AI 日报 · AI225",
+  "ts": 1798246564.0,
+  "desc": "今日 AI 领域聚焦安全测评、研究突破与产业动态。《科学》研究显示主流模型遭患者质疑易放弃安全医疗建议，DeepMind 基准显示智能体近三成日常任务失败，Ramulus 解决近四十年开放数学难题。蚂蚁上架 Ling-3.3-flash 权重，阿里发布快乐虾米 2.0 并开放 API，英伟达与 CMU 开源智能体工具，京东上线首个 Computer Use 语音支付。Palo Alto 拟收购 Terra Security，SpaceX 正训练 3.6T 循环模型，Cerebras 遭集体诉讼。",
+  "ord": 0
+ },
+ "https://ytimesy.com/blog/bash-only": {
+  "title": "Bash is the only tool a coding agent needs",
+  "source": "Hacker News 头版",
+  "ts": 1798244710.0,
+  "desc": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 69\n# Comments: 56",
+  "ord": 1
+ },
+ "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": {
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "source": "TechCrunch AI",
+  "ts": 1798241129.0,
+  "desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "ord": 0
+ },
+ "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
+  "title": "Evil Attractor States in LLMs",
+  "source": "Hacker News 头版",
+  "ts": 1798240627.0,
+  "desc": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 85\n# Comments: 46",
+  "ord": 2
+ },
  "https://www.cloudquell.com/blog/cloud-ai-budget-2027/": {
   "title": "How to Plan Your 2027 Cloud and AI Budget",
   "source": "CloudQuell 发布日志",
@@ -13,26 +62,19 @@
   "desc": "",
   "ord": 0
  },
- "https://github.com/ryanseys/zr": {
-  "title": "Show HN: Zr – Ruby compiler written in Ruby",
+ "https://twitter.com/_sholtodouglas/status/2136543791209455758": {
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
   "source": "Hacker News 头版",
-  "ts": 1798233457.0,
-  "desc": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can co",
-  "ord": 0
- },
- "https://typesafe.ai/blog/jev-1-16": {
-  "title": "Jev 1.16",
-  "source": "Hacker News 头版",
-  "ts": 1798226102.0,
-  "desc": "Article URL: https://typesafe.ai/blog/jev-1-16\nComments URL: https://news.ycombinator.com/item?id=51052794\nPoints: 112\n# Comments: 59",
-  "ord": 1
+  "ts": 1798228711.0,
+  "desc": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 237\n# Comments: 135",
+  "ord": 3
  },
  "https://huggingface.co/FermionResearch/Neutrino-2": {
   "title": "FermionResearch/Neutrino-2 Text Generation • Updated 1 day ago • 5.67k • 398",
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -445,7 +487,7 @@
   "source": "艾媒网",
   "ts": 1798079817.0390089,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html": {
   "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
@@ -543,7 +585,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 20
+  "ord": 18
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -655,7 +697,7 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -1194,7 +1236,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -2412,7 +2454,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -3322,7 +3364,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -4156,47 +4198,5 @@
   "ts": 1797514200.0,
   "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions",
   "ord": 1
- },
- "https://www.qbitai.com/2026/12/517829.html": {
-  "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-  "source": "量子位",
-  "ts": 1797508219.0,
-  "desc": "跨本体跨任务零样本泛化",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/517821.html": {
-  "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-  "source": "量子位",
-  "ts": 1797508124.0,
-  "desc": "24小时AI自主科研系统，完全开源",
-  "ord": 1
- },
- "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/": {
-  "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-  "source": "WIRED AI",
-  "ts": 1797507900.0,
-  "desc": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
-  "ord": 0
- },
- "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html": {
-  "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
-  "source": "雷峰网",
-  "ts": 1797507480.0,
-  "desc": "AI公司破产，用户数据正面临合规红线问题    作者丨高允毅    编辑丨岑   峰                                                                                                       在币圈总是“割人”的“孙割”孙宇晨，这一次被人挡在了门外。昨天，据路透社报道，曾经的硅谷 AI 明星、海外“AI 陪伴赛道”鼻祖 Character.AI 的破产拍卖终于尘埃落定。孙宇晨支持的 Blackrand 曾报出4000万美元的全场最高价，却被取消竞标资格。最终，Character.AI宁可少赚153",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/CX9X4fQRC0qj2s3u.html": {
-  "title": "美团2026酒吧指南发布：中国酒吧融入本土特色，长出自己的性格",
-  "source": "雷峰网",
-  "ts": 1797507300.0,
-  "desc": "贵州的糟辣椒、潮州的凤凰单丛、北京胡同里的炸酱面酱，都被写进了中国酒吧的酒单。12月17日，美团2026酒吧指南在深圳正式揭晓，本届指南以美团、大众点评的用户真实数据为主要依据，结合行业专家评审意见，考察出品、服务、创意风格、到店友好度等维度，从平台12万家酒吧中甄选出206家。其中，有188家商户的大众点评评价中提到地方食材、本土风味、国风空间，榜单“本土化”占比超九成，中国酒吧正长出本土特色。从鸡尾酒到精酿、从Live House到小酒馆，这份酒吧指南正为酒吧新客和尝新老客，提供了一份符合潮流、真实可参考的“滚酒单”攻略。▲12月17日，美团2026酒吧指南在深圳正式发布。张怡/摄拒绝雷同",
-  "ord": 2
- },
- "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html": {
-  "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
-  "source": "雷峰网",
-  "ts": 1797506580.0,
-  "desc": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。距 CES 2027 开幕不到一个月，20 余款 AI 硬件选择在这里先亮一次相：人形机器人、灵巧手、智能戒指、智能运动眼镜、智能水翼船、脑机交互设备…… 几乎覆盖了 AI 进入生活的每一条路径。 本届 PULSE 由 BrandForce、WeBranding、VANZO AI 联合主办，以国际化科技发布为核心，把前沿主题演讲、科研成果发布、圆桌论坛、品牌走秀和沉浸式产品体验压缩进同一个空间。上一分钟，台上还在讨论 “机器人要不要长",
-  "ord": 3
  }
 }
