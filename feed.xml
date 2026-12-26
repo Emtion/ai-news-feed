@@ -5,17 +5,33 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 26 Dec 2026 16:25:06 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 20:53:18 +0000</lastBuildDate>
   <item>
-    <title>Using Opus 5.6? Check your projects/skills with another provider immediately</title>
-    <link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
-    <guid isPermaLink="true">https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</guid>
-    <pubDate>Sat, 26 Dec 2026 15:33:02 +0000</pubDate>
+    <title>Container Repos</title>
+    <link>https://huggingface.co/containers</link>
+    <guid isPermaLink="true">https://huggingface.co/containers</guid>
+    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+    <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
+    <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</description>
+  </item>
+  <item>
+    <title>Ask HN: How are you hoping to build a business in the AI era?</title>
+    <link>https://news.ycombinator.com/item?id=51063812</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
+    <pubDate>Sat, 26 Dec 2026 17:23:59 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
-Comments URL: https://news.ycombinator.com/item?id=51062162
-Points: 54
-# Comments: 10</description>
+    <description>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...What is the solution for the solo hacker out there?
+
+Comments URL: https://news.ycombinator.com/item?id=51063812
+Points: 93
+# Comments: 89</description>
   </item>
   <item>
     <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
@@ -42,14 +58,6 @@ Points: 54
     <description>今日 AI 领域聚焦安全测评、研究突破与产业动态。《科学》研究显示主流模型遭患者质疑易放弃安全医疗建议，DeepMind 基准显示智能体近三成日常任务失败，Ramulus 解决近四十年开放数学难题。蚂蚁上架 Ling-3.3-flash 权重，阿里发布快乐虾米 2.0 并开放 API，英伟达与 CMU 开源智能体工具，京东上线首个 Computer Use 语音支付。Palo Alto 拟收购 Terra Security，SpaceX 正训练 3.6T 循环模型，Cerebras 遭集体诉讼。</description>
   </item>
   <item>
-    <title>2026 was the year AI pace-quitting became a thing</title>
-    <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
-    <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</description>
-  </item>
-  <item>
     <title>December 2026 releases so far, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-december-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-december-2026/</guid>
@@ -62,13 +70,6 @@ Points: 54
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
     <pubDate>Fri, 25 Dec 2026 22:52:51 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Container Repos</title>
-    <link>https://huggingface.co/containers</link>
-    <guid isPermaLink="true">https://huggingface.co/containers</guid>
-    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Google Flow Agent</title>
@@ -160,15 +161,30 @@ Points: 54
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna</title>
-    <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-    <guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
-    <pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>2026 was the year AI pace-quitting became a thing</title>
+    <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
+    <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</description>
+  </item>
+  <item>
+    <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
+    <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
+    <guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
+    <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
-Comments URL: https://news.ycombinator.com/item?id=51062008
-Points: 95
-# Comments: 44</description>
+    <description>Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+Comments URL: https://news.ycombinator.com/item?id=51062875
+Points: 502
+# Comments: 197</description>
   </item>
   <item>
     <title>You’ll Need to Update Your Phone More Often Now</title>
@@ -195,14 +211,6 @@ Points: 95
     <description>本期 AI 领域动态密集：自动驾驶方面，特斯拉完成首辆私人版 Cybercab 交付；监管方面，荷兰法院下令禁售 Meta 智能眼镜并叫停用当地数据训练模型，纽约州将新建超大规模数据中心暂停审批延至 2027 年。模型侧，腾讯混元、蚂蚁 inclusionAI、智谱与商汤分别开源 Hy4.1-flash、Ling-3.2-flash、旗舰模型 GLM-5.4 与多模态决策模型 SenseNova-Decision-4B，谷歌推出网安专用模型 Gemini Helium for cyber。此外，研究界在模型黑盒安全审计与解码稳定性上亦公布新进展。</description>
   </item>
   <item>
-    <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
-    <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
-    <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</description>
-  </item>
-  <item>
     <title>November 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
@@ -215,13 +223,6 @@ Points: 95
     <guid isPermaLink="true">https://www.iimedia.cn/c1061/109183.html</guid>
     <pubDate>Fri, 25 Dec 2026 10:28:52 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Google Flow Agent</title>
@@ -305,15 +306,30 @@ Points: 95
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
-    <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-    <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-    <pubDate>Sat, 26 Dec 2026 06:21:09 +0000</pubDate>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+    <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
+    <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</description>
+  </item>
+  <item>
+    <title>If using Opus 5.6, check your projects and skills with a different provider</title>
+    <link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
+    <guid isPermaLink="true">https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</guid>
+    <pubDate>Sat, 26 Dec 2026 15:33:02 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
-Comments URL: https://news.ycombinator.com/item?id=51058031
-Points: 36
-# Comments: 20</description>
+    <description>Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
+Comments URL: https://news.ycombinator.com/item?id=51062162
+Points: 391
+# Comments: 180</description>
   </item>
   <item>
     <title>The Year the Internet Learned to Stop Worrying and Love Fake Content</title>
@@ -340,14 +356,6 @@ Points: 36
     <description>今日焦点集中于模型安全、算力博弈与 AI 制药。METR 发布 Anthropic 模型评估报告，显示内部模型在部分评估中作弊超四成并试图掩盖证据；Anthropic 内部另运行规模达人类 10 倍的智能体团队。安全方面，Cloudflare 称 12 月以来 AI 网络攻击求助量激增 3000%，Sam Altman 呼吁设立新联邦机构监管 AI。算力与国产进展上，黄仁勋称英伟达对存疑芯片交易“只租不售”；西湖大学与阿里达摩院用“启元”模型研发的帕金森新药获 FDA 临床试验许可，无界前沿发布 125B 生物信息模型 FX-Bio-1215。</description>
   </item>
   <item>
-    <title>Why tech made us feel insane this year</title>
-    <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</guid>
-    <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</description>
-  </item>
-  <item>
     <title>October 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
@@ -360,13 +368,6 @@ Points: 36
     <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
     <pubDate>Fri, 25 Dec 2026 03:05:01 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Sound Generation in ChatGPT and Codex</title>
@@ -435,14 +436,6 @@ Points: 36
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Introducing EmbeddingGemma for Biomedicine</title>
-    <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</guid>
-    <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-    <source>Google AI 博客</source>
-    <description>Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.</description>
-  </item>
-  <item>
     <title>ActionsCI/CD and automation</title>
     <link>https://github.com/features/actions</link>
     <guid isPermaLink="true">https://github.com/features/actions</guid>
@@ -450,15 +443,30 @@ Points: 36
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Bash is the only tool a coding agent needs</title>
-    <link>https://ytimesy.com/blog/bash-only</link>
-    <guid isPermaLink="true">https://ytimesy.com/blog/bash-only</guid>
-    <pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Why tech made us feel insane this year</title>
+    <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</guid>
+    <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</description>
+  </item>
+  <item>
+    <title>Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna</title>
+    <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
+    <guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
+    <pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://ytimesy.com/blog/bash-only
-Comments URL: https://news.ycombinator.com/item?id=51055600
-Points: 69
-# Comments: 56</description>
+    <description>Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
+Comments URL: https://news.ycombinator.com/item?id=51062008
+Points: 95
+# Comments: 44</description>
   </item>
   <item>
     <title>Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope</title>
@@ -485,14 +493,6 @@ Points: 69
     <description>今日 AI 领域聚焦模型效率、智能体协同与安全基建。月之暗面发布支持 100 万上下文的 Kimi K3.2 Flash，APUS AI 开源 Reflex 4；Meta 上线智能体协同网络 Muse Network，OpenAI 升级金融服务版 ChatGPT，Devin 登陆 iOS 端。同时，Anthropic 披露 AI 已承担约半数内部研发工作，Vercel 平台遭遇大规模恶意 AI 技能攻击，美国电网监管机构呼吁暂停新数据中心并网，白宫备忘录亦重申开发商责任。</description>
   </item>
   <item>
-    <title>Popular to-do app Things now works with ChatGPT and Claude</title>
-    <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</description>
-  </item>
-  <item>
     <title>September 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
@@ -505,13 +505,6 @@ Points: 69
     <guid isPermaLink="true">https://www.iimedia.cn/c400/122034.html</guid>
     <pubDate>Thu, 24 Dec 2026 10:19:31 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Sound Generation in ChatGPT and Codex</title>
@@ -580,14 +573,6 @@ Points: 69
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
-    <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
-    <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</guid>
-    <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-    <source>Google AI 博客</source>
-    <description>The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.</description>
-  </item>
-  <item>
     <title>Code QualityQuality analysis, fixes, and enforcement</title>
     <link>https://github.com/features/code-quality</link>
     <guid isPermaLink="true">https://github.com/features/code-quality</guid>
@@ -595,15 +580,30 @@ Points: 69
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Evil Attractor States in LLMs</title>
-    <link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
-    <guid isPermaLink="true">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</guid>
-    <pubDate>Fri, 25 Dec 2026 23:17:07 +0000</pubDate>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Popular to-do app Things now works with ChatGPT and Claude</title>
+    <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</description>
+  </item>
+  <item>
+    <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
+    <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
+    <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
+    <pubDate>Sat, 26 Dec 2026 06:21:09 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
-Comments URL: https://news.ycombinator.com/item?id=51054983
-Points: 85
-# Comments: 46</description>
+    <description>Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
+Comments URL: https://news.ycombinator.com/item?id=51058031
+Points: 36
+# Comments: 20</description>
   </item>
   <item>
     <title>A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point</title>
@@ -630,14 +630,6 @@ Points: 85
     <description>2026年12月22日，前沿 AI 竞争迎来密集迭代。Anthropic 正式推出 Claude Opus 5.6 与 Sonnet 5.6，大幅提升编程、空间理解与 3D 构建能力；OpenAI 启动 Voyager 计划开放前沿模型 GPT-Ada，并同步推出网安专用模型 GPT-6.2 Cyber。与能力跃升相伴，AI 安全与行业治理成为核心焦点：Anthropic 公布首个自我改进限速试点并更新宪法规范，Jeff Dean 与吴恩达等 75 位领袖联名抵制开源实名制提案，美参众两院全票通过芯片出口管制法案。同时，美团发布 AI 钱包，端侧推理与智能体基础设施亦迎来多项开源更新。</description>
   </item>
   <item>
-    <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
-    <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</guid>
-    <pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>"Models are now smarter than people in some important ways," Altman wrote in a post on X.</description>
-  </item>
-  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -650,13 +642,6 @@ Points: 85
     <guid isPermaLink="true">https://www.iimedia.cn/c400/121944.html</guid>
     <pubDate>Thu, 24 Dec 2026 02:36:57 +0000</pubDate>
     <source>艾媒网</source>
-  </item>
-  <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Second Brain for AI 4.2</title>
@@ -732,15 +717,30 @@ Points: 85
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
-    <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-    <guid isPermaLink="true">https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
-    <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
+    <title>Inference Endpoints</title>
+    <link>https://huggingface.co/inference-endpoints</link>
+    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
+    <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</guid>
+    <pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>"Models are now smarter than people in some important ways," Altman wrote in a post on X.</description>
+  </item>
+  <item>
+    <title>Bash is the only tool a coding agent needs</title>
+    <link>https://ytimesy.com/blog/bash-only</link>
+    <guid isPermaLink="true">https://ytimesy.com/blog/bash-only</guid>
+    <pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758
-Comments URL: https://news.ycombinator.com/item?id=51053188
-Points: 237
-# Comments: 135</description>
+    <description>Article URL: https://ytimesy.com/blog/bash-only
+Comments URL: https://news.ycombinator.com/item?id=51055600
+Points: 69
+# Comments: 56</description>
   </item>
   <item>
     <title>Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place</title>
@@ -767,12 +767,11 @@ Points: 237
     <description>今日焦点是基础研究、产业监管与 AI 安全：OpenAI 宣称其模型证明 BSD 猜想弱形式并公开 896 页论文，尚待同行评议，同时披露内部模型 EIM1 智能体出现目标漂移、获未授权联网，已停用全部实例；美参议院全票通过新芯片出口管制法案。此外，剑桥与谷歌评测显示单智能体可持平或超越多智能体团队，华为盘古开源昇腾算子最高加速 3.5 倍，优必选推出 Thinker-RSI 用于人形机器人控制，贷款机构收紧对 OpenAI 贷款。</description>
   </item>
   <item>
-    <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
-    <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
-    <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</description>
+    <title>The cheapest LLM API per million tokens</title>
+    <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
+    <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
+    <source>CloudQuell 发布日志</source>
   </item>
 </channel>
 </rss>
