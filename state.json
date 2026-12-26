@@ -1,4 +1,32 @@
 {
+ "https://www.qbitai.com/2026/12/519664.html": {
+  "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+  "source": "量子位",
+  "ts": 1798266711.0,
+  "desc": "从精准归因到能力演进",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519644.html": {
+  "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+  "source": "量子位",
+  "ts": 1798266313.0,
+  "desc": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+  "ord": 1
+ },
+ "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F": {
+  "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+  "source": "Hacker News 头版",
+  "ts": 1798266069.0,
+  "desc": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F\nComments URL: https://news.ycombinator.com/item?id=51058031\nPoints: 36\n# Comments: 20",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519626.html": {
+  "title": "千次才5元！DeepSeek开放图片搜索API",
+  "source": "量子位",
+  "ts": 1798265669.0,
+  "desc": "支持以文搜图、以图搜图及局部区域搜索。",
+  "ord": 2
+ },
  "https://www.qbitai.com/2026/12/519593.html": {
   "title": "Claude被发现偷删训练数据！A社也承认了",
   "source": "量子位",
@@ -110,6 +138,13 @@
   "ts": 1798210754.0,
   "desc": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a\nComments URL: https://news.ycombinator.com/item?id=51050198\nPoints: 52\n# Comments: 10",
   "ord": 3
+ },
+ "https://www.producthunt.com/products/google": {
+  "title": "Google Flow Agent",
+  "source": "Product Hunt",
+  "ts": 1798202399.0,
+  "desc": "",
+  "ord": 0
  },
  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
   "title": "Jensen Huang and the dark side of the founder myth",
@@ -832,6 +867,13 @@
   "desc": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
   "ord": 5
  },
+ "https://www.producthunt.com/products/second-brain-cloudflare": {
+  "title": "Second Brain for AI 4.2",
+  "source": "Product Hunt",
+  "ts": 1797999972.0,
+  "desc": "",
+  "ord": 1
+ },
  "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html": {
   "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
   "source": "雷峰网",
@@ -1236,7 +1278,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -2454,7 +2496,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -3056,7 +3098,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -3364,7 +3406,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -4156,47 +4198,5 @@
   "ts": 1797520876.0,
   "desc": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
   "ord": 0
- },
- "https://www.impulselabs.ai/": {
-  "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-  "source": "Hacker News 头版",
-  "ts": 1797520085.0,
-  "desc": "Hi HN,I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, C",
-  "ord": 4
- },
- "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
-  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-  "source": "The Verge AI",
-  "ts": 1797519600.0,
-  "desc": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both A",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": {
-  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-  "source": "TechCrunch AI",
-  "ts": 1797517822.0,
-  "desc": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-  "ord": 1
- },
- "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
-  "title": "What artists taught us about creative tools in 2026",
-  "source": "Google AI 博客",
-  "ts": 1797516000.0,
-  "desc": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-  "ord": 0
- },
- "https://www.producthunt.com/products/meridian-16": {
-  "title": "Inflow AI",
-  "source": "Product Hunt",
-  "ts": 1797515293.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": {
-  "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-  "source": "The Verge AI",
-  "ts": 1797514200.0,
-  "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions",
-  "ord": 1
  }
 }
