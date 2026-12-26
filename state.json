@@ -1,4 +1,32 @@
 {
+ "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/": {
+  "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+  "source": "Hacker News 头版",
+  "ts": 1798299182.0,
+  "desc": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 54\n# Comments: 10",
+  "ord": 0
+ },
+ "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {
+  "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+  "source": "Hacker News 头版",
+  "ts": 1798298423.0,
+  "desc": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\nComments URL: https://news.ycombinator.com/item?id=51062008\nPoints: 95\n# Comments: 44",
+  "ord": 1
+ },
+ "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/": {
+  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+  "source": "WIRED AI",
+  "ts": 1798281000.0,
+  "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/": {
+  "title": "You’ll Need to Update Your Phone More Often Now",
+  "source": "WIRED AI",
+  "ts": 1798279200.0,
+  "desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+  "ord": 1
+ },
  "https://www.qbitai.com/2026/12/519664.html": {
   "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
   "source": "量子位",
@@ -102,14 +130,14 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -145,6 +173,13 @@
   "ts": 1798202399.0,
   "desc": "",
   "ord": 0
+ },
+ "https://www.producthunt.com/products/google-flow": {
+  "title": "Google Flow Agent",
+  "source": "Product Hunt",
+  "ts": 1798202399.0,
+  "desc": "",
+  "ord": 3
  },
  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
   "title": "Jensen Huang and the dark side of the founder myth",
@@ -228,7 +263,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 27
+  "ord": 25
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -1663,7 +1698,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
@@ -1677,7 +1712,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://www.qbitai.com/2026/12/518444.html": {
   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -2496,7 +2531,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -3098,7 +3133,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -3406,7 +3441,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797633973.6185527,
   "desc": "",
-  "ord": 26
+  "ord": 28
  },
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -4163,40 +4198,5 @@
   "ts": 1797526800.0,
   "desc": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
   "ord": 1
- },
- "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview": {
-  "title": "Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision IndexDecember 17, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797525175.7527485,
-  "desc": "",
-  "ord": 12
- },
- "https://www.iimedia.cn/c1061/111224.html": {
-  "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
-  "source": "艾媒网",
-  "ts": 1797525175.7527485,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/LoyalAI/loyal-6gb": {
-  "title": "LoyalAI/loyal-6gb Text Generation • 27B • Updated 1 day ago • 90.2k • 354",
-  "source": "Hugging Face Trending",
-  "ts": 1797525175.7527485,
-  "desc": "",
-  "ord": 29
- },
- "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": {
-  "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
-  "source": "雷峰网",
-  "ts": 1797523020.0,
-  "desc": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。    作者丨郑佳美    编辑丨岑   峰                                                                                                       刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。30 小时后，这支团队累计完成 36612 次数据库写入和 311",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": {
-  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-  "source": "TechCrunch AI",
-  "ts": 1797520876.0,
-  "desc": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-  "ord": 0
  }
 }

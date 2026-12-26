@@ -5,7 +5,26 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 26 Dec 2026 09:56:41 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 16:25:06 +0000</lastBuildDate>
+  <item>
+    <title>Using Opus 5.6? Check your projects/skills with another provider immediately</title>
+    <link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
+    <guid isPermaLink="true">https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</guid>
+    <pubDate>Sat, 26 Dec 2026 15:33:02 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
+Comments URL: https://news.ycombinator.com/item?id=51062162
+Points: 54
+# Comments: 10</description>
+  </item>
+  <item>
+    <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+    <link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</guid>
+    <pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+  </item>
   <item>
     <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
     <link>https://www.qbitai.com/2026/12/519664.html</link>
@@ -13,17 +32,6 @@
     <pubDate>Sat, 26 Dec 2026 06:31:51 +0000</pubDate>
     <source>量子位</source>
     <description>从精准归因到能力演进</description>
-  </item>
-  <item>
-    <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
-    <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-    <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-    <pubDate>Sat, 26 Dec 2026 06:21:09 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
-Comments URL: https://news.ycombinator.com/item?id=51058031
-Points: 36
-# Comments: 20</description>
   </item>
   <item>
     <title>2026-12-26 AI 日报 · AI 安全与测评新发现引关注，蚂蚁与阿里发布新模型</title>
@@ -99,14 +107,6 @@ Points: 36
     <source>Meta AI 博客</source>
   </item>
   <item>
-    <title>The Year the Internet Learned to Stop Worrying and Love Fake Content</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</guid>
-    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?</description>
-  </item>
-  <item>
     <title>独家丨智加科技研发L2级智驾轻卡，可应用城区道路</title>
     <link>https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html</link>
     <guid isPermaLink="true">https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html</guid>
@@ -160,23 +160,31 @@ Points: 36
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna</title>
+    <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
+    <guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
+    <pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
+Comments URL: https://news.ycombinator.com/item?id=51062008
+Points: 95
+# Comments: 44</description>
+  </item>
+  <item>
+    <title>You’ll Need to Update Your Phone More Often Now</title>
+    <link>https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</guid>
+    <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.</description>
+  </item>
+  <item>
     <title>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</title>
     <link>https://www.qbitai.com/2026/12/519644.html</link>
     <guid isPermaLink="true">https://www.qbitai.com/2026/12/519644.html</guid>
     <pubDate>Sat, 26 Dec 2026 06:25:13 +0000</pubDate>
     <source>量子位</source>
     <description>探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。</description>
-  </item>
-  <item>
-    <title>Bash is the only tool a coding agent needs</title>
-    <link>https://ytimesy.com/blog/bash-only</link>
-    <guid isPermaLink="true">https://ytimesy.com/blog/bash-only</guid>
-    <pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://ytimesy.com/blog/bash-only
-Comments URL: https://news.ycombinator.com/item?id=51055600
-Points: 69
-# Comments: 56</description>
   </item>
   <item>
     <title>2026-12-25 AI 日报 · 特斯拉交付首辆私人Cybercab，混元、蚂蚁、智谱、商汤开源新模型</title>
@@ -216,10 +224,10 @@ Points: 69
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Sound Generation in ChatGPT and Codex</title>
-    <link>https://www.producthunt.com/products/openai-o3-mini</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/openai-o3-mini</guid>
-    <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
+    <title>Google Flow Agent</title>
+    <link>https://www.producthunt.com/products/google-flow</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/google-flow</guid>
+    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
     <source>Product Hunt</source>
   </item>
   <item>
@@ -250,14 +258,6 @@ Points: 69
     <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
     <pubDate>Sun, 20 Dec 2026 18:20:20 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-religion/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-religion/</guid>
-    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</description>
   </item>
   <item>
     <title>AI跑了200亿英里「假路」，为什么「真路」反而更值钱？</title>
@@ -305,23 +305,31 @@ Points: 69
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
+    <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
+    <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
+    <pubDate>Sat, 26 Dec 2026 06:21:09 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
+Comments URL: https://news.ycombinator.com/item?id=51058031
+Points: 36
+# Comments: 20</description>
+  </item>
+  <item>
+    <title>The Year the Internet Learned to Stop Worrying and Love Fake Content</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</guid>
+    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?</description>
+  </item>
+  <item>
     <title>千次才5元！DeepSeek开放图片搜索API</title>
     <link>https://www.qbitai.com/2026/12/519626.html</link>
     <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
     <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
     <source>量子位</source>
     <description>支持以文搜图、以图搜图及局部区域搜索。</description>
-  </item>
-  <item>
-    <title>Evil Attractor States in LLMs</title>
-    <link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
-    <guid isPermaLink="true">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</guid>
-    <pubDate>Fri, 25 Dec 2026 23:17:07 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
-Comments URL: https://news.ycombinator.com/item?id=51054983
-Points: 85
-# Comments: 46</description>
   </item>
   <item>
     <title>2026-12-24 AI 日报 · METR 公开 Anthropic 模型评估报告，AI 网络攻击激增引安全关注</title>
@@ -362,8 +370,8 @@ Points: 85
   </item>
   <item>
     <title>Sound Generation in ChatGPT and Codex</title>
-    <link>https://www.producthunt.com/products/chatgpt</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/chatgpt</guid>
+    <link>https://www.producthunt.com/products/openai-o3-mini</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/openai-o3-mini</guid>
     <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
     <source>Product Hunt</source>
   </item>
@@ -395,14 +403,6 @@ Points: 85
     <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point</title>
-    <link>https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</guid>
-    <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</description>
   </item>
   <item>
     <title>世界模型走进具身：训模型、造数据，还是省 Token？ | GAIR 2026</title>
@@ -450,23 +450,31 @@ Points: 85
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>Bash is the only tool a coding agent needs</title>
+    <link>https://ytimesy.com/blog/bash-only</link>
+    <guid isPermaLink="true">https://ytimesy.com/blog/bash-only</guid>
+    <pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://ytimesy.com/blog/bash-only
+Comments URL: https://news.ycombinator.com/item?id=51055600
+Points: 69
+# Comments: 56</description>
+  </item>
+  <item>
+    <title>Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-religion/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-religion/</guid>
+    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</description>
+  </item>
+  <item>
     <title>Claude被发现偷删训练数据！A社也承认了</title>
     <link>https://www.qbitai.com/2026/12/519593.html</link>
     <guid isPermaLink="true">https://www.qbitai.com/2026/12/519593.html</guid>
     <pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
     <source>量子位</source>
     <description>Claude此前就被质疑故意搞砸AI研究</description>
-  </item>
-  <item>
-    <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
-    <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-    <guid isPermaLink="true">https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
-    <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758
-Comments URL: https://news.ycombinator.com/item?id=51053188
-Points: 237
-# Comments: 135</description>
   </item>
   <item>
     <title>2026-12-23 AI 日报 · Kimi K3.2 Flash 发布，AI 安全、智能体协同与算力基建迎新进展</title>
@@ -506,10 +514,10 @@ Points: 237
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Second Brain for AI 4.2</title>
-    <link>https://www.producthunt.com/products/second-brain-cloudflare</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
-    <pubDate>Wed, 23 Dec 2026 04:26:12 +0000</pubDate>
+    <title>Sound Generation in ChatGPT and Codex</title>
+    <link>https://www.producthunt.com/products/chatgpt</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/chatgpt</guid>
+    <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
     <source>Product Hunt</source>
   </item>
   <item>
@@ -540,14 +548,6 @@ Points: 237
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place</title>
-    <link>https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/</guid>
-    <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</description>
   </item>
   <item>
     <title>南京大学易子立：从编辑像素到推演世界，给陪伴几十年的 AI 装上记忆 | GAIR 2026</title>
@@ -595,23 +595,31 @@ Points: 237
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>Evil Attractor States in LLMs</title>
+    <link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
+    <guid isPermaLink="true">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</guid>
+    <pubDate>Fri, 25 Dec 2026 23:17:07 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+Comments URL: https://news.ycombinator.com/item?id=51054983
+Points: 85
+# Comments: 46</description>
+  </item>
+  <item>
+    <title>A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point</title>
+    <link>https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</guid>
+    <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</description>
+  </item>
+  <item>
     <title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
     <link>https://www.qbitai.com/2026/12/519541.html</link>
     <guid isPermaLink="true">https://www.qbitai.com/2026/12/519541.html</guid>
     <pubDate>Sat, 26 Dec 2026 01:53:26 +0000</pubDate>
     <source>量子位</source>
     <description>6.3 Astra薅羊毛，薅了个寂寞</description>
-  </item>
-  <item>
-    <title>How Google builds a data center supply chain AI platform with ADK and MCP</title>
-    <link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</link>
-    <guid isPermaLink="true">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</guid>
-    <pubDate>Fri, 25 Dec 2026 17:35:19 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/
-Comments URL: https://news.ycombinator.com/item?id=51051727
-Points: 30
-# Comments: 1</description>
   </item>
   <item>
     <title>2026-12-22 AI 日报 · OpenAI 与 Anthropic 连发前沿模型，开源与 AI 安全博弈全面升级</title>
@@ -651,10 +659,10 @@ Points: 30
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Claude 3D Builds</title>
-    <link>https://www.producthunt.com/products/claude</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-    <pubDate>Tue, 22 Dec 2026 06:55:12 +0000</pubDate>
+    <title>Second Brain for AI 4.2</title>
+    <link>https://www.producthunt.com/products/second-brain-cloudflare</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
+    <pubDate>Wed, 23 Dec 2026 04:26:12 +0000</pubDate>
     <source>Product Hunt</source>
   </item>
   <item>
@@ -685,14 +693,6 @@ Points: 30
     <guid isPermaLink="true">https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</guid>
     <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report</title>
-    <link>https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/</guid>
-    <pubDate>Tue, 22 Dec 2026 18:00:43 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.</description>
   </item>
   <item>
     <title>灵光PayTI消费人格测试走红社交平台 网友：还是我花掉的钱最懂我</title>
@@ -732,23 +732,31 @@ Points: 30
     <source>GitHub Trending</source>
   </item>
   <item>
+    <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
+    <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+    <guid isPermaLink="true">https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
+    <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758
+Comments URL: https://news.ycombinator.com/item?id=51053188
+Points: 237
+# Comments: 135</description>
+  </item>
+  <item>
+    <title>Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place</title>
+    <link>https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/</guid>
+    <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</description>
+  </item>
+  <item>
     <title>产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027</title>
     <link>https://www.qbitai.com/2026/12/519504.html</link>
     <guid isPermaLink="true">https://www.qbitai.com/2026/12/519504.html</guid>
     <pubDate>Sat, 26 Dec 2026 01:41:15 +0000</pubDate>
     <source>量子位</source>
     <description>产业AI走向去中心化</description>
-  </item>
-  <item>
-    <title>Inference Cooperative is AI under users' control</title>
-    <link>https://docs.inference.coop/</link>
-    <guid isPermaLink="true">https://docs.inference.coop/</guid>
-    <pubDate>Fri, 25 Dec 2026 15:49:54 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://docs.inference.coop/
-Comments URL: https://news.ycombinator.com/item?id=51050669
-Points: 70
-# Comments: 15</description>
   </item>
   <item>
     <title>2026-12-21 AI 日报 · OpenAI 宣称证明 BSD 猜想弱形式，美参院通过芯片出口管制新规</title>
@@ -765,13 +773,6 @@ Points: 70
     <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</description>
-  </item>
-  <item>
-    <title>The cheapest LLM API per million tokens</title>
-    <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
-    <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
-    <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
-    <source>CloudQuell 发布日志</source>
   </item>
 </channel>
 </rss>
