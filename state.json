@@ -1,4 +1,25 @@
 {
+ "https://www.cloudquell.com/dpa/": {
+  "title": "GDPRDPA with SCCs",
+  "source": "CloudQuell 发布日志",
+  "ts": 1798415474.5352051,
+  "desc": "",
+  "ord": 14
+ },
+ "https://www.cloudquell.com/integrations/": {
+  "title": "All integrations",
+  "source": "CloudQuell 发布日志",
+  "ts": 1798415474.5352051,
+  "desc": "",
+  "ord": 22
+ },
+ "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "source": "TechCrunch AI",
+  "ts": 1798409700.0,
+  "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "ord": 0
+ },
  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview Image-Text-to-Text • Updated 6 days ago • 52.4k • • 2.92k",
   "source": "Hugging Face Trending",
@@ -11,7 +32,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 25
+  "ord": 23
  },
  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": {
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -75,13 +96,6 @@
   "ts": 1798367400.0,
   "desc": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
   "ord": 1
- },
- "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026": {
-  "title": "Full Birch and Swinnerton-Dyer Conjecture",
-  "source": "Hacker News 头版",
-  "ts": 1798366221.0,
-  "desc": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026\nComments URL: https://news.ycombinator.com/item?id=51072320\nPoints: 87\n# Comments: 24",
-  "ord": 4
  },
  "https://www.nippon.com/en/articles/-/58275": {
   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -172,7 +186,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -347,7 +361,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -480,7 +494,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -774,7 +788,7 @@
   "source": "艾媒网",
   "ts": 1798079817.0390089,
   "desc": "",
-  "ord": 1
+  "ord": 0
  },
  "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html": {
   "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
@@ -984,7 +998,7 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -2748,7 +2762,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -4184,19 +4198,5 @@
   "ts": 1797552000.0,
   "desc": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
   "ord": 4
- },
- "https://openai.com/index/faster-inference-with-etched": {
-  "title": "From better models to faster inference with Etched",
-  "source": "OpenAI News",
-  "ts": 1797552000.0,
-  "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-  "ord": 6
- },
- "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
-  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-  "source": "Hugging Face 博客",
-  "ts": 1797547863.0,
-  "desc": "",
-  "ord": 0
  }
 }
