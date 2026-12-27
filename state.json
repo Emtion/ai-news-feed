@@ -1,4 +1,25 @@
 {
+ "https://blog.colelabs.dev/posts/irs-solving-part1/": {
+  "title": "Can AI Do Your Taxes? Not Quite Yet",
+  "source": "Hacker News 头版",
+  "ts": 1798325353.0,
+  "desc": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/\nComments URL: https://news.ycombinator.com/item?id=51067754\nPoints: 22\n# Comments: 34",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": {
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "source": "TechCrunch AI",
+  "ts": 1798320632.0,
+  "desc": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "ord": 0
+ },
+ "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": {
+  "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+  "source": "Hacker News 头版",
+  "ts": 1798319908.0,
+  "desc": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\nComments URL: https://news.ycombinator.com/item?id=51066798\nPoints: 106\n# Comments: 20",
+  "ord": 1
+ },
  "https://huggingface.co/inclusionAI/Ling-3.3-flash": {
   "title": "inclusionAI/Ling-3.3-flash Image-Text-to-Text • 564B • Updated 1 day ago • 1.28k • 331",
   "source": "Hugging Face Trending",
@@ -31,8 +52,8 @@
   "title": "If using Opus 5.6, check your projects and skills with a different provider",
   "source": "Hacker News 头版",
   "ts": 1798299182.0,
-  "desc": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 391\n# Comments: 180",
-  "ord": 2
+  "desc": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 504\n# Comments: 251",
+  "ord": 3
  },
  "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {
   "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
@@ -158,14 +179,14 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -683,7 +704,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -2902,7 +2923,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797747460.9634776,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": {
   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
@@ -3161,7 +3182,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -4071,7 +4092,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797541935.7329946,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://www.workatastartup.com/jobs/131519": {
   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -4177,26 +4198,5 @@
   "ts": 1797529963.0,
   "desc": "",
   "ord": 1
- },
- "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": {
-  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-  "source": "TechCrunch AI",
-  "ts": 1797529377.0,
-  "desc": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-  "ord": 8
- },
- "https://www.anthropic.com/conjectures": {
-  "title": "Claude Conjectures",
-  "source": "Hacker News 头版",
-  "ts": 1797527134.0,
-  "desc": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 337\n# Comments: 185",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": {
-  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-  "source": "TechCrunch AI",
-  "ts": 1797526800.0,
-  "desc": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-  "ord": 9
  }
 }
