@@ -1,10 +1,59 @@
 {
+ "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
+  "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Text Generation • 4B • Updated 5 days ago • 122k • 425",
+  "source": "Hugging Face Trending",
+  "ts": 1798382085.327463,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/": {
+  "title": "Vibe Printing Is the Future of Manufacturing",
+  "source": "WIRED AI",
+  "ts": 1798369200.0,
+  "desc": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/": {
+  "title": "It’s Official. I’m a Widget Guy Now",
+  "source": "WIRED AI",
+  "ts": 1798367400.0,
+  "desc": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+  "ord": 1
+ },
+ "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026": {
+  "title": "Full Birch and Swinnerton-Dyer Conjecture",
+  "source": "Hacker News 头版",
+  "ts": 1798366221.0,
+  "desc": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026\nComments URL: https://news.ycombinator.com/item?id=51072320\nPoints: 30\n# Comments: 4",
+  "ord": 0
+ },
+ "https://www.nippon.com/en/articles/-/58275": {
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "source": "Hacker News 头版",
+  "ts": 1798362999.0,
+  "desc": "Article URL: https://www.nippon.com/en/articles/-/58275\nComments URL: https://news.ycombinator.com/item?id=51072023\nPoints: 234\n# Comments: 158",
+  "ord": 1
+ },
  "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
   "source": "Hacker News 头版",
   "ts": 1798346760.0,
   "desc": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\nComments URL: https://news.ycombinator.com/item?id=51070459\nPoints: 8\n# Comments: 0",
   "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519794.html": {
+  "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+  "source": "量子位",
+  "ts": 1798346102.0,
+  "desc": "AI正式进入许愿创作时代",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519778.html": {
+  "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+  "source": "量子位",
+  "ts": 1798345958.0,
+  "desc": "神经网络只是通向AGI的「脚手架」吗？",
+  "ord": 1
  },
  "https://osaidefense.org/": {
   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
@@ -19,6 +68,20 @@
   "ts": 1798339320.5347693,
   "desc": "",
   "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/519770.html": {
+  "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+  "source": "量子位",
+  "ts": 1798338008.0,
+  "desc": "终极目标是亲手下架Claude Code",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/519757.html": {
+  "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+  "source": "量子位",
+  "ts": 1798337714.0,
+  "desc": "张量的欧几里得几何",
+  "ord": 3
  },
  "https://daily.ai225.com/daily/2026-12-27": {
   "title": "2026-12-27 AI 日报 · Claude 擅删科研数据引关注，SK 海力士量产 HBM4E",
@@ -53,7 +116,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 27
+  "ord": 25
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -83,6 +146,20 @@
   "desc": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\nComments URL: https://news.ycombinator.com/item?id=51062008\nPoints: 95\n# Comments: 44",
   "ord": 1
  },
+ "https://www.qbitai.com/2026/12/519737.html": {
+  "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+  "source": "量子位",
+  "ts": 1798293045.0,
+  "desc": "一场AI之外的创业潮，已悄然展开",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/519715.html": {
+  "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+  "source": "量子位",
+  "ts": 1798285290.0,
+  "desc": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+  "ord": 5
+ },
  "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/": {
   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
   "source": "WIRED AI",
@@ -96,6 +173,20 @@
   "ts": 1798279200.0,
   "desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
   "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/519708.html": {
+  "title": "OpenAI要办学校了，年薪270万招六边形校长",
+  "source": "量子位",
+  "ts": 1798267411.0,
+  "desc": "OpenAI要办学校了。",
+  "ord": 6
+ },
+ "https://www.qbitai.com/2026/12/519693.html": {
+  "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+  "source": "量子位",
+  "ts": 1798267241.0,
+  "desc": "AI的数据供给，也要拼工业化",
+  "ord": 7
  },
  "https://www.qbitai.com/2026/12/519664.html": {
   "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -333,7 +424,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -1782,7 +1873,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 24
+  "ord": 27
  },
  "https://www.qbitai.com/2026/12/518444.html": {
   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -4107,96 +4198,5 @@
   "ts": 1797541935.7329946,
   "desc": "",
   "ord": 11
- },
- "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
-  "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview Updated about 5 hours ago • 571",
-  "source": "Hugging Face Trending",
-  "ts": 1797541935.7329946,
-  "desc": "",
-  "ord": 18
- },
- "https://www.workatastartup.com/jobs/131519": {
-  "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-  "source": "Hacker News 头版",
-  "ts": 1797541210.0,
-  "desc": "Article URL: https://www.workatastartup.com/jobs/131519\nComments URL: https://news.ycombinator.com/item?id=50942629\nPoints: 0\n# Comments: 0",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": {
-  "title": "Mercor acknowledges customers paused projects after security incident",
-  "source": "TechCrunch AI",
-  "ts": 1797541118.0,
-  "desc": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": {
-  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-  "source": "TechCrunch AI",
-  "ts": 1797540749.0,
-  "desc": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": {
-  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-  "source": "TechCrunch AI",
-  "ts": 1797537341.0,
-  "desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-  "ord": 2
- },
- "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": {
-  "title": "Small pipes could be a big business—if Autofac can automate it",
-  "source": "TechCrunch AI",
-  "ts": 1797535832.0,
-  "desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
-  "ord": 3
- },
- "https://huggingface.co/blog/allenai/molmo3-vllm": {
-  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-  "source": "Hugging Face 博客",
-  "ts": 1797535458.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
-  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-  "source": "The Verge AI",
-  "ts": 1797533588.0,
-  "desc": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips ",
-  "ord": 0
- },
- "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/": {
-  "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-  "source": "WIRED AI",
-  "ts": 1797532971.0,
-  "desc": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": {
-  "title": "Mistral takes aim at China’s open AI dominance with two new models",
-  "source": "TechCrunch AI",
-  "ts": 1797532177.0,
-  "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-  "ord": 4
- },
- "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/": {
-  "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-  "source": "WIRED AI",
-  "ts": 1797531369.0,
-  "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
-  "title": "You can use Claude to dictate text in other apps and websites now",
-  "source": "The Verge AI",
-  "ts": 1797531145.0,
-  "desc": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": {
-  "title": "Lovable now lets you vibe-code native iOS and Android apps",
-  "source": "TechCrunch AI",
-  "ts": 1797530975.0,
-  "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-  "ord": 5
  }
 }

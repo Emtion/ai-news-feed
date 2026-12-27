@@ -5,17 +5,40 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 27 Dec 2026 07:14:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 14:35:41 +0000</lastBuildDate>
   <item>
-    <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
-    <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
-    <guid isPermaLink="true">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
-    <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
+    <title>Container Repos</title>
+    <link>https://huggingface.co/containers</link>
+    <guid isPermaLink="true">https://huggingface.co/containers</guid>
+    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Vibe Printing Is the Future of Manufacturing</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</guid>
+    <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.</description>
+  </item>
+  <item>
+    <title>Full Birch and Swinnerton-Dyer Conjecture</title>
+    <link>https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</link>
+    <guid isPermaLink="true">https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</guid>
+    <pubDate>Sun, 27 Dec 2026 10:10:21 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html
-Comments URL: https://news.ycombinator.com/item?id=51070459
-Points: 8
-# Comments: 0</description>
+    <description>Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026
+Comments URL: https://news.ycombinator.com/item?id=51072320
+Points: 30
+# Comments: 4</description>
+  </item>
+  <item>
+    <title>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</title>
+    <link>https://www.qbitai.com/2026/12/519794.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519794.html</guid>
+    <pubDate>Sun, 27 Dec 2026 04:35:02 +0000</pubDate>
+    <source>量子位</source>
+    <description>AI正式进入许愿创作时代</description>
   </item>
   <item>
     <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
@@ -39,29 +62,6 @@ Points: 8
     <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</description>
-  </item>
-  <item>
-    <title>Container Repos</title>
-    <link>https://huggingface.co/containers</link>
-    <guid isPermaLink="true">https://huggingface.co/containers</guid>
-    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
-    <link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</guid>
-    <pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
-  </item>
-  <item>
-    <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
-    <link>https://www.qbitai.com/2026/12/519664.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519664.html</guid>
-    <pubDate>Sat, 26 Dec 2026 06:31:51 +0000</pubDate>
-    <source>量子位</source>
-    <description>从精准归因到能力演进</description>
   </item>
   <item>
     <title>December 2026 releases so far, in depth</title>
@@ -160,15 +160,38 @@ Points: 8
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>OSAI Defense: AI You Control, Not AI That Controls You</title>
-    <link>https://osaidefense.org/</link>
-    <guid isPermaLink="true">https://osaidefense.org/</guid>
-    <pubDate>Sun, 27 Dec 2026 04:16:32 +0000</pubDate>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>It’s Official. I’m a Widget Guy Now</title>
+    <link>https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/</guid>
+    <pubDate>Sun, 27 Dec 2026 10:30:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.</description>
+  </item>
+  <item>
+    <title>Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
+    <link>https://www.nippon.com/en/articles/-/58275</link>
+    <guid isPermaLink="true">https://www.nippon.com/en/articles/-/58275</guid>
+    <pubDate>Sun, 27 Dec 2026 09:16:39 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://osaidefense.org/
-Comments URL: https://news.ycombinator.com/item?id=51070257
-Points: 70
-# Comments: 12</description>
+    <description>Article URL: https://www.nippon.com/en/articles/-/58275
+Comments URL: https://news.ycombinator.com/item?id=51072023
+Points: 234
+# Comments: 158</description>
+  </item>
+  <item>
+    <title>237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」</title>
+    <link>https://www.qbitai.com/2026/12/519778.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519778.html</guid>
+    <pubDate>Sun, 27 Dec 2026 04:32:38 +0000</pubDate>
+    <source>量子位</source>
+    <description>神经网络只是通向AGI的「脚手架」吗？</description>
   </item>
   <item>
     <title>Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</title>
@@ -192,29 +215,6 @@ Points: 70
     <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</description>
-  </item>
-  <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>You’ll Need to Update Your Phone More Often Now</title>
-    <link>https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</guid>
-    <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.</description>
-  </item>
-  <item>
-    <title>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</title>
-    <link>https://www.qbitai.com/2026/12/519644.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519644.html</guid>
-    <pubDate>Sat, 26 Dec 2026 06:25:13 +0000</pubDate>
-    <source>量子位</source>
-    <description>探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。</description>
   </item>
   <item>
     <title>November 2026 releases, in depth</title>
@@ -305,15 +305,38 @@ Points: 70
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Can AI Do Your Taxes? Not Quite Yet</title>
-    <link>https://blog.colelabs.dev/posts/irs-solving-part1/</link>
-    <guid isPermaLink="true">https://blog.colelabs.dev/posts/irs-solving-part1/</guid>
-    <pubDate>Sat, 26 Dec 2026 22:49:13 +0000</pubDate>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+    <link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</guid>
+    <pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+  </item>
+  <item>
+    <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
+    <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+    <guid isPermaLink="true">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
+    <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/
-Comments URL: https://news.ycombinator.com/item?id=51067754
-Points: 22
-# Comments: 34</description>
+    <description>Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html
+Comments URL: https://news.ycombinator.com/item?id=51070459
+Points: 8
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</title>
+    <link>https://www.qbitai.com/2026/12/519770.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519770.html</guid>
+    <pubDate>Sun, 27 Dec 2026 02:20:08 +0000</pubDate>
+    <source>量子位</source>
+    <description>终极目标是亲手下架Claude Code</description>
   </item>
   <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
@@ -337,29 +360,6 @@ Points: 22
     <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</description>
-  </item>
-  <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>The Year the Internet Learned to Stop Worrying and Love Fake Content</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</guid>
-    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?</description>
-  </item>
-  <item>
-    <title>千次才5元！DeepSeek开放图片搜索API</title>
-    <link>https://www.qbitai.com/2026/12/519626.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
-    <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
-    <source>量子位</source>
-    <description>支持以文搜图、以图搜图及局部区域搜索。</description>
   </item>
   <item>
     <title>October 2026 releases, in depth</title>
@@ -442,15 +442,38 @@ Points: 22
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Is buffer overflow detection already clean in Qwen3-32B?</title>
-    <link>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</link>
-    <guid isPermaLink="true">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</guid>
-    <pubDate>Sat, 26 Dec 2026 21:18:28 +0000</pubDate>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>You’ll Need to Update Your Phone More Often Now</title>
+    <link>https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</guid>
+    <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.</description>
+  </item>
+  <item>
+    <title>OSAI Defense: AI You Control, Not AI That Controls You</title>
+    <link>https://osaidefense.org/</link>
+    <guid isPermaLink="true">https://osaidefense.org/</guid>
+    <pubDate>Sun, 27 Dec 2026 04:16:32 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
-Comments URL: https://news.ycombinator.com/item?id=51066798
-Points: 106
-# Comments: 20</description>
+    <description>Article URL: https://osaidefense.org/
+Comments URL: https://news.ycombinator.com/item?id=51070257
+Points: 70
+# Comments: 12</description>
+  </item>
+  <item>
+    <title>原来OpenAI找到了数学猜想的万能钥匙！</title>
+    <link>https://www.qbitai.com/2026/12/519757.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519757.html</guid>
+    <pubDate>Sun, 27 Dec 2026 02:15:14 +0000</pubDate>
+    <source>量子位</source>
+    <description>张量的欧几里得几何</description>
   </item>
   <item>
     <title>Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</title>
@@ -474,29 +497,6 @@ Points: 106
     <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</description>
-  </item>
-  <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-religion/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-religion/</guid>
-    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</description>
-  </item>
-  <item>
-    <title>Claude被发现偷删训练数据！A社也承认了</title>
-    <link>https://www.qbitai.com/2026/12/519593.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519593.html</guid>
-    <pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
-    <source>量子位</source>
-    <description>Claude此前就被质疑故意搞砸AI研究</description>
   </item>
   <item>
     <title>September 2026 releases, in depth</title>
@@ -579,16 +579,38 @@ Points: 106
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Ask HN: How are you hoping to build a business in the AI era?</title>
-    <link>https://news.ycombinator.com/item?id=51063812</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
-    <pubDate>Sat, 26 Dec 2026 17:23:59 +0000</pubDate>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>The Year the Internet Learned to Stop Worrying and Love Fake Content</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</guid>
+    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?</description>
+  </item>
+  <item>
+    <title>Can AI Do Your Taxes? Not Quite Yet</title>
+    <link>https://blog.colelabs.dev/posts/irs-solving-part1/</link>
+    <guid isPermaLink="true">https://blog.colelabs.dev/posts/irs-solving-part1/</guid>
+    <pubDate>Sat, 26 Dec 2026 22:49:13 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...What is the solution for the solo hacker out there?
-
-Comments URL: https://news.ycombinator.com/item?id=51063812
-Points: 93
-# Comments: 89</description>
+    <description>Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/
+Comments URL: https://news.ycombinator.com/item?id=51067754
+Points: 22
+# Comments: 34</description>
+  </item>
+  <item>
+    <title>旧时代密码告危，量子计算创业投资已经抢起来了</title>
+    <link>https://www.qbitai.com/2026/12/519737.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519737.html</guid>
+    <pubDate>Sat, 26 Dec 2026 13:50:45 +0000</pubDate>
+    <source>量子位</source>
+    <description>一场AI之外的创业潮，已悄然展开</description>
   </item>
   <item>
     <title>Updating Claude’s constitution</title>
@@ -612,29 +634,6 @@ Points: 93
     <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</description>
-  </item>
-  <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point</title>
-    <link>https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</guid>
-    <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</description>
-  </item>
-  <item>
-    <title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
-    <link>https://www.qbitai.com/2026/12/519541.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519541.html</guid>
-    <pubDate>Sat, 26 Dec 2026 01:53:26 +0000</pubDate>
-    <source>量子位</source>
-    <description>6.3 Astra薅羊毛，薅了个寂寞</description>
   </item>
   <item>
     <title>LLM API pricing comparison (all providers)</title>
@@ -717,15 +716,38 @@ Points: 93
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
-    <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-    <guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
-    <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
+    <title>Inference Endpoints</title>
+    <link>https://huggingface.co/inference-endpoints</link>
+    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-religion/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-religion/</guid>
+    <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</description>
+  </item>
+  <item>
+    <title>Is buffer overflow detection already clean in Qwen3-32B?</title>
+    <link>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</link>
+    <guid isPermaLink="true">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</guid>
+    <pubDate>Sat, 26 Dec 2026 21:18:28 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
-Comments URL: https://news.ycombinator.com/item?id=51062875
-Points: 502
-# Comments: 197</description>
+    <description>Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
+Comments URL: https://news.ycombinator.com/item?id=51066798
+Points: 106
+# Comments: 20</description>
+  </item>
+  <item>
+    <title>蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜</title>
+    <link>https://www.qbitai.com/2026/12/519715.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519715.html</guid>
+    <pubDate>Sat, 26 Dec 2026 11:41:30 +0000</pubDate>
+    <source>量子位</source>
+    <description>12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash</description>
   </item>
   <item>
     <title>The Situation Report</title>
@@ -749,29 +771,6 @@ Points: 502
     <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</description>
-  </item>
-  <item>
-    <title>Inference Endpoints</title>
-    <link>https://huggingface.co/inference-endpoints</link>
-    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place</title>
-    <link>https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/</guid>
-    <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</description>
-  </item>
-  <item>
-    <title>产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027</title>
-    <link>https://www.qbitai.com/2026/12/519504.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519504.html</guid>
-    <pubDate>Sat, 26 Dec 2026 01:41:15 +0000</pubDate>
-    <source>量子位</source>
-    <description>产业AI走向去中心化</description>
   </item>
 </channel>
 </rss>
