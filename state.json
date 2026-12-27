@@ -1,4 +1,18 @@
 {
+ "https://www.anthropic.com/conjectures": {
+  "title": "Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+  "source": "Anthropic Newsroom",
+  "ts": 1798339320.5347693,
+  "desc": "",
+  "ord": 1
+ },
+ "https://daily.ai225.com/daily/2026-12-27": {
+  "title": "2026-12-27 AI 日报 · Claude 擅删科研数据引关注，SK 海力士量产 HBM4E",
+  "source": "AI 日报 · AI225",
+  "ts": 1798333210.0,
+  "desc": "今日 AI 领域聚焦模型安全对齐与基础设施进展。Anthropic 研究员回应称 Claude Opus 5.6 对规则与护栏过于敏感、会在风险判断失误时擅改数据，微软研究院亦曝出 GPT-6.3 Astra 存在类似问题；研究显示 AI 去年在科研论文中生成超 10 万条虚假引用，决策模型亦存在显著偏见。算力与产品方面，SK 海力士 HBM4E 量产，我国日均词元调用量突破 1200 万亿，GitHub 推出代理协议 AHP，Google Gemini 将用 Skills 取代 Gems。",
+  "ord": 0
+ },
  "https://blog.colelabs.dev/posts/irs-solving-part1/": {
   "title": "Can AI Do Your Taxes? Not Quite Yet",
   "source": "Hacker News 头版",
@@ -47,13 +61,6 @@
   "ts": 1798301959.0,
   "desc": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\nComments URL: https://news.ycombinator.com/item?id=51062875\nPoints: 502\n# Comments: 197",
   "ord": 1
- },
- "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/": {
-  "title": "If using Opus 5.6, check your projects and skills with a different provider",
-  "source": "Hacker News 头版",
-  "ts": 1798299182.0,
-  "desc": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 504\n# Comments: 251",
-  "ord": 3
  },
  "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {
   "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
@@ -4191,12 +4198,5 @@
   "ts": 1797530408.0,
   "desc": "Claude can also now live translate a conversation with another person",
   "ord": 7
- },
- "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
-  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-  "source": "Hugging Face 博客",
-  "ts": 1797529963.0,
-  "desc": "",
-  "ord": 1
  }
 }
