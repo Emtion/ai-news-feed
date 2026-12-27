@@ -1,4 +1,18 @@
 {
+ "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
+  "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+  "source": "Hacker News 头版",
+  "ts": 1798346760.0,
+  "desc": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\nComments URL: https://news.ycombinator.com/item?id=51070459\nPoints: 8\n# Comments: 0",
+  "ord": 0
+ },
+ "https://osaidefense.org/": {
+  "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+  "source": "Hacker News 头版",
+  "ts": 1798344992.0,
+  "desc": "Article URL: https://osaidefense.org/\nComments URL: https://news.ycombinator.com/item?id=51070257\nPoints: 70\n# Comments: 12",
+  "ord": 1
+ },
  "https://www.anthropic.com/conjectures": {
   "title": "Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
   "source": "Anthropic Newsroom",
@@ -39,7 +53,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -3189,7 +3203,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -4184,19 +4198,5 @@
   "ts": 1797530975.0,
   "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
   "ord": 5
- },
- "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": {
-  "title": "Meta’s Muse wants to be the voice of your app",
-  "source": "TechCrunch AI",
-  "ts": 1797530431.0,
-  "desc": "The same model powering Muse's voice interactions is now available to developers.",
-  "ord": 6
- },
- "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": {
-  "title": "Claude will now let you trigger tasks and write emails by voice",
-  "source": "TechCrunch AI",
-  "ts": 1797530408.0,
-  "desc": "Claude can also now live translate a conversation with another person",
-  "ord": 7
  }
 }
