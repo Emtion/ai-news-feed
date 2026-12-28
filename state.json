@@ -1,10 +1,150 @@
 {
+ "https://huggingface.co/neuphonic/neutts-mini-1": {
+  "title": "neuphonic/neutts-mini-1 Text-to-Speech • 37M • Updated 6 days ago • 11.7k • 513",
+  "source": "Hugging Face Trending",
+  "ts": 1798480032.0581844,
+  "desc": "",
+  "ord": 28
+ },
+ "https://github.com/sponsors/explore": {
+  "title": "GitHub Sponsors",
+  "source": "GitHub Trending",
+  "ts": 1798480032.0581844,
+  "desc": "",
+  "ord": 22
+ },
+ "https://github.com/trending?spoken_language_code=bh": {
+  "title": "Bihari languages",
+  "source": "GitHub Trending",
+  "ts": 1798480032.0581844,
+  "desc": "",
+  "ord": 23
+ },
+ "https://github.com/trending?spoken_language_code=ca": {
+  "title": "Catalan, Valencian",
+  "source": "GitHub Trending",
+  "ts": 1798480032.0581844,
+  "desc": "",
+  "ord": 24
+ },
+ "https://github.com/trending?spoken_language_code=ny": {
+  "title": "Chichewa, Chewa, Nyanja",
+  "source": "GitHub Trending",
+  "ts": 1798480032.0581844,
+  "desc": "",
+  "ord": 25
+ },
+ "https://github.com/trending?spoken_language_code=dv": {
+  "title": "Divehi, Dhivehi, Maldivian",
+  "source": "GitHub Trending",
+  "ts": 1798480032.0581844,
+  "desc": "",
+  "ord": 26
+ },
+ "https://github.com/trending?spoken_language_code=nl": {
+  "title": "Dutch, Flemish",
+  "source": "GitHub Trending",
+  "ts": 1798480032.0581844,
+  "desc": "",
+  "ord": 27
+ },
+ "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": {
+  "title": "Geoffrey Hinton wants open weights banned",
+  "source": "Hacker News 头版",
+  "ts": 1798476461.0,
+  "desc": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\nComments URL: https://news.ycombinator.com/item?id=51090253\nPoints: 16\n# Comments: 5",
+  "ord": 0
+ },
+ "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": {
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "source": "Google AI 博客",
+  "ts": 1798473600.0,
+  "desc": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": {
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "source": "The Verge AI",
+  "ts": 1798470790.0,
+  "desc": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+  "ord": 0
+ },
+ "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": {
+  "title": "2026 was the year that AI changed security forever",
+  "source": "Ars Technica",
+  "ts": 1798462838.0,
+  "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": {
+  "title": "I’m ready to hand my inbox over to AI",
+  "source": "The Verge AI",
+  "ts": 1798462800.0,
+  "desc": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+  "ord": 1
+ },
+ "https://somebodygpt.com/": {
+  "title": "SomebodyGPT – Humans Replace AI",
+  "source": "Hacker News 头版",
+  "ts": 1798461581.0,
+  "desc": "Article URL: https://somebodygpt.com/\nComments URL: https://news.ycombinator.com/item?id=51086663\nPoints: 313\n# Comments: 147",
+  "ord": 1
+ },
+ "https://twitter.com/centendwiz/status/2137249654743941211": {
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "source": "Hacker News 头版",
+  "ts": 1798461377.0,
+  "desc": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211\nComments URL: https://news.ycombinator.com/item?id=51086611\nPoints: 964\n# Comments: 297",
+  "ord": 2
+ },
+ "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": {
+  "title": "The year AI broke our faith in the written world",
+  "source": "The Verge AI",
+  "ts": 1798461000.0,
+  "desc": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+  "ord": 2
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": {
+  "title": "The AI race to where?",
+  "source": "The Verge AI",
+  "ts": 1798459200.0,
+  "desc": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
+  "ord": 3
+ },
+ "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/": {
+  "title": "Math Drama Is Officially the Sexiest Drama",
+  "source": "WIRED AI",
+  "ts": 1798455600.0,
+  "desc": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+  "ord": 0
+ },
+ "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/": {
+  "title": "The Most Dangerous People on the Internet in 2026",
+  "source": "WIRED AI",
+  "ts": 1798452000.0,
+  "desc": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2026/12/519945.html": {
+  "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+  "source": "量子位",
+  "ts": 1798443164.0,
+  "desc": "巨头集体拉闸",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519915.html": {
+  "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+  "source": "量子位",
+  "ts": 1798441336.0,
+  "desc": "成本节省率最高达66.5%",
+  "ord": 1
+ },
  "https://www.iimedia.cn/c1061/111224.html": {
   "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
   "source": "艾媒网",
   "ts": 1798439277.0076845,
   "desc": "",
-  "ord": 2
+  "ord": 1
  },
  "https://github.com/trending?spoken_language_code=ht": {
   "title": "Haitian, Haitian Creole",
@@ -20,12 +160,26 @@
   "desc": "",
   "ord": 29
  },
- "https://chord.xerus.ai": {
-  "title": "Show HN: Multiplayer ADE for Teams Alignment",
-  "source": "Hacker News 头版",
-  "ts": 1798428214.0,
-  "desc": "I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work.I am done with the MVP which I think I can start piloting to customers. But co",
-  "ord": 0
+ "https://www.qbitai.com/2026/12/519897.html": {
+  "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+  "source": "量子位",
+  "ts": 1798437117.0,
+  "desc": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/519893.html": {
+  "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+  "source": "量子位",
+  "ts": 1798430379.0,
+  "desc": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/519889.html": {
+  "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+  "source": "量子位",
+  "ts": 1798426689.0,
+  "desc": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+  "ord": 4
  },
  "https://news.ycombinator.com/item?id=51080871": {
   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
@@ -54,6 +208,13 @@
   "ts": 1798421923.0,
   "desc": "年末 AI 安全议题密集：谷歌为 Gemini 推出密码分析专用防护并更新禁用政策，国内 50 多家支付机构银企直连端口遭 AI 辅助入侵，Mistral AI 部分 Vibe 沙盒被入侵；研究侧，OpenAI 宣称证明强 BSD 猜想但尚待同行评审，新研究还揭示「无毒投毒」后门与内部模型隐藏推理的风险。产业层面，腾讯发布 Hy World 3，Claude Code 之父称多智能体增益有限、Harness 将越做越薄；英伟达 AI 芯片约占全球 EUV 产能 6%–9%。",
   "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519877.html": {
+  "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+  "source": "量子位",
+  "ts": 1798418254.0,
+  "desc": "6天时间，从弱BSD干到强BSD",
+  "ord": 5
  },
  "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/": {
   "title": "AI in 2050: Three obsessions and a utopia",
@@ -102,14 +263,14 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 21
+  "ord": 17
  },
  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": {
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -158,7 +319,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798382085.327463,
   "desc": "",
-  "ord": 29
+  "ord": 27
  },
  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -167,12 +328,40 @@
   "desc": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share\nComments URL: https://news.ycombinator.com/item?id=51073598\nPoints: 250\n# Comments: 172",
   "ord": 3
  },
+ "https://www.qbitai.com/2026/12/519851.html": {
+  "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+  "source": "量子位",
+  "ts": 1798370212.0,
+  "desc": "",
+  "ord": 6
+ },
+ "https://www.qbitai.com/2026/12/519825.html": {
+  "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+  "source": "量子位",
+  "ts": 1798369593.0,
+  "desc": "",
+  "ord": 7
+ },
+ "https://www.qbitai.com/2026/12/519838.html": {
+  "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+  "source": "量子位",
+  "ts": 1798369509.0,
+  "desc": "7款在研，1款上市，搭建肾病新药矩阵",
+  "ord": 8
+ },
  "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/": {
   "title": "Vibe Printing Is the Future of Manufacturing",
   "source": "WIRED AI",
   "ts": 1798369200.0,
   "desc": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
   "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/519809.html": {
+  "title": "刚刚，AI解决马桶水溅屁股难题",
+  "source": "量子位",
+  "ts": 1798368906.0,
+  "desc": "",
+  "ord": 9
  },
  "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/": {
   "title": "It’s Official. I’m a Widget Guy Now",
@@ -445,14 +634,14 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 26
+  "ord": 24
  },
  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -578,7 +767,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -2013,7 +2202,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
@@ -2846,7 +3035,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797805338.8627625,
   "desc": "",
-  "ord": 23
+  "ord": 29
  },
  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -3448,7 +3637,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -3588,7 +3777,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797666770.570654,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://www.qbitai.com/2026/12/517999.html": {
   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
@@ -3877,6 +4066,13 @@
   "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post publi",
   "ord": 0
  },
+ "https://www.producthunt.com/products/ai-engineering-from-scratch": {
+  "title": "AI Engineering from Scratch",
+  "source": "Product Hunt",
+  "ts": 1797597692.0,
+  "desc": "",
+  "ord": 2
+ },
  "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/": {
   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
   "source": "WIRED AI",
@@ -4002,201 +4198,5 @@
   "ts": 1797575623.7958193,
   "desc": "",
   "ord": 7
- },
- "https://github.com/trending": {
-  "title": "Trending repos",
-  "source": "GitHub Trending",
-  "ts": 1797575623.7958193,
-  "desc": "",
-  "ord": 8
- },
- "https://github.com/open-source/sponsors": {
-  "title": "GitHub Sponsors",
-  "source": "GitHub Trending",
-  "ts": 1797575623.7958193,
-  "desc": "",
-  "ord": 9
- },
- "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html": {
-  "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
-  "source": "雷峰网",
-  "ts": 1797574320.0,
-  "desc": "12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛，“空间智能与多模态”是其中之一。雷峰网雷峰网2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白。落到这个专场，命题还要再具体一点：多模态攒下的理解能力，怎么接到空间表示与真机执行上，又怎么变成算得过账的交付。这个专场的前身，是 2018 年 GAIR 大会首设的计算机视觉专场。此后八年里，Demetri Terzopoulos、权龙、田奇、王晓刚、林达华、孙剑、贾佳亚、梅涛、林倞、王孝宇等一批在计算机视觉史上各有坐标的领军学者先后",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html": {
-  "title": "独家丨AWS 大中华区多位 L8 高管分工大调整",
-  "source": "雷峰网",
-  "ts": 1797574200.0,
-  "desc": "雷峰网独家获悉，亚马逊云科技（AWS）大中华区近期进行了以下组织架构与 L8 高管调整：在负责人任命上，Tian Feng（田锋）将兼任企业新客拓展团队负责人，持续从那些处于 AWS 云计算旅程早期阶段的大型企业中挖掘新的增长点；Ken Shen（沈涛）将兼任中小企业区域和国际业务拓展团队负责人，以规模化服务中小企业并助力客户出海。此外，AWS 还将新组建一支专职的“中国区域”团队，由 Danffer Ni（倪殿令）出任负责人。在团队整合方面，合作伙伴主导区域团队将并入由 Ryan Yang 领导的客户获取中心；游戏技术与服务团队将并入 Chris So 领导的香港团队，以精简大中小游戏客户的",
-  "ord": 7
- },
- "https://github.com/web-casa/divemakeup": {
-  "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-  "source": "Hacker News 头版",
-  "ts": 1797571804.0,
-  "desc": "Article URL: https://github.com/web-casa/divemakeup\nComments URL: https://news.ycombinator.com/item?id=50947359\nPoints: 23\n# Comments: 5",
-  "ord": 0
- },
- "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
-  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-  "source": "Hugging Face 博客",
-  "ts": 1797570013.0,
-  "desc": "",
-  "ord": 0
- },
- "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
-  "title": "November 2026 releases, in depth",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 1
- },
- "https://www.iimedia.cn/c1061/121798.html": {
-  "title": "2026年中国协同办公用户AI功能付费意愿分析：大多数用户展现积极态度，付费意愿向好",
-  "source": "艾媒网",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 1
- },
- "https://www.anthropic.com/news/ipo-close": {
-  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-  "source": "Anthropic Newsroom",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 17
- },
- "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
-  "title": "ideogram-ai/Ideogram-4.6-dev Image-to-Image • 9B • Updated 8 days ago • 9.18k • 1.36k",
-  "source": "Hugging Face Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 29
- },
- "https://github.com/resources/articles": {
-  "title": "Developer articles",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 10
- },
- "https://github.com/solutions/industry/financial-services": {
-  "title": "Financial services",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 12
- },
- "https://github.com/solutions/industry": {
-  "title": "See all industries",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 13
- },
- "https://github.com/customer-stories": {
-  "title": "Customer Stories",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 14
- },
- "https://github.com/solutions/executive-insights": {
-  "title": "Business insights",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 15
- },
- "https://github.com/security/advanced-security": {
-  "title": "GitHub Advanced SecurityEnterprise-grade code security",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 16
- },
- "https://github.com/features/copilot/copilot-business": {
-  "title": "Copilot for businessEnterprise-grade AI features",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 17
- },
- "https://github.com/enterprise/premium-support": {
-  "title": "Premium SupportEnterprise-grade 24/7 support",
-  "source": "GitHub Trending",
-  "ts": 1797561209.505576,
-  "desc": "",
-  "ord": 18
- },
- "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
-  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-  "source": "The Verge AI",
-  "ts": 1797559315.0,
-  "desc": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": {
-  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-  "source": "TechCrunch AI",
-  "ts": 1797557545.0,
-  "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
-  "ord": 0
- },
- "https://daily.ai225.com/daily/2026-12-18": {
-  "title": "2026-12-18 AI 日报 · Mistral、Meta、腾讯混元发新模型，Anthropic 推语音与生物探索",
-  "source": "AI 日报 · AI225",
-  "ts": 1797556761.0,
-  "desc": "今日 AI 领域模型发布密集：Mistral 联合英伟达推出 5 Nano 与 Flash 开源预览版；Meta 发布 Muse Video 2 与 Image 2；腾讯混元发布 Hy Image3.5 正式版；Physical Intelligence 推出机器人模型 π1。Anthropic 上线桌面语音输入、零数据保留方案，设 1 亿美元基金征集生物学猜想。Character.AI 破产拍卖落定并剔除未成年人数据；美国商务部拟对违规流入中国的芯片远程锁死；Grok 面临非正常死亡诉讼。",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": {
-  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-  "source": "TechCrunch AI",
-  "ts": 1797555720.0,
-  "desc": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/517852.html": {
-  "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-  "source": "量子位",
-  "ts": 1797555323.0,
-  "desc": "还能兼容92号汽油",
-  "ord": 5
- },
- "https://artificialanalysis.ai/articles/optima-cli": {
-  "title": "Introducing the Optima CLI: build and run evals from your terminal or coding agentDecember 17, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 11
- },
- "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano": {
-  "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside ChinaDecember 17, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 12
- },
- "https://github.com/resources": {
-  "title": "Resource center",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 19
- },
- "https://github.com/resources/events": {
-  "title": "Events & webinars",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 20
- },
- "https://github.com/orgs/community/discussions": {
-  "title": "Community Forum",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 21
  }
 }
