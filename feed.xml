@@ -5,18 +5,28 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 28 Dec 2026 03:02:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:28:24 +0000</lastBuildDate>
   <item>
-    <title>Anthropic trying to hide submissions on HN wrt kill authority for Claude</title>
-    <link>https://news.ycombinator.com/item?id=51080871</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080871</guid>
-    <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
+    <title>2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%</title>
+    <link>https://www.iimedia.cn/c1061/109559.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
+    <pubDate>Fri, 25 Dec 2026 22:52:51 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>GitHubRepository hosting, code review, and collaboration</title>
+    <link>https://github.com/platform</link>
+    <guid isPermaLink="true">https://github.com/platform</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
+    <title>Show HN: Multiplayer ADE for Teams Alignment</title>
+    <link>https://chord.xerus.ai</link>
+    <guid isPermaLink="true">https://chord.xerus.ai</guid>
+    <pubDate>Mon, 28 Dec 2026 03:23:34 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Already flagged:https://news.ycombinator.com/item?id=51079241https://news.ycombinator.com/item?id=51080089Currently being processed:https://news.ycombinator.com/item?id=51079731(was briefly on the frontpage for 15 minutes)
-
-Comments URL: https://news.ycombinator.com/item?id=51080871
-Points: 56
-# Com</description>
+    <description>I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work.I am done with the MVP which I think I can start piloting to customers. But co</description>
   </item>
   <item>
     <title>2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点</title>
@@ -70,13 +80,6 @@ Points: 56
     <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
     <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>2025年中国用户使用过的AI大模型产品数据分析：豆包的使用占比高达53.13%</title>
-    <link>https://www.iimedia.cn/c1061/109559.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109559.html</guid>
-    <pubDate>Fri, 25 Dec 2026 22:52:51 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>Google Flow Agent</title>
@@ -154,22 +157,30 @@ Points: 56
     <description>Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.</description>
   </item>
   <item>
-    <title>GitHubRepository hosting, code review, and collaboration</title>
-    <link>https://github.com/platform</link>
-    <guid isPermaLink="true">https://github.com/platform</guid>
+    <title>2025年中国白领工作者获取AI工具信息的主要渠道数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109183.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109183.html</guid>
+    <pubDate>Fri, 25 Dec 2026 10:28:52 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
+    <link>https://github.com/features/copilot</link>
+    <guid isPermaLink="true">https://github.com/features/copilot</guid>
     <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
-    <link>https://arxiv.org/abs/2612.32252</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.32252</guid>
-    <pubDate>Mon, 28 Dec 2026 01:49:16 +0000</pubDate>
+    <title>Anthropic trying to hide submissions on HN wrt kill authority for Claude</title>
+    <link>https://news.ycombinator.com/item?id=51080871</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080871</guid>
+    <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://arxiv.org/abs/2612.32252
-Comments URL: https://news.ycombinator.com/item?id=51080492
-Points: 4
-# Comments: 0</description>
+    <description>Already flagged:https://news.ycombinator.com/item?id=51079241https://news.ycombinator.com/item?id=51080089Currently being processed:https://news.ycombinator.com/item?id=51079731(was briefly on the frontpage for 15 minutes)
+
+Comments URL: https://news.ycombinator.com/item?id=51080871
+Points: 56
+# Com</description>
   </item>
   <item>
     <title>2026-12-27 AI 日报 · Claude 擅删科研数据引关注，SK 海力士量产 HBM4E</title>
@@ -223,13 +234,6 @@ Points: 4
     <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
     <pubDate>Sun, 27 Dec 2026 02:42:00 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>2025年中国白领工作者获取AI工具信息的主要渠道数据分析</title>
-    <link>https://www.iimedia.cn/c1061/109183.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109183.html</guid>
-    <pubDate>Fri, 25 Dec 2026 10:28:52 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>Google Flow Agent</title>
@@ -299,22 +303,29 @@ Points: 4
     <description>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</description>
   </item>
   <item>
-    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
-    <link>https://github.com/features/copilot</link>
-    <guid isPermaLink="true">https://github.com/features/copilot</guid>
+    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
+    <link>https://www.iimedia.cn/c400/111150.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
+    <pubDate>Fri, 25 Dec 2026 03:05:01 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>ActionsCI/CD and automation</title>
+    <link>https://github.com/features/actions</link>
+    <guid isPermaLink="true">https://github.com/features/actions</guid>
     <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>AI in 2050: Three obsessions and a utopia</title>
-    <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
-    <guid isPermaLink="true">https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</guid>
-    <pubDate>Mon, 28 Dec 2026 00:19:36 +0000</pubDate>
+    <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+    <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+    <guid isPermaLink="true">https://twitter.com/addyosmani/status/2137276318526148657</guid>
+    <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/
-Comments URL: https://news.ycombinator.com/item?id=51079804
-Points: 29
-# Comments: 6</description>
+    <description>Article URL: https://twitter.com/addyosmani/status/2137276318526148657
+Comments URL: https://news.ycombinator.com/item?id=51080837
+Points: 810
+# Comments: 220</description>
   </item>
   <item>
     <title>2026-12-26 AI 日报 · AI 安全与测评新发现引关注，蚂蚁与阿里发布新模型</title>
@@ -368,13 +379,6 @@ Points: 29
     <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
     <pubDate>Wed, 23 Dec 2026 02:18:27 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Fri, 25 Dec 2026 03:05:01 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
   <item>
     <title>Sound Generation in ChatGPT and Codex</title>
@@ -436,21 +440,28 @@ Points: 29
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>ActionsCI/CD and automation</title>
-    <link>https://github.com/features/actions</link>
-    <guid isPermaLink="true">https://github.com/features/actions</guid>
+    <title>艾媒咨询 | 多模态交互 规模化应用——2026-2027年AI数字人行业用户观察报告</title>
+    <link>https://www.iimedia.cn/c400/122034.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/122034.html</guid>
+    <pubDate>Thu, 24 Dec 2026 10:19:31 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Code QualityQuality analysis, fixes, and enforcement</title>
+    <link>https://github.com/features/code-quality</link>
+    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
     <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10</title>
-    <link>https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</link>
-    <guid isPermaLink="true">https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</guid>
-    <pubDate>Sun, 27 Dec 2026 22:55:25 +0000</pubDate>
+    <title>Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
+    <link>https://arxiv.org/abs/2612.32252</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.32252</guid>
+    <pubDate>Mon, 28 Dec 2026 01:49:16 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/
-Comments URL: https://news.ycombinator.com/item?id=51079145
-Points: 12
+    <description>Article URL: https://arxiv.org/abs/2612.32252
+Comments URL: https://news.ycombinator.com/item?id=51080492
+Points: 4
 # Comments: 0</description>
   </item>
   <item>
@@ -507,13 +518,6 @@ Points: 12
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>艾媒咨询 | 多模态交互 规模化应用——2026-2027年AI数字人行业用户观察报告</title>
-    <link>https://www.iimedia.cn/c400/122034.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/122034.html</guid>
-    <pubDate>Thu, 24 Dec 2026 10:19:31 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>Sound Generation in ChatGPT and Codex</title>
     <link>https://www.producthunt.com/products/chatgpt</link>
     <guid isPermaLink="true">https://www.producthunt.com/products/chatgpt</guid>
@@ -566,22 +570,29 @@ Points: 12
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>Code QualityQuality analysis, fixes, and enforcement</title>
-    <link>https://github.com/features/code-quality</link>
-    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
+    <title>艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书</title>
+    <link>https://www.iimedia.cn/c400/121944.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121944.html</guid>
+    <pubDate>Thu, 24 Dec 2026 02:36:57 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>CodespacesCloud development environments</title>
+    <link>https://github.com/features/codespaces</link>
+    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
     <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>AI debt insurance cost surges to record level</title>
-    <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
-    <guid isPermaLink="true">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
-    <pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
+    <title>AI in 2050: Three obsessions and a utopia</title>
+    <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
+    <guid isPermaLink="true">https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</guid>
+    <pubDate>Mon, 28 Dec 2026 00:19:36 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de
-Comments URL: https://news.ycombinator.com/item?id=51077249
-Points: 189
-# Comments: 130</description>
+    <description>Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/
+Comments URL: https://news.ycombinator.com/item?id=51079804
+Points: 29
+# Comments: 6</description>
   </item>
   <item>
     <title>2026-12-24 AI 日报 · METR 公开 Anthropic 模型评估报告，AI 网络攻击激增引安全关注</title>
@@ -637,13 +648,6 @@ Points: 189
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书</title>
-    <link>https://www.iimedia.cn/c400/121944.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121944.html</guid>
-    <pubDate>Thu, 24 Dec 2026 02:36:57 +0000</pubDate>
-    <source>艾媒网</source>
-  </item>
-  <item>
     <title>Second Brain for AI 4.2</title>
     <link>https://www.producthunt.com/products/second-brain-cloudflare</link>
     <guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
@@ -696,22 +700,29 @@ Points: 189
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>CodespacesCloud development environments</title>
-    <link>https://github.com/features/codespaces</link>
-    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
+    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109241.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
+    <pubDate>Wed, 23 Dec 2026 03:28:27 +0000</pubDate>
+    <source>艾媒网</source>
+  </item>
+  <item>
+    <title>Code SecurityVulnerability detection and remediation</title>
+    <link>https://github.com/security/advanced-security/code-security</link>
+    <guid isPermaLink="true">https://github.com/security/advanced-security/code-security</guid>
     <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Things AI won't do in 2027</title>
-    <link>https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027</link>
-    <guid isPermaLink="true">https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027</guid>
-    <pubDate>Sun, 27 Dec 2026 19:18:59 +0000</pubDate>
+    <title>Anthropic engineer: "Claude should be allowed to kill in some circumstances"</title>
+    <link>https://twitter.com/nicodalporto/status/2137242152950452287</link>
+    <guid isPermaLink="true">https://twitter.com/nicodalporto/status/2137242152950452287</guid>
+    <pubDate>Sun, 27 Dec 2026 23:05:55 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027
-Comments URL: https://news.ycombinator.com/item?id=51077159
-Points: 13
-# Comments: 3</description>
+    <description>Article URL: https://twitter.com/nicodalporto/status/2137242152950452287
+Comments URL: https://news.ycombinator.com/item?id=51079241
+Points: 224
+# Comments: 215</description>
   </item>
   <item>
     <title>2026-12-23 AI 日报 · Kimi K3.2 Flash 发布，AI 安全、智能体协同与算力基建迎新进展</title>
@@ -758,20 +769,6 @@ Points: 13
     <pubDate>Sat, 26 Dec 2026 11:41:30 +0000</pubDate>
     <source>量子位</source>
     <description>12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash</description>
-  </item>
-  <item>
-    <title>The Situation Report</title>
-    <link>https://www.anthropic.com/features/ebola-response</link>
-    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
-    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
-    <link>https://www.iimedia.cn/c1061/109241.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
-    <pubDate>Wed, 23 Dec 2026 03:28:27 +0000</pubDate>
-    <source>艾媒网</source>
   </item>
 </channel>
 </rss>

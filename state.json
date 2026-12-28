@@ -1,10 +1,45 @@
 {
+ "https://www.iimedia.cn/c1061/111224.html": {
+  "title": "2026年中国消费者认为AI大模型的发展趋势：认为“很好”的占比51.4%",
+  "source": "艾媒网",
+  "ts": 1798439277.0076845,
+  "desc": "",
+  "ord": 2
+ },
+ "https://github.com/trending?spoken_language_code=ht": {
+  "title": "Haitian, Haitian Creole",
+  "source": "GitHub Trending",
+  "ts": 1798439277.0076845,
+  "desc": "",
+  "ord": 28
+ },
+ "https://github.com/trending?spoken_language_code=ia": {
+  "title": "Interlingua (International Auxil...",
+  "source": "GitHub Trending",
+  "ts": 1798439277.0076845,
+  "desc": "",
+  "ord": 29
+ },
+ "https://chord.xerus.ai": {
+  "title": "Show HN: Multiplayer ADE for Teams Alignment",
+  "source": "Hacker News 头版",
+  "ts": 1798428214.0,
+  "desc": "I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work.I am done with the MVP which I think I can start piloting to customers. But co",
+  "ord": 0
+ },
  "https://news.ycombinator.com/item?id=51080871": {
   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
   "source": "Hacker News 头版",
   "ts": 1798425429.0,
   "desc": "Already flagged:https://news.ycombinator.com/item?id=51079241https://news.ycombinator.com/item?id=51080089Currently being processed:https://news.ycombinator.com/item?id=51079731(was briefly on the frontpage for 15 minutes)\n\nComments URL: https://news.ycombinator.com/item?id=51080871\nPoints: 56\n# Com",
   "ord": 0
+ },
+ "https://twitter.com/addyosmani/status/2137276318526148657": {
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "source": "Hacker News 头版",
+  "ts": 1798425135.0,
+  "desc": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657\nComments URL: https://news.ycombinator.com/item?id=51080837\nPoints: 810\n# Comments: 220",
+  "ord": 1
  },
  "https://arxiv.org/abs/2612.32252": {
   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
@@ -41,6 +76,13 @@
   "desc": "",
   "ord": 22
  },
+ "https://twitter.com/nicodalporto/status/2137242152950452287": {
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "source": "Hacker News 头版",
+  "ts": 1798412755.0,
+  "desc": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287\nComments URL: https://news.ycombinator.com/item?id=51079241\nPoints: 224\n# Comments: 215",
+  "ord": 4
+ },
  "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/": {
   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
   "source": "Hacker News 头版",
@@ -67,7 +109,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": {
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -403,7 +445,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -1040,7 +1082,7 @@
   "source": "艾媒网",
   "ts": 1798019838.313052,
   "desc": "",
-  "ord": 1
+  "ord": 3
  },
  "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 95B • Updated 4 days ago • 2.65M • 477",
@@ -1586,7 +1628,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 20
+  "ord": 22
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -4156,47 +4198,5 @@
   "ts": 1797554011.1072857,
   "desc": "",
   "ord": 21
- },
- "https://github.com/sponsors/explore": {
-  "title": "GitHub Sponsors",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 22
- },
- "https://github.com/trending?spoken_language_code=bh": {
-  "title": "Bihari languages",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 23
- },
- "https://github.com/trending?spoken_language_code=ca": {
-  "title": "Catalan, Valencian",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 24
- },
- "https://github.com/trending?spoken_language_code=ny": {
-  "title": "Chichewa, Chewa, Nyanja",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 25
- },
- "https://github.com/trending?spoken_language_code=dv": {
-  "title": "Divehi, Dhivehi, Maldivian",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 26
- },
- "https://github.com/trending?spoken_language_code=nl": {
-  "title": "Dutch, Flemish",
-  "source": "GitHub Trending",
-  "ts": 1797554011.1072857,
-  "desc": "",
-  "ord": 27
  }
 }
