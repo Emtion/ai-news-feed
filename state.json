@@ -1,4 +1,11 @@
 {
+ "https://github.com/features/ai": {
+  "title": "Build with Copilot",
+  "source": "GitHub Trending",
+  "ts": 1798519635.4147274,
+  "desc": "",
+  "ord": 7
+ },
  "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
   "title": "November 2026 releases, in depth",
   "source": "CloudQuell 发布日志",
@@ -117,6 +124,13 @@
   "ts": 1798509160.8319752,
   "desc": "",
   "ord": 21
+ },
+ "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": {
+  "title": "Removing a fraud prevention test from Claude",
+  "source": "Hacker News 头版",
+  "ts": 1798507133.0,
+  "desc": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nComments URL: https://news.ycombinator.com/item?id=51097445\nPoints: 142\n# Comments: 122",
+  "ord": 0
  },
  "https://daily.ai225.com/daily/2026-12-29": {
   "title": "2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重",
@@ -438,7 +452,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -494,7 +508,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798382085.327463,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -809,7 +823,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -942,7 +956,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -4184,19 +4198,5 @@
   "ts": 1797610501.0,
   "desc": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 267\n# Comments: 201",
   "ord": 3
- },
- "https://openai.com/index/introducing-gpt-live-1-2/": {
-  "title": "GPT‑Live‑1.2 with full-duplex video",
-  "source": "Hacker News 头版",
-  "ts": 1797609879.0,
-  "desc": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 223\n# Comments: 84",
-  "ord": 4
- },
- "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": {
-  "title": "OpenAI adds live video chat to ChatGPT",
-  "source": "TechCrunch AI",
-  "ts": 1797609600.0,
-  "desc": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-  "ord": 0
  }
 }

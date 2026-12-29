@@ -5,7 +5,14 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:52:56 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:47:36 +0000</lastBuildDate>
+  <item>
+    <title>GitHubRepository hosting, code review, and collaboration</title>
+    <link>https://github.com/platform</link>
+    <guid isPermaLink="true">https://github.com/platform</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
   <item>
     <title>December 2026 releases so far, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-december-2026/</link>
@@ -28,11 +35,15 @@
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>GitHubRepository hosting, code review, and collaboration</title>
-    <link>https://github.com/platform</link>
-    <guid isPermaLink="true">https://github.com/platform</guid>
-    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
-    <source>GitHub Trending</source>
+    <title>Removing a fraud prevention test from Claude</title>
+    <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+    <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
+    <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Comments URL: https://news.ycombinator.com/item?id=51097445
+Points: 142
+# Comments: 122</description>
   </item>
   <item>
     <title>2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重</title>
@@ -49,17 +60,6 @@
     <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
-  </item>
-  <item>
-    <title>Fraude – Anthropic Wall of Shame</title>
-    <link>https://edison-land.github.io/fraude/?lang=en</link>
-    <guid isPermaLink="true">https://edison-land.github.io/fraude/?lang=en</guid>
-    <pubDate>Mon, 28 Dec 2026 20:39:57 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://edison-land.github.io/fraude/?lang=en
-Comments URL: https://news.ycombinator.com/item?id=51093899
-Points: 398
-# Comments: 80</description>
   </item>
   <item>
     <title>Container Repos</title>
@@ -168,6 +168,13 @@ Points: 398
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
+    <link>https://github.com/features/copilot</link>
+    <guid isPermaLink="true">https://github.com/features/copilot</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>November 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-november-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
@@ -189,11 +196,15 @@ Points: 398
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>CopilotAI coding agent for tasks, projects, and automated work</title>
-    <link>https://github.com/features/copilot</link>
-    <guid isPermaLink="true">https://github.com/features/copilot</guid>
-    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
-    <source>GitHub Trending</source>
+    <title>Fraude – Anthropic Wall of Shame</title>
+    <link>https://edison-land.github.io/fraude/?lang=en</link>
+    <guid isPermaLink="true">https://edison-land.github.io/fraude/?lang=en</guid>
+    <pubDate>Mon, 28 Dec 2026 20:39:57 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://edison-land.github.io/fraude/?lang=en
+Comments URL: https://news.ycombinator.com/item?id=51093899
+Points: 398
+# Comments: 80</description>
   </item>
   <item>
     <title>2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点</title>
@@ -210,17 +221,6 @@ Points: 398
     <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.</description>
-  </item>
-  <item>
-    <title>Check if Claude's trojan ran on your device</title>
-    <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-    <guid isPermaLink="true">https://github.com/LayoutXML/Umber-Finch-check</guid>
-    <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/LayoutXML/Umber-Finch-check
-Comments URL: https://news.ycombinator.com/item?id=51093851
-Points: 668
-# Comments: 223</description>
   </item>
   <item>
     <title>Team &amp; Enterprise</title>
@@ -313,6 +313,13 @@ Points: 668
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>ActionsCI/CD and automation</title>
+    <link>https://github.com/features/actions</link>
+    <guid isPermaLink="true">https://github.com/features/actions</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>October 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-october-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
@@ -334,11 +341,15 @@ Points: 668
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>ActionsCI/CD and automation</title>
-    <link>https://github.com/features/actions</link>
-    <guid isPermaLink="true">https://github.com/features/actions</guid>
-    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
-    <source>GitHub Trending</source>
+    <title>Check if Claude's trojan ran on your device</title>
+    <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+    <guid isPermaLink="true">https://github.com/LayoutXML/Umber-Finch-check</guid>
+    <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/LayoutXML/Umber-Finch-check
+Comments URL: https://news.ycombinator.com/item?id=51093851
+Points: 668
+# Comments: 223</description>
   </item>
   <item>
     <title>2026-12-27 AI 日报 · Claude 擅删科研数据引关注，SK 海力士量产 HBM4E</title>
@@ -355,17 +366,6 @@ Points: 668
     <pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.</description>
-  </item>
-  <item>
-    <title>Time to DeClaude</title>
-    <link>https://de-claude.net/</link>
-    <guid isPermaLink="true">https://de-claude.net/</guid>
-    <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://de-claude.net/
-Comments URL: https://news.ycombinator.com/item?id=51093837
-Points: 1184
-# Comments: 238</description>
   </item>
   <item>
     <title>Hugging Face PRO</title>
@@ -443,6 +443,13 @@ Points: 1184
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Code QualityQuality analysis, fixes, and enforcement</title>
+    <link>https://github.com/features/code-quality</link>
+    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>September 2026 releases, in depth</title>
     <link>https://www.cloudquell.com/blog/new-ai-models-september-2026/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
@@ -464,11 +471,15 @@ Points: 1184
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Code QualityQuality analysis, fixes, and enforcement</title>
-    <link>https://github.com/features/code-quality</link>
-    <guid isPermaLink="true">https://github.com/features/code-quality</guid>
-    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
-    <source>GitHub Trending</source>
+    <title>Time to DeClaude</title>
+    <link>https://de-claude.net/</link>
+    <guid isPermaLink="true">https://de-claude.net/</guid>
+    <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://de-claude.net/
+Comments URL: https://news.ycombinator.com/item?id=51093837
+Points: 1184
+# Comments: 238</description>
   </item>
   <item>
     <title>2026-12-26 AI 日报 · AI 安全与测评新发现引关注，蚂蚁与阿里发布新模型</title>
@@ -485,17 +496,6 @@ Points: 1184
     <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."</description>
-  </item>
-  <item>
-    <title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
-    <link>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</link>
-    <guid isPermaLink="true">https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</guid>
-    <pubDate>Mon, 28 Dec 2026 20:15:36 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist
-Comments URL: https://news.ycombinator.com/item?id=51093486
-Points: 29
-# Comments: 1</description>
   </item>
   <item>
     <title>Enterprise Support</title>
@@ -573,6 +573,13 @@ Points: 29
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>CodespacesCloud development environments</title>
+    <link>https://github.com/features/codespaces</link>
+    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -594,11 +601,15 @@ Points: 29
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>CodespacesCloud development environments</title>
-    <link>https://github.com/features/codespaces</link>
-    <guid isPermaLink="true">https://github.com/features/codespaces</guid>
-    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
-    <source>GitHub Trending</source>
+    <title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
+    <link>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</link>
+    <guid isPermaLink="true">https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</guid>
+    <pubDate>Mon, 28 Dec 2026 20:15:36 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist
+Comments URL: https://news.ycombinator.com/item?id=51093486
+Points: 29
+# Comments: 1</description>
   </item>
   <item>
     <title>2026-12-25 AI 日报 · 特斯拉交付首辆私人Cybercab，混元、蚂蚁、智谱、商汤开源新模型</title>
@@ -615,17 +626,6 @@ Points: 29
     <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
-  </item>
-  <item>
-    <title>The Mind of a DeepSeek Engineer</title>
-    <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-    <guid isPermaLink="true">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
-    <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
-Comments URL: https://news.ycombinator.com/item?id=51093131
-Points: 277
-# Comments: 157</description>
   </item>
   <item>
     <title>Inference Providers</title>
@@ -703,6 +703,13 @@ Points: 277
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Code SecurityVulnerability detection and remediation</title>
+    <link>https://github.com/security/advanced-security/code-security</link>
+    <guid isPermaLink="true">https://github.com/security/advanced-security/code-security</guid>
+    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
+    <source>GitHub Trending</source>
+  </item>
+  <item>
     <title>The cheapest LLM API per million tokens</title>
     <link>https://www.cloudquell.com/blog/cheapest-llm-api/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
@@ -724,11 +731,15 @@ Points: 277
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Code SecurityVulnerability detection and remediation</title>
-    <link>https://github.com/security/advanced-security/code-security</link>
-    <guid isPermaLink="true">https://github.com/security/advanced-security/code-security</guid>
-    <pubDate>Sat, 19 Dec 2026 02:25:42 +0000</pubDate>
-    <source>GitHub Trending</source>
+    <title>The Mind of a DeepSeek Engineer</title>
+    <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+    <guid isPermaLink="true">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
+    <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+Comments URL: https://news.ycombinator.com/item?id=51093131
+Points: 277
+# Comments: 157</description>
   </item>
   <item>
     <title>2026-12-24 AI 日报 · METR 公开 Anthropic 模型评估报告，AI 网络攻击激增引安全关注</title>
@@ -745,17 +756,6 @@ Points: 277
     <pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.</description>
-  </item>
-  <item>
-    <title>SomebodyGPT – Humans Replace AI</title>
-    <link>https://somebodygpt.com/</link>
-    <guid isPermaLink="true">https://somebodygpt.com/</guid>
-    <pubDate>Mon, 28 Dec 2026 12:39:41 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://somebodygpt.com/
-Comments URL: https://news.ycombinator.com/item?id=51086663
-Points: 313
-# Comments: 147</description>
   </item>
   <item>
     <title>Inference Endpoints</title>
