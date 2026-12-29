@@ -1,10 +1,192 @@
 {
+ "https://www.cloudquell.com/blog/new-ai-models-november-2026/": {
+  "title": "November 2026 releases, in depth",
+  "source": "CloudQuell 发布日志",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 1
+ },
+ "https://artificialanalysis.ai/articles/optima-cli": {
+  "title": "Introducing the Optima CLI: build and run evals from your terminal or coding agentDecember 17, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 11
+ },
+ "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano": {
+  "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside ChinaDecember 17, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 12
+ },
+ "https://www.anthropic.com/news/ipo-close": {
+  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+  "source": "Anthropic Newsroom",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 17
+ },
+ "https://github.com/trending": {
+  "title": "Trending repos",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 8
+ },
+ "https://github.com/open-source/sponsors": {
+  "title": "GitHub Sponsors",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 9
+ },
+ "https://github.com/resources/articles": {
+  "title": "Developer articles",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 10
+ },
+ "https://github.com/solutions/industry/financial-services": {
+  "title": "Financial services",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 12
+ },
+ "https://github.com/solutions/industry": {
+  "title": "See all industries",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 13
+ },
+ "https://github.com/customer-stories": {
+  "title": "Customer Stories",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 14
+ },
+ "https://github.com/solutions/executive-insights": {
+  "title": "Business insights",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 15
+ },
+ "https://github.com/security/advanced-security": {
+  "title": "GitHub Advanced SecurityEnterprise-grade code security",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 16
+ },
+ "https://github.com/features/copilot/copilot-business": {
+  "title": "Copilot for businessEnterprise-grade AI features",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 17
+ },
+ "https://github.com/enterprise/premium-support": {
+  "title": "Premium SupportEnterprise-grade 24/7 support",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 18
+ },
+ "https://github.com/resources": {
+  "title": "Resource center",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 19
+ },
+ "https://github.com/resources/events": {
+  "title": "Events & webinars",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 20
+ },
+ "https://github.com/orgs/community/discussions": {
+  "title": "Community Forum",
+  "source": "GitHub Trending",
+  "ts": 1798509160.8319752,
+  "desc": "",
+  "ord": 21
+ },
+ "https://daily.ai225.com/daily/2026-12-29": {
+  "title": "2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重",
+  "source": "AI 日报 · AI225",
+  "ts": 1798506790.0,
+  "desc": "今日 AI 领域多维推进。政策层面，美国芯片出口管制法案获特朗普表态将任其生效，英国 FCA 亦就个人银行信息与 AI 智能体共享风险发布预警。硬件与基础设施端，摩尔线程拟发布旗舰 GPU MTT S6000 支撑超大模型训练，上海海思推出端侧 AI 芯片 Hi3322。模型与框架领域，月之暗面正式开放 Kimi K3.2 Flash API，蚂蚁 inclusionAI 上架表格基座模型与全双工交互权重，vLLM 实现 482B 大模型首日支持。同时，AWS、MiniMax 等厂商持续加速智能体工作流与企业级落地演进。",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": {
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "source": "TechCrunch AI",
+  "ts": 1798497028.0,
+  "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": {
+  "title": "Can a word-guessing game keep AI under control?",
+  "source": "TechCrunch AI",
+  "ts": 1798493220.0,
+  "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "ord": 1
+ },
+ "https://edison-land.github.io/fraude/?lang=en": {
+  "title": "Fraude – Anthropic Wall of Shame",
+  "source": "Hacker News 头版",
+  "ts": 1798490397.0,
+  "desc": "Article URL: https://edison-land.github.io/fraude/?lang=en\nComments URL: https://news.ycombinator.com/item?id=51093899\nPoints: 398\n# Comments: 80",
+  "ord": 0
+ },
+ "https://github.com/LayoutXML/Umber-Finch-check": {
+  "title": "Check if Claude's trojan ran on your device",
+  "source": "Hacker News 头版",
+  "ts": 1798490216.0,
+  "desc": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\nComments URL: https://news.ycombinator.com/item?id=51093851\nPoints: 668\n# Comments: 223",
+  "ord": 1
+ },
+ "https://de-claude.net/": {
+  "title": "Time to DeClaude",
+  "source": "Hacker News 头版",
+  "ts": 1798490167.0,
+  "desc": "Article URL: https://de-claude.net/\nComments URL: https://news.ycombinator.com/item?id=51093837\nPoints: 1184\n# Comments: 238",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": {
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "source": "TechCrunch AI",
+  "ts": 1798489981.0,
+  "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+  "ord": 2
+ },
+ "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist": {
+  "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+  "source": "Hacker News 头版",
+  "ts": 1798488936.0,
+  "desc": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist\nComments URL: https://news.ycombinator.com/item?id=51093486\nPoints: 29\n# Comments: 1",
+  "ord": 3
+ },
+ "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": {
+  "title": "The Mind of a DeepSeek Engineer",
+  "source": "Hacker News 头版",
+  "ts": 1798487519.0,
+  "desc": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer\nComments URL: https://news.ycombinator.com/item?id=51093131\nPoints: 277\n# Comments: 157",
+  "ord": 4
+ },
  "https://huggingface.co/neuphonic/neutts-mini-1": {
   "title": "neuphonic/neutts-mini-1 Text-to-Speech • 37M • Updated 6 days ago • 11.7k • 513",
   "source": "Hugging Face Trending",
   "ts": 1798480032.0581844,
   "desc": "",
-  "ord": 28
+  "ord": 25
  },
  "https://github.com/sponsors/explore": {
   "title": "GitHub Sponsors",
@@ -47,13 +229,6 @@
   "ts": 1798480032.0581844,
   "desc": "",
   "ord": 27
- },
- "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": {
-  "title": "Geoffrey Hinton wants open weights banned",
-  "source": "Hacker News 头版",
-  "ts": 1798476461.0,
-  "desc": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\nComments URL: https://news.ycombinator.com/item?id=51090253\nPoints: 16\n# Comments: 5",
-  "ord": 0
  },
  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": {
   "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -263,7 +438,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -319,7 +494,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798382085.327463,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -459,7 +634,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -641,7 +816,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -767,7 +942,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 23
+  "ord": 27
  },
  "https://www.qbitai.com/2026/12/519354.html": {
   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -2202,7 +2377,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
@@ -4023,180 +4198,5 @@
   "ts": 1797609600.0,
   "desc": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
   "ord": 0
- },
- "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/": {
-  "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-  "source": "WIRED AI",
-  "ts": 1797609600.0,
-  "desc": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-  "ord": 0
- },
- "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
-  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-  "source": "Google AI 博客",
-  "ts": 1797609600.0,
-  "desc": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/517984.html": {
-  "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-  "source": "量子位",
-  "ts": 1797604825.0,
-  "desc": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-  "ord": 0
- },
- "https://www.iimedia.cn/c1087/121876.html": {
-  "title": "全景拆解AI生态，读懂中美长期博弈主线",
-  "source": "艾媒网",
-  "ts": 1797601872.324989,
-  "desc": "",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/517972.html": {
-  "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-  "source": "量子位",
-  "ts": 1797600797.0,
-  "desc": "大Bench理论是对的",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
-  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-  "source": "The Verge AI",
-  "ts": 1797598803.0,
-  "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post publi",
-  "ord": 0
- },
- "https://www.producthunt.com/products/ai-engineering-from-scratch": {
-  "title": "AI Engineering from Scratch",
-  "source": "Product Hunt",
-  "ts": 1797597692.0,
-  "desc": "",
-  "ord": 2
- },
- "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/": {
-  "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-  "source": "WIRED AI",
-  "ts": 1797595200.0,
-  "desc": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-  "ord": 0
- },
- "https://openai.com/index/human-oversight-of-ai-research": {
-  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-  "source": "OpenAI News",
-  "ts": 1797593400.0,
-  "desc": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-  "ord": 0
- },
- "https://www.wired.com/story/the-20-most-wired-books-of-all-time/": {
-  "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-  "source": "WIRED AI",
-  "ts": 1797591600.0,
-  "desc": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html": {
-  "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
-  "source": "雷峰网",
-  "ts": 1797590880.0,
-  "desc": "要闻提示1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元4.长安汽车：暂缓阿维塔10%股权转让5.泡泡玛特旗下IP星星人成为春晚官方吉祥物6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列为被告7.中兴终端架构调整：申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌8.传 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认今日头条特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯",
-  "ord": 0
- },
- "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html": {
-  "title": "60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系",
-  "source": "雷峰网",
-  "ts": 1797590520.0,
-  "desc": "要闻提示1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛”3.豆包App图标更新！网友：豆包已整容4.海底捞CEO张勇任新职，年薪1000万元5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理财”7.曝黄仁勋承认与更多女性发生关系8.三星大动作：冻结DX部门600余名高管全员2027年年薪今日头条60万保时捷报价13万无人买！网友：这些豪车买得起养不起12月16日消息，据媒体报道，在杭州汽车城，汽车互联网营销从业者小宋在视频中介绍，一辆当初",
-  "ord": 1
- },
- "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/": {
-  "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-  "source": "WIRED AI",
-  "ts": 1797589800.0,
-  "desc": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517873.html": {
-  "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-  "source": "量子位",
-  "ts": 1797586717.0,
-  "desc": "",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517876.html": {
-  "title": "对话陈安妮：搞破产了都要做仿生Agent",
-  "source": "量子位",
-  "ts": 1797586707.0,
-  "desc": "Livo要做仿生大脑。",
-  "ord": 3
- },
- "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html": {
-  "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
-  "source": "雷峰网",
-  "ts": 1797586680.0,
-  "desc": "从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。    作者丨李秋悦    编辑丨吴   彤                                                                                                       地图行业，早已越过了创业的黄金时代。谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选择了一条反常规的路径：不再依",
-  "ord": 2
- },
- "https://www.qbitai.com/2026/12/517864.html": {
-  "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-  "source": "量子位",
-  "ts": 1797586361.0,
-  "desc": "还是算力的问题",
-  "ord": 4
- },
- "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html": {
-  "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
-  "source": "雷峰网",
-  "ts": 1797585780.0,
-  "desc": "12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。本次大会上，Seedance 展示了高动态画面、长镜头一致性、指令遵循、参考素材理解、视频编辑与延长等能力进展。它与 Seedream、Seed Audio、Seed3D、Seed-World 共同组成 GenMedia 多模态模型矩阵，覆盖图像、声音、",
-  "ord": 3
- },
- "https://hamel.dev/blog/posts/benchmarks/": {
-  "title": "Lies, Damned Lies, and AI Benchmarks",
-  "source": "Hacker News 头版",
-  "ts": 1797583447.0,
-  "desc": "Article URL: https://hamel.dev/blog/posts/benchmarks/\nComments URL: https://news.ycombinator.com/item?id=50948647\nPoints: 190\n# Comments: 74",
-  "ord": 0
- },
- "https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html": {
-  "title": "金山世游《鹅鸭杀》入选2026年度精选移动游戏案例",
-  "source": "雷峰网",
-  "ts": 1797582480.0,
-  "desc": "12月16日至20日，2026年度中国游戏产业年会在上海举行。作为本届年会的重要组成部分，2026年度游戏行业精选案例征集活动受到行业广泛关注。金山世游旗下社交推理手游《鹅鸭杀》成功入选“2026年度精选移动游戏”案例。中国游戏产业年会由国家新闻出版署主管，中国音像与数字出版协会、上海市徐汇区人民政府主办，是国内游戏产业具有重要影响力的年度盛会。年度游戏行业精选案例征集活动面向全行业开展，通过公众投票、专家推荐、评议及复核等环节，遴选具有代表性的游戏企业及产品案例。此次入选，是对《鹅鸭杀》产品品质、市场表现及品牌建设成果的行业认可。2026年1月7日，《鹅鸭杀》手游正式开启公测，目前，累计注册",
-  "ord": 4
- },
- "https://openai.com/index/how-we-built-intelligent-ui": {
-  "title": "How we built Intelligent UI in ChatGPT",
-  "source": "OpenAI News",
-  "ts": 1797580800.0,
-  "desc": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-  "ord": 0
- },
- "https://openai.com/index/introducing-gpt-live-1-2": {
-  "title": "Introducing GPT-Live-1.2 with full-duplex video",
-  "source": "OpenAI News",
-  "ts": 1797580800.0,
-  "desc": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html": {
-  "title": "食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖",
-  "source": "雷峰网",
-  "ts": 1797579240.0,
-  "desc": "12月17日，食品界“奥斯卡”天猫金麦奖在杭州揭晓，伊利、雀巢、可口可乐、良品铺子、康师傅、海天、人头马、八马、剑南春、美心10个品牌拿下2026年度最佳影响力大奖。 当天，淘宝天猫食品生鲜行业召开商家大会，备战2027年度天猫年货节。“年货节是食品销售最旺的季节。”淘宝天猫食品生鲜行业总经理董云鹏在会上表示，平台资源将向好品质、好服务、好价格的商品倾斜，通过数据洞察，帮助商家发现细分赛道，共同挖掘生意机会。 今年民生刚需和新鲜零食是增速显著的两大赛道。其中民生刚需品类成交增长稳健，不断走向健康化、便捷化、新场景，新鲜零食则异军突起，从线下火爆到线上。 与此同时，消费者的购物习惯也在悄然发生改",
-  "ord": 5
- },
- "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
-  "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview Updated about 9 hours ago • 368",
-  "source": "Hugging Face Trending",
-  "ts": 1797575623.7958193,
-  "desc": "",
-  "ord": 26
- },
- "https://github.com/features/ai": {
-  "title": "Build with Copilot",
-  "source": "GitHub Trending",
-  "ts": 1797575623.7958193,
-  "desc": "",
-  "ord": 7
  }
 }
