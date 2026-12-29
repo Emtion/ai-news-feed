@@ -1,10 +1,143 @@
 {
+ "https://artificialanalysis.ai/articles/gemini-helium": {
+  "title": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per TaskDecember 18, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1798567142.714017,
+  "desc": "",
+  "ord": 9
+ },
+ "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1": {
+  "title": "Announcing Artificial Analysis Intelligence Index v5.1December 18, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1798567142.714017,
+  "desc": "",
+  "ord": 10
+ },
+ "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap": {
+  "title": "I put a 2048 game in front of fake admin routes; bots play it",
+  "source": "Hacker News 头版",
+  "ts": 1798563802.0,
+  "desc": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap\nComments URL: https://news.ycombinator.com/item?id=51106526\nPoints: 13\n# Comments: 8",
+  "ord": 0
+ },
+ "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/": {
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "Hacker News 头版",
+  "ts": 1798562156.0,
+  "desc": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/\nComments URL: https://news.ycombinator.com/item?id=51106096\nPoints: 5\n# Comments: 0",
+  "ord": 1
+ },
+ "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy": {
+  "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+  "source": "Hacker News 头版",
+  "ts": 1798560513.0,
+  "desc": "Article URL: https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy\nComments URL: https://news.ycombinator.com/item?id=51105698\nPoints: 27\n# Comments: 3",
+  "ord": 2
+ },
+ "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": {
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "source": "TechCrunch AI",
+  "ts": 1798560300.0,
+  "desc": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+  "ord": 0
+ },
+ "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": {
+  "title": "AI will get cheaper to use, and pricier to build, in 2027",
+  "source": "TechCrunch AI",
+  "ts": 1798559100.0,
+  "desc": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+  "ord": 1
+ },
+ "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/": {
+  "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+  "source": "Hacker News 头版",
+  "ts": 1798557527.0,
+  "desc": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/\nComments URL: https://news.ycombinator.com/item?id=51104907\nPoints: 93\n# Comments: 11",
+  "ord": 3
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": {
+  "title": "60 of our biggest announcements in 2026",
+  "source": "Google AI 博客",
+  "ts": 1798556400.0,
+  "desc": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+  "ord": 0
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": {
+  "title": "The latest AI news we announced in December 2026",
+  "source": "Google AI 博客",
+  "ts": 1798556400.0,
+  "desc": "Here are Google’s latest AI updates from December 2026",
+  "ord": 1
+ },
+ "https://twitter.com/dennisivy11/status/2137618379943084101": {
+  "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+  "source": "Hacker News 头版",
+  "ts": 1798554414.0,
+  "desc": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101\nComments URL: https://news.ycombinator.com/item?id=51104148\nPoints: 467\n# Comments: 201",
+  "ord": 4
+ },
+ "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": {
+  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "source": "Hacker News 头版",
+  "ts": 1798553795.0,
+  "desc": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nComments URL: https://news.ycombinator.com/item?id=51104011\nPoints: 822\n# Comments: 469",
+  "ord": 5
+ },
+ "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
+  "title": "PlayStation has been training AI on your personal data for months",
+  "source": "The Verge AI",
+  "ts": 1798552634.0,
+  "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": {
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "source": "The Verge AI",
+  "ts": 1798549200.0,
+  "desc": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
+  "ord": 1
+ },
+ "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "source": "The Verge AI",
+  "ts": 1798549200.0,
+  "desc": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data center",
+  "ord": 2
+ },
+ "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html": {
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "source": "Hacker News 头版",
+  "ts": 1798544266.0,
+  "desc": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\nComments URL: https://news.ycombinator.com/item?id=51102198\nPoints: 520\n# Comments: 281",
+  "ord": 6
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "source": "The Verge AI",
+  "ts": 1798542689.0,
+  "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, w",
+  "ord": 3
+ },
+ "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/": {
+  "title": "Get Ready for AI in Your Brain",
+  "source": "WIRED AI",
+  "ts": 1798542000.0,
+  "desc": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+  "ord": 0
+ },
+ "https://www.wired.com/story/the-worst-hacks-of-2026/": {
+  "title": "The Worst Hacks of 2026",
+  "source": "WIRED AI",
+  "ts": 1798538400.0,
+  "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+  "ord": 1
+ },
  "https://huggingface.co/sand-ai/MAGI-2": {
   "title": "sand-ai/MAGI-2 Text-to-Video • 482B • Updated about 6 hours ago • 384",
   "source": "Hugging Face Trending",
   "ts": 1798536789.0191922,
   "desc": "",
-  "ord": 28
+  "ord": 26
  },
  "https://www.qbitai.com/2026/12/520025.html": {
   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -571,7 +704,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798382085.327463,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -886,7 +1019,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -3889,7 +4022,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797718021.2980893,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
@@ -4029,7 +4162,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797666770.570654,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://www.qbitai.com/2026/12/517999.html": {
   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
@@ -4065,138 +4198,5 @@
   "ts": 1797647142.4434996,
   "desc": "",
   "ord": 0
- },
- "https://github.com/features/copilot": {
-  "title": "CopilotAI coding agent for tasks, projects, and automated work",
-  "source": "GitHub Trending",
-  "ts": 1797647142.4434996,
-  "desc": "",
-  "ord": 1
- },
- "https://github.com/features/actions": {
-  "title": "ActionsCI/CD and automation",
-  "source": "GitHub Trending",
-  "ts": 1797647142.4434996,
-  "desc": "",
-  "ord": 2
- },
- "https://github.com/features/code-quality": {
-  "title": "Code QualityQuality analysis, fixes, and enforcement",
-  "source": "GitHub Trending",
-  "ts": 1797647142.4434996,
-  "desc": "",
-  "ord": 3
- },
- "https://github.com/features/codespaces": {
-  "title": "CodespacesCloud development environments",
-  "source": "GitHub Trending",
-  "ts": 1797647142.4434996,
-  "desc": "",
-  "ord": 4
- },
- "https://github.com/security/advanced-security/code-security": {
-  "title": "Code SecurityVulnerability detection and remediation",
-  "source": "GitHub Trending",
-  "ts": 1797647142.4434996,
-  "desc": "",
-  "ord": 5
- },
- "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html": {
-  "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
-  "source": "雷峰网",
-  "ts": 1797646140.0,
-  "desc": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在",
-  "ord": 0
- },
- "https://www.iimedia.cn/c1088/121926.html": {
-  "title": "12月19日AI新产品讯息：灵心巧手发布具身智能体DexRUA、Anthropic推出跨应用语音输入功能、地平线推出征程7P自动驾驶计算平台",
-  "source": "艾媒网",
-  "ts": 1797646096.5307717,
-  "desc": "",
-  "ord": 1
- },
- "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
-  "title": "Expanding our safeguards on AI research",
-  "source": "Anthropic Newsroom",
-  "ts": 1797646096.5307717,
-  "desc": "",
-  "ord": 11
- },
- "https://github.com/security/advanced-security/secret-protection": {
-  "title": "Secret ProtectionSecret scanning and leak prevention",
-  "source": "GitHub Trending",
-  "ts": 1797646096.5307717,
-  "desc": "",
-  "ord": 6
- },
- "https://daily.ai225.com/daily/2026-12-19": {
-  "title": "2026-12-19 AI 日报 · 前沿模型竞逐全双工与多模态交互，监管合规与算力基础设施迎来密集变革",
-  "source": "AI 日报 · AI225",
-  "ts": 1797642369.0,
-  "desc": "当日 AI 领域迎来多项前沿模型与平台技术重大突破。Google 发布主打轻量高效的 Gemini Helium 替代 Hydrogen；OpenAI 推出原生支持全双工实时视频的 GPT-Live-1.2 并将 Skydive 扩展至 Windows；Thinking Machines Lab 则公开预览了其实时多模态模型 Inkling Interaction。在算力与安全架构层面，OpenAI 联手 Etched 实现了 28 小时内模型自动编写优化芯片算子，地平线发布征程 7P 智驾平台，微软因应 AI 威胁将后量子加密目标提前至 2027 年底。同时，美英两地监管机构围绕反垄断审查与",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/517993.html": {
-  "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-  "source": "量子位",
-  "ts": 1797641304.0,
-  "desc": "从预测结构到设计功能，生命科学迎来关键跃迁",
-  "ord": 3
- },
- "https://www.qbitai.com/2026/12/517995.html": {
-  "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-  "source": "量子位",
-  "ts": 1797641088.0,
-  "desc": "未来数学论文的价值更多体现在叙事上",
-  "ord": 4
- },
- "https://www.qbitai.com/2026/12/517989.html": {
-  "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-  "source": "量子位",
-  "ts": 1797640735.0,
-  "desc": "编程成本暴降30%",
-  "ord": 5
- },
- "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": {
-  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-  "source": "TechCrunch AI",
-  "ts": 1797637407.0,
-  "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-  "ord": 0
- },
- "https://modulovalue.com/blog/bugs-in-a-verified-parser/": {
-  "title": "Three bugs in Anthropic's verified Rattle parser",
-  "source": "Hacker News 头版",
-  "ts": 1797635844.0,
-  "desc": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 225\n# Comments: 56",
-  "ord": 1
- },
- "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
-  "title": "ChatGPT’s Skydive voice control is now on Windows",
-  "source": "The Verge AI",
-  "ts": 1797635048.0,
-  "desc": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
-  "ord": 0
- },
- "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5": {
-  "title": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parametersDecember 18, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797633973.6185527,
-  "desc": "",
-  "ord": 7
- },
- "https://artificialanalysis.ai/articles/tinkerbench-aa": {
-  "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasksDecember 18, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797633973.6185527,
-  "desc": "",
-  "ord": 8
- },
- "https://huggingface.co/apple/FLiTo": {
-  "title": "apple/FLiTo Image-to-3D • Updated 1 day ago • 403",
-  "source": "Hugging Face Trending",
-  "ts": 1797633973.6185527,
-  "desc": "",
-  "ord": 29
  }
 }
