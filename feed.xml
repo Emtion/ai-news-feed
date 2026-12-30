@@ -5,17 +5,55 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 30 Dec 2026 06:22:48 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:08:12 +0000</lastBuildDate>
   <item>
-    <title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
-    <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
-    <guid isPermaLink="true">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</guid>
-    <pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
+    <title>Container Repos</title>
+    <link>https://huggingface.co/containers</link>
+    <guid isPermaLink="true">https://huggingface.co/containers</guid>
+    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Anthropic hacks Millions of Claude users [video]</title>
+    <link>https://www.youtube.com/watch?v=sp4F6ydX6oc</link>
+    <guid isPermaLink="true">https://www.youtube.com/watch?v=sp4F6ydX6oc</guid>
+    <pubDate>Wed, 30 Dec 2026 14:52:32 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
-Comments URL: https://news.ycombinator.com/item?id=51114459
-Points: 72
-# Comments: 28</description>
+    <description>Article URL: https://www.youtube.com/watch?v=sp4F6ydX6oc
+Comments URL: https://news.ycombinator.com/item?id=51119513
+Points: 6
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
+    <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
+    <pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent</description>
+  </item>
+  <item>
+    <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
+    <link>https://www.qbitai.com/2026/12/520243.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520243.html</guid>
+    <pubDate>Wed, 30 Dec 2026 13:32:06 +0000</pubDate>
+    <source>量子位</source>
+    <description>鸡蛋大小，5毫米精度，30米测距不衰减</description>
+  </item>
+  <item>
+    <title>AI Agents Are Destroying Online Privacy in Entirely New Ways</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/</guid>
+    <pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.</description>
+  </item>
+  <item>
+    <title>AI USB Hub</title>
+    <link>https://www.producthunt.com/products/ai-usb-hub</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/ai-usb-hub</guid>
+    <pubDate>Wed, 30 Dec 2026 05:44:16 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
@@ -23,13 +61,6 @@ Points: 72
     <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
     <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Container Repos</title>
-    <link>https://huggingface.co/containers</link>
-    <guid isPermaLink="true">https://huggingface.co/containers</guid>
-    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>GitHubRepository hosting, code review, and collaboration</title>
@@ -62,43 +93,12 @@ Points: 72
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
-    <pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, "We're such</description>
-  </item>
-  <item>
     <title>60 of our biggest announcements in 2026</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
     <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</guid>
     <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
     <source>Google AI 博客</source>
     <description>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.</description>
-  </item>
-  <item>
-    <title>Get Ready for AI in Your Brain</title>
-    <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</guid>
-    <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
-  </item>
-  <item>
-    <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
-    <link>https://www.qbitai.com/2026/12/520025.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
-    <pubDate>Tue, 29 Dec 2026 06:47:36 +0000</pubDate>
-    <source>量子位</source>
-    <description>国产算力快速适配</description>
-  </item>
-  <item>
-    <title>NVIDIA Open Computer Agent (NOCA)</title>
-    <link>https://www.producthunt.com/products/nvidia</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/nvidia</guid>
-    <pubDate>Tue, 29 Dec 2026 04:33:00 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>December 2026 releases so far, in depth</title>
@@ -168,15 +168,53 @@ Points: 72
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
-    <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-    <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-    <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
+    <title>Team &amp; Enterprise</title>
+    <link>https://huggingface.co/enterprise</link>
+    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
+    <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
+    <guid isPermaLink="true">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</guid>
+    <pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026
-Comments URL: https://news.ycombinator.com/item?id=51113632
-Points: 18
-# Comments: 12</description>
+    <description>Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+Comments URL: https://news.ycombinator.com/item?id=51114459
+Points: 72
+# Comments: 28</description>
+  </item>
+  <item>
+    <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
+    <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc</description>
+  </item>
+  <item>
+    <title>国产GPU高光时刻：这片晶圆，纯国产的！</title>
+    <link>https://www.qbitai.com/2026/12/520127.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520127.html</guid>
+    <pubDate>Wed, 30 Dec 2026 11:51:56 +0000</pubDate>
+    <source>量子位</source>
+    <description>10余款新品齐发，开发者突破100万</description>
+  </item>
+  <item>
+    <title>Get Ready for AI in Your Brain</title>
+    <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</guid>
+    <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
+  </item>
+  <item>
+    <title>NVIDIA Open Computer Agent (NOCA)</title>
+    <link>https://www.producthunt.com/products/nvidia</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/nvidia</guid>
+    <pubDate>Tue, 29 Dec 2026 04:33:00 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</title>
@@ -184,13 +222,6 @@ Points: 18
     <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
     <pubDate>Sun, 27 Dec 2026 02:42:00 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>CopilotAI coding agent for tasks, projects, and automated work</title>
@@ -223,43 +254,12 @@ Points: 18
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>PlayStation has been training AI on your personal data for months</title>
-    <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
-    <guid isPermaLink="true">https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</guid>
-    <pubDate>Tue, 29 Dec 2026 13:57:14 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2</description>
-  </item>
-  <item>
     <title>The latest AI news we announced in December 2026</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
     <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</guid>
     <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
     <source>Google AI 博客</source>
     <description>Here are Google’s latest AI updates from December 2026</description>
-  </item>
-  <item>
-    <title>The Worst Hacks of 2026</title>
-    <link>https://www.wired.com/story/the-worst-hacks-of-2026/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/the-worst-hacks-of-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
-  </item>
-  <item>
-    <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
-    <link>https://www.qbitai.com/2026/12/520014.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520014.html</guid>
-    <pubDate>Tue, 29 Dec 2026 04:56:02 +0000</pubDate>
-    <source>量子位</source>
-    <description>OpenAI又把编程门槛打下来了！</description>
-  </item>
-  <item>
-    <title>Google Flow Agent</title>
-    <link>https://www.producthunt.com/products/google</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
-    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>November 2026 releases, in depth</title>
@@ -313,12 +313,53 @@ Points: 18
     <source>Hugging Face 博客</source>
   </item>
   <item>
-    <title>Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
-    <link>https://github.com/Kaiyao-Ge/vg-api</link>
-    <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-    <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
+    <title>Hugging Face PRO</title>
+    <link>https://huggingface.co/pro</link>
+    <guid isPermaLink="true">https://huggingface.co/pro</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
+    <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
+    <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
+    <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by a</description>
+    <description>Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026
+Comments URL: https://news.ycombinator.com/item?id=51113632
+Points: 18
+# Comments: 12</description>
+  </item>
+  <item>
+    <title>The year AI hacked it all</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</guid>
+    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or d</description>
+  </item>
+  <item>
+    <title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title>
+    <link>https://www.qbitai.com/2026/12/520116.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520116.html</guid>
+    <pubDate>Wed, 30 Dec 2026 10:13:28 +0000</pubDate>
+    <source>量子位</source>
+    <description>12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式</description>
+  </item>
+  <item>
+    <title>The Worst Hacks of 2026</title>
+    <link>https://www.wired.com/story/the-worst-hacks-of-2026/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/the-worst-hacks-of-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
+  </item>
+  <item>
+    <title>Google Flow Agent</title>
+    <link>https://www.producthunt.com/products/google</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
+    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
@@ -326,13 +367,6 @@ Points: 18
     <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
     <pubDate>Wed, 23 Dec 2026 02:18:27 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>ActionsCI/CD and automation</title>
@@ -365,43 +399,12 @@ Points: 18
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Claude’s office suite is a logical step toward workplace slopification</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
-    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the</description>
-  </item>
-  <item>
     <title>6 ways to stick to your 2027 resolutions with Search</title>
     <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
     <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</guid>
     <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     <source>Google AI 博客</source>
     <description>See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.</description>
-  </item>
-  <item>
-    <title>Math Drama Is Officially the Sexiest Drama</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</guid>
-    <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</description>
-  </item>
-  <item>
-    <title>RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！</title>
-    <link>https://www.qbitai.com/2026/12/519999.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519999.html</guid>
-    <pubDate>Tue, 29 Dec 2026 03:17:30 +0000</pubDate>
-    <source>量子位</source>
-    <description>教机器人新本领，只需三步</description>
-  </item>
-  <item>
-    <title>Google Flow Agent</title>
-    <link>https://www.producthunt.com/products/google-flow</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/google-flow</guid>
-    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>October 2026 releases, in depth</title>
@@ -411,10 +414,10 @@ Points: 18
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 多模态交互 规模化应用——2026-2027年AI数字人行业用户观察报告</title>
-    <link>https://www.iimedia.cn/c400/122034.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/122034.html</guid>
-    <pubDate>Thu, 24 Dec 2026 10:19:31 +0000</pubDate>
+    <title>艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书</title>
+    <link>https://www.iimedia.cn/c400/121944.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121944.html</guid>
+    <pubDate>Thu, 24 Dec 2026 02:36:57 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -448,15 +451,50 @@ Points: 18
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>ChatGPT is not your friend</title>
-    <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
-    <guid isPermaLink="true">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
-    <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
+    <link>https://github.com/Kaiyao-Ge/vg-api</link>
+    <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
+    <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
-Comments URL: https://news.ycombinator.com/item?id=51112813
-Points: 100
-# Comments: 104</description>
+    <description>Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by a</description>
+  </item>
+  <item>
+    <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
+    <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</guid>
+    <pubDate>Wed, 30 Dec 2026 11:00:48 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3</description>
+  </item>
+  <item>
+    <title>高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%</title>
+    <link>https://www.qbitai.com/2026/12/520106.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520106.html</guid>
+    <pubDate>Wed, 30 Dec 2026 08:09:17 +0000</pubDate>
+    <source>量子位</source>
+    <description>近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0</description>
+  </item>
+  <item>
+    <title>Math Drama Is Officially the Sexiest Drama</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</guid>
+    <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</description>
+  </item>
+  <item>
+    <title>Google Flow Agent</title>
+    <link>https://www.producthunt.com/products/google-flow</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/google-flow</guid>
+    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</title>
@@ -464,13 +502,6 @@ Points: 100
     <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
     <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Code QualityQuality analysis, fixes, and enforcement</title>
@@ -503,43 +534,12 @@ Points: 100
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>A guide to Congress’ big plans for Big Tech</title>
-    <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
-    <guid isPermaLink="true">https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</guid>
-    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data center</description>
-  </item>
-  <item>
     <title>70 of our most helpful tips and prompts of 2026</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
     <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</guid>
     <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
     <source>Google AI 博客</source>
     <description>Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.</description>
-  </item>
-  <item>
-    <title>The Most Dangerous People on the Internet in 2026</title>
-    <link>https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/</guid>
-    <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.</description>
-  </item>
-  <item>
-    <title>DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代</title>
-    <link>https://www.qbitai.com/2026/12/519988.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519988.html</guid>
-    <pubDate>Tue, 29 Dec 2026 02:51:21 +0000</pubDate>
-    <source>量子位</source>
-    <description>“Agent一天，地上一年”</description>
-  </item>
-  <item>
-    <title>Sound Generation in ChatGPT and Codex</title>
-    <link>https://www.producthunt.com/products/openai-o3-mini</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/openai-o3-mini</guid>
-    <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
-    <source>Product Hunt</source>
   </item>
   <item>
     <title>September 2026 releases, in depth</title>
@@ -549,10 +549,10 @@ Points: 100
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书</title>
-    <link>https://www.iimedia.cn/c400/121944.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121944.html</guid>
-    <pubDate>Thu, 24 Dec 2026 02:36:57 +0000</pubDate>
+    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109241.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
+    <pubDate>Wed, 23 Dec 2026 03:28:27 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -586,15 +586,53 @@ Points: 100
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
-    <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
-    <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
-    <pubDate>Tue, 29 Dec 2026 16:35:56 +0000</pubDate>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
+    <source>Hugging Face Trending</source>
+  </item>
+  <item>
+    <title>ChatGPT is not your friend</title>
+    <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
+    <guid isPermaLink="true">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
+    <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
-Comments URL: https://news.ycombinator.com/item?id=51106096
-Points: 5
-# Comments: 0</description>
+    <description>Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
+Comments URL: https://news.ycombinator.com/item?id=51112813
+Points: 100
+# Comments: 104</description>
+  </item>
+  <item>
+    <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
+    <pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, "We're such</description>
+  </item>
+  <item>
+    <title>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</title>
+    <link>https://www.qbitai.com/2026/12/520099.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520099.html</guid>
+    <pubDate>Wed, 30 Dec 2026 07:52:09 +0000</pubDate>
+    <source>量子位</source>
+    <description>12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型</description>
+  </item>
+  <item>
+    <title>The Most Dangerous People on the Internet in 2026</title>
+    <link>https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/</guid>
+    <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.</description>
+  </item>
+  <item>
+    <title>Sound Generation in ChatGPT and Codex</title>
+    <link>https://www.producthunt.com/products/openai-o3-mini</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/openai-o3-mini</guid>
+    <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Updating Claude’s constitution</title>
@@ -602,13 +640,6 @@ Points: 5
     <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
     <pubDate>Mon, 21 Dec 2026 18:55:40 +0000</pubDate>
     <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>CodespacesCloud development environments</title>
@@ -641,37 +672,6 @@ Points: 5
     <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Anthropic removes Claude feature that silently scanned your devices</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-    <pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable, w</description>
-  </item>
-  <item>
-    <title>Vibe Printing Is the Future of Manufacturing</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</link>
-    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</guid>
-    <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
-    <source>WIRED AI</source>
-    <description>Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.</description>
-  </item>
-  <item>
-    <title>刚刚，中国第一家年销百万的新势力诞生了</title>
-    <link>https://www.qbitai.com/2026/12/519965.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/519965.html</guid>
-    <pubDate>Mon, 28 Dec 2026 11:49:55 +0000</pubDate>
-    <source>量子位</source>
-    <description>在慢行业里做确定的事</description>
-  </item>
-  <item>
-    <title>Sound Generation in ChatGPT and Codex</title>
-    <link>https://www.producthunt.com/products/chatgpt</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/chatgpt</guid>
-    <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
-    <source>Product Hunt</source>
-  </item>
-  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -679,10 +679,10 @@ Points: 5
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
-    <link>https://www.iimedia.cn/c1061/109241.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
-    <pubDate>Wed, 23 Dec 2026 03:28:27 +0000</pubDate>
+    <title>艾媒咨询 | 2026-2027年中国机器人行业发展白皮书</title>
+    <link>https://www.iimedia.cn/c400/121180.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121180.html</guid>
+    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -716,24 +716,6 @@ Points: 5
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>Anthropic ignores training opt-out if your account is flagged for safety review</title>
-    <link>https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy</link>
-    <guid isPermaLink="true">https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy</guid>
-    <pubDate>Tue, 29 Dec 2026 16:08:33 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy
-Comments URL: https://news.ycombinator.com/item?id=51105698
-Points: 27
-# Comments: 3</description>
-  </item>
-  <item>
-    <title>The Situation Report</title>
-    <link>https://www.anthropic.com/features/ebola-response</link>
-    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
-    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
     <title>Inference Endpoints</title>
     <link>https://huggingface.co/inference-endpoints</link>
     <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
@@ -741,34 +723,53 @@ Points: 27
     <source>Hugging Face Trending</source>
   </item>
   <item>
-    <title>Code SecurityVulnerability detection and remediation</title>
-    <link>https://github.com/security/advanced-security/code-security</link>
-    <guid isPermaLink="true">https://github.com/security/advanced-security/code-security</guid>
-    <pubDate>Tue, 29 Dec 2026 23:36:27 +0000</pubDate>
-    <source>GitHub Trending</source>
+    <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+    <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+    <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
+    <pubDate>Tue, 29 Dec 2026 16:35:56 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
+Comments URL: https://news.ycombinator.com/item?id=51106096
+Points: 5
+# Comments: 0</description>
   </item>
   <item>
-    <title>2026-12-25 AI 日报 · 特斯拉交付首辆私人Cybercab，混元、蚂蚁、智谱、商汤开源新模型</title>
-    <link>https://daily.ai225.com/daily/2026-12-25</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 00:54:23 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>本期 AI 领域动态密集：自动驾驶方面，特斯拉完成首辆私人版 Cybercab 交付；监管方面，荷兰法院下令禁售 Meta 智能眼镜并叫停用当地数据训练模型，纽约州将新建超大规模数据中心暂停审批延至 2027 年。模型侧，腾讯混元、蚂蚁 inclusionAI、智谱与商汤分别开源 Hy4.1-flash、Ling-3.2-flash、旗舰模型 GLM-5.4 与多模态决策模型 SenseNova-Decision-4B，谷歌推出网安专用模型 Gemini Helium for cyber。此外，研究界在模型黑盒安全审计与解码稳定性上亦公布新进展。</description>
+    <title>PlayStation has been training AI on your personal data for months</title>
+    <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
+    <guid isPermaLink="true">https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</guid>
+    <pubDate>Tue, 29 Dec 2026 13:57:14 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2</description>
   </item>
   <item>
-    <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
-    <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</guid>
-    <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
+    <title>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</title>
+    <link>https://www.qbitai.com/2026/12/520088.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520088.html</guid>
+    <pubDate>Wed, 30 Dec 2026 06:13:28 +0000</pubDate>
+    <source>量子位</source>
+    <description>12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单</description>
   </item>
   <item>
-    <title>Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge workDecember 21, 2026</title>
-    <link>https://artificialanalysis.ai/articles/kimi-k3-2-flash</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/kimi-k3-2-flash</guid>
-    <pubDate>Tue, 22 Dec 2026 04:01:26 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
+    <title>Vibe Printing Is the Future of Manufacturing</title>
+    <link>https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</link>
+    <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</guid>
+    <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+    <source>WIRED AI</source>
+    <description>Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.</description>
+  </item>
+  <item>
+    <title>Sound Generation in ChatGPT and Codex</title>
+    <link>https://www.producthunt.com/products/chatgpt</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/chatgpt</guid>
+    <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
+    <source>Product Hunt</source>
+  </item>
+  <item>
+    <title>The Situation Report</title>
+    <link>https://www.anthropic.com/features/ebola-response</link>
+    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
+    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
 </channel>
 </rss>

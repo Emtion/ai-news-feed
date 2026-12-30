@@ -1,4 +1,109 @@
 {
+ "https://huggingface.co/openbmb/MiniCPM-o-5_5": {
+  "title": "openbmb/MiniCPM-o-5_5 Any-to-Any • 36B • Updated about 9 hours ago • 702 • 602",
+  "source": "Hugging Face Trending",
+  "ts": 1798643254.2186441,
+  "desc": "",
+  "ord": 21
+ },
+ "https://www.youtube.com/watch?v=sp4F6ydX6oc": {
+  "title": "Anthropic hacks Millions of Claude users [video]",
+  "source": "Hacker News 头版",
+  "ts": 1798642352.0,
+  "desc": "Article URL: https://www.youtube.com/watch?v=sp4F6ydX6oc\nComments URL: https://news.ycombinator.com/item?id=51119513\nPoints: 6\n# Comments: 0",
+  "ord": 0
+ },
+ "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "source": "The Verge AI",
+  "ts": 1798640927.0,
+  "desc": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/520243.html": {
+  "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+  "source": "量子位",
+  "ts": 1798637526.0,
+  "desc": "鸡蛋大小，5毫米精度，30米测距不衰减",
+  "ord": 0
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": {
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "source": "The Verge AI",
+  "ts": 1798635600.0,
+  "desc": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
+  "ord": 1
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": {
+  "title": "The year AI hacked it all",
+  "source": "The Verge AI",
+  "ts": 1798632000.0,
+  "desc": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or d",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/520127.html": {
+  "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+  "source": "量子位",
+  "ts": 1798631516.0,
+  "desc": "10余款新品齐发，开发者突破100万",
+  "ord": 1
+ },
+ "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+  "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "source": "The Verge AI",
+  "ts": 1798628448.0,
+  "desc": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
+  "ord": 3
+ },
+ "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": {
+  "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+  "source": "WIRED AI",
+  "ts": 1798628400.0,
+  "desc": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/520116.html": {
+  "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+  "source": "量子位",
+  "ts": 1798625608.0,
+  "desc": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/520106.html": {
+  "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+  "source": "量子位",
+  "ts": 1798618157.0,
+  "desc": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/520099.html": {
+  "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+  "source": "量子位",
+  "ts": 1798617129.0,
+  "desc": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/520088.html": {
+  "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+  "source": "量子位",
+  "ts": 1798611208.0,
+  "desc": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2026/12/520085.html": {
+  "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+  "source": "量子位",
+  "ts": 1798610788.0,
+  "desc": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+  "ord": 6
+ },
+ "https://www.producthunt.com/products/ai-usb-hub": {
+  "title": "AI USB Hub",
+  "source": "Product Hunt",
+  "ts": 1798609456.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": {
   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
   "source": "Hacker News 头版",
@@ -272,12 +377,33 @@
   "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
   "ord": 1
  },
+ "https://www.qbitai.com/2026/12/520070.html": {
+  "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+  "source": "量子位",
+  "ts": 1798537432.0,
+  "desc": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+  "ord": 7
+ },
  "https://huggingface.co/sand-ai/MAGI-2": {
   "title": "sand-ai/MAGI-2 Text-to-Video • 482B • Updated about 6 hours ago • 384",
   "source": "Hugging Face Trending",
   "ts": 1798536789.0191922,
   "desc": "",
-  "ord": 23
+  "ord": 24
+ },
+ "https://www.qbitai.com/2026/12/520049.html": {
+  "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+  "source": "量子位",
+  "ts": 1798536050.0,
+  "desc": "连夜换上DeepSeek",
+  "ord": 8
+ },
+ "https://www.qbitai.com/2026/12/520043.html": {
+  "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+  "source": "量子位",
+  "ts": 1798531100.0,
+  "desc": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+  "ord": 9
  },
  "https://www.qbitai.com/2026/12/520025.html": {
   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -788,7 +914,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 21
+  "ord": 23
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -984,7 +1110,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1166,7 +1292,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -1460,7 +1586,7 @@
   "source": "艾媒网",
   "ts": 1798107571.0787644,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://www.qbitai.com/2026/12/519324.html": {
   "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
@@ -2342,7 +2468,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -4072,131 +4198,5 @@
   "ts": 1797728177.2871466,
   "desc": "",
   "ord": 12
- },
- "https://huggingface.co/storage": {
-  "title": "Storage Buckets",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 6
- },
- "https://huggingface.co/models?pipeline_tag=text-generation": {
-  "title": "Text Generation",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 7
- },
- "https://huggingface.co/models?pipeline_tag=image-text-to-text": {
-  "title": "Image-Text-to-Text",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 8
- },
- "https://huggingface.co/models?pipeline_tag=image-to-image": {
-  "title": "Image-to-Image",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 9
- },
- "https://huggingface.co/models?pipeline_tag=text-to-speech": {
-  "title": "Text-to-Speech",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 10
- },
- "https://huggingface.co/models?library=tf": {
-  "title": ".cls-1 { fill: none; } .cls-2 { clip-path: url(#clip-path); } .cls-3 { fill: url(#linear-gradient); } .cls-4 { clip-path: url(#clip-path-2); } .cls-5 { fill: url(#linear-gradient-2); } google-tensorflow TensorFlow",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 11
- },
- "https://huggingface.co/models?library=jax": {
-  "title": ".J { stroke: #dce0df; } .K { stroke-linejoin: round; } JAX",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 12
- },
- "https://huggingface.co/models?library=transformers.js": {
-  "title": "Transformers.js",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 13
- },
- "https://huggingface.co/models?inference_provider=featherless-ai": {
-  "title": "Featherless AI",
-  "source": "Hugging Face Trending",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 14
- },
- "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
-  "title": "Don't pay Claude API rates",
-  "source": "Hacker News 头版",
-  "ts": 1797720427.0,
-  "desc": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 287\n# Comments: 148",
-  "ord": 0
- },
- "https://sshu.sh/": {
-  "title": "SSHush – a policy-aware SSH agent",
-  "source": "Hacker News 头版",
-  "ts": 1797719277.0,
-  "desc": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 20\n# Comments: 7",
-  "ord": 1
- },
- "https://huggingface.co/settings/hardware": {
-  "title": "Add your hardware",
-  "source": "Hugging Face Trending",
-  "ts": 1797718021.2980893,
-  "desc": "",
-  "ord": 15
- },
- "https://huggingface.co/Lightricks/LTX-2.5": {
-  "title": "Lightricks/LTX-2.5 Image-to-Video • Updated 23 days ago • 3.41M • 16.3k",
-  "source": "Hugging Face Trending",
-  "ts": 1797718021.2980893,
-  "desc": "",
-  "ord": 27
- },
- "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
-  "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF Text Generation • 36B • Updated about 5 hours ago • 469k • 514",
-  "source": "Hugging Face Trending",
-  "ts": 1797718021.2980893,
-  "desc": "",
-  "ord": 29
- },
- "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
-  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-  "source": "TechCrunch AI",
-  "ts": 1797713008.0,
-  "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
-  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-  "source": "TechCrunch AI",
-  "ts": 1797710757.0,
-  "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
-  "ord": 1
- },
- "https://www.manifold.security/blog/chicane-open-source-web-decoy": {
-  "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-  "source": "Hacker News 头版",
-  "ts": 1797702093.0,
-  "desc": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 4\n# Comments: 0",
-  "ord": 0
- },
- "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": {
-  "title": "Google releases an open-source tool that reduces coding agent token usage",
-  "source": "Hacker News 头版",
-  "ts": 1797699496.0,
-  "desc": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner\nComments URL: https://news.ycombinator.com/item?id=50967147\nPoints: 32\n# Comments: 10",
-  "ord": 1
  }
 }
