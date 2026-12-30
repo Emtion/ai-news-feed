@@ -8,6 +8,48 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>12月30日速递：GitHubRepository hosting, code review, a</title>
+    <description>今日要点：GitHubRepository hosting, code；AI artist crash: Spotify bigge；2026-12-30 AI 日报 · 谷歌 Gemini 模；Meta has been selling a sunny ；Meta’s AI chief called humans 
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 30 日，咱们聊聊节前这几天炸出来的几件事。
+女：节前？我怎么感觉这周比平时还热闹，你先说最要紧的。
+男：最要紧的是谷歌，圣诞假期里 Gemini 4 的 Hydrogen 和 Carbon 两个模型的部分代码被黑客偷了。
+女：圣诞夜动手，这时间点选得挺狠啊，谷歌现在什么态度？
+男：说正在配合执法部门调查，具体丢了多少、有没有外泄，目前都没细说。
+女：代码失窃这事可大可小，但接下来这条我觉得更值得琢磨。
+男：美国众议院能源与商务委员会披露，五大 AI 掌门人明年 2 月 9 日要去国会作证。
+女：哪五家？
+男：OpenAI、Anthropic、Alphabet、Meta，还有 SpaceX，主题就是 AI 安全。
+女：一边代码被偷，一边被叫去国会，这安全议题是真压不住了。
+男：第三条跟 Meta 有关，他们首席 AI 官 Alexandr Wang 在私人活动上说了番话。
+女：我看到了，说人类 stupid，还预测后 AI 社会人类不用工作。
+男：对外讲的是阳光故事，关起门来是这套说法，反差有点大。
+女：二十九岁，管着 Meta 的 AI，这话传出来，公关部门估计头都大了。
+男：第四条挺有意思，Spotify 上最大的几个 AI 艺人，半年掉了 68% 的听众。
+女：68%？这已经不是波动了，这是集体退潮吧。
+男：Hacker News 上有人专门写了篇文章，标题就叫 AI 艺人崩盘。
+女：所以听众用脚投票了，新鲜感过去之后，大家还是想听点真人的东西。
+男：第五条是索尼，PlayStation 被曝偷偷用用户个人数据训练 AI，已经好几个月了。
+女：偷偷？用户是上周才被告知的？
+男：对，自动收集的数据拿去训练，通知却拖到上周才发。
+女：这跟前面谷歌被偷代码放一起看，一个防不住外人，一个瞒着自己人。
+男：再说两条模型侧的，字节发了可编程世界模型 SeedWorld，蚂蚁也开源了新东西。
+女：还有 Sand.ai 开源 MAGI-2，全套代码权重都放出来了，国产算力适配得挺快。
+男：对，另外小鹏的何小鹏说，人形机器人三四年内利润可能超过卖车。
+女：这个我记下了，车企讲机器人故事，现在都开始算利润账了。
+男：还有几条一句话带过，OpenAI 让 iPhone 直接开发 App，英伟达投了一百多家 AI 初创。
+女：WIRED 还在聊脑机接口，说 AI 要进你的大脑了，听着有点科幻。
+男：Claude 也出了自己的办公套件，有人调侃这是职场糊弄化的又一步。
+女：行，那今天这些事串起来，其实就是安全、监管、信任三条线在同时收紧。
+男：代码被偷、国会听证、偷偷训练、AI 艺人退潮，都是同一个方向的信号。
+女：所以今天一句话总结，AI 行业跑得越快，信任这道坎就越绕不过去，咱们下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20261230</guid>
+    <pubDate>Wed, 30 Dec 2026 11:38:15 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261230.mp3" length="1345200" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月29日速递：Removing a fraud prevention test from Cl</title>
     <description>今日要点：Removing a fraud prevention te；2026-12-29 AI 日报 · 特朗普拟放行芯片管制法；AI’s gift to workers in 2027 c；6 ways to stick to your 2027 r；Trump refuses to sign tougher 
 
@@ -1272,43 +1314,6 @@
     <guid isPermaLink="false">ep-20261201</guid>
     <pubDate>Tue, 01 Dec 2026 20:00:32 +0800</pubDate>
     <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261201.mp3" length="1359321" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>11月30日速递：范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与M</title>
-    <description>今日要点：范式智能开源Phai-A1/Phai-M1：权重上线Hugg；别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝；2026-11-30 AI 日报 · Claude 可识别匿；Researchers make AI text gener；From smart contact lenses to s
-
-【本期文字稿】
-男：欢迎收听 AI 行业速递，今天是 2026 年 11 月 30 日，我是老张，咱们先聊最劲爆的一条。
-女：等等，今天最劲爆的不是黄仁勋要去国会吗？我刷到好几条了。
-男：那个也重要，但今天真正让学术圈炸锅的，是 Claude 被曝能识别匿名审稿人。
-女：这个我得追问一下，匿名审稿不是双盲的吗，它凭什么认出来？
-男：研究说只靠审稿文本的写作风格和引用习惯，就能认出超过一半的匿名审稿人。
-女：也就是说，学术匿名这层窗户纸，可能已经被大模型捅破了。
-男：对，而且同一天还有更吓人的，近二十亿条登录凭证泄露，牵扯到 OpenAI 和 ChatGPT 账户。
-女：这条我一句话总结，AI 越强，身份和隐私的漏洞就越值钱。
-男：接着聊黄仁勋，他本周要去美国国会作证，两院都要去，英伟达的总法律顾问也一起挨问。
-女：芯片巨头被叫去国会，这背后肯定不只是听汇报，是在给 AI 算力定规矩。
-男：没错，同一天还有密码学圈的大新闻，有计算机科学家说 AI 实验室可能已经突破理论密码分析。
-女：这个如果坐实，影响的可就不只是 AI 行业，是整个互联网的安全底座。
-男：说完安全，说产品。范式智能，也就是以前的第四范式，把首批自研基础模型 Phai-A1 和 Phai-M1 开源了。
-女：权重直接上 Hugging Face 和 ModelScope，这个动作挺实在的。
-男：对，国内基础模型开源又多一个玩家，开发者能直接拿来用。
-女：腾讯那边也没闲着，混元发布了 Hy3D 3.6，做 3D 大模型的。
-男：还有一条技术向的，有研究把 AI 文本生成速度提升到最多七点五倍，而且输出结果不变。
-女：不改输出只提速，这种优化对推理成本是实打实的利好。
-男：再讲个有意思的，o1 之父劝优秀学生抓紧辍学，说等毕业再来搞 AI 就晚了。
-女：这话听着刺耳，但反映的是 AI 人才争夺已经卷到校园里了。
-男：行业冷暖也有对比，SK 海力士员工人均全年奖金可能接近四百万人民币。
-女：另一边张朝阳说有点庆幸搜狐没做大模型，这钱是烧不完的。
-男：还有几条一句话带过：百度十二月十日审议首次现金股息，品胜召回近一点二万个充电宝。
-女：英伟达据称又砍了四季度游戏 GPU 供应两三成，印度那个 Rocket 也要关门了。
-男：最后一条挺浪漫，有人和 Claude 一起找到了一个矮行星候选体。
-女：所以今天的主线很清楚，AI 一边在突破能力边界，一边在逼着所有人重写安全规则。
-女：能力越猛，治理越急，这就是今天 AI 行业最真实的节奏，下期见。</description>
-    <link>https://emtion.github.io/ai-news-feed/</link>
-    <guid isPermaLink="false">ep-20261130</guid>
-    <pubDate>Mon, 30 Nov 2026 12:25:29 +0800</pubDate>
-    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261130.mp3" length="1253151" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
