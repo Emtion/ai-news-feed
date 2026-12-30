@@ -1,10 +1,129 @@
 {
+ "https://huggingface.co/storage": {
+  "title": "Storage Buckets",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 6
+ },
+ "https://huggingface.co/models?pipeline_tag=text-generation": {
+  "title": "Text Generation",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 7
+ },
+ "https://huggingface.co/models?pipeline_tag=image-text-to-text": {
+  "title": "Image-Text-to-Text",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 8
+ },
+ "https://huggingface.co/models?pipeline_tag=image-to-image": {
+  "title": "Image-to-Image",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 9
+ },
+ "https://huggingface.co/models?pipeline_tag=text-to-speech": {
+  "title": "Text-to-Speech",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 10
+ },
+ "https://huggingface.co/models?library=tf": {
+  "title": ".cls-1 { fill: none; } .cls-2 { clip-path: url(#clip-path); } .cls-3 { fill: url(#linear-gradient); } .cls-4 { clip-path: url(#clip-path-2); } .cls-5 { fill: url(#linear-gradient-2); } google-tensorflow TensorFlow",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 11
+ },
+ "https://huggingface.co/models?library=jax": {
+  "title": ".J { stroke: #dce0df; } .K { stroke-linejoin: round; } JAX",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 12
+ },
+ "https://huggingface.co/models?library=transformers.js": {
+  "title": "Transformers.js",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 13
+ },
+ "https://huggingface.co/models?inference_provider=featherless-ai": {
+  "title": "Featherless AI",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 14
+ },
+ "https://huggingface.co/settings/hardware": {
+  "title": "Add your hardware",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 15
+ },
+ "https://huggingface.co/Lightricks/LTX-2.5": {
+  "title": "Lightricks/LTX-2.5 Image-to-Video • Updated Nov 26 • 3.93M • 18.1k",
+  "source": "Hugging Face Trending",
+  "ts": 1798665729.4807951,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": {
+  "title": "Nobody asked for this AI future",
+  "source": "Hacker News 头版",
+  "ts": 1798661645.0,
+  "desc": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future\nComments URL: https://news.ycombinator.com/item?id=51123733\nPoints: 26\n# Comments: 3",
+  "ord": 0
+ },
+ "https://strict.ai/blog/peer-to-peer-mac-screen-sharing": {
+  "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+  "source": "Hacker News 头版",
+  "ts": 1798658195.0,
+  "desc": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing\nComments URL: https://news.ycombinator.com/item?id=51122864\nPoints: 21\n# Comments: 8",
+  "ord": 1
+ },
+ "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": {
+  "title": "SpaceX covertly used Anthropic AI to train Grok",
+  "source": "Hacker News 头版",
+  "ts": 1798654174.0,
+  "desc": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...https://www.reuters.com/business/media-telecom/spacex-covert...\n\nComments URL: https://news.ycombinator.com/item?id=51121955\nPoints: 297\n# Comments: 193",
+  "ord": 2
+ },
+ "https://www.jonathanlhuang.com/llms/": {
+  "title": "How LLMs work, an intuitive and visual guide",
+  "source": "Hacker News 头版",
+  "ts": 1798648709.0,
+  "desc": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 448\n# Comments: 89",
+  "ord": 3
+ },
+ "https://github.com/xraymemory/shrooms.md": {
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "Hacker News 头版",
+  "ts": 1798648475.0,
+  "desc": "Article URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 236\n# Comments: 73",
+  "ord": 4
+ },
+ "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": {
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "source": "TechCrunch AI",
+  "ts": 1798644420.0,
+  "desc": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "ord": 0
+ },
  "https://huggingface.co/openbmb/MiniCPM-o-5_5": {
   "title": "openbmb/MiniCPM-o-5_5 Any-to-Any • 36B • Updated about 9 hours ago • 702 • 602",
   "source": "Hugging Face Trending",
   "ts": 1798643254.2186441,
   "desc": "",
-  "ord": 21
+  "ord": 19
  },
  "https://www.youtube.com/watch?v=sp4F6ydX6oc": {
   "title": "Anthropic hacks Millions of Claude users [video]",
@@ -123,7 +242,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798601792.9548976,
   "desc": "",
-  "ord": 19
+  "ord": 21
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -389,7 +508,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798536789.0191922,
   "desc": "",
-  "ord": 24
+  "ord": 22
  },
  "https://www.qbitai.com/2026/12/520049.html": {
   "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
@@ -641,7 +760,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798480032.0581844,
   "desc": "",
-  "ord": 22
+  "ord": 23
  },
  "https://github.com/sponsors/explore": {
   "title": "GitHub Sponsors",
@@ -914,7 +1033,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -1285,7 +1404,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -1810,7 +1929,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -2860,7 +2979,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF Image-Text-to-Text • 28B • Updated about 5 hours ago • 1.34M • 644",
@@ -4079,124 +4198,5 @@
   "ts": 1797738480.0,
   "desc": "傅强：尊敬的余总、各位媒体朋友们，大家好。首先感谢余总邀请我参加本次地平线技术生态大会。今天我想分享的主题是：站在科技与品质的交汇口。拿到议程时，我内心其实非常忐忑。因为今天来做分享的基本上都是技术专家，而大家从我的头衔也能看出，我来自营销领域，算是个“门外汉”，所以非常紧张。其实，这种面对新领域的不确定感，对上汽大众而言也并不陌生。差不多在6年前，第一代ID.系列产品就开始进入中国新能源市场，我们先后推出了ID.4 X、ID.6 X以及ID.3。那时我们就开始在探索，怎样才能让合资品牌快速跟上中国新能源市场的变化。今天，我想借这个机会和大家聊一聊：上汽大众是从ID.系列开始如何实现智能化转型",
   "ord": 4
- },
- "https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html": {
-  "title": "地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就",
-  "source": "雷峰网",
-  "ts": 1797738120.0,
-  "desc": "各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。年终岁尾，大家聚在一起，既是回顾共同走过的这一年，也是一起眺望远方，共话下一程的方向。我们今天大会的主题是“新征程，共远征”，其实自动驾驶发展到今天早已不是一个企业要攻克的技术难题，而是一场供应链、产业链共同的远征。它既需要仰望星空的理想，也需要脚踏实地的坚守，更需要产业链伙伴在漫长岁月中彼此信任、彼此成就。我们希望地平线能够成为这场远征中最值得信赖的伙伴。11年前，我们只有一间办公室和一支初创团队，那个时候很少有人相信，一家中国初创公司能够把车规级芯片做出来，还能够真正量产上车。今",
-  "ord": 5
- },
- "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html": {
-  "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
-  "source": "雷峰网",
-  "ts": 1797737160.0,
-  "desc": "余凯：各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相比其他地方，这里依旧温暖和煦。年末相聚，我们谈的不只是地平线，而是我们共同的事业。希望在这两天里，我们能够碰撞思想、展望未来、增进情谊，享受互相交流的美好时光。今天，我想给大家分享地平线对智能驾驶和具身智能的回顾与思考。大家知道，2026年的挑战非常大，从整体的乘用车市场环境，到上下游供应链，甚至原材料，包括存储方面，“黑天鹅”与“灰犀牛”事件相继而来。2026年，地平线获得了坚实的成长。首先感谢合作伙伴对地平线的信任。在2026年，地平线交付了超过500万颗的车规级的芯片方",
-  "ord": 6
- },
- "https://www.leiphone.com/category/industrynews/IY3ANXJWFhCjYs3o.html": {
-  "title": "莎莎同款后，海尔洗衣机再发定制款小白鲨轻松洗衣房",
-  "source": "雷峰网",
-  "ts": 1797736980.0,
-  "desc": "家庭洗护消费正在从选购单台设备，转向追求系统化的场景解决方案。奥维云网消费者调研显示，超9成消费者有成套化配置意愿，但却难有真正能让人满意的方案。12月19日，海尔洗衣机联合央视新闻首发“莎莎定制款”小白鲨轻松洗衣房，将海尔全球品牌代言人孙颖莎专业、专注的运动员精神融入产品设计，以可成套、可加购的模块化场景方案回应不同家庭需求，让洗衣从家务变成轻松日常。从单品驱动到可生长、可增购的洗护场景矩阵驱动，海尔洗衣机的进阶也将为海尔智家优化盈利结构提供新支点，并推动行业整体转向拼成套场景升级，推动用户体验持续向上。从一台洗衣机，到一套可生长的轻松洗衣房今年10月，海尔官宣全球品牌代言人孙颖莎，推出的“",
-  "ord": 7
- },
- "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html": {
-  "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
-  "source": "雷峰网",
-  "ts": 1797736680.0,
-  "desc": "余凯：今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并肩作战。最近比亚迪的智驾保有量突破了441万辆，是名副其实的全民智驾践行者、推动者和普及者，地平线也非常荣幸能参与其中。回看这些年并肩同行，想问问冬生：你印象最深的是什么？比亚迪推动全民智驾，最核心的坚持又是什么？杨冬生：我印象最深的，是从智驾产业板块最初的讨论，到后来形成一致意见，再到车企从责任出发、实现技术主导的一次变革。以前，消费者、车企和智驾（企业）之间往往是互相观望的状态；而现在，我们真正实现了握手。车企必须负责任。技术究竟是什么？是给消费者提供更大的信任和使用空间",
-  "ord": 8
- },
- "https://compute.cheap/models/deepseek-v4-1-flash": {
-  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-  "source": "Hacker News 头版",
-  "ts": 1797734661.0,
-  "desc": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash\nComments URL: https://news.ycombinator.com/item?id=50972876\nPoints: 189\n# Comments: 76",
-  "ord": 0
- },
- "https://www.daniellitt.com/research-preview/": {
-  "title": "Claudnt: A chatbot that refuses every request",
-  "source": "Hacker News 头版",
-  "ts": 1797732993.0,
-  "desc": "Article URL: https://www.daniellitt.com/research-preview/\nComments URL: https://news.ycombinator.com/item?id=50972693\nPoints: 223\n# Comments: 42",
-  "ord": 1
- },
- "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
-  "title": "official documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797732277.79436,
-  "desc": "",
-  "ord": 4
- },
- "https://api-docs.deepseek.com/news/news260813/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797732277.79436,
-  "desc": "",
-  "ord": 5
- },
- "https://api-docs.deepseek.com/news/news260424/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797732277.79436,
-  "desc": "",
-  "ord": 6
- },
- "https://api-docs.deepseek.com/news/news251201/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797732277.79436,
-  "desc": "",
-  "ord": 7
- },
- "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026": {
-  "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-  "source": "Hacker News 头版",
-  "ts": 1797729746.0,
-  "desc": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\nComments URL: https://news.ycombinator.com/item?id=50972351\nPoints: 40\n# Comments: 11",
-  "ord": 0
- },
- "https://daily.ai225.com/daily/2026-12-20": {
-  "title": "2026-12-20 AI 日报 · Meta开源30B模型Muse Glimmer 1.5，Anthropic宣布限制预训练研究",
-  "source": "AI 日报 · AI225",
-  "ts": 1797728231.0,
-  "desc": "Meta正式开源300亿参数多模态稠密模型Muse Glimmer 1.5，主打消费级显卡部署与智能体编程；Anthropic则宣布自下代Opus起限制公共用户利用Claude开展预训练研究，并主动减缓研发进阶速度，引发广泛争议。行业与安全层面，Google DeepMind可解释性负责人离职警示失控风险，特斯拉得州半导体工厂投资预算暴涨至80亿美元，美空管AI系统遭遇国会举报；工程落地方面，地平线舱驾融合芯片首搭量产车型，vLLM与高校在异构强化学习与系统优化上取得实质进展。",
-  "ord": 0
- },
- "https://api-docs.deepseek.com/news/news250929/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 8
- },
- "https://api-docs.deepseek.com/news/news250120/": {
-  "title": "DeepSeek-R1 Release",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 9
- },
- "https://api-docs.deepseek.com/news/news1226/": {
-  "title": "introducing DeepSeek-V3",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 10
- },
- "https://api-docs.deepseek.com/news/news0802/": {
-  "title": "Context Caching is Available 2024/08/02",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 11
- },
- "https://api-docs.deepseek.com/news/news0725/": {
-  "title": "New API Features 2024/07/25",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797728177.2871466,
-  "desc": "",
-  "ord": 12
  }
 }
