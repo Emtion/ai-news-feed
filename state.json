@@ -1,4 +1,11 @@
 {
+ "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": {
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "source": "Hacker News 头版",
+  "ts": 1798605567.0,
+  "desc": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 72\n# Comments: 28",
+  "ord": 0
+ },
  "https://www.anthropic.com/news/risk-report-updates": {
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
   "source": "Anthropic Newsroom",
@@ -270,7 +277,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798536789.0191922,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://www.qbitai.com/2026/12/520025.html": {
   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -977,7 +984,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1159,7 +1166,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 23
+  "ord": 24
  },
  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -1278,7 +1285,7 @@
   "source": "艾媒网",
   "ts": 1798167901.033539,
   "desc": "",
-  "ord": 0
+  "ord": 1
  },
  "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF": {
   "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF Image-Text-to-Text • 28B • Updated 2 days ago • 538k • 438",
@@ -2335,7 +2342,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -4191,12 +4198,5 @@
   "ts": 1797699496.0,
   "desc": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner\nComments URL: https://news.ycombinator.com/item?id=50967147\nPoints: 32\n# Comments: 10",
   "ord": 1
- },
- "https://github.com/the-shop/mitnc": {
-  "title": "Mitnc – MIT for everyone except Anthropic license",
-  "source": "Hacker News 头版",
-  "ts": 1797696891.0,
-  "desc": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 591\n# Comments: 187",
-  "ord": 2
  }
 }

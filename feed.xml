@@ -5,7 +5,18 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 30 Dec 2026 03:37:20 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:22:48 +0000</lastBuildDate>
+  <item>
+    <title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
+    <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
+    <guid isPermaLink="true">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</guid>
+    <pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+Comments URL: https://news.ycombinator.com/item?id=51114459
+Points: 72
+# Comments: 28</description>
+  </item>
   <item>
     <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
     <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
@@ -26,17 +37,6 @@
     <guid isPermaLink="true">https://github.com/platform</guid>
     <pubDate>Wed, 30 Dec 2026 03:36:32 +0000</pubDate>
     <source>GitHub Trending</source>
-  </item>
-  <item>
-    <title>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
-    <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-    <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-    <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026
-Comments URL: https://news.ycombinator.com/item?id=51113632
-Points: 18
-# Comments: 12</description>
   </item>
   <item>
     <title>2026-12-30 AI 日报 · 谷歌 Gemini 模型代码失窃，五大 AI 掌门人将于明年 2 月赴国会作证</title>
@@ -168,6 +168,17 @@ Points: 18
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
+    <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
+    <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
+    <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026
+Comments URL: https://news.ycombinator.com/item?id=51113632
+Points: 18
+# Comments: 12</description>
+  </item>
+  <item>
     <title>Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</title>
     <link>https://www.anthropic.com/conjectures</link>
     <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
@@ -187,14 +198,6 @@ Points: 18
     <guid isPermaLink="true">https://github.com/features/copilot</guid>
     <pubDate>Tue, 29 Dec 2026 23:36:27 +0000</pubDate>
     <source>GitHub Trending</source>
-  </item>
-  <item>
-    <title>Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
-    <link>https://github.com/Kaiyao-Ge/vg-api</link>
-    <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-    <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by a</description>
   </item>
   <item>
     <title>2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重</title>
@@ -310,6 +313,14 @@ Points: 18
     <source>Hugging Face 博客</source>
   </item>
   <item>
+    <title>Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
+    <link>https://github.com/Kaiyao-Ge/vg-api</link>
+    <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
+    <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by a</description>
+  </item>
+  <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
     <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
     <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
@@ -329,17 +340,6 @@ Points: 18
     <guid isPermaLink="true">https://github.com/features/actions</guid>
     <pubDate>Tue, 29 Dec 2026 23:36:27 +0000</pubDate>
     <source>GitHub Trending</source>
-  </item>
-  <item>
-    <title>ChatGPT is not your friend</title>
-    <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
-    <guid isPermaLink="true">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
-    <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
-Comments URL: https://news.ycombinator.com/item?id=51112813
-Points: 100
-# Comments: 104</description>
   </item>
   <item>
     <title>2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点</title>
@@ -411,10 +411,10 @@ Points: 100
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 2026年中国AI智能营销白皮书</title>
-    <link>https://www.iimedia.cn/c400/111150.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/111150.html</guid>
-    <pubDate>Fri, 25 Dec 2026 03:05:01 +0000</pubDate>
+    <title>艾媒咨询 | 多模态交互 规模化应用——2026-2027年AI数字人行业用户观察报告</title>
+    <link>https://www.iimedia.cn/c400/122034.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/122034.html</guid>
+    <pubDate>Thu, 24 Dec 2026 10:19:31 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -448,6 +448,17 @@ Points: 100
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>ChatGPT is not your friend</title>
+    <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
+    <guid isPermaLink="true">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
+    <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
+Comments URL: https://news.ycombinator.com/item?id=51112813
+Points: 100
+# Comments: 104</description>
+  </item>
+  <item>
     <title>Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</title>
     <link>https://www.anthropic.com/research/aligning-claude</link>
     <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
@@ -467,17 +478,6 @@ Points: 100
     <guid isPermaLink="true">https://github.com/features/code-quality</guid>
     <pubDate>Tue, 29 Dec 2026 23:36:27 +0000</pubDate>
     <source>GitHub Trending</source>
-  </item>
-  <item>
-    <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
-    <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
-    <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
-    <pubDate>Tue, 29 Dec 2026 16:35:56 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
-Comments URL: https://news.ycombinator.com/item?id=51106096
-Points: 5
-# Comments: 0</description>
   </item>
   <item>
     <title>2026-12-27 AI 日报 · Claude 擅删科研数据引关注，SK 海力士量产 HBM4E</title>
@@ -549,10 +549,10 @@ Points: 5
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 多模态交互 规模化应用——2026-2027年AI数字人行业用户观察报告</title>
-    <link>https://www.iimedia.cn/c400/122034.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/122034.html</guid>
-    <pubDate>Thu, 24 Dec 2026 10:19:31 +0000</pubDate>
+    <title>艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书</title>
+    <link>https://www.iimedia.cn/c400/121944.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c400/121944.html</guid>
+    <pubDate>Thu, 24 Dec 2026 02:36:57 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -586,6 +586,17 @@ Points: 5
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+    <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+    <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
+    <pubDate>Tue, 29 Dec 2026 16:35:56 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
+Comments URL: https://news.ycombinator.com/item?id=51106096
+Points: 5
+# Comments: 0</description>
+  </item>
+  <item>
     <title>Updating Claude’s constitution</title>
     <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
     <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
@@ -605,17 +616,6 @@ Points: 5
     <guid isPermaLink="true">https://github.com/features/codespaces</guid>
     <pubDate>Tue, 29 Dec 2026 23:36:27 +0000</pubDate>
     <source>GitHub Trending</source>
-  </item>
-  <item>
-    <title>Anthropic ignores training opt-out if your account is flagged for safety review</title>
-    <link>https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy</link>
-    <guid isPermaLink="true">https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy</guid>
-    <pubDate>Tue, 29 Dec 2026 16:08:33 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy
-Comments URL: https://news.ycombinator.com/item?id=51105698
-Points: 27
-# Comments: 3</description>
   </item>
   <item>
     <title>2026-12-26 AI 日报 · AI 安全与测评新发现引关注，蚂蚁与阿里发布新模型</title>
@@ -679,10 +679,10 @@ Points: 27
     <source>CloudQuell 发布日志</source>
   </item>
   <item>
-    <title>艾媒咨询 | 构建物理AI训练场 打通数据-仿真-真机飞轮——2026-2027年中国空间智能产业研究现状与发展趋势白皮书</title>
-    <link>https://www.iimedia.cn/c400/121944.html</link>
-    <guid isPermaLink="true">https://www.iimedia.cn/c400/121944.html</guid>
-    <pubDate>Thu, 24 Dec 2026 02:36:57 +0000</pubDate>
+    <title>2025 年中国语音智能体用户使用AI大模型主要担心的问题数据分析</title>
+    <link>https://www.iimedia.cn/c1061/109241.html</link>
+    <guid isPermaLink="true">https://www.iimedia.cn/c1061/109241.html</guid>
+    <pubDate>Wed, 23 Dec 2026 03:28:27 +0000</pubDate>
     <source>艾媒网</source>
   </item>
   <item>
@@ -716,6 +716,17 @@ Points: 27
     <source>DeepSeek 更新日志</source>
   </item>
   <item>
+    <title>Anthropic ignores training opt-out if your account is flagged for safety review</title>
+    <link>https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy</link>
+    <guid isPermaLink="true">https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy</guid>
+    <pubDate>Tue, 29 Dec 2026 16:08:33 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy
+Comments URL: https://news.ycombinator.com/item?id=51105698
+Points: 27
+# Comments: 3</description>
+  </item>
+  <item>
     <title>The Situation Report</title>
     <link>https://www.anthropic.com/features/ebola-response</link>
     <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
@@ -735,17 +746,6 @@ Points: 27
     <guid isPermaLink="true">https://github.com/security/advanced-security/code-security</guid>
     <pubDate>Tue, 29 Dec 2026 23:36:27 +0000</pubDate>
     <source>GitHub Trending</source>
-  </item>
-  <item>
-    <title>What is "Glistening Summit"? Evidence of more fingerprinting inside Claude</title>
-    <link>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</link>
-    <guid isPermaLink="true">https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</guid>
-    <pubDate>Tue, 29 Dec 2026 15:18:47 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/
-Comments URL: https://news.ycombinator.com/item?id=51104907
-Points: 93
-# Comments: 11</description>
   </item>
   <item>
     <title>2026-12-25 AI 日报 · 特斯拉交付首辆私人Cybercab，混元、蚂蚁、智谱、商汤开源新模型</title>
