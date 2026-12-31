@@ -1,4 +1,81 @@
 {
+ "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
+  "title": "official documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 4
+ },
+ "https://api-docs.deepseek.com/news/news260813/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 5
+ },
+ "https://api-docs.deepseek.com/news/news260424/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 6
+ },
+ "https://api-docs.deepseek.com/news/news251201/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 7
+ },
+ "https://api-docs.deepseek.com/news/news250929/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 8
+ },
+ "https://api-docs.deepseek.com/news/news250120/": {
+  "title": "DeepSeek-R1 Release",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 9
+ },
+ "https://api-docs.deepseek.com/news/news1226/": {
+  "title": "introducing DeepSeek-V3",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 10
+ },
+ "https://api-docs.deepseek.com/news/news0802/": {
+  "title": "Context Caching is Available 2024/08/02",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 11
+ },
+ "https://api-docs.deepseek.com/news/news0725/": {
+  "title": "New API Features 2024/07/25",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798684841.0906749,
+  "desc": "",
+  "ord": 12
+ },
+ "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/": {
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "source": "Hacker News 头版",
+  "ts": 1798679672.0,
+  "desc": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 41\n# Comments: 4",
+  "ord": 0
+ },
+ "https://daily.ai225.com/daily/2026-12-31": {
+  "title": "2026-12-31 AI 日报 · SpaceX被曝借Claude训练Grok，Gemini失窃定性重大",
+  "source": "AI 日报 · AI225",
+  "ts": 1798678395.0,
+  "desc": "今日焦点集中于模型安全与合规。SpaceX 被曝借 Claude 训练 Grok，涉事员工遭永久封禁；Alphabet 定性 Gemini 代码失窃具重大性，Anthropic 称挫败类似入侵；新加坡现涉 AI 攻击潮，公安部预警银企直联风险。模型侧，阿里发布 Qwen-Image-3.5 与 Qwen-Audio-4，面壁智能上架 MiniCPM-o 5.5 权重，蚂蚁开源 LLaDA3.0-Air-Preview。Toner 与 EchoCUA 论文亦带来训练与智能体加速方案。",
+  "ord": 0
+ },
  "https://huggingface.co/storage": {
   "title": "Storage Buckets",
   "source": "Hugging Face Trending",
@@ -83,13 +160,6 @@
   "desc": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future\nComments URL: https://news.ycombinator.com/item?id=51123733\nPoints: 26\n# Comments: 3",
   "ord": 0
  },
- "https://strict.ai/blog/peer-to-peer-mac-screen-sharing": {
-  "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-  "source": "Hacker News 头版",
-  "ts": 1798658195.0,
-  "desc": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing\nComments URL: https://news.ycombinator.com/item?id=51122864\nPoints: 21\n# Comments: 8",
-  "ord": 1
- },
  "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": {
   "title": "SpaceX covertly used Anthropic AI to train Grok",
   "source": "Hacker News 头版",
@@ -123,7 +193,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798643254.2186441,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://www.youtube.com/watch?v=sp4F6ydX6oc": {
   "title": "Anthropic hacks Millions of Claude users [video]",
@@ -242,7 +312,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798601792.9548976,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -1033,7 +1103,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -1411,7 +1481,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 25
+  "ord": 24
  },
  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -1929,7 +1999,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 18
+  "ord": 21
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -2972,7 +3042,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
@@ -4128,75 +4198,5 @@
   "ts": 1797749580.0,
   "desc": "潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，集中呈现了智电时代下，软硬协同的技术成果与生态共创的量产实践。从智驾普惠到具身落地：物理AI迈入发展新周期过去几年，智能驾驶的命题是“从高端选配走向全民普及”。当规模化阶段到来，智驾沉淀的感知、决策与计算能力正向机器人、无人车、工业智能等场",
   "ord": 3
- },
- "https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html": {
-  "title": "圆桌论坛：链接全球生态，激活智能驾驶出海新动能",
-  "source": "雷峰网",
-  "ts": 1797749160.0,
-  "desc": "主持人：今天的第2场圆桌，我们聊的话题是全球化。其实今天好多嘉宾已经聊到这个话题了。的的确确，随着中国智能驾驶行业不断积累技术和量产经验，越来越多的中国智驾产品已经走上了国际舞台。接下来我们就展开讨论一下全球化这个话题。第2场圆桌的主题是“链接全球生态，激活智能驾驶出海新动能”。这场圆桌我们特别邀请到了同济大学汽车与能源学院教授朱西产教授担任主持人。朱教授长期深耕汽车领域，在汽车行业市场、智能汽车测试评价及新能源汽车安全等方面拥有深厚的研究积累和丰富的行业经验。共同参与讨论的嘉宾还有：上汽国际副总经理王瑞先生，iCAR研究院副院长蒋浩然先生，福瑞泰克董事长兼CEO张林博士，麦格纳电子中国区副总",
-  "ord": 4
- },
- "https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html": {
-  "title": "台积电罗镇球：先进工艺助力AI时代智能汽车新征程",
-  "source": "雷峰网",
-  "ts": 1797748680.0,
-  "desc": "罗镇球：尊敬的余凯博士，各位地平线生态伙伴，汽车与科技界的朋友们，大家上午好。非常荣幸代表台积电参加第二届地平线技术生态大会。我刚刚在进场前看到外场40多款搭载地平线方案的量产车，还有50多个基于地瓜方案的智能机器人，真切地感受到了整个生态的蓬勃生机。前阵子我也亲自试驾了最新版的HSD，它的丝滑流畅比我这个老司机开得还要稳。车上还有活泼的咖咖虾一路陪我聊天，甚至还陪我和余博士一起唱卡拉 OK，确实让人印象深刻。相信在座也有不少好朋友，亲身领略过从尝鲜到日常好用的智驾体验蜕变。我想，这种蜕变正是大会主题从去年“向高同行”升级到今年“新征程·共远征”的最佳注脚。它务实地映射出智驾产业从技术突破走向",
-  "ord": 5
- },
- "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF": {
-  "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF Image-Text-to-Text • 28B • Updated about 6 hours ago • 134k • 360",
-  "source": "Hugging Face Trending",
-  "ts": 1797747460.9634776,
-  "desc": "",
-  "ord": 28
- },
- "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": {
-  "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
-  "source": "雷峰网",
-  "ts": 1797742860.0,
-  "desc": "大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。    作者丨卢纪锴    编辑丨齐铖湧                                                                                                       就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。长程任务跨度暴涨 10 倍，来到 7 分钟，却依旧被网友调侃 \"最后一舞\"。这个调侃针对的其实不是 π₁ 本身，是它发布的时机。两天前，12 月 14 日，OpenAI 推出 Skydiv",
-  "ord": 6
- },
- "https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html": {
-  "title": "长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分工",
-  "source": "雷峰网",
-  "ts": 1797739860.0,
-  "desc": "陶吉：各位同仁上午好。非常感谢地平线的邀请，来到这个生态大会。今天想和大家分享长安与地平线在自主研发“天枢领航”上的实践，共同探讨我们的产业分工与未来。我也了解到今年是第 2 届大会。其实去年也邀请过我，当时没好意思过来，因为我们还在全力的研发过程中。今年，我们带着产品“天枢领航”来到了地平线的大会。基于地平线的 J6P 和 J6M，我们今年量产落地了两款产品：天枢领航 Ultra 和天枢领航 Pro。其中 Ultra 基于J6P，实现了全场景、全功能覆盖，包括车位到车位、交互式领航等，将能力上限推至天花板。而天枢领航 Pro 基于 J6M，主打高性价比与普惠，已下沉至 10 万级车型；它同样",
-  "ord": 0
- },
- "https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html": {
-  "title": "neueHCT厉飚：以通用智能移动底座，连接全球每一程美好出行",
-  "source": "雷峰网",
-  "ts": 1797738840.0,
-  "desc": "厉飚：各位来宾、各位行业伙伴们，大家好，我是来自智驾新程neueHCT的厉飚。很高兴今天能来到2026地平线技术生态大会，跟大家分享过去这段时间我们对于移动出行，以及智驾全球化的一些思考，还有我们所取得的一些阶段性成果。今天我想围绕的主题是：以通用移动智能为底座，连接全球每一程美好出行。HCT定位是一家服务全球移动出行行业的科技公司。我们始终面向全球市场，向客户提供领先的智能辅助驾驶产品，帮助和支持我们的Tier 1以及OEM客户在全球范围内实现量产落地。我们的使命是实现智能驾驶平权，让全球每一个人的出行更安全、更便捷。但要实现 AI 技术在物理世界落地的目标，光有好的算法和软件是不够的，这是",
-  "ord": 1
- },
- "https://www.leiphone.com/category/industrynews/gLHJenBtja5VEKog.html": {
-  "title": "地平线黄畅：In China for China——酷睿程的智驾交付之路",
-  "source": "雷峰网",
-  "ts": 1797738720.0,
-  "desc": "黄畅：各位尊敬的嘉宾，可爱的观众们，大家下午好，我是黄畅，如主持人所介绍的，我有两个身份，一个是地平线联合创始人，2015年和余凯一起创立了地平线这家公司，在大多数时间里我都醉心于核心技术，包括软件和硬件领域的研发与创新。另一个身份是酷睿程CTO，在过去的一段时间里面，我的重心变成了如何和大众集团一起，去打造一个全新形态的交付型研发组织，既高效又克制，同时能够满足市场竞争的需求与客户的殷切期待，在这个过程中有许多收获和心得，也是借这个机会、这个场合和大家一起分享。接下来我先简单介绍一下酷睿程成立的背景。酷睿程是一家比较特殊的公司，成立之初，大家往往带着一种特殊的眼光看待。在2023年这样一个特",
-  "ord": 2
- },
- "https://www.leiphone.com/category/transportation/gLHJenBtja5VEKog.html": {
-  "title": "地平线黄畅：In China for China——酷睿程的智驾交付之路",
-  "source": "雷峰网",
-  "ts": 1797738720.0,
-  "desc": "黄畅：各位尊敬的嘉宾，可爱的观众们，大家下午好，我是黄畅，如主持人所介绍的，我有两个身份，一个是地平线联合创始人，2015年和余凯一起创立了地平线这家公司，在大多数时间里我都醉心于核心技术，包括软件和硬件领域的研发与创新。另一个身份是酷睿程CTO，在过去的一段时间里面，我的重心变成了如何和大众集团一起，去打造一个全新形态的交付型研发组织，既高效又克制，同时能够满足市场竞争的需求与客户的殷切期待，在这个过程中有许多收获和心得，也是借这个机会、这个场合和大家一起分享。接下来我先简单介绍一下酷睿程成立的背景。酷睿程是一家比较特殊的公司，成立之初，大家往往带着一种特殊的眼光看待。在2023年这样一个特",
-  "ord": 9
- },
- "https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html": {
-  "title": "奇瑞汽车胡伟龙：技术向新，聚力致远",
-  "source": "雷峰网",
-  "ts": 1797738600.0,
-  "desc": " 胡伟龙：各位来宾、各位朋友，大家好。很荣幸受邀参加“新征程 共远征”——2026地平线技术生态大会，我是来自奇瑞的胡伟龙。接下来围绕“技术向新，聚力致远”这一主题，我将从奇瑞全球化的发展、Chery AWE大模型、猎鹰辅助驾驶以及我们与地平线的协同实践，和大家一起展开交流。奇瑞的智能化发展，首先是扎根于全球市场和全球用户。目前我们的产品已经覆盖了全球130多个国家和地区，获得了超过2000万车主的信赖。这组数字的背后，不仅仅是销售规模的增长，更重要的是奇瑞已经在不同国家的道路环境、用户习惯以及不同的法规体系下，都接受了长期的检验。要服务好全球用户，首先我们需要尊重不同区域真实的出行需求。中东",
-  "ord": 3
- },
- "https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html": {
-  "title": "上汽大众傅强：站在科技与品质的交汇口",
-  "source": "雷峰网",
-  "ts": 1797738480.0,
-  "desc": "傅强：尊敬的余总、各位媒体朋友们，大家好。首先感谢余总邀请我参加本次地平线技术生态大会。今天我想分享的主题是：站在科技与品质的交汇口。拿到议程时，我内心其实非常忐忑。因为今天来做分享的基本上都是技术专家，而大家从我的头衔也能看出，我来自营销领域，算是个“门外汉”，所以非常紧张。其实，这种面对新领域的不确定感，对上汽大众而言也并不陌生。差不多在6年前，第一代ID.系列产品就开始进入中国新能源市场，我们先后推出了ID.4 X、ID.6 X以及ID.3。那时我们就开始在探索，怎样才能让合资品牌快速跟上中国新能源市场的变化。今天，我想借这个机会和大家聊一聊：上汽大众是从ID.系列开始如何实现智能化转型",
-  "ord": 4
  }
 }
