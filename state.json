@@ -1,4 +1,53 @@
 {
+ "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF": {
+  "title": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF Image-Text-to-Text • 95B • Updated 7 days ago • 1.11M • 506",
+  "source": "Hugging Face Trending",
+  "ts": 1798714311.4991972,
+  "desc": "",
+  "ord": 29
+ },
+ "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": {
+  "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+  "source": "WIRED AI",
+  "ts": 1798713000.0,
+  "desc": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+  "ord": 0
+ },
+ "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": {
+  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "source": "Hacker News 头版",
+  "ts": 1798708593.0,
+  "desc": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\nComments URL: https://news.ycombinator.com/item?id=51130327\nPoints: 61\n# Comments: 12",
+  "ord": 0
+ },
+ "https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+  "title": "Claude Sift Beacon Evidence",
+  "source": "Hacker News 头版",
+  "ts": 1798707046.0,
+  "desc": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\nComments URL: https://news.ycombinator.com/item?id=51130170\nPoints: 197\n# Comments: 75",
+  "ord": 1
+ },
+ "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging": {
+  "title": "California outlaws free AI tools that won't tag your pictures",
+  "source": "Hacker News 头版",
+  "ts": 1798704001.0,
+  "desc": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 91\n# Comments: 28",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/520277.html": {
+  "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+  "source": "量子位",
+  "ts": 1798688483.0,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/520260.html": {
+  "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+  "source": "量子位",
+  "ts": 1798687013.0,
+  "desc": "让前沿模型真正服务于生产",
+  "ord": 1
+ },
  "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
   "title": "official documentation",
   "source": "DeepSeek 更新日志",
@@ -151,7 +200,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798665729.4807951,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": {
   "title": "Nobody asked for this AI future",
@@ -193,7 +242,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798643254.2186441,
   "desc": "",
-  "ord": 18
+  "ord": 17
  },
  "https://www.youtube.com/watch?v=sp4F6ydX6oc": {
   "title": "Anthropic hacks Millions of Claude users [video]",
@@ -578,7 +627,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798536789.0191922,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://www.qbitai.com/2026/12/520049.html": {
   "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
@@ -830,7 +879,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798480032.0581844,
   "desc": "",
-  "ord": 23
+  "ord": 22
  },
  "https://github.com/sponsors/explore": {
   "title": "GitHub Sponsors",
@@ -1299,7 +1348,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 26
+  "ord": 24
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1474,7 +1523,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 17
+  "ord": 18
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -1999,7 +2048,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 21
+  "ord": 23
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -2657,7 +2706,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -3049,7 +3098,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF Image-Text-to-Text • 28B • Updated about 5 hours ago • 1.34M • 644",
@@ -4149,54 +4198,5 @@
   "ts": 1797758399.0,
   "desc": "一方客厅养一方机器人，专治买完吃灰",
   "ord": 5
- },
- "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/": {
-  "title": "Can Archives Remain Open in the Age of AI?",
-  "source": "Hacker News 头版",
-  "ts": 1797753106.0,
-  "desc": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/\nComments URL: https://news.ycombinator.com/item?id=50974465\nPoints: 14\n# Comments: 3",
-  "ord": 1
- },
- "https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html": {
-  "title": "博世陈大宇：全球视眼，将中国智驾带向更广阔的市场",
-  "source": "雷峰网",
-  "ts": 1797751800.0,
-  "desc": "陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻。所以今天我想跟大家聊一个正在发生、且正在重塑行业的话题，就是中国智能驾驶出海。我们可以看看现状。第一页有两个基本判断：第一，中国已成为智驾的创新策源地。除了大家都知道的特斯拉确实很强外，大量创新其实都发生在中国。看数据，L2 辅助驾驶普及率已从 2023 年的 30% 提升到今年的 70%，中国进入大规模普及阶段；高阶辅助驾驶去年从 9% 直接涨到",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/518022.html": {
-  "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-  "source": "量子位",
-  "ts": 1797750706.0,
-  "desc": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-  "ord": 6
- },
- "https://www.qbitai.com/2026/12/518015.html": {
-  "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-  "source": "量子位",
-  "ts": 1797750265.0,
-  "desc": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-  "ord": 7
- },
- "https://www.qbitai.com/2026/12/518018.html": {
-  "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-  "source": "量子位",
-  "ts": 1797750156.0,
-  "desc": "A社禁止外人用Claude研究预训练，自家模型却不受限",
-  "ord": 8
- },
- "https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html": {
-  "title": "地平线余凯：闭幕致辞",
-  "source": "雷峰网",
-  "ts": 1797749760.0,
-  "desc": "感谢大家来参加生态大会。这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我相信我们每年在这边的汇聚，其实都能感受到这样一个时代前进的脉搏。同样，面对科技如此飞速变化的时代，每天早上我们一醒来，只要一看新闻、一刷资讯，就能看到新的科技突破。我觉得这既带来了兴奋，同样也会带来焦虑。我们会思考：在这样一个时代变化的大潮里，",
-  "ord": 2
- },
- "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html": {
-  "title": "共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办",
-  "source": "雷峰网",
-  "ts": 1797749580.0,
-  "desc": "潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，集中呈现了智电时代下，软硬协同的技术成果与生态共创的量产实践。从智驾普惠到具身落地：物理AI迈入发展新周期过去几年，智能驾驶的命题是“从高端选配走向全民普及”。当规模化阶段到来，智驾沉淀的感知、决策与计算能力正向机器人、无人车、工业智能等场",
-  "ord": 3
  }
 }
