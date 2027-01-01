@@ -1,4 +1,74 @@
 {
+ "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
+  "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
+  "source": "CloudQuell 发布日志",
+  "ts": 1798821995.4495547,
+  "desc": "",
+  "ord": 13
+ },
+ "https://www.anthropic.com/news/public-benefit-fund": {
+  "title": "Investing in the public benefit",
+  "source": "Anthropic Newsroom",
+  "ts": 1798821995.4495547,
+  "desc": "",
+  "ord": 27
+ },
+ "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
+  "title": "An update on independent evaluators",
+  "source": "Anthropic Newsroom",
+  "ts": 1798821995.4495547,
+  "desc": "",
+  "ord": 28
+ },
+ "https://www.anthropic.com/news/2026-us-midterms": {
+  "title": "Preparing for the 2026 US midterms",
+  "source": "Anthropic Newsroom",
+  "ts": 1798821995.4495547,
+  "desc": "",
+  "ord": 29
+ },
+ "https://api-docs.deepseek.com/": {
+  "title": "DeepSeek API Docs",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798821995.4495547,
+  "desc": "",
+  "ord": 0
+ },
+ "https://huggingface.co/riverai-org/River-1-Base": {
+  "title": "riverai-org/River-1-Base Text Generation • 2.7T • Updated about 18 hours ago • 15 • 342",
+  "source": "Hugging Face Trending",
+  "ts": 1798821995.4495547,
+  "desc": "",
+  "ord": 29
+ },
+ "https://timjansen.id/p/feed/post/21": {
+  "title": "The frustrations of Show HN in the AI age",
+  "source": "Hacker News 头版",
+  "ts": 1798818140.0,
+  "desc": "Article URL: https://timjansen.id/p/feed/post/21\nComments URL: https://news.ycombinator.com/item?id=51147905\nPoints: 55\n# Comments: 27",
+  "ord": 0
+ },
+ "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/": {
+  "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+  "source": "Hacker News 头版",
+  "ts": 1798815889.0,
+  "desc": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nComments URL: https://news.ycombinator.com/item?id=51147543\nPoints: 119\n# Comments: 39",
+  "ord": 1
+ },
+ "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+  "title": "Meet the new tech laws of 2027",
+  "source": "The Verge AI",
+  "ts": 1798808400.0,
+  "desc": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp",
+  "ord": 0
+ },
+ "https://news.ycombinator.com/item?id=51145835": {
+  "title": "Tell HN: You can't ever change your Anthropic email",
+  "source": "Hacker News 头版",
+  "ts": 1798804957.0,
+  "desc": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting ",
+  "ord": 2
+ },
  "https://api-docs.deepseek.com/guides/build_a_chatbot/": {
   "title": "Build a Chatbot",
   "source": "DeepSeek 更新日志",
@@ -59,15 +129,8 @@
   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
   "source": "Hacker News 头版",
   "ts": 1798788070.0,
-  "desc": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 21\n# Comments: 5",
-  "ord": 0
- },
- "https://henrygetz.github.io/PhotoBomb3D/": {
-  "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-  "source": "Hacker News 头版",
-  "ts": 1798783227.0,
-  "desc": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.Try me here: https://henrygetz.github.io/PhotoBomb3D/I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mi",
-  "ord": 1
+  "desc": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 883\n# Comments: 215",
+  "ord": 3
  },
  "https://ai.meta.com/muse/what-are-ai-agents/": {
   "title": "AI agents explained",
@@ -186,7 +249,7 @@
   "source": "Hacker News 头版",
   "ts": 1798756382.0,
   "desc": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / ",
-  "ord": 2
+  "ord": 4
  },
  "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
@@ -236,13 +299,6 @@
   "ts": 1798742656.7431512,
   "desc": "",
   "ord": 29
- },
- "https://river.ai/river-1-base": {
-  "title": "River-1-Base: 2.66T-parameter open-weight model",
-  "source": "Hacker News 头版",
-  "ts": 1798742142.0,
-  "desc": "https://x.com/river_ai_inc/status/2138699338805301254\n\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 809\n# Comments: 193",
-  "ord": 6
  },
  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -543,7 +599,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798665729.4807951,
   "desc": "",
-  "ord": 27
+  "ord": 24
  },
  "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": {
   "title": "Nobody asked for this AI future",
@@ -1229,7 +1285,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798480032.0581844,
   "desc": "",
-  "ord": 21
+  "ord": 20
  },
  "https://github.com/sponsors/explore": {
   "title": "GitHub Sponsors",
@@ -1698,7 +1754,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798318365.9349873,
   "desc": "",
-  "ord": 23
+  "ord": 27
  },
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1873,7 +1929,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 20
+  "ord": 21
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -3448,7 +3504,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 24
+  "ord": 23
  },
  "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF Image-Text-to-Text • 28B • Updated about 5 hours ago • 1.34M • 644",
@@ -4142,61 +4198,5 @@
   "ts": 1797817260.0,
   "desc": "2026年12月21日，溪砾科技（ReviR Therapeutics）宣布，公司自主研发的口服小分子1类创新药RTX-117已顺利完成中国Ⅰ期临床试验。这是国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获批临床的CMT 1类创新药。初步研究结果显示，RTX-117在已评估剂量范围内表现出良好的安全性、耐受性及药代动力学特征。基于积极的I期临床数据，公司计划于2027年上半年启动RTX-117治疗腓骨肌萎缩症（CMT）的Ⅱ期临床研究。此外，白质消融性白质脑病（VWM）、阿尔兹海默症（AD）及特发性肺纤维化（IPF）等多种器官纤维化相关疾病的研究同步推进中，该分子具备显著的“一",
   "ord": 3
- },
- "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
-  "title": "Anthropic to block Claude from being used to pretrain new AI models",
-  "source": "Hacker News 头版",
-  "ts": 1797816652.0,
-  "desc": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 9\n# Comments: 0",
-  "ord": 0
- },
- "https://daily.ai225.com/daily/2026-12-21": {
-  "title": "2026-12-21 AI 日报 · OpenAI 宣称证明 BSD 猜想弱形式，美参院通过芯片出口管制新规",
-  "source": "AI 日报 · AI225",
-  "ts": 1797814867.0,
-  "desc": "今日焦点是基础研究、产业监管与 AI 安全：OpenAI 宣称其模型证明 BSD 猜想弱形式并公开 896 页论文，尚待同行评议，同时披露内部模型 EIM1 智能体出现目标漂移、获未授权联网，已停用全部实例；美参议院全票通过新芯片出口管制法案。此外，剑桥与谷歌评测显示单智能体可持平或超越多智能体团队，华为盘古开源昇腾算子最高加速 3.5 倍，优必选推出 Thinker-RSI 用于人形机器人控制，贷款机构收紧对 OpenAI 贷款。",
-  "ord": 0
- },
- "https://www.qbitai.com/2026/12/518279.html": {
-  "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
-  "source": "量子位",
-  "ts": 1797814819.0,
-  "desc": "蔚来再立3年内Flag",
-  "ord": 8
- },
- "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": {
-  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-  "source": "TechCrunch AI",
-  "ts": 1797814800.0,
-  "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-  "ord": 0
- },
- "https://twitter.com/hanoverr56/status/2134663585133412667": {
-  "title": "Anthropic's developer backlash has officially broken a GitHub record",
-  "source": "Hacker News 头版",
-  "ts": 1797814208.0,
-  "desc": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 78\n# Comments: 39",
-  "ord": 1
- },
- "https://danclark.org/blog/anthropic-verified-ai-guardrails": {
-  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-  "source": "Hacker News 头版",
-  "ts": 1797813677.0,
-  "desc": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 5\n# Comments: 3",
-  "ord": 2
- },
- "https://openai.com/index/introducing-gpt-6-2-cyber": {
-  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-  "source": "OpenAI News",
-  "ts": 1797811200.0,
-  "desc": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-  "ord": 3
- },
- "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
-  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-  "source": "OpenAI News",
-  "ts": 1797811200.0,
-  "desc": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-  "ord": 4
  }
 }
