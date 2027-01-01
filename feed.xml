@@ -5,30 +5,36 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 31 Dec 2026 18:44:59 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:33:24 +0000</lastBuildDate>
+  <item>
+    <title>Artificial Analysis</title>
+    <link>https://artificialanalysis.ai/</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
+    <pubDate>Mon, 21 Dec 2026 02:25:26 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Ask HN: What explains Anthropic's recent string of unpopular decisions?</title>
+    <link>https://news.ycombinator.com/item?id=51140488</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51140488</guid>
+    <pubDate>Thu, 31 Dec 2026 23:58:38 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Over the past month, many Anthropic decisions have completely changed how I see the company:- An Anthropic RL researcher wrote in a since-deleted personal post that "Claude should be allowed to kill in some circumstances," and later that "The elite who are in control do not need to be human" (https:</description>
+  </item>
+  <item>
+    <title>AI is coming up with math that even experts find strange</title>
+    <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
+    <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>AI may be coming up with ideas of its own now, including a strange new kind of math.</description>
+  </item>
   <item>
     <title>Container Repos</title>
     <link>https://huggingface.co/containers</link>
     <guid isPermaLink="true">https://huggingface.co/containers</guid>
     <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
-    <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</guid>
-    <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.</description>
-  </item>
-  <item>
-    <title>Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
-    <link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
-    <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</guid>
-    <pubDate>Thu, 31 Dec 2026 16:22:24 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
-Comments URL: https://ne</description>
   </item>
   <item>
     <title>2026’s biggest power play</title>
@@ -90,11 +96,11 @@ Comments URL: https://ne</description>
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Artificial Analysis</title>
-    <link>https://artificialanalysis.ai/</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:25:26 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
+    <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+    <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/agentic-resource-discovery</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <source>Hugging Face 博客</source>
   </item>
   <item>
     <title>60 of our biggest announcements in 2026</title>
@@ -158,37 +164,37 @@ Comments URL: https://ne</description>
     <description>An early assessment of Google DeepMind’s built-in security oversight agent.</description>
   </item>
   <item>
-    <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-    <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-    <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
-    <source>Hugging Face 博客</source>
+    <title>Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI modelsDecember 31, 2026</title>
+    <link>https://artificialanalysis.ai/articles/grok-5</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/grok-5</guid>
+    <pubDate>Fri, 01 Jan 2027 00:32:57 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Team &amp; Enterprise</title>
-    <link>https://huggingface.co/enterprise</link>
-    <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>How to get the AI pop-ups in your Google Docs to go away</title>
-    <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
-    <pubDate>Wed, 30 Dec 2026 15:27:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.</description>
-  </item>
-  <item>
-    <title>OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</title>
-    <link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</link>
-    <guid isPermaLink="true">https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</guid>
-    <pubDate>Thu, 31 Dec 2026 15:09:24 +0000</pubDate>
+    <title>Plaud – Cybersecurity Incident</title>
+    <link>https://security.plaud.ai/notice</link>
+    <guid isPermaLink="true">https://security.plaud.ai/notice</guid>
+    <pubDate>Thu, 31 Dec 2026 23:32:05 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/
-Comments URL: https://news.ycombinator.com/item?id=51133791
-Points: 162
-# Comments: 163</description>
+    <description>Article URL: https://security.plaud.ai/notice
+Comments URL: https://news.ycombinator.com/item?id=51140232
+Points: 17
+# Comments: 5</description>
+  </item>
+  <item>
+    <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+    <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</guid>
+    <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.</description>
+  </item>
+  <item>
+    <title>Storage Buckets</title>
+    <link>https://huggingface.co/storage</link>
+    <guid isPermaLink="true">https://huggingface.co/storage</guid>
+    <pubDate>Wed, 30 Dec 2026 21:22:09 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
@@ -251,11 +257,11 @@ Points: 162
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizonsDecember 24, 2026</title>
-    <link>https://artificialanalysis.ai/articles/deeprsi-v1-1</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/deeprsi-v1-1</guid>
-    <pubDate>Thu, 24 Dec 2026 22:52:34 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
+    <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+    <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+    <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+    <source>Hugging Face 博客</source>
   </item>
   <item>
     <title>The latest AI news we announced in December 2026</title>
@@ -303,37 +309,34 @@ Points: 162
     <description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
   </item>
   <item>
-    <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
-    <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
-    <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
-    <source>Hugging Face 博客</source>
+    <title>DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizonsDecember 24, 2026</title>
+    <link>https://artificialanalysis.ai/articles/deeprsi-v1-1</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/deeprsi-v1-1</guid>
+    <pubDate>Thu, 24 Dec 2026 22:52:34 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Hugging Face PRO</title>
-    <link>https://huggingface.co/pro</link>
-    <guid isPermaLink="true">https://huggingface.co/pro</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
-    <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</guid>
-    <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
-  </item>
-  <item>
-    <title>ChatGPT Desktop uploads local code with training and analytics off</title>
-    <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-    <guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
-    <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+    <title>Tattle HN: Opus 5.5 is aggressivly checking licenses</title>
+    <link>https://news.ycombinator.com/item?id=51139671</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51139671</guid>
+    <pubDate>Thu, 31 Dec 2026 22:33:02 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
-Comments URL: https://news.ycombinator.com/item?id=51133672
-Points: 878
-# Comments: 330</description>
+    <description>Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / </description>
+  </item>
+  <item>
+    <title>How to get the AI pop-ups in your Google Docs to go away</title>
+    <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
+    <pubDate>Wed, 30 Dec 2026 15:27:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.</description>
+  </item>
+  <item>
+    <title>Text Generation</title>
+    <link>https://huggingface.co/models?pipeline_tag=text-generation</link>
+    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=text-generation</guid>
+    <pubDate>Wed, 30 Dec 2026 21:22:09 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
@@ -396,11 +399,11 @@ Points: 878
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluationDecember 22, 2026</title>
-    <link>https://artificialanalysis.ai/articles/vials-aa-v2</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/vials-aa-v2</guid>
-    <pubDate>Wed, 23 Dec 2026 02:18:27 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
+    <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+    <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+    <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+    <source>Hugging Face 博客</source>
   </item>
   <item>
     <title>6 ways to stick to your 2027 resolutions with Search</title>
@@ -448,30 +451,37 @@ Points: 878
     <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
   </item>
   <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluationDecember 22, 2026</title>
+    <link>https://artificialanalysis.ai/articles/vials-aa-v2</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/vials-aa-v2</guid>
+    <pubDate>Wed, 23 Dec 2026 02:18:27 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
-    <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</description>
-  </item>
-  <item>
-    <title>Unrequested "safety" changes by Claude</title>
-    <link>https://claude-safety-audit.hambonethewise.workers.dev</link>
-    <guid isPermaLink="true">https://claude-safety-audit.hambonethewise.workers.dev</guid>
-    <pubDate>Thu, 31 Dec 2026 13:49:01 +0000</pubDate>
+    <title>Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
+    <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+    <guid isPermaLink="true">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</guid>
+    <pubDate>Thu, 31 Dec 2026 22:05:10 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://claude-safety-audit.hambonethewise.workers.dev
-Comments URL: https://news.ycombinator.com/item?id=51132673
-Points: 81
-# Comments: 19</description>
+    <description>Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
+Comments URL: https://news.ycombinator.com/item?id=51139415
+Points: 94
+# Comments: 53</description>
+  </item>
+  <item>
+    <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
+    <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</guid>
+    <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
+  </item>
+  <item>
+    <title>Image-Text-to-Text</title>
+    <link>https://huggingface.co/models?pipeline_tag=image-text-to-text</link>
+    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=image-text-to-text</guid>
+    <pubDate>Wed, 30 Dec 2026 21:22:09 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>The year AI hacked it all</title>
@@ -534,13 +544,6 @@ Points: 81
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2December 21, 2026</title>
-    <link>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</guid>
-    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
     <title>70 of our most helpful tips and prompts of 2026</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
     <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</guid>
@@ -586,30 +589,37 @@ Points: 81
     <description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</description>
   </item>
   <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2December 21, 2026</title>
+    <link>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</guid>
+    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
-    <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</guid>
-    <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</description>
-  </item>
-  <item>
-    <title>Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</title>
-    <link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
-    <guid isPermaLink="true">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</guid>
-    <pubDate>Thu, 31 Dec 2026 09:16:33 +0000</pubDate>
+    <title>Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
+    <link>https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</link>
+    <guid isPermaLink="true">https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</guid>
+    <pubDate>Thu, 31 Dec 2026 22:05:00 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite
-Comments URL: https://news.ycombinator.com/item?id=51130327
-Points: 61
-# Comments: 12</description>
+    <description>Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf
+Comments URL: https://news.ycombinator.com/item?id=51139410
+Points: 16
+# Comments: 1</description>
+  </item>
+  <item>
+    <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
+    <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</description>
+  </item>
+  <item>
+    <title>Image-to-Image</title>
+    <link>https://huggingface.co/models?pipeline_tag=image-to-image</link>
+    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=image-to-image</guid>
+    <pubDate>Wed, 30 Dec 2026 21:22:09 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
@@ -672,13 +682,6 @@ Points: 61
     <source>GitHub Trending</source>
   </item>
   <item>
-    <title>SubQ Savant 1.5 scores 51 on the Coding Agent IndexDecember 21, 2026</title>
-    <link>https://artificialanalysis.ai/articles/subq-savant-1-5</link>
-    <guid isPermaLink="true">https://artificialanalysis.ai/articles/subq-savant-1-5</guid>
-    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
-    <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
     <title>LLM API pricing comparison (all providers)</title>
     <link>https://www.cloudquell.com/blog/llm-api-pricing-comparison/</link>
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
@@ -716,30 +719,34 @@ Points: 61
     <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</description>
   </item>
   <item>
-    <title>Inference Endpoints</title>
-    <link>https://huggingface.co/inference-endpoints</link>
-    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
-    <pubDate>Sun, 20 Dec 2026 13:17:35 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>SubQ Savant 1.5 scores 51 on the Coding Agent IndexDecember 21, 2026</title>
+    <link>https://artificialanalysis.ai/articles/subq-savant-1-5</link>
+    <guid isPermaLink="true">https://artificialanalysis.ai/articles/subq-savant-1-5</guid>
+    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
+    <source>Artificial Analysis 智力指数榜</source>
   </item>
   <item>
-    <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
-    <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</guid>
-    <pubDate>Tue, 29 Dec 2026 16:05:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.</description>
-  </item>
-  <item>
-    <title>Claude Sift Beacon Evidence</title>
-    <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-    <guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
-    <pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
+    <title>Ask HN: Good Alternatives to Claude?</title>
+    <link>https://news.ycombinator.com/item?id=51139409</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51139409</guid>
+    <pubDate>Thu, 31 Dec 2026 22:05:00 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence
-Comments URL: https://news.ycombinator.com/item?id=51130170
-Points: 197
-# Comments: 75</description>
+    <description>OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for "safety" or just for the sake of what it considers improvement or whatever, wi</description>
+  </item>
+  <item>
+    <title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
+    <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</guid>
+    <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</description>
+  </item>
+  <item>
+    <title>Text-to-Speech</title>
+    <link>https://huggingface.co/models?pipeline_tag=text-to-speech</link>
+    <guid isPermaLink="true">https://huggingface.co/models?pipeline_tag=text-to-speech</guid>
+    <pubDate>Wed, 30 Dec 2026 21:22:09 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
@@ -756,21 +763,6 @@ Points: 197
     <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</description>
-  </item>
-  <item>
-    <title>高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%</title>
-    <link>https://www.qbitai.com/2026/12/520106.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520106.html</guid>
-    <pubDate>Wed, 30 Dec 2026 08:09:17 +0000</pubDate>
-    <source>量子位</source>
-    <description>近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0</description>
-  </item>
-  <item>
-    <title>official documentation</title>
-    <link>https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</guid>
-    <pubDate>Thu, 31 Dec 2026 02:40:41 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
   </item>
 </channel>
 </rss>

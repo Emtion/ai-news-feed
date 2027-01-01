@@ -1,10 +1,80 @@
 {
+ "https://artificialanalysis.ai/articles/grok-5": {
+  "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI modelsDecember 31, 2026",
+  "source": "Artificial Analysis 智力指数榜",
+  "ts": 1798763577.112095,
+  "desc": "",
+  "ord": 1
+ },
+ "https://news.ycombinator.com/item?id=51140488": {
+  "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+  "source": "Hacker News 头版",
+  "ts": 1798761518.0,
+  "desc": "Over the past month, many Anthropic decisions have completely changed how I see the company:- An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https:",
+  "ord": 0
+ },
+ "https://security.plaud.ai/notice": {
+  "title": "Plaud – Cybersecurity Incident",
+  "source": "Hacker News 头版",
+  "ts": 1798759925.0,
+  "desc": "Article URL: https://security.plaud.ai/notice\nComments URL: https://news.ycombinator.com/item?id=51140232\nPoints: 17\n# Comments: 5",
+  "ord": 1
+ },
+ "https://news.ycombinator.com/item?id=51139671": {
+  "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+  "source": "Hacker News 头版",
+  "ts": 1798756382.0,
+  "desc": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / ",
+  "ord": 2
+ },
+ "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "source": "Hacker News 头版",
+  "ts": 1798754710.0,
+  "desc": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 94\n# Comments: 53",
+  "ord": 3
+ },
+ "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf": {
+  "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+  "source": "Hacker News 头版",
+  "ts": 1798754700.0,
+  "desc": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf\nComments URL: https://news.ycombinator.com/item?id=51139410\nPoints: 16\n# Comments: 1",
+  "ord": 4
+ },
+ "https://news.ycombinator.com/item?id=51139409": {
+  "title": "Ask HN: Good Alternatives to Claude?",
+  "source": "Hacker News 头版",
+  "ts": 1798754700.0,
+  "desc": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
+  "ord": 5
+ },
+ "https://twitter.com/thdxr/status/2138493207973376212": {
+  "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+  "source": "Hacker News 头版",
+  "ts": 1798751555.0,
+  "desc": "Article URL: https://twitter.com/thdxr/status/2138493207973376212\nComments URL: https://news.ycombinator.com/item?id=51138850\nPoints: 288\n# Comments: 117",
+  "ord": 6
+ },
+ "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": {
+  "title": "AI is coming up with math that even experts find strange",
+  "source": "TechCrunch AI",
+  "ts": 1798745278.0,
+  "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "ord": 0
+ },
  "https://huggingface.co/facebook/stem-fission": {
   "title": "facebook/stem-fission Audio-to-Audio • Updated 2 days ago • 363",
   "source": "Hugging Face Trending",
   "ts": 1798742656.7431512,
   "desc": "",
   "ord": 29
+ },
+ "https://river.ai/river-1-base": {
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "source": "Hacker News 头版",
+  "ts": 1798742142.0,
+  "desc": "Article URL: https://river.ai/river-1-base\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 497\n# Comments: 120",
+  "ord": 7
  },
  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -256,7 +326,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798665729.4807951,
   "desc": "",
-  "ord": 28
+  "ord": 27
  },
  "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": {
   "title": "Nobody asked for this AI future",
@@ -461,19 +531,26 @@
   "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
   "ord": 0
  },
+ "https://huggingface.co/blog/agentic-resource-discovery": {
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "source": "Hugging Face 博客",
+  "ts": 1798588800.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5": {
   "title": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parametersDecember 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1798587387.1157467,
   "desc": "",
-  "ord": 7
+  "ord": 8
  },
  "https://artificialanalysis.ai/articles/tinkerbench-aa": {
   "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasksDecember 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1798587387.1157467,
   "desc": "",
-  "ord": 8
+  "ord": 9
  },
  "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
   "title": "Expanding our safeguards on AI research",
@@ -550,14 +627,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1798567142.714017,
   "desc": "",
-  "ord": 9
+  "ord": 10
  },
  "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1": {
   "title": "Announcing Artificial Analysis Intelligence Index v5.1December 18, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1798567142.714017,
   "desc": "",
-  "ord": 10
+  "ord": 11
  },
  "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/": {
   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -753,7 +830,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1798509160.8319752,
   "desc": "",
-  "ord": 11
+  "ord": 12
  },
  "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano": {
   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside ChinaDecember 17, 2026",
@@ -1208,7 +1285,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -1579,7 +1656,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 18
+  "ord": 19
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -1733,7 +1810,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1798152754.916961,
   "desc": "",
-  "ord": 1
+  "ord": 2
  },
  "https://www.anthropic.com/news/model-hardware-standard-arm": {
   "title": "Advancing the Model Hardware Standard with Arm",
@@ -2104,7 +2181,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 24
+  "ord": 25
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -2412,7 +2489,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797992307.8806078,
   "desc": "",
-  "ord": 2
+  "ord": 3
  },
  "https://www.anthropic.com/news/joint-statement-cryptography": {
   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
@@ -2587,7 +2664,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797957859.8734996,
   "desc": "",
-  "ord": 6
+  "ord": 7
  },
  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
@@ -2762,7 +2839,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 27
+  "ord": 28
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -2916,7 +2993,7 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797912086.84527,
   "desc": "",
-  "ord": 5
+  "ord": 6
  },
  "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html": {
   "title": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026",
@@ -3007,14 +3084,14 @@
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797902626.410836,
   "desc": "",
-  "ord": 3
+  "ord": 4
  },
  "https://artificialanalysis.ai/articles/subq-savant-1-5": {
   "title": "SubQ Savant 1.5 scores 51 on the Coding Agent IndexDecember 21, 2026",
   "source": "Artificial Analysis 智力指数榜",
   "ts": 1797902626.410836,
   "desc": "",
-  "ord": 4
+  "ord": 5
  },
  "https://www.iimedia.cn/c400/121180.html": {
   "title": "艾媒咨询 | 2026-2027年中国机器人行业发展白皮书",
@@ -3147,14 +3224,14 @@
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 19
+  "ord": 18
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "title": "unsloth/Qwen4-35B-A3B-GGUF Image-Text-to-Text • 56B • Updated 12 days ago • 40M • 4.51k",
   "source": "Hugging Face Trending",
   "ts": 1797879340.724836,
   "desc": "",
-  "ord": 26
+  "ord": 24
  },
  "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF Image-Text-to-Text • 28B • Updated about 5 hours ago • 1.34M • 644",
@@ -4121,82 +4198,5 @@
   "ts": 1797772655.0470514,
   "desc": "",
   "ord": 4
- },
- "https://ai.meta.com/muse/what-are-ai-agents/": {
-  "title": "AI agents explained",
-  "source": "Meta AI 博客",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 6
- },
- "https://ai.meta.com/muse/what-is-agentic-ai/": {
-  "title": "What is agentic AI",
-  "source": "Meta AI 博客",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 7
- },
- "https://ai.meta.com/muse/agentic-ai-examples/": {
-  "title": "Agentic AI examples",
-  "source": "Meta AI 博客",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 8
- },
- "https://ai.meta.com/resources/": {
-  "title": "Resources & tools",
-  "source": "Meta AI 博客",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 9
- },
- "https://huggingface.co/enterprise": {
-  "title": "Team & Enterprise",
-  "source": "Hugging Face Trending",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 1
- },
- "https://huggingface.co/pro": {
-  "title": "Hugging Face PRO",
-  "source": "Hugging Face Trending",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 2
- },
- "https://huggingface.co/support": {
-  "title": "Enterprise Support",
-  "source": "Hugging Face Trending",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 3
- },
- "https://huggingface.co/inference/models": {
-  "title": "Inference Providers",
-  "source": "Hugging Face Trending",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 4
- },
- "https://huggingface.co/inference-endpoints": {
-  "title": "Inference Endpoints",
-  "source": "Hugging Face Trending",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 5
- },
- "https://www.qbitai.com/2026/12/518186.html": {
-  "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-  "source": "量子位",
-  "ts": 1797772209.0,
-  "desc": "从算得更少转向硬件代价最小",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/518072.html": {
-  "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-  "source": "量子位",
-  "ts": 1797771221.0,
-  "desc": "俄罗斯方块专治顶级AI",
-  "ord": 2
  }
 }
