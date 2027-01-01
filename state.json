@@ -1,4 +1,74 @@
 {
+ "https://api-docs.deepseek.com/guides/build_a_chatbot/": {
+  "title": "Build a Chatbot",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 1
+ },
+ "https://api-docs.deepseek.com/quick_start/pricing/": {
+  "title": "Models & Pricing",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 2
+ },
+ "https://api-docs.deepseek.com/news/news260910/": {
+  "title": "this documentation",
+  "source": "DeepSeek 更新日志",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 3
+ },
+ "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": {
+  "title": "Introducing Muse Spark 1.1",
+  "source": "Meta AI 博客",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 0
+ },
+ "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/": {
+  "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+  "source": "Meta AI 博客",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 1
+ },
+ "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/": {
+  "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+  "source": "Meta AI 博客",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 2
+ },
+ "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/": {
+  "title": "Introducing Muse Image and Muse Video",
+  "source": "Meta AI 博客",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 3
+ },
+ "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/": {
+  "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
+  "source": "Meta AI 博客",
+  "ts": 1798791407.0116668,
+  "desc": "",
+  "ord": 4
+ },
+ "https://github.com/openai/codex/issues/71902": {
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "source": "Hacker News 头版",
+  "ts": 1798788070.0,
+  "desc": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 21\n# Comments: 5",
+  "ord": 0
+ },
+ "https://henrygetz.github.io/PhotoBomb3D/": {
+  "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+  "source": "Hacker News 头版",
+  "ts": 1798783227.0,
+  "desc": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.Try me here: https://henrygetz.github.io/PhotoBomb3D/I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mi",
+  "ord": 1
+ },
  "https://ai.meta.com/muse/what-are-ai-agents/": {
   "title": "AI agents explained",
   "source": "Meta AI 博客",
@@ -62,26 +132,12 @@
   "desc": "",
   "ord": 5
  },
- "https://news.ycombinator.com/item?id=51142125": {
-  "title": "Tell HN: Today I have some hope about programming",
-  "source": "Hacker News 头版",
-  "ts": 1798771508.0,
-  "desc": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in",
-  "ord": 0
- },
  "https://pathguided.com/reports/workhorses": {
   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
   "source": "Hacker News 头版",
   "ts": 1798770439.0,
   "desc": "Article URL: https://pathguided.com/reports/workhorses\nComments URL: https://news.ycombinator.com/item?id=51141956\nPoints: 44\n# Comments: 3",
   "ord": 1
- },
- "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider": {
-  "title": "Chat titles and location data erroneously shared with fraud prevention provider",
-  "source": "Hacker News 头版",
-  "ts": 1798770331.0,
-  "desc": "Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\nComments URL: https://news.ycombinator.com/item?id=51141937\nPoints: 67\n# Comments: 24",
-  "ord": 2
  },
  "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling": {
   "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
@@ -125,19 +181,12 @@
   "desc": "Over the past month, many Anthropic decisions have completely changed how I see the company:- An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https:",
   "ord": 0
  },
- "https://security.plaud.ai/notice": {
-  "title": "Plaud – Cybersecurity Incident",
-  "source": "Hacker News 头版",
-  "ts": 1798759925.0,
-  "desc": "Article URL: https://security.plaud.ai/notice\nComments URL: https://news.ycombinator.com/item?id=51140232\nPoints: 37\n# Comments: 12",
-  "ord": 7
- },
  "https://news.ycombinator.com/item?id=51139671": {
-  "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
   "source": "Hacker News 头版",
   "ts": 1798756382.0,
   "desc": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / ",
-  "ord": 8
+  "ord": 2
  },
  "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
@@ -167,6 +216,13 @@
   "desc": "Article URL: https://twitter.com/thdxr/status/2138493207973376212\nComments URL: https://news.ycombinator.com/item?id=51138850\nPoints: 288\n# Comments: 117",
   "ord": 6
  },
+ "https://www.producthunt.com/products/perplexity-ai": {
+  "title": "Perplexity Computer – Add a GPU",
+  "source": "Product Hunt",
+  "ts": 1798750905.0,
+  "desc": "",
+  "ord": 0
+ },
  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": {
   "title": "AI is coming up with math that even experts find strange",
   "source": "TechCrunch AI",
@@ -180,6 +236,13 @@
   "ts": 1798742656.7431512,
   "desc": "",
   "ord": 29
+ },
+ "https://river.ai/river-1-base": {
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "source": "Hacker News 头版",
+  "ts": 1798742142.0,
+  "desc": "https://x.com/river_ai_inc/status/2138699338805301254\n\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 809\n# Comments: 193",
+  "ord": 6
  },
  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -258,12 +321,61 @@
   "desc": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\nComments URL: https://news.ycombinator.com/item?id=51130170\nPoints: 197\n# Comments: 75",
   "ord": 1
  },
+ "https://www.qbitai.com/2026/12/520408.html": {
+  "title": "这年头具身大模型的就业面，属实有点广了啊…",
+  "source": "量子位",
+  "ts": 1798704963.0,
+  "desc": "模型能力用于新的行业作业任务",
+  "ord": 0
+ },
+ "https://www.qbitai.com/2026/12/520409.html": {
+  "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+  "source": "量子位",
+  "ts": 1798704497.0,
+  "desc": "「我们真是一群弱智。」",
+  "ord": 1
+ },
  "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging": {
   "title": "California outlaws free AI tools that won't tag your pictures",
   "source": "Hacker News 头版",
   "ts": 1798704001.0,
   "desc": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 91\n# Comments: 28",
   "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/520392.html": {
+  "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+  "source": "量子位",
+  "ts": 1798703479.0,
+  "desc": "唐诗、宋词、元曲、明清小说、AI短剧。",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2026/12/520348.html": {
+  "title": "清华三兄弟：Skydive还需要更本质的创新",
+  "source": "量子位",
+  "ts": 1798702832.0,
+  "desc": "时空稀疏视觉大模型XeeAGI，面世了",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2026/12/520322.html": {
+  "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+  "source": "量子位",
+  "ts": 1798698602.0,
+  "desc": "连10后都进命题组了",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2026/12/520317.html": {
+  "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+  "source": "量子位",
+  "ts": 1798694919.0,
+  "desc": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2026/12/520306.html": {
+  "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+  "source": "量子位",
+  "ts": 1798694499.0,
+  "desc": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+  "ord": 6
  },
  "https://www.qbitai.com/2026/12/520277.html": {
   "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
@@ -865,7 +977,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798536789.0191922,
   "desc": "",
-  "ord": 20
+  "ord": 19
  },
  "https://www.qbitai.com/2026/12/520049.html": {
   "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
@@ -1761,7 +1873,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798220664.7613502,
   "desc": "",
-  "ord": 19
+  "ord": 20
  },
  "https://huggingface.co/tencent/Hy4.1-flash": {
   "title": "tencent/Hy4.1-flash Image-Text-to-Text • 220B • Updated 1 day ago • 2.97k • • 343",
@@ -4086,117 +4198,5 @@
   "ts": 1797811200.0,
   "desc": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
   "ord": 4
- },
- "https://verne.sh/goodbye-anthropic/": {
-  "title": "Goodbye, Anthropic",
-  "source": "Hacker News 头版",
-  "ts": 1797810636.0,
-  "desc": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 15\n# Comments: 11",
-  "ord": 3
- },
- "https://www.producthunt.com/products/browser-use-permission-layer-for-agents": {
-  "title": "Browser use Permission Layer for agents",
-  "source": "Product Hunt",
-  "ts": 1797808124.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.anthropic.com/news/public-benefit-fund": {
-  "title": "Investing in the public benefit",
-  "source": "Anthropic Newsroom",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 27
- },
- "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
-  "title": "An update on independent evaluators",
-  "source": "Anthropic Newsroom",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 28
- },
- "https://www.anthropic.com/news/2026-us-midterms": {
-  "title": "Preparing for the 2026 US midterms",
-  "source": "Anthropic Newsroom",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 29
- },
- "https://www.anthropic.com/news/singapore-office-opening": {
-  "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-  "source": "Anthropic Newsroom",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 28
- },
- "https://www.anthropic.com/news/distillation-defenses": {
-  "title": "Strengthening our defenses against distillation attacks",
-  "source": "Anthropic Newsroom",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 29
- },
- "https://www.anthropic.com/news/anthropic-cyber-mission": {
-  "title": "Introducing the Anthropic Cyber Mission",
-  "source": "Anthropic Newsroom",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 29
- },
- "https://api-docs.deepseek.com/": {
-  "title": "DeepSeek API Docs",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 0
- },
- "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": {
-  "title": "ACE-Music/ACE-Music-V1-Flash Text-to-Audio • Updated 9 days ago • 11.7k • 1.26k",
-  "source": "Hugging Face Trending",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 29
- },
- "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
-  "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B Text Generation • 32B • Updated 2 days ago • 4.87k • 402",
-  "source": "Hugging Face Trending",
-  "ts": 1797805338.8627625,
-  "desc": "",
-  "ord": 29
- },
- "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": {
-  "title": "‘Dune’ director says ‘there’s no AI in the film’",
-  "source": "TechCrunch AI",
-  "ts": 1797803322.0,
-  "desc": "\"If it replaces human creativity, then there's a problem.\"",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": {
-  "title": "US Senate passes new chip export controls",
-  "source": "TechCrunch AI",
-  "ts": 1797800706.0,
-  "desc": "The House could take up the bill on Monday.",
-  "ord": 1
- },
- "https://paul.koeck.dev/writeups/gemini-chat-titles": {
-  "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-  "source": "Hacker News 头版",
-  "ts": 1797796325.0,
-  "desc": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 122\n# Comments: 33",
-  "ord": 0
- },
- "https://www.producthunt.com/products/raycast": {
-  "title": "Raycast Agents",
-  "source": "Product Hunt",
-  "ts": 1797792295.0,
-  "desc": "",
-  "ord": 1
- },
- "https://www.cloudquell.com/blog/billed-cost-vs-amortized-cost/": {
-  "title": "Billed Cost vs Amortized Cost: Why Your Cloud Reports Don’t Match",
-  "source": "CloudQuell 发布日志",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 13
  }
 }

@@ -5,13 +5,31 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 01 Jan 2027 03:55:37 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 08:16:59 +0000</lastBuildDate>
   <item>
-    <title>Media Generation</title>
-    <link>https://ai.meta.com/media-generation/</link>
-    <guid isPermaLink="true">https://ai.meta.com/media-generation/</guid>
-    <pubDate>Thu, 24 Dec 2026 22:52:34 +0000</pubDate>
+    <title>Click for details</title>
+    <link>https://api-docs.deepseek.com/news/news261214/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news261214/</guid>
+    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
+  </item>
+  <item>
+    <title>Introducing Muse Spark 1.1</title>
+    <link>https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Codex Desktop sends raw Git diffs to analytics with analytics disabled</title>
+    <link>https://github.com/openai/codex/issues/71902</link>
+    <guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+    <pubDate>Fri, 01 Jan 2027 07:21:10 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://github.com/openai/codex/issues/71902
+Comments URL: https://news.ycombinator.com/item?id=51143884
+Points: 21
+# Comments: 5</description>
   </item>
   <item>
     <title>Container Repos</title>
@@ -19,14 +37,6 @@
     <guid isPermaLink="true">https://huggingface.co/containers</guid>
     <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Tell HN: Today I have some hope about programming</title>
-    <link>https://news.ycombinator.com/item?id=51142125</link>
-    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51142125</guid>
-    <pubDate>Fri, 01 Jan 2027 02:45:08 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in</description>
   </item>
   <item>
     <title>2027-01-01 AI 日报 · Grok 5 测试版上线，中国 AI 法草案初审，美机构警示加密风险</title>
@@ -42,6 +52,13 @@
     <guid isPermaLink="true">https://artificialanalysis.ai/</guid>
     <pubDate>Mon, 21 Dec 2026 02:25:26 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Perplexity Computer – Add a GPU</title>
+    <link>https://www.producthunt.com/products/perplexity-ai</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/perplexity-ai</guid>
+    <pubDate>Thu, 31 Dec 2026 21:01:45 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>AI is coming up with math that even experts find strange</title>
@@ -68,25 +85,12 @@
     <description>How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.</description>
   </item>
   <item>
-    <title>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</title>
-    <link>https://www.qbitai.com/2026/12/520277.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520277.html</guid>
-    <pubDate>Thu, 31 Dec 2026 03:41:23 +0000</pubDate>
+    <title>这年头具身大模型的就业面，属实有点广了啊…</title>
+    <link>https://www.qbitai.com/2026/12/520408.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520408.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:16:03 +0000</pubDate>
     <source>量子位</source>
-  </item>
-  <item>
-    <title>Click for details</title>
-    <link>https://api-docs.deepseek.com/news/news261214/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news261214/</guid>
-    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
-  </item>
-  <item>
-    <title>AI USB Hub</title>
-    <link>https://www.producthunt.com/products/ai-usb-hub</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/ai-usb-hub</guid>
-    <pubDate>Wed, 30 Dec 2026 05:44:16 +0000</pubDate>
-    <source>Product Hunt</source>
+    <description>模型能力用于新的行业作业任务</description>
   </item>
   <item>
     <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
@@ -164,11 +168,26 @@
     <description>An early assessment of Google DeepMind’s built-in security oversight agent.</description>
   </item>
   <item>
-    <title>AI agents explained</title>
-    <link>https://ai.meta.com/muse/what-are-ai-agents/</link>
-    <guid isPermaLink="true">https://ai.meta.com/muse/what-are-ai-agents/</guid>
-    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
+    <title>Build a Chatbot</title>
+    <link>https://api-docs.deepseek.com/guides/build_a_chatbot/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/guides/build_a_chatbot/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
+  </item>
+  <item>
+    <title>Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics</title>
+    <link>https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
+    <link>https://henrygetz.github.io/PhotoBomb3D/</link>
+    <guid isPermaLink="true">https://henrygetz.github.io/PhotoBomb3D/</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:27 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.Try me here: https://henrygetz.github.io/PhotoBomb3D/I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mi</description>
   </item>
   <item>
     <title>Team &amp; Enterprise</title>
@@ -176,17 +195,6 @@
     <guid isPermaLink="true">https://huggingface.co/enterprise</guid>
     <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks</title>
-    <link>https://pathguided.com/reports/workhorses</link>
-    <guid isPermaLink="true">https://pathguided.com/reports/workhorses</guid>
-    <pubDate>Fri, 01 Jan 2027 02:27:19 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://pathguided.com/reports/workhorses
-Comments URL: https://news.ycombinator.com/item?id=51141956
-Points: 44
-# Comments: 3</description>
   </item>
   <item>
     <title>2026-12-31 AI 日报 · SpaceX被曝借Claude训练Grok，Gemini失窃定性重大</title>
@@ -202,6 +210,13 @@ Points: 44
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/grok-5</guid>
     <pubDate>Fri, 01 Jan 2027 00:32:57 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>AI USB Hub</title>
+    <link>https://www.producthunt.com/products/ai-usb-hub</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/ai-usb-hub</guid>
+    <pubDate>Wed, 30 Dec 2026 05:44:16 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
@@ -228,26 +243,12 @@ Points: 44
     <description>AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.</description>
   </item>
   <item>
-    <title>威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地</title>
-    <link>https://www.qbitai.com/2026/12/520260.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520260.html</guid>
-    <pubDate>Thu, 31 Dec 2026 03:16:53 +0000</pubDate>
+    <title>亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞</title>
+    <link>https://www.qbitai.com/2026/12/520409.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520409.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
     <source>量子位</source>
-    <description>让前沿模型真正服务于生产</description>
-  </item>
-  <item>
-    <title>DeepSeek API Docs</title>
-    <link>https://api-docs.deepseek.com/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/</guid>
-    <pubDate>Sun, 20 Dec 2026 22:22:18 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
-  </item>
-  <item>
-    <title>NVIDIA Open Computer Agent (NOCA)</title>
-    <link>https://www.producthunt.com/products/nvidia</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/nvidia</guid>
-    <pubDate>Tue, 29 Dec 2026 04:33:00 +0000</pubDate>
-    <source>Product Hunt</source>
+    <description>「我们真是一群弱智。」</description>
   </item>
   <item>
     <title>Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</title>
@@ -309,11 +310,29 @@ Points: 44
     <description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
   </item>
   <item>
-    <title>What is agentic AI</title>
-    <link>https://ai.meta.com/muse/what-is-agentic-ai/</link>
-    <guid isPermaLink="true">https://ai.meta.com/muse/what-is-agentic-ai/</guid>
-    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
+    <title>Models &amp; Pricing</title>
+    <link>https://api-docs.deepseek.com/quick_start/pricing/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/pricing/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
+  </item>
+  <item>
+    <title>How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects</title>
+    <link>https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
+  </item>
+  <item>
+    <title>Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks</title>
+    <link>https://pathguided.com/reports/workhorses</link>
+    <guid isPermaLink="true">https://pathguided.com/reports/workhorses</guid>
+    <pubDate>Fri, 01 Jan 2027 02:27:19 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://pathguided.com/reports/workhorses
+Comments URL: https://news.ycombinator.com/item?id=51141956
+Points: 44
+# Comments: 3</description>
   </item>
   <item>
     <title>Hugging Face PRO</title>
@@ -321,17 +340,6 @@ Points: 44
     <guid isPermaLink="true">https://huggingface.co/pro</guid>
     <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
     <source>Hugging Face Trending</source>
-  </item>
-  <item>
-    <title>Chat titles and location data erroneously shared with fraud prevention provider</title>
-    <link>https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</link>
-    <guid isPermaLink="true">https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</guid>
-    <pubDate>Fri, 01 Jan 2027 02:25:31 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
-Comments URL: https://news.ycombinator.com/item?id=51141937
-Points: 67
-# Comments: 24</description>
   </item>
   <item>
     <title>2026-12-30 AI 日报 · 谷歌 Gemini 模型代码失窃，五大 AI 掌门人将于明年 2 月赴国会作证</title>
@@ -347,6 +355,13 @@ Points: 67
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/deeprsi-v1-1</guid>
     <pubDate>Thu, 24 Dec 2026 22:52:34 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>NVIDIA Open Computer Agent (NOCA)</title>
+    <link>https://www.producthunt.com/products/nvidia</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/nvidia</guid>
+    <pubDate>Tue, 29 Dec 2026 04:33:00 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>How to get the AI pop-ups in your Google Docs to go away</title>
@@ -373,26 +388,12 @@ Points: 67
     <description>If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.</description>
   </item>
   <item>
-    <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
-    <link>https://www.qbitai.com/2026/12/520243.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520243.html</guid>
-    <pubDate>Wed, 30 Dec 2026 13:32:06 +0000</pubDate>
+    <title>马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗</title>
+    <link>https://www.qbitai.com/2026/12/520392.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520392.html</guid>
+    <pubDate>Thu, 31 Dec 2026 07:51:19 +0000</pubDate>
     <source>量子位</source>
-    <description>鸡蛋大小，5毫米精度，30米测距不衰减</description>
-  </item>
-  <item>
-    <title>official documentation</title>
-    <link>https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</guid>
-    <pubDate>Thu, 31 Dec 2026 02:40:41 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
-  </item>
-  <item>
-    <title>Google Flow Agent</title>
-    <link>https://www.producthunt.com/products/google</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
-    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
-    <source>Product Hunt</source>
+    <description>唐诗、宋词、元曲、明清小说、AI短剧。</description>
   </item>
   <item>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
@@ -454,18 +455,18 @@ Points: 67
     <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
   </item>
   <item>
-    <title>Agentic AI examples</title>
-    <link>https://ai.meta.com/muse/agentic-ai-examples/</link>
-    <guid isPermaLink="true">https://ai.meta.com/muse/agentic-ai-examples/</guid>
-    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
-    <source>Meta AI 博客</source>
+    <title>this documentation</title>
+    <link>https://api-docs.deepseek.com/news/news260910/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260910/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>Enterprise Support</title>
-    <link>https://huggingface.co/support</link>
-    <guid isPermaLink="true">https://huggingface.co/support</guid>
-    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>Introducing Muse Image and Muse Video</title>
+    <link>https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
+    <source>Meta AI 博客</source>
   </item>
   <item>
     <title>From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
@@ -477,6 +478,13 @@ Points: 67
 Comments URL: https://news.ycombinator.com/item?id=51141363
 Points: 13
 # Comments: 0</description>
+  </item>
+  <item>
+    <title>Enterprise Support</title>
+    <link>https://huggingface.co/support</link>
+    <guid isPermaLink="true">https://huggingface.co/support</guid>
+    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重</title>
@@ -492,6 +500,13 @@ Points: 13
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/vials-aa-v2</guid>
     <pubDate>Wed, 23 Dec 2026 02:18:27 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Google Flow Agent</title>
+    <link>https://www.producthunt.com/products/google</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
+    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
@@ -518,26 +533,12 @@ Points: 13
     <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
   </item>
   <item>
-    <title>国产GPU高光时刻：这片晶圆，纯国产的！</title>
-    <link>https://www.qbitai.com/2026/12/520127.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520127.html</guid>
-    <pubDate>Wed, 30 Dec 2026 11:51:56 +0000</pubDate>
+    <title>清华三兄弟：Skydive还需要更本质的创新</title>
+    <link>https://www.qbitai.com/2026/12/520348.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520348.html</guid>
+    <pubDate>Thu, 31 Dec 2026 07:40:32 +0000</pubDate>
     <source>量子位</source>
-    <description>10余款新品齐发，开发者突破100万</description>
-  </item>
-  <item>
-    <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news260813/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260813/</guid>
-    <pubDate>Thu, 31 Dec 2026 02:40:41 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
-  </item>
-  <item>
-    <title>Google Flow Agent</title>
-    <link>https://www.producthunt.com/products/google-flow</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/google-flow</guid>
-    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
-    <source>Product Hunt</source>
+    <description>时空稀疏视觉大模型XeeAGI，面世了</description>
   </item>
   <item>
     <title>Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</title>
@@ -592,18 +593,18 @@ Points: 13
     <description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</description>
   </item>
   <item>
-    <title>Resources &amp; tools</title>
-    <link>https://ai.meta.com/resources/</link>
-    <guid isPermaLink="true">https://ai.meta.com/resources/</guid>
-    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
-    <source>Meta AI 博客</source>
+    <title>official documentation</title>
+    <link>https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</guid>
+    <pubDate>Thu, 31 Dec 2026 02:40:41 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
   </item>
   <item>
-    <title>Inference Providers</title>
-    <link>https://huggingface.co/inference/models</link>
-    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
-    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery</title>
+    <link>https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</link>
+    <guid isPermaLink="true">https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
+    <source>Meta AI 博客</source>
   </item>
   <item>
     <title>Open Game Master – Self Hosted D&amp;D Server with AI DM</title>
@@ -615,6 +616,13 @@ Points: 13
 Comments URL: https://news.ycombinator.com/item?id=51141341
 Points: 23
 # Comments: 16</description>
+  </item>
+  <item>
+    <title>Inference Providers</title>
+    <link>https://huggingface.co/inference/models</link>
+    <guid isPermaLink="true">https://huggingface.co/inference/models</guid>
+    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点</title>
@@ -630,6 +638,13 @@ Points: 23
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</guid>
     <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
+  </item>
+  <item>
+    <title>Google Flow Agent</title>
+    <link>https://www.producthunt.com/products/google-flow</link>
+    <guid isPermaLink="true">https://www.producthunt.com/products/google-flow</guid>
+    <pubDate>Fri, 25 Dec 2026 12:39:59 +0000</pubDate>
+    <source>Product Hunt</source>
   </item>
   <item>
     <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
@@ -656,26 +671,12 @@ Points: 23
     <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
   </item>
   <item>
-    <title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title>
-    <link>https://www.qbitai.com/2026/12/520116.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520116.html</guid>
-    <pubDate>Wed, 30 Dec 2026 10:13:28 +0000</pubDate>
+    <title>全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！</title>
+    <link>https://www.qbitai.com/2026/12/520322.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520322.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:30:02 +0000</pubDate>
     <source>量子位</source>
-    <description>12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式</description>
-  </item>
-  <item>
-    <title>this documentation</title>
-    <link>https://api-docs.deepseek.com/news/news260424/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260424/</guid>
-    <pubDate>Thu, 31 Dec 2026 02:40:41 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
-  </item>
-  <item>
-    <title>Sound Generation in ChatGPT and Codex</title>
-    <link>https://www.producthunt.com/products/openai-o3-mini</link>
-    <guid isPermaLink="true">https://www.producthunt.com/products/openai-o3-mini</guid>
-    <pubDate>Thu, 24 Dec 2026 10:32:34 +0000</pubDate>
-    <source>Product Hunt</source>
+    <description>连10后都进命题组了</description>
   </item>
   <item>
     <title>Updating Claude’s constitution</title>
@@ -722,11 +723,18 @@ Points: 23
     <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</description>
   </item>
   <item>
-    <title>Inference Endpoints</title>
-    <link>https://huggingface.co/inference-endpoints</link>
-    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
-    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
-    <source>Hugging Face Trending</source>
+    <title>this documentation</title>
+    <link>https://api-docs.deepseek.com/news/news260813/</link>
+    <guid isPermaLink="true">https://api-docs.deepseek.com/news/news260813/</guid>
+    <pubDate>Thu, 31 Dec 2026 02:40:41 +0000</pubDate>
+    <source>DeepSeek 更新日志</source>
+  </item>
+  <item>
+    <title>Media Generation</title>
+    <link>https://ai.meta.com/media-generation/</link>
+    <guid isPermaLink="true">https://ai.meta.com/media-generation/</guid>
+    <pubDate>Thu, 24 Dec 2026 22:52:34 +0000</pubDate>
+    <source>Meta AI 博客</source>
   </item>
   <item>
     <title>AI isn't out of control. Its CEOs are</title>
@@ -738,6 +746,13 @@ Points: 23
 Comments URL: https://news.ycombinator.com/item?id=51141318
 Points: 122
 # Comments: 24</description>
+  </item>
+  <item>
+    <title>Inference Endpoints</title>
+    <link>https://huggingface.co/inference-endpoints</link>
+    <guid isPermaLink="true">https://huggingface.co/inference-endpoints</guid>
+    <pubDate>Fri, 01 Jan 2027 03:55:02 +0000</pubDate>
+    <source>Hugging Face Trending</source>
   </item>
   <item>
     <title>2026-12-27 AI 日报 · Claude 擅删科研数据引关注，SK 海力士量产 HBM4E</title>
@@ -753,22 +768,6 @@ Points: 122
     <guid isPermaLink="true">https://artificialanalysis.ai/articles/subq-savant-1-5</guid>
     <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
     <source>Artificial Analysis 智力指数榜</source>
-  </item>
-  <item>
-    <title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
-    <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</guid>
-    <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</description>
-  </item>
-  <item>
-    <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
-    <pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, "We're such</description>
   </item>
 </channel>
 </rss>
