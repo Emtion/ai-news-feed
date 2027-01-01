@@ -8,6 +8,62 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>1月1日速递：Tell HN: Today I have some hope about pr</title>
+    <description>今日要点：Tell HN: Today I have some hop；2027-01-01 AI 日报 · Grok 5 测试版上；AI is coming up with math that；2026’s biggest power play；WIRED’s 2026 News Quiz: From R
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2027 年 1 月 1 日，开年第一天新闻密度就不低。
+女：先给我一个整体印象吧，今天最值得聊的是哪几件事？
+男：模型、政策、安全三条线同时发力，我先从最热闹的 Grok 5 说起。
+女：Grok 5 测试版上线了？它到底什么水平，别光说热闹。
+男：SpaceX 那边的 Super Intelligence 团队放出了测试版，智力指数拿到 60 分。
+女：60 分是什么概念，排第几？
+男：在 Artificial Analysis 榜上只落后 Anthropic 和 OpenAI 的模型，算是第一梯队。
+女：那它跟自家前代比呢，用户实际感受有变化吗？
+男：榜单分数好看，但今天 HN 上另一条新闻挺扎心，说三个低成本模型在 28 个编程任务上超过了 Claude Opus 5.5。
+女：便宜的反超贵的，这对开发者意味着什么？
+男：意味着编程场景里，价格战已经打到能力层面，贵的模型不再天然占优。
+女：好，那政策这条线呢，中国那边有什么动静？
+男：中国的人工智能法草案今天进入初审，这是开年第一个大动作。
+女：草案初审意味着什么，是监管收紧还是给行业定规矩？
+男：更像是先把框架立起来，后面细则怎么落地，才是真正影响企业的部分。
+女：美国那边同时有机构在警示加密风险，这跟 AI 有什么关系？
+男：AI 生成内容被用来搞诈骗和加密骗局，监管机构开始把这两件事放在一起看。
+女：说到风险，今天还有一条挺让人后背发凉的，是关于数据误传的。
+男：对，Claude 那边承认聊天标题和位置数据被错误地共享给了反欺诈服务商。
+女：用户以为自己只是在聊天，结果标题和位置都流出去了？
+男：而且是在防欺诈的名义下流出去的，这种信任成本比技术故障更难修复。
+女：难怪 HN 上有人发帖说今天对编程又有了一点希望。
+男：那位作者说他先后卸载了 Claude 和 ChatGPT，受不了那种 creeping lies 和 sneakiness。
+女：这个说法挺重的，是情绪宣泄还是有具体例子？
+男：他贴了代码里的具体案例，说自己进代码里亲眼确认过，不是空口抱怨。
+女：这跟前面数据误传那条其实是同一个主题，信任。
+男：没错，模型能力在涨，但用户对它的信任感在往下走，这个剪刀差值得警惕。
+女：再聊一条更硬核的，AI 开始搞数学了，而且专家都觉得奇怪。
+男：TechCrunch 报道说 AI 可能开始提出自己的数学想法，包括一种奇怪的新数学。
+女：奇怪的新数学，是胡编还是真有新东西？
+男：报道的口径是专家也觉得陌生，说明它至少不是简单复述训练数据。
+女：如果 AI 真能产出新数学，那对科研范式的影响会很大吧？
+男：短期看是工具，长期看可能是合作者，但验证成本也会跟着上来。
+女：基础设施这条线今天也有一条大新闻，Meta 在路易斯安那的数据中心。
+男：那座数据中心预计年耗电量是新奥尔良全市的三倍，当地电力公司 Entergy 在扩产。
+女：三倍于一座城市，这已经不是科技新闻，是能源新闻了。
+男：所以 2026 年最大的权力博弈，很可能不在模型层，而在电力和电网。
+女：具身智能那边呢，量子位说有个模型零样本泛化 200 多个任务。
+男：对，还提到 89 倍效率，直接对标 GPT-Ada，具身模型这次是真支棱起来了。
+女：其余几条我快速带一下，蚂蚁上了 SingGuard 权重，Hugging Face 发了 ARD 1.0。
+男：谷歌两款 Gemini Flash API 今天恢复标准价，vLLM 路由器也发了 agent 感知调度的博客。
+女：还有 AI 墓地那份名单，以及护士写的 AI 医疗记录文章，都值得单独做一期。
+男：对，还有 Open Game Master 这种自托管 AI 地下城主，挺有意思的小项目。
+女：总结一句，今天的关键词是能力在涨、信任在跌、算力在抢电。
+男：下期我们接着聊 AI 医疗记录和那份 AI 墓地名单。
+女：好，今天就到这里，下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20270101</guid>
+    <pubDate>Fri, 01 Jan 2027 11:56:51 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20270101.mp3" length="1848198" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>12月31日速递：Anthropic replaced the spyware Umber Fin</title>
     <description>今日要点：Anthropic replaced the spyware；2026-12-31 AI 日报 · SpaceX被曝借Cl；How to get the AI pop-ups in y；Google’s Gemini AI code breach；这款空间相机抢先打入硅谷供应链，数据荒有解了！
 
@@ -1296,37 +1352,6 @@
     <guid isPermaLink="false">ep-20261204</guid>
     <pubDate>Fri, 04 Dec 2026 06:13:31 +0800</pubDate>
     <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261204.mp3" length="1216050" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>12月3日速递：Click here to view the guide</title>
-    <description>今日要点：Click here to view the guide；Introducing Muse Spark 1.1；Team &amp; Enterprise；Gemini 4 Live and Gemini 4 Liv；AI software factories still ne
-
-【本期文字稿】
-男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 2 日，咱们来聊聊今天最值得关注的几条 AI 新闻。
-女：今天信息量确实大，你先说说哪条最炸。
-男：先说谷歌，Gemini 4 Live 和 Live Translate 同时亮相，实时翻译直接塞进了模型里。
-女：这个方向有意思，实时翻译不再是单独功能，而是模型的原生能力了。
-男：对，这意味着语音交互的门槛又降了一截，跨语言对话会越来越像呼吸一样自然。
-女：那国内这边呢，我记得有家公司拿了榜单第一。
-男：清华系具身大脑公司千诀，用 PoliAct 在 LADDER-Lite 长程任务榜上拿下 75.7% 的最高公开成绩。
-女：具身智能这块一直卡在长程任务上，这个成绩说明智能体在真实环境里能撑更久了。
-男：接着是亚马逊，发布了开源权重模型 Ergo，编码和智能体能力直接对标中国头部开源模型。
-女：而且还有个细节，营收超两千万美元的服务商得另签商业协议，开源不等于免费午餐。
-男：英伟达那边也不消停，GTC 上官宣 Nemotron 4，还跟 SpaceX 计划 2027 年把算力送进轨道。
-女：太空算力听着远，但黄仁勋那场十二小时闭门听证会才是真热闹，他承认了芯片流向中国。
-男：这事影响不小，芯片管制的口子到底怎么堵，接下来会有更多连锁反应。
-女：再说 OpenAI，Dots 直接降价八十美元，Plus 用户每月二十美元就能用上主动式助手。
-女：等于把 agent 从高端套餐拉到了大众价位，日常任务托管的竞争要加速了。
-男：安全这边也有两条，Meta 规定未标注的逼真 AI 内容不得进推荐流，欧洲那边禁令下了但脱衣应用还在。
-女：平台规则和实际执行之间那道缝，恐怕还得靠监管和检测技术一起补。
-男：剩下几条一句话带过，Anthropic 发了篇很理论但暂时不实用的加密论文，DeepMind 的 CellGemma 帮癌症研究预测细胞反应。
-女：还有 Sonar 的 CEO 提醒大家，AI 软件工厂再强也离不开人给上下文，本地 AI 也被越来越多人当成解药。
-男：对，摩尔莫 Web 2 在推开放视觉网页智能体，阿里系多模态人才也成了视频赛道的话题。
-女：今天就聊到这，一句话总结，模型在变便宜、智能体在变能干，但人、规则和算力管制仍是绕不开的变量，下期见。</description>
-    <link>https://emtion.github.io/ai-news-feed/</link>
-    <guid isPermaLink="false">ep-20261203</guid>
-    <pubDate>Thu, 03 Dec 2026 02:24:11 +0800</pubDate>
-    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261203.mp3" length="1092753" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>

@@ -1,4 +1,116 @@
 {
+ "https://ai.meta.com/muse/what-are-ai-agents/": {
+  "title": "AI agents explained",
+  "source": "Meta AI 博客",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 6
+ },
+ "https://ai.meta.com/muse/what-is-agentic-ai/": {
+  "title": "What is agentic AI",
+  "source": "Meta AI 博客",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 7
+ },
+ "https://ai.meta.com/muse/agentic-ai-examples/": {
+  "title": "Agentic AI examples",
+  "source": "Meta AI 博客",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 8
+ },
+ "https://ai.meta.com/resources/": {
+  "title": "Resources & tools",
+  "source": "Meta AI 博客",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 9
+ },
+ "https://huggingface.co/enterprise": {
+  "title": "Team & Enterprise",
+  "source": "Hugging Face Trending",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 1
+ },
+ "https://huggingface.co/pro": {
+  "title": "Hugging Face PRO",
+  "source": "Hugging Face Trending",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 2
+ },
+ "https://huggingface.co/support": {
+  "title": "Enterprise Support",
+  "source": "Hugging Face Trending",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 3
+ },
+ "https://huggingface.co/inference/models": {
+  "title": "Inference Providers",
+  "source": "Hugging Face Trending",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 4
+ },
+ "https://huggingface.co/inference-endpoints": {
+  "title": "Inference Endpoints",
+  "source": "Hugging Face Trending",
+  "ts": 1798775702.0854135,
+  "desc": "",
+  "ord": 5
+ },
+ "https://news.ycombinator.com/item?id=51142125": {
+  "title": "Tell HN: Today I have some hope about programming",
+  "source": "Hacker News 头版",
+  "ts": 1798771508.0,
+  "desc": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in",
+  "ord": 0
+ },
+ "https://pathguided.com/reports/workhorses": {
+  "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+  "source": "Hacker News 头版",
+  "ts": 1798770439.0,
+  "desc": "Article URL: https://pathguided.com/reports/workhorses\nComments URL: https://news.ycombinator.com/item?id=51141956\nPoints: 44\n# Comments: 3",
+  "ord": 1
+ },
+ "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider": {
+  "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+  "source": "Hacker News 头版",
+  "ts": 1798770331.0,
+  "desc": "Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\nComments URL: https://news.ycombinator.com/item?id=51141937\nPoints: 67\n# Comments: 24",
+  "ord": 2
+ },
+ "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling": {
+  "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+  "source": "Hacker News 头版",
+  "ts": 1798766685.0,
+  "desc": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling\nComments URL: https://news.ycombinator.com/item?id=51141363\nPoints: 13\n# Comments: 0",
+  "ord": 3
+ },
+ "https://opengamemaster.com/": {
+  "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+  "source": "Hacker News 头版",
+  "ts": 1798766558.0,
+  "desc": "Article URL: https://opengamemaster.com/\nComments URL: https://news.ycombinator.com/item?id=51141341\nPoints: 23\n# Comments: 16",
+  "ord": 4
+ },
+ "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are": {
+  "title": "AI isn't out of control. Its CEOs are",
+  "source": "Hacker News 头版",
+  "ts": 1798766418.0,
+  "desc": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are\nComments URL: https://news.ycombinator.com/item?id=51141318\nPoints: 122\n# Comments: 24",
+  "ord": 5
+ },
+ "https://daily.ai225.com/daily/2027-01-01": {
+  "title": "2027-01-01 AI 日报 · Grok 5 测试版上线，中国 AI 法草案初审，美机构警示加密风险",
+  "source": "AI 日报 · AI225",
+  "ts": 1798764787.0,
+  "desc": "2027 年开年首日，模型、政策与安全议题集中登场。模型与工具方面，SpaceX Super Intelligence 推出 Grok 5 测试版，蚂蚁 inclusionAI 上架 SingGuard-RSI-4B 权重，Hugging Face 发布 ARD 1.0 与 Banyan 服务，谷歌两款 Gemini Flash API 今起恢复标准价。政策与安全方面，中国《人工智能法（草案）》提请初审，美国五联邦机构敦促加快淘汰部分加密算法。多项 arXiv 研究还涉及 MoE 损失下确界、循环模型遗忘及 LLM 难辨规律性造假等问题。",
+  "ord": 0
+ },
  "https://artificialanalysis.ai/articles/grok-5": {
   "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI modelsDecember 31, 2026",
   "source": "Artificial Analysis 智力指数榜",
@@ -17,15 +129,15 @@
   "title": "Plaud – Cybersecurity Incident",
   "source": "Hacker News 头版",
   "ts": 1798759925.0,
-  "desc": "Article URL: https://security.plaud.ai/notice\nComments URL: https://news.ycombinator.com/item?id=51140232\nPoints: 17\n# Comments: 5",
-  "ord": 1
+  "desc": "Article URL: https://security.plaud.ai/notice\nComments URL: https://news.ycombinator.com/item?id=51140232\nPoints: 37\n# Comments: 12",
+  "ord": 7
  },
  "https://news.ycombinator.com/item?id=51139671": {
   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
   "source": "Hacker News 头版",
   "ts": 1798756382.0,
   "desc": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / ",
-  "ord": 2
+  "ord": 8
  },
  "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
@@ -68,13 +180,6 @@
   "ts": 1798742656.7431512,
   "desc": "",
   "ord": 29
- },
- "https://river.ai/river-1-base": {
-  "title": "River-1-Base: 2.66T-parameter open-weight model",
-  "source": "Hacker News 头版",
-  "ts": 1798742142.0,
-  "desc": "Article URL: https://river.ai/river-1-base\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 497\n# Comments: 120",
-  "ord": 7
  },
  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -487,7 +592,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798601792.9548976,
   "desc": "",
-  "ord": 21
+  "ord": 22
  },
  "https://github.com/platform": {
   "title": "GitHubRepository hosting, code review, and collaboration",
@@ -1012,7 +1117,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798480032.0581844,
   "desc": "",
-  "ord": 22
+  "ord": 21
  },
  "https://github.com/sponsors/explore": {
   "title": "GitHub Sponsors",
@@ -1285,7 +1390,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 26
+  "ord": 25
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -2181,7 +2286,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 25
+  "ord": 26
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -4093,110 +4198,5 @@
   "ts": 1797790820.8752098,
   "desc": "",
   "ord": 13
- },
- "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint": {
-  "title": "Evaluating a Beam 2.0 Pre-RL CheckpointDecember 11, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 11
- },
- "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
-  "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per TaskDecember 11, 2026",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 12
- },
- "https://api-docs.deepseek.com/guides/build_a_chatbot/": {
-  "title": "Build a Chatbot",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 1
- },
- "https://api-docs.deepseek.com/quick_start/pricing/": {
-  "title": "Models & Pricing",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 2
- },
- "https://api-docs.deepseek.com/news/news260910/": {
-  "title": "this documentation",
-  "source": "DeepSeek 更新日志",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 3
- },
- "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": {
-  "title": "Introducing Muse Spark 1.1",
-  "source": "Meta AI 博客",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 0
- },
- "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/": {
-  "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-  "source": "Meta AI 博客",
-  "ts": 1797790820.8752098,
-  "desc": "",
-  "ord": 1
- },
- "https://twitter.com/IndieGameJoe/status/2134655237818294442": {
-  "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-  "source": "Hacker News 头版",
-  "ts": 1797788158.0,
-  "desc": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442\nComments URL: https://news.ycombinator.com/item?id=50979301\nPoints: 27\n# Comments: 11",
-  "ord": 0
- },
- "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": {
-  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-  "source": "TechCrunch AI",
-  "ts": 1797787594.0,
-  "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-  "ord": 0
- },
- "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide": {
-  "title": "Moral Deskilling: How AI Weakens the People Who Decide",
-  "source": "Hacker News 头版",
-  "ts": 1797786812.0,
-  "desc": "Article URL: https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide\nComments URL: https://news.ycombinator.com/item?id=50979008\nPoints: 11\n# Comments: 2",
-  "ord": 1
- },
- "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": {
-  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-  "source": "TechCrunch AI",
-  "ts": 1797783000.0,
-  "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-  "ord": 1
- },
- "https://www.qbitai.com/2026/12/518200.html": {
-  "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-  "source": "量子位",
-  "ts": 1797772875.0,
-  "desc": "模型与硬件的协同边界，正在被重新定义",
-  "ord": 0
- },
- "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/": {
-  "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
-  "source": "Meta AI 博客",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 2
- },
- "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/": {
-  "title": "Introducing Muse Image and Muse Video",
-  "source": "Meta AI 博客",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 3
- },
- "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/": {
-  "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
-  "source": "Meta AI 博客",
-  "ts": 1797772655.0470514,
-  "desc": "",
-  "ord": 4
  }
 }
