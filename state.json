@@ -1,4 +1,25 @@
 {
+ "https://www.anthropic.com/news/roadshow-launch": {
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "source": "Anthropic Newsroom",
+  "ts": 1798889323.0855627,
+  "desc": "",
+  "ord": 19
+ },
+ "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
+  "title": "AI for Science expands to foundations and research institutions",
+  "source": "Anthropic Newsroom",
+  "ts": 1798889323.0855627,
+  "desc": "",
+  "ord": 21
+ },
+ "https://www.anthropic.com/news/expanding-partnership-gsa": {
+  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "source": "Anthropic Newsroom",
+  "ts": 1798889323.0855627,
+  "desc": "",
+  "ord": 22
+ },
  "https://www.anthropic.com/news/s1-sec": {
   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
   "source": "Anthropic Newsroom",
@@ -47,13 +68,6 @@
   "ts": 1798837711.0,
   "desc": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of",
   "ord": 0
- },
- "https://www.heliosinc.ai/engineer": {
-  "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-  "source": "Hacker News 头版",
-  "ts": 1798837250.0,
-  "desc": "Article URL: https://www.heliosinc.ai/engineer\nComments URL: https://news.ycombinator.com/item?id=51152127\nPoints: 0\n# Comments: 0",
-  "ord": 1
  },
  "https://arxiv.org/abs/2612.49265": {
   "title": "Detecting speech without AI in just 18 KiB of C",
@@ -139,6 +153,13 @@
   "desc": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nComments URL: https://news.ycombinator.com/item?id=51147543\nPoints: 119\n# Comments: 39",
   "ord": 1
  },
+ "https://www.qbitai.com/2027/01/520632.html": {
+  "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+  "source": "量子位",
+  "ts": 1798814002.0,
+  "desc": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+  "ord": 0
+ },
  "https://news.ycombinator.com/item?id=51147014": {
   "title": "Ask HN: What tools are you using to avoid AI lock in?",
   "source": "Hacker News 头版",
@@ -158,6 +179,20 @@
   "source": "Hacker News 头版",
   "ts": 1798804957.0,
   "desc": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting ",
+  "ord": 2
+ },
+ "https://www.qbitai.com/2027/01/520618.html": {
+  "title": "把AI训疯的研究，顶会ICLR给全满分",
+  "source": "量子位",
+  "ts": 1798791840.0,
+  "desc": "岁月静好的数据也能训出“降临派”AI。",
+  "ord": 1
+ },
+ "https://www.qbitai.com/2027/01/520603.html": {
+  "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+  "source": "量子位",
+  "ts": 1798791775.0,
+  "desc": "16张卡单月抠出10万利润",
   "ord": 2
  },
  "https://api-docs.deepseek.com/guides/build_a_chatbot/": {
@@ -215,6 +250,34 @@
   "ts": 1798791407.0116668,
   "desc": "",
   "ord": 4
+ },
+ "https://www.qbitai.com/2027/01/520542.html": {
+  "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+  "source": "量子位",
+  "ts": 1798788984.0,
+  "desc": "刚道歉又翻车了……",
+  "ord": 3
+ },
+ "https://www.qbitai.com/2027/01/520518.html": {
+  "title": "OpenAI也在偷偷回传用户隐私数据……",
+  "source": "量子位",
+  "ts": 1798788900.0,
+  "desc": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+  "ord": 4
+ },
+ "https://www.qbitai.com/2027/01/520502.html": {
+  "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+  "source": "量子位",
+  "ts": 1798788795.0,
+  "desc": "每天摄入的热量少了，身体里的什么变了？",
+  "ord": 5
+ },
+ "https://www.qbitai.com/2027/01/520456.html": {
+  "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+  "source": "量子位",
+  "ts": 1798788669.0,
+  "desc": "Siri这下怕是真要提前退休了。",
+  "ord": 6
  },
  "https://ai.meta.com/muse/what-are-ai-agents/": {
   "title": "AI agents explained",
@@ -375,7 +438,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798742656.7431512,
   "desc": "",
-  "ord": 29
+  "ord": 28
  },
  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -1635,7 +1698,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798400716.0763135,
   "desc": "",
-  "ord": 26
+  "ord": 27
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
   "title": "TelegramMessenger/TinyASR Automatic Speech Recognition • Updated 4 days ago • 509",
@@ -2068,6 +2131,13 @@
   "title": "2025年中国白领工作者获取AI工具信息的主要渠道数据分析",
   "source": "艾媒网",
   "ts": 1798194532.246548,
+  "desc": "",
+  "ord": 0
+ },
+ "https://www.producthunt.com/products/agent-doctor": {
+  "title": "Agent Doctor",
+  "source": "Product Hunt",
+  "ts": 1798186187.0,
   "desc": "",
   "ord": 0
  },
@@ -2531,7 +2601,7 @@
   "source": "Hugging Face Trending",
   "ts": 1798046135.7746437,
   "desc": "",
-  "ord": 28
+  "ord": 29
  },
  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -3189,7 +3259,7 @@
   "source": "Hugging Face Trending",
   "ts": 1797929530.5907936,
   "desc": "",
-  "ord": 27
+  "ord": 26
  },
  "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html": {
   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
@@ -4128,75 +4198,5 @@
   "ts": 1797818584.0,
   "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
   "ord": 0
- },
- "https://artificialanalysis.ai/leaderboards/models": {
-  "title": "LLM Leaderboard",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 13
- },
- "https://artificialanalysis.ai/models/recommend": {
-  "title": "Model Recommender",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 14
- },
- "https://artificialanalysis.ai/data-playground": {
-  "title": "Data Playground",
-  "source": "Artificial Analysis 智力指数榜",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 15
- },
- "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
-  "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-  "source": "Anthropic Newsroom",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 20
- },
- "https://www.anthropic.com/features/ebola-response": {
-  "title": "The Situation Report",
-  "source": "Anthropic Newsroom",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 5
- },
- "https://www.anthropic.com/institute/econ-scenarios": {
-  "title": "Scenarios for our economic future",
-  "source": "Anthropic Newsroom",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 6
- },
- "https://www.anthropic.com/features/making-of-claude-code": {
-  "title": "The making of Claude Code",
-  "source": "Anthropic Newsroom",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 7
- },
- "https://www.anthropic.com/features/project-deal": {
-  "title": "Project Deal: our Claude-run marketplace experiment",
-  "source": "Anthropic Newsroom",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 8
- },
- "https://www.anthropic.com/features/claude-on-mars": {
-  "title": "The first AI-planned drive on Mars",
-  "source": "Anthropic Newsroom",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 9
- },
- "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "source": "Anthropic Newsroom",
-  "ts": 1797818495.164545,
-  "desc": "",
-  "ord": 16
  }
 }

@@ -5,7 +5,7 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 02 Jan 2027 03:35:17 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 11:29:31 +0000</lastBuildDate>
   <item>
     <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
     <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
@@ -70,6 +70,14 @@ Points: 38
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</title>
+    <link>https://www.qbitai.com/2027/01/520632.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2027/01/520632.html</guid>
+    <pubDate>Fri, 01 Jan 2027 14:33:22 +0000</pubDate>
+    <source>量子位</source>
+    <description>全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型</description>
+  </item>
+  <item>
     <title>Introducing Muse Spark 1.1</title>
     <link>https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</guid>
@@ -97,14 +105,6 @@ Points: 38
     <pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.</description>
-  </item>
-  <item>
-    <title>这年头具身大模型的就业面，属实有点广了啊…</title>
-    <link>https://www.qbitai.com/2026/12/520408.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520408.html</guid>
-    <pubDate>Thu, 31 Dec 2026 08:16:03 +0000</pubDate>
-    <source>量子位</source>
-    <description>模型能力用于新的行业作业任务</description>
   </item>
   <item>
     <title>GitHubRepository hosting, code review, and collaboration</title>
@@ -175,15 +175,15 @@ Points: 38
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Helios (YC F26) Is Hiring a Founding Engineer in Boston</title>
-    <link>https://www.heliosinc.ai/engineer</link>
-    <guid isPermaLink="true">https://www.heliosinc.ai/engineer</guid>
-    <pubDate>Fri, 01 Jan 2027 21:00:50 +0000</pubDate>
+    <title>Detecting speech without AI in just 18 KiB of C</title>
+    <link>https://arxiv.org/abs/2612.49265</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
+    <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.heliosinc.ai/engineer
-Comments URL: https://news.ycombinator.com/item?id=51152127
-Points: 0
-# Comments: 0</description>
+    <description>Article URL: https://arxiv.org/abs/2612.49265
+Comments URL: https://news.ycombinator.com/item?id=51152038
+Points: 51
+# Comments: 9</description>
   </item>
   <item>
     <title>2027-01-01 AI 日报 · Grok 5 测试版上线，中国 AI 法草案初审，美机构警示加密风险</title>
@@ -231,6 +231,14 @@ Points: 0
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>把AI训疯的研究，顶会ICLR给全满分</title>
+    <link>https://www.qbitai.com/2027/01/520618.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2027/01/520618.html</guid>
+    <pubDate>Fri, 01 Jan 2027 08:24:00 +0000</pubDate>
+    <source>量子位</source>
+    <description>岁月静好的数据也能训出“降临派”AI。</description>
+  </item>
+  <item>
     <title>Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics</title>
     <link>https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
@@ -258,14 +266,6 @@ Points: 0
     <pubDate>Thu, 31 Dec 2026 10:30:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.</description>
-  </item>
-  <item>
-    <title>亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞</title>
-    <link>https://www.qbitai.com/2026/12/520409.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520409.html</guid>
-    <pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
-    <source>量子位</source>
-    <description>「我们真是一群弱智。」</description>
   </item>
   <item>
     <title>CopilotAI coding agent for tasks, projects, and automated work</title>
@@ -320,15 +320,15 @@ Points: 0
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Detecting speech without AI in just 18 KiB of C</title>
-    <link>https://arxiv.org/abs/2612.49265</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
-    <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
+    <title>Newer Claude seems more willing to implement user tracking</title>
+    <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+    <guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
+    <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://arxiv.org/abs/2612.49265
-Comments URL: https://news.ycombinator.com/item?id=51152038
-Points: 51
-# Comments: 9</description>
+    <description>Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+Comments URL: https://news.ycombinator.com/item?id=51148557
+Points: 216
+# Comments: 72</description>
   </item>
   <item>
     <title>2026-12-31 AI 日报 · SpaceX被曝借Claude训练Grok，Gemini失窃定性重大</title>
@@ -376,6 +376,14 @@ Points: 51
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了</title>
+    <link>https://www.qbitai.com/2027/01/520603.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2027/01/520603.html</guid>
+    <pubDate>Fri, 01 Jan 2027 08:22:55 +0000</pubDate>
+    <source>量子位</source>
+    <description>16张卡单月抠出10万利润</description>
+  </item>
+  <item>
     <title>How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects</title>
     <link>https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
@@ -403,14 +411,6 @@ Points: 51
     <pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.</description>
-  </item>
-  <item>
-    <title>马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗</title>
-    <link>https://www.qbitai.com/2026/12/520392.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520392.html</guid>
-    <pubDate>Thu, 31 Dec 2026 07:51:19 +0000</pubDate>
-    <source>量子位</source>
-    <description>唐诗、宋词、元曲、明清小说、AI短剧。</description>
   </item>
   <item>
     <title>ActionsCI/CD and automation</title>
@@ -465,15 +465,15 @@ Points: 51
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Newer Claude seems more willing to implement user tracking</title>
-    <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
-    <guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
-    <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
+    <title>The frustrations of Show HN in the AI age</title>
+    <link>https://timjansen.id/p/feed/post/21</link>
+    <guid isPermaLink="true">https://timjansen.id/p/feed/post/21</guid>
+    <pubDate>Fri, 01 Jan 2027 15:42:20 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
-Comments URL: https://news.ycombinator.com/item?id=51148557
-Points: 216
-# Comments: 72</description>
+    <description>Article URL: https://timjansen.id/p/feed/post/21
+Comments URL: https://news.ycombinator.com/item?id=51147905
+Points: 55
+# Comments: 27</description>
   </item>
   <item>
     <title>2026-12-30 AI 日报 · 谷歌 Gemini 模型代码失窃，五大 AI 掌门人将于明年 2 月赴国会作证</title>
@@ -521,6 +521,14 @@ Points: 216
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器</title>
+    <link>https://www.qbitai.com/2027/01/520542.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2027/01/520542.html</guid>
+    <pubDate>Fri, 01 Jan 2027 07:36:24 +0000</pubDate>
+    <source>量子位</source>
+    <description>刚道歉又翻车了……</description>
+  </item>
+  <item>
     <title>Introducing Muse Image and Muse Video</title>
     <link>https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
@@ -548,14 +556,6 @@ Points: 216
     <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
-  </item>
-  <item>
-    <title>清华三兄弟：Skydive还需要更本质的创新</title>
-    <link>https://www.qbitai.com/2026/12/520348.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520348.html</guid>
-    <pubDate>Thu, 31 Dec 2026 07:40:32 +0000</pubDate>
-    <source>量子位</source>
-    <description>时空稀疏视觉大模型XeeAGI，面世了</description>
   </item>
   <item>
     <title>Code QualityQuality analysis, fixes, and enforcement</title>
@@ -603,15 +603,15 @@ Points: 216
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>The frustrations of Show HN in the AI age</title>
-    <link>https://timjansen.id/p/feed/post/21</link>
-    <guid isPermaLink="true">https://timjansen.id/p/feed/post/21</guid>
-    <pubDate>Fri, 01 Jan 2027 15:42:20 +0000</pubDate>
+    <title>Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)</title>
+    <link>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</link>
+    <guid isPermaLink="true">https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</guid>
+    <pubDate>Fri, 01 Jan 2027 15:04:49 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://timjansen.id/p/feed/post/21
-Comments URL: https://news.ycombinator.com/item?id=51147905
-Points: 55
-# Comments: 27</description>
+    <description>Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
+Comments URL: https://news.ycombinator.com/item?id=51147543
+Points: 119
+# Comments: 39</description>
   </item>
   <item>
     <title>2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重</title>
@@ -659,6 +659,14 @@ Points: 55
     <source>Hugging Face Trending</source>
   </item>
   <item>
+    <title>OpenAI也在偷偷回传用户隐私数据……</title>
+    <link>https://www.qbitai.com/2027/01/520518.html</link>
+    <guid isPermaLink="true">https://www.qbitai.com/2027/01/520518.html</guid>
+    <pubDate>Fri, 01 Jan 2027 07:35:00 +0000</pubDate>
+    <source>量子位</source>
+    <description>敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。</description>
+  </item>
+  <item>
     <title>From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery</title>
     <link>https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</link>
     <guid isPermaLink="true">https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</guid>
@@ -686,14 +694,6 @@ Points: 55
     <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
     <source>WIRED AI</source>
     <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
-  </item>
-  <item>
-    <title>全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！</title>
-    <link>https://www.qbitai.com/2026/12/520322.html</link>
-    <guid isPermaLink="true">https://www.qbitai.com/2026/12/520322.html</guid>
-    <pubDate>Thu, 31 Dec 2026 06:30:02 +0000</pubDate>
-    <source>量子位</source>
-    <description>连10后都进命题组了</description>
   </item>
   <item>
     <title>CodespacesCloud development environments</title>
@@ -726,22 +726,19 @@ Points: 55
     <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</description>
   </item>
   <item>
-    <title>The Situation Report</title>
-    <link>https://www.anthropic.com/features/ebola-response</link>
-    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
-    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
+    <title>Piloting a speed limit on AI self-improvement</title>
+    <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
     <source>Anthropic Newsroom</source>
   </item>
   <item>
-    <title>Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)</title>
-    <link>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</link>
-    <guid isPermaLink="true">https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</guid>
-    <pubDate>Fri, 01 Jan 2027 15:04:49 +0000</pubDate>
+    <title>Ask HN: What tools are you using to avoid AI lock in?</title>
+    <link>https://news.ycombinator.com/item?id=51147014</link>
+    <guid isPermaLink="true">https://news.ycombinator.com/item?id=51147014</guid>
+    <pubDate>Fri, 01 Jan 2027 14:12:19 +0000</pubDate>
     <source>Hacker News 头版</source>
-    <description>Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
-Comments URL: https://news.ycombinator.com/item?id=51147543
-Points: 119
-# Comments: 39</description>
+    <description>If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for crit</description>
   </item>
   <item>
     <title>2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点</title>
