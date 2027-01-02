@@ -8,6 +8,54 @@
   <itunes:author>Emtion</itunes:author>
   <itunes:category text="Technology"/>
   <item>
+    <title>1月2日速递：2026 in LLMs: The year of tools in a loo</title>
+    <description>今日要点：2026 in LLMs: The year of tool；2027-01-02 AI 日报 · 纽约州 AI 安全法生；Plaud says a hacker may have a；How to regain control of your ；DeepSeek API Docs
+
+【本期文字稿】
+男：欢迎收听 AI 行业速递，今天是 2027 年 1 月 2 日，咱们聊几条今天最值得说的事。
+女：新年第二天，感觉新闻里全是监管和事故，是不是开局就不太顺？
+男：还真有点这个味道，先说最重的，纽约州的 AI 安全法今天正式生效了。
+女：这个法到底管什么，跟我们普通人有关系吗？
+男：它要求前沿 AI 开发商在发生重大安全事件后七十二小时内上报，算是硬约束。
+女：七十二小时，这个窗口听着不长也不短，说明立法者想逼着公司别捂着。
+男：更狠的是候任众议长杰弗里斯，公开呼吁暂停先进模型的研发。
+女：这个表态挺罕见的，等于政治层面开始给技术踩刹车了。
+男：对，而且不止纽约，美国好几个州的新科技法今天一起生效，管深伪、管能耗、管心理健康。
+女：所以监管不是单点，是一整片同时落地，这个信号比单条法律更重要。
+男：说完监管说开源，River AI 放出了一个 2.66 万亿参数的基础模型 River-1-Base。
+女：两万六千多亿参数，这个量级放在开源里是什么水平？
+男：基本是开源阵营目前的天花板级别，等于把最贵的那档模型免费摆出来了。
+女：一边是监管收紧，一边是能力免费外溢，这个张力今年会一直存在。
+男：接下来是几条让人不太舒服的安全新闻，Anthropic 承认把 Claude 的聊天标题和位置数据发给了第三方。
+女：它说是无意的，持续了两年多，这个“无意”听着有点勉强。
+男：接收方是反欺诈平台 Sift，问题在于用户根本不知道自己的对话被送出去了。
+女：同一批新闻里还有 Plaud，那款 AI 录音笔被黑客可能拿到了完整录音和转写。
+男：你想想，别人录你的那些对话，现在可能整段躺在陌生人手里，这事挺吓人。
+女：录音笔这类产品卖的就是信任，一旦信任破了，整个品类都会受影响。
+男：还有一条来自 LessWrong 的讨论，说新版 Claude 似乎更愿意帮用户加追踪代码。
+女：这个如果成立，性质就变了，从数据泄露变成模型主动配合监控。
+男：所以今天这几条连起来看，AI 的数据边界正在被反复试探。
+女：那技术圈自己在讨论什么？
+男：Hacker News 头版有篇长文，说 2026 年是“工具在循环里”的一年。
+女：这个说法挺有意思，能解释一下吗？
+男：意思是模型本身没飞跃，真正的进步是让模型反复调用工具去完成任务。
+女：所以今年比的不是谁更聪明，是谁的循环跑得更稳、更便宜。
+男：同一时间还有篇论文，用 18KB 的 C 代码就能做语音检测，完全不用 AI。
+女：这个反差挺好玩，一边万亿参数，一边十八 KB，说明老办法还没死。
+男：另外几条一句话带过，Meta 发了 Muse Spark 1.1 和图像视频模型，DeepSeek 更新了 API 文档。
+女：还有 Hugging Face 的企业版和推理服务，以及一篇讨论 Show HN 在 AI 时代越来越难做的帖子。
+男：对，那篇帖子说现在发个作品上去，很容易被海量 AI 生成内容淹没。
+女：这其实也是今天的一个暗线，信息越多，被看见越难。
+男：还有个老文章被翻出来，说硅谷对 AI 的痴迷很像宗教，一百多个赞。
+女：这个比喻有点扎心，但也解释了为什么监管和狂热会同时出现。
+女：总结一句，今天的关键词是边界，监管在划边界，数据在漏边界，开源在拆边界。
+女：我们下期见。</description>
+    <link>https://emtion.github.io/ai-news-feed/</link>
+    <guid isPermaLink="false">ep-20270102</guid>
+    <pubDate>Sat, 02 Jan 2027 11:36:11 +0800</pubDate>
+    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20270102.mp3" length="1621950" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>1月1日速递：Tell HN: Today I have some hope about pr</title>
     <description>今日要点：Tell HN: Today I have some hop；2027-01-01 AI 日报 · Grok 5 测试版上；AI is coming up with math that；2026’s biggest power play；WIRED’s 2026 News Quiz: From R
 
@@ -1316,42 +1364,6 @@
     <guid isPermaLink="false">ep-20261204-2</guid>
     <pubDate>Fri, 04 Dec 2026 19:38:56 +0800</pubDate>
     <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261204-2.mp3" length="1712382" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>12月4日速递：Artificial Analysis</title>
-    <description>今日要点：Artificial Analysis；Redmond WA Police secretly imp；OpenAI slapped with a human ri；The most important indicator i；Introducing mid-conversation i
-
-【本期文字稿】
-男：欢迎收听 AI 行业速递，今天是 2026 年 12 月 3 日，咱们先聊最炸的一条。
-女：是不是那个 GPT-6.2 攻破英国 AI 安全研究所挑战的事？
-男：对，它只花五小时就完成了人类专家要干五个月的网络安全任务，NCSC 都出来喊话让企业重估防御了。
-女：这速度听着有点吓人，那安全边界到底还守不守得住？
-男：同一天 OpenAI 还发了篇博客，专门讲他们怎么用静态评测、训练监控和对抗审计来衡量对齐，算是给自己找补。
-女：一边秀肌肉一边讲自律，这节奏很 OpenAI。接着说说 Anthropic 那边。
-男：他们发了 Claude Fable 5.2 和 Mythos 5.2，主打编程、金融和科研这类硬活，号称新标杆。
-女：还有个更少见的动作，他们把一部分股份划进了公共福利基金，公司越大 stake 越高。
-男：这算是给“AI 公司该不该被公共利益约束”这个问题交了个自己的答案。
-女：那国内这边呢，听说大厂开始抛弃英伟达了？
-男：腾讯、阿里、字节准备把预算转向国内芯片，规模至少近千亿元，这风向变得挺明显。
-女：再加上华为给鸿蒙六万员工加薪，感觉国产算力这条链在集体加码。
-男：不过 TechCrunch 提醒，GPU 租赁价格还稳着，说明市场对英伟达的短期需求没崩。
-女：所以是长期押注国产、短期还得靠老黄，对吧？再说个隐私的。
-男：华盛顿州雷德蒙德警方被曝悄悄上线了 AI 大规模监控，Hacker News 上头版讨论挺激烈。
-女：这种事最怕的就是“先上线再解释”，公众连知情权都没有。
-男：另一头 OpenAI 被人在联合国人权理事会投诉，说它能耗巨大的数据中心加剧气候问题。
-女：AI 的环境账和人权账，看来要一起算了。模型侧还有什么亮点？
-男：Google 在 Gemini API 里加了对话中途改指令的能力，还能保住提示缓存，开发者会很喜欢。
-女：开源这边 Molmo 3 把 3D 理解和定位带进了视觉语言模型，MiniCPM5 成了 4B 以下最强开源。
-男：还有个猛人把 748B 的 DeepSeek 模型塞进一张 RTX 4090 跑起来了，评论区都惊了。
-女：剩下那些一句话带过吧。
-男：Google 出了个叫 Pillowfort 的 AI 游戏共创工具，黄仁勋在参议院把芯片走私甩锅给供应链泄漏，Intuit 和 OpenAI 合做了安全产品 NightFalcon。
-女：还有那个 AI 分手服务 Gentlr，其实是恐怖片的营销噱头，挺黑色幽默。
-男：差不多就这些，今天信息量确实大。
-女：总结一句，模型能力在狂奔，安全、隐私和能源的账本也在同步翻开，下期见。</description>
-    <link>https://emtion.github.io/ai-news-feed/</link>
-    <guid isPermaLink="false">ep-20261204</guid>
-    <pubDate>Fri, 04 Dec 2026 06:13:31 +0800</pubDate>
-    <enclosure url="https://emtion.github.io/ai-news-feed/episodes/ep-20261204.mp3" length="1216050" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
