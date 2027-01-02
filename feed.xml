@@ -5,7 +5,33 @@
   <link>https://aiindaily.com/</link>
   <description>AI 行业新闻聚合：发布日志、日报聚合、官方一手源、工具与项目发现、中文媒体。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 01 Jan 2027 22:45:09 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 03:29:21 +0000</lastBuildDate>
+  <item>
+    <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
+    <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+    <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>2026 in LLMs: The year of tools in a loop</title>
+    <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+    <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+    <pubDate>Sat, 02 Jan 2027 01:14:47 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+Comments URL: https://news.ycombinator.com/item?id=51154827
+Points: 38
+# Comments: 15</description>
+  </item>
+  <item>
+    <title>2027-01-02 AI 日报 · 纽约州 AI 安全法生效，River-1 基础模型开源</title>
+    <link>https://daily.ai225.com/daily/2027-01-02</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 00:53:37 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日焦点集中在 AI 监管落地与开源模型发布。美国多州科技新法于 1 月 1 日生效，纽约州 RAISE 法要求前沿 AI 开发商在重大安全事件后 72 小时内上报；候任众议长杰弗里斯呼吁暂停先进模型研发。模型方面，River AI 开源 2.66 万亿参数基础模型 River-1-Base。此外，Anthropic、OpenAI 与 Plaud 曝出数据共享或泄露事件，AI 辅助网络攻击与智能体安全评测研究也值得关注。</description>
+  </item>
   <item>
     <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
     <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
@@ -13,17 +39,6 @@
     <pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
     <source>The Verge AI</source>
     <description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of</description>
-  </item>
-  <item>
-    <title>Helios (YC F26) Is Hiring a Founding Engineer in Boston</title>
-    <link>https://www.heliosinc.ai/engineer</link>
-    <guid isPermaLink="true">https://www.heliosinc.ai/engineer</guid>
-    <pubDate>Fri, 01 Jan 2027 21:00:50 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://www.heliosinc.ai/engineer
-Comments URL: https://news.ycombinator.com/item?id=51152127
-Points: 0
-# Comments: 0</description>
   </item>
   <item>
     <title>How to regain control of your feed if you’re sticking with social media</title>
@@ -39,13 +54,6 @@ Points: 0
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-december-2026/</guid>
     <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</title>
-    <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-    <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
-    <pubDate>Tue, 22 Dec 2026 16:44:19 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>DeepSeek API Docs</title>
@@ -67,14 +75,6 @@ Points: 0
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/</guid>
     <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>2027-01-01 AI 日报 · Grok 5 测试版上线，中国 AI 法草案初审，美机构警示加密风险</title>
-    <link>https://daily.ai225.com/daily/2027-01-01</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 00:53:07 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>2027 年开年首日，模型、政策与安全议题集中登场。模型与工具方面，SpaceX Super Intelligence 推出 Grok 5 测试版，蚂蚁 inclusionAI 上架 SingGuard-RSI-4B 权重，Hugging Face 发布 ARD 1.0 与 Banyan 服务，谷歌两款 Gemini Flash API 今起恢复标准价。政策与安全方面，中国《人工智能法（草案）》提请初审，美国五联邦机构敦促加快淘汰部分加密算法。多项 arXiv 研究还涉及 MoE 损失下确界、循环模型遗忘及 LLM 难辨规律性造假等问题。</description>
   </item>
   <item>
     <title>Artificial Analysis</title>
@@ -168,23 +168,38 @@ Points: 0
     <description>An early assessment of Google DeepMind’s built-in security oversight agent.</description>
   </item>
   <item>
+    <title>Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</title>
+    <link>https://www.anthropic.com/conjectures</link>
+    <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
+    <pubDate>Sun, 27 Dec 2026 02:42:00 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>Helios (YC F26) Is Hiring a Founding Engineer in Boston</title>
+    <link>https://www.heliosinc.ai/engineer</link>
+    <guid isPermaLink="true">https://www.heliosinc.ai/engineer</guid>
+    <pubDate>Fri, 01 Jan 2027 21:00:50 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://www.heliosinc.ai/engineer
+Comments URL: https://news.ycombinator.com/item?id=51152127
+Points: 0
+# Comments: 0</description>
+  </item>
+  <item>
+    <title>2027-01-01 AI 日报 · Grok 5 测试版上线，中国 AI 法草案初审，美机构警示加密风险</title>
+    <link>https://daily.ai225.com/daily/2027-01-01</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2027-01-01</guid>
+    <pubDate>Fri, 01 Jan 2027 00:53:07 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>2027 年开年首日，模型、政策与安全议题集中登场。模型与工具方面，SpaceX Super Intelligence 推出 Grok 5 测试版，蚂蚁 inclusionAI 上架 SingGuard-RSI-4B 权重，Hugging Face 发布 ARD 1.0 与 Banyan 服务，谷歌两款 Gemini Flash API 今起恢复标准价。政策与安全方面，中国《人工智能法（草案）》提请初审，美国五联邦机构敦促加快淘汰部分加密算法。多项 arXiv 研究还涉及 MoE 损失下确界、循环模型遗忘及 LLM 难辨规律性造假等问题。</description>
+  </item>
+  <item>
     <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
     <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
     <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
     <pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
     <source>The Verge AI</source>
     <description>Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and B</description>
-  </item>
-  <item>
-    <title>Detecting speech without AI in just 18 KiB of C</title>
-    <link>https://arxiv.org/abs/2612.49265</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
-    <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>Article URL: https://arxiv.org/abs/2612.49265
-Comments URL: https://news.ycombinator.com/item?id=51152038
-Points: 51
-# Comments: 9</description>
   </item>
   <item>
     <title>AI is coming up with math that even experts find strange</title>
@@ -200,13 +215,6 @@ Points: 51
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-november-2026/</guid>
     <pubDate>Tue, 29 Dec 2026 01:52:40 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>Introducing Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</title>
-    <link>https://www.anthropic.com/conjectures</link>
-    <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
-    <pubDate>Sun, 27 Dec 2026 02:42:00 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>Click for details</title>
@@ -228,14 +236,6 @@ Points: 51
     <guid isPermaLink="true">https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/</guid>
     <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>2026-12-31 AI 日报 · SpaceX被曝借Claude训练Grok，Gemini失窃定性重大</title>
-    <link>https://daily.ai225.com/daily/2026-12-31</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-31</guid>
-    <pubDate>Thu, 31 Dec 2026 00:53:15 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日焦点集中于模型安全与合规。SpaceX 被曝借 Claude 训练 Grok，涉事员工遭永久封禁；Alphabet 定性 Gemini 代码失窃具重大性，Anthropic 称挫败类似入侵；新加坡现涉 AI 攻击潮，公安部预警银企直联风险。模型侧，阿里发布 Qwen-Image-3.5 与 Qwen-Audio-4，面壁智能上架 MiniCPM-o 5.5 权重，蚂蚁开源 LLaDA3.0-Air-Preview。Toner 与 EchoCUA 论文亦带来训练与智能体加速方案。</description>
   </item>
   <item>
     <title>Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI modelsDecember 31, 2026</title>
@@ -313,20 +313,38 @@ Points: 51
     <description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
   </item>
   <item>
+    <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
+    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+    <pubDate>Wed, 23 Dec 2026 02:18:27 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
+  </item>
+  <item>
+    <title>Detecting speech without AI in just 18 KiB of C</title>
+    <link>https://arxiv.org/abs/2612.49265</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
+    <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
+    <source>Hacker News 头版</source>
+    <description>Article URL: https://arxiv.org/abs/2612.49265
+Comments URL: https://news.ycombinator.com/item?id=51152038
+Points: 51
+# Comments: 9</description>
+  </item>
+  <item>
+    <title>2026-12-31 AI 日报 · SpaceX被曝借Claude训练Grok，Gemini失窃定性重大</title>
+    <link>https://daily.ai225.com/daily/2026-12-31</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 00:53:15 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日焦点集中于模型安全与合规。SpaceX 被曝借 Claude 训练 Grok，涉事员工遭永久封禁；Alphabet 定性 Gemini 代码失窃具重大性，Anthropic 称挫败类似入侵；新加坡现涉 AI 攻击潮，公安部预警银企直联风险。模型侧，阿里发布 Qwen-Image-3.5 与 Qwen-Audio-4，面壁智能上架 MiniCPM-o 5.5 权重，蚂蚁开源 LLaDA3.0-Air-Preview。Toner 与 EchoCUA 论文亦带来训练与智能体加速方案。</description>
+  </item>
+  <item>
     <title>Meet the new tech laws of 2027</title>
     <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
     <guid isPermaLink="true">https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</guid>
     <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
     <source>The Verge AI</source>
     <description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp</description>
-  </item>
-  <item>
-    <title>Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes</title>
-    <link>https://github.com/calebj0seph/yonder</link>
-    <guid isPermaLink="true">https://github.com/calebj0seph/yonder</guid>
-    <pubDate>Fri, 01 Jan 2027 17:07:50 +0000</pubDate>
-    <source>Hacker News 头版</source>
-    <description>I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents offload these tasks to my dev boxes, where they need to sync the changed code on every command. None o</description>
   </item>
   <item>
     <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
@@ -342,13 +360,6 @@ Points: 51
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-october-2026/</guid>
     <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
-    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-    <pubDate>Wed, 23 Dec 2026 02:18:27 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>Build a Chatbot</title>
@@ -370,14 +381,6 @@ Points: 51
     <guid isPermaLink="true">https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/</guid>
     <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>2026-12-30 AI 日报 · 谷歌 Gemini 模型代码失窃，五大 AI 掌门人将于明年 2 月赴国会作证</title>
-    <link>https://daily.ai225.com/daily/2026-12-30</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 01:03:12 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日要闻集中在安全与政策两条线：谷歌披露 Gemini 4 Hydrogen 与 Carbon 部分模型代码在圣诞期间遭黑客窃取，正与执法部门合作调查；美国众议院能源与商务委员会则披露，OpenAI、Anthropic、Alphabet、Meta、SpaceX 五家公司 CEO 将于明年 2 月 9 日出席听证会，就 AI 安全作证。模型侧，字节跳动发布可编程世界模型 SeedWorld，蚂蚁开源全双工语音模型 LLaDA3.0-Live，两项评测在技术报告对比的开源模型中居首；算力侧传出谷歌自研芯片产量明年或追平英伟达、Meta 租下大笔 TPU 算力，摩尔线程发布新芯片与 96GB 显存显</description>
   </item>
   <item>
     <title>DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizonsDecember 24, 2026</title>
@@ -455,12 +458,11 @@ Points: 51
     <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
   </item>
   <item>
-    <title>2026’s biggest power play</title>
-    <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
-    <guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans </description>
+    <title>Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</title>
+    <link>https://www.anthropic.com/research/aligning-claude</link>
+    <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
+    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>Newer Claude seems more willing to implement user tracking</title>
@@ -472,6 +474,22 @@ Points: 51
 Comments URL: https://news.ycombinator.com/item?id=51148557
 Points: 216
 # Comments: 72</description>
+  </item>
+  <item>
+    <title>2026-12-30 AI 日报 · 谷歌 Gemini 模型代码失窃，五大 AI 掌门人将于明年 2 月赴国会作证</title>
+    <link>https://daily.ai225.com/daily/2026-12-30</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 01:03:12 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日要闻集中在安全与政策两条线：谷歌披露 Gemini 4 Hydrogen 与 Carbon 部分模型代码在圣诞期间遭黑客窃取，正与执法部门合作调查；美国众议院能源与商务委员会则披露，OpenAI、Anthropic、Alphabet、Meta、SpaceX 五家公司 CEO 将于明年 2 月 9 日出席听证会，就 AI 安全作证。模型侧，字节跳动发布可编程世界模型 SeedWorld，蚂蚁开源全双工语音模型 LLaDA3.0-Live，两项评测在技术报告对比的开源模型中居首；算力侧传出谷歌自研芯片产量明年或追平英伟达、Meta 租下大笔 TPU 算力，摩尔线程发布新芯片与 96GB 显存显</description>
+  </item>
+  <item>
+    <title>2026’s biggest power play</title>
+    <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+    <guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans </description>
   </item>
   <item>
     <title>How to get the AI pop-ups in your Google Docs to go away</title>
@@ -487,13 +505,6 @@ Points: 216
     <guid isPermaLink="true">https://www.cloudquell.com/blog/new-ai-models-september-2026/</guid>
     <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>Sharing our current approach to aligning ClaudeWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</title>
-    <link>https://www.anthropic.com/research/aligning-claude</link>
-    <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
-    <pubDate>Tue, 22 Dec 2026 01:23:46 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>Models &amp; Pricing</title>
@@ -515,14 +526,6 @@ Points: 216
     <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/</guid>
     <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重</title>
-    <link>https://daily.ai225.com/daily/2026-12-29</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 01:13:10 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>今日 AI 领域多维推进。政策层面，美国芯片出口管制法案获特朗普表态将任其生效，英国 FCA 亦就个人银行信息与 AI 智能体共享风险发布预警。硬件与基础设施端，摩尔线程拟发布旗舰 GPU MTT S6000 支撑超大模型训练，上海海思推出端侧 AI 芯片 Hi3322。模型与框架领域，月之暗面正式开放 Kimi K3.2 Flash API，蚂蚁 inclusionAI 上架表格基座模型与全双工交互权重，vLLM 实现 482B 大模型首日支持。同时，AWS、MiniMax 等厂商持续加速智能体工作流与企业级落地演进。</description>
   </item>
   <item>
     <title>VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluationDecember 22, 2026</title>
@@ -593,12 +596,11 @@ Points: 216
     <description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</description>
   </item>
   <item>
-    <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
-    <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
-    <pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent</description>
+    <title>Updating Claude’s constitution</title>
+    <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+    <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+    <pubDate>Mon, 21 Dec 2026 18:55:40 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>The frustrations of Show HN in the AI age</title>
@@ -610,6 +612,22 @@ Points: 216
 Comments URL: https://news.ycombinator.com/item?id=51147905
 Points: 55
 # Comments: 27</description>
+  </item>
+  <item>
+    <title>2026-12-29 AI 日报 · 特朗普拟放行芯片管制法案；月之暗面开放API，蚂蚁上架多款模型权重</title>
+    <link>https://daily.ai225.com/daily/2026-12-29</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 01:13:10 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>今日 AI 领域多维推进。政策层面，美国芯片出口管制法案获特朗普表态将任其生效，英国 FCA 亦就个人银行信息与 AI 智能体共享风险发布预警。硬件与基础设施端，摩尔线程拟发布旗舰 GPU MTT S6000 支撑超大模型训练，上海海思推出端侧 AI 芯片 Hi3322。模型与框架领域，月之暗面正式开放 Kimi K3.2 Flash API，蚂蚁 inclusionAI 上架表格基座模型与全双工交互权重，vLLM 实现 482B 大模型首日支持。同时，AWS、MiniMax 等厂商持续加速智能体工作流与企业级落地演进。</description>
+  </item>
+  <item>
+    <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
+    <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
+    <pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent</description>
   </item>
   <item>
     <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
@@ -625,13 +643,6 @@ Points: 55
     <guid isPermaLink="true">https://www.cloudquell.com/blog/llm-api-pricing-comparison/</guid>
     <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>Updating Claude’s constitution</title>
-    <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
-    <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
-    <pubDate>Mon, 21 Dec 2026 18:55:40 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>this documentation</title>
@@ -653,14 +664,6 @@ Points: 55
     <guid isPermaLink="true">https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/</guid>
     <pubDate>Fri, 01 Jan 2027 08:16:47 +0000</pubDate>
     <source>Meta AI 博客</source>
-  </item>
-  <item>
-    <title>2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点</title>
-    <link>https://daily.ai225.com/daily/2026-12-28</link>
-    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-28</guid>
-    <pubDate>Mon, 28 Dec 2026 01:38:43 +0000</pubDate>
-    <source>AI 日报 · AI225</source>
-    <description>年末 AI 安全议题密集：谷歌为 Gemini 推出密码分析专用防护并更新禁用政策，国内 50 多家支付机构银企直连端口遭 AI 辅助入侵，Mistral AI 部分 Vibe 沙盒被入侵；研究侧，OpenAI 宣称证明强 BSD 猜想但尚待同行评审，新研究还揭示「无毒投毒」后门与内部模型隐藏推理的风险。产业层面，腾讯发布 Hy World 3，Claude Code 之父称多智能体增益有限、Harness 将越做越薄；英伟达 AI 芯片约占全球 EUV 产能 6%–9%。</description>
   </item>
   <item>
     <title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2December 21, 2026</title>
@@ -723,12 +726,11 @@ Points: 55
     <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</description>
   </item>
   <item>
-    <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
-    <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc</description>
+    <title>The Situation Report</title>
+    <link>https://www.anthropic.com/features/ebola-response</link>
+    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
+    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
+    <source>Anthropic Newsroom</source>
   </item>
   <item>
     <title>Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)</title>
@@ -740,6 +742,22 @@ Points: 55
 Comments URL: https://news.ycombinator.com/item?id=51147543
 Points: 119
 # Comments: 39</description>
+  </item>
+  <item>
+    <title>2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点</title>
+    <link>https://daily.ai225.com/daily/2026-12-28</link>
+    <guid isPermaLink="true">https://daily.ai225.com/daily/2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 01:38:43 +0000</pubDate>
+    <source>AI 日报 · AI225</source>
+    <description>年末 AI 安全议题密集：谷歌为 Gemini 推出密码分析专用防护并更新禁用政策，国内 50 多家支付机构银企直连端口遭 AI 辅助入侵，Mistral AI 部分 Vibe 沙盒被入侵；研究侧，OpenAI 宣称证明强 BSD 猜想但尚待同行评审，新研究还揭示「无毒投毒」后门与内部模型隐藏推理的风险。产业层面，腾讯发布 Hy World 3，Claude Code 之父称多智能体增益有限、Harness 将越做越薄；英伟达 AI 芯片约占全球 EUV 产能 6%–9%。</description>
+  </item>
+  <item>
+    <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
+    <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc</description>
   </item>
   <item>
     <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
@@ -755,20 +773,6 @@ Points: 119
     <guid isPermaLink="true">https://www.cloudquell.com/blog/cheapest-llm-api/</guid>
     <pubDate>Mon, 21 Dec 2026 08:51:42 +0000</pubDate>
     <source>CloudQuell 发布日志</source>
-  </item>
-  <item>
-    <title>The Situation Report</title>
-    <link>https://www.anthropic.com/features/ebola-response</link>
-    <guid isPermaLink="true">https://www.anthropic.com/features/ebola-response</guid>
-    <pubDate>Mon, 21 Dec 2026 02:01:35 +0000</pubDate>
-    <source>Anthropic Newsroom</source>
-  </item>
-  <item>
-    <title>official documentation</title>
-    <link>https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</link>
-    <guid isPermaLink="true">https://api-docs.deepseek.com/quick_start/agent_integrations/codex/</guid>
-    <pubDate>Thu, 31 Dec 2026 02:40:41 +0000</pubDate>
-    <source>DeepSeek 更新日志</source>
   </item>
 </channel>
 </rss>
